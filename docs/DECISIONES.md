@@ -127,3 +127,28 @@
 - **Estado:** largo y tráiler renderizados, PRIVADOS SIN FECHA (o por subir: `salida/tmp/subir-haiti.sh`). Canal y fecha los decide Santiago.
 - **Medición propuesta:** 48 h: impresiones ≥ 1.500, CTR ≥ 5 %, sigue a los 30 s ≥ 70 %. A 7 días: ≥ 5.000 vistas = repetir la fórmula;
   < 500 con < 1.000 impresiones = el problema es el canal (probar el mismo archivo en un canal nuevo de solo largos).
+
+## 2026-11-30 (noche) — Haití sale en NR el sáb 05-12; mínimo de permanencia por imagen; el estilo Haití es el molde
+- **Qué pasó:** Santiago vio el borrador privado (`l-hAd_pfL_Q`): "lo encontré muy bueno, solo un detalle, hay imágenes que pasan muy
+  rápido, debería tener un mínimo". Medido en el plan y con detección de cortes en el mp4: ninguna imagen bajaba de 3,2 s, pero las
+  más cortas (gancho: pelota 4,6 s, foto "Santo Domingo" 3,2 s; Punta Cana 4,8 s antes de su gráfico) son las que se sienten relámpago.
+- **Decisión 1 (regla nueva, pedida por Santiago):** mínimo en pantalla **foto/ilustración 5 s** (lectura del pie + 2 s si es largo),
+  **mapa 4 s**, **iconos/versus 4 s**. Vive en `problemasDeRitmo` (2b real, 2c estimado para el gancho) → bloquea en `preparar-tesis` y en
+  el generador; regla 10 de `docs/GUION.md` §7c. Si no cabe, se fusiona o se quita una imagen o la escena pasa a `dividido`; nunca se estira
+  la voz. Los 5 largos anteriores con props locales pasan la regla sin cambios (no es una regla que ahogue al generador).
+- **Haití v2:** gancho de 5 a 3 imágenes (pelota 9,8 s → mapa de la isla con ambas capitales 8 s → Puerto Príncipe 5,8 s; fuera el mapa
+  solo-Haití y la foto de Santo Domingo), Punta Cana en `dividido` (la foto acompaña todo el gráfico de visitantes). Misma voz, mismo texto,
+  misma duración (11:30). De paso: gráfico `anios` elige 2–4 renglones según el cuadro más grande (16 por renglón: cuadros ~2× más grandes;
+  era el "gráfico de años chico") y el remate usa renglones parejos (`text-wrap: balance`; "64." quedaba huérfano). Re-render en la nube.
+- **Decisión 2 (fecha):** Haití sale en NR el **sáb 05-12 19:00** y su tráiler (`EPyqg1wKfSc`, sin fotos: sin re-render) a las **11:00**
+  (el Short de Portugal sigue a las 13:00). El borrador viejo queda privado como "(versión anterior)".
+- **Decisión 3 (molde):** si Haití funciona (umbrales de la entrada del 26-11: 48 h impresiones ≥ 1.500 y CTR ≥ 5 %; 7 días ≥ 5.000 vistas),
+  el **estilo Haití** —narrador en primera persona que pone explicaciones a prueba, tema con demanda probada en el nicho— es el molde de
+  los largos siguientes. Lectura: sáb 12-12.
+- **Resultado:** v2 renderizada en la nube (run `46564272894`, id `2026-11-30-tesis-haiti-republica-dominicana`, 11:30), revisada entera
+  con hoja de contacto (cada 10 s + gancho cada 1,5 s). Subida por Studio: `T1eBkqA59N4`, publishAt `2026-12-05T22:00:00Z` (puesto por API:
+  Studio lo dejó sin fecha), carátula GPT, categoría Educación, capítulos en la descripción. Tráiler `EPyqg1wKfSc` (título sin "· PRUEBA
+  PRIVADA") publishAt `2026-12-05T14:00:00Z`. Borrador viejo `l-hAd_pfL_Q` privado con "(versión anterior)".
+- **Hallazgo:** la descripción que arma el pipeline pasaba de 5.000 bytes (6.053: créditos de 21 fotos con URL de licencia y de Commons);
+  YouTube la corta o la rechaza. Se compactó a mano (3.855 bytes: URL solo para las CC BY/BY-SA). Pendiente: que el diario la compacte solo.
+

@@ -30,18 +30,20 @@
 `n8fV62smf04` (jue 26) publicados; Shorts 27/28/29 programados y verificados. Métricas 26-11: 7 subs · 3.805 vistas (2.959 de Shorts).
 Nueva Zelanda se mide a 7 días (CTR, impresiones, 30 s) en el control del lun 30-11.
 
+Lun 30-11: Haití no salió (Santiago lo vio el 30-11: "muy bueno", pidió un mínimo de permanencia por imagen) → pasa al **sáb 05-12** (tráiler 11:00, largo 19:00); el respaldo Uruguay–Paraguay sigue en reserva.
+
 **Semana 30-11 → 06-12 — ASEGURADA (guiones con revisor independiente; renders en la nube; Shorts programados y verificados por API):**
 
 | Día | Hora | Formato | Pieza | Revisor | Render | Estado / video |
 |---|---|---|---|---|---|---|
-| lun 30-11 | 13:00 | Short TRÁILER | Haití (`EPyqg1wKfSc`, privado sin fecha) si Santiago aprueba Haití en NR; si no, tráiler del respaldo | (Haití: filtros del 26-11) | Haití ✓ | **reservado: decide Santiago** |
-| lun 30-11 | 19:00 | largo | **Haití era más rico que República Dominicana. ¿Qué pasó?** (prototipo, carátula GPT `salida/caratulas/haiti-rd-a.png` llegó y está revisada) · respaldo: **¿Por qué Uruguay es más rico que Paraguay?** | Haití 4,14 · respaldo: r2 4,29 NO aprobado (Verdad 4 por una frase; corregida: necesita ronda 3 antes de producirse) | Haití ✓ · respaldo sin render (`contenido/reserva/respaldo-tesis-por-que-uruguay-se-hizo-rico-y-paraguay.json`) | **reservado: decide Santiago** |
 | mar 01-12 | 13:00 | Short DATO | Argentina producía más que Uruguay. Desde 2014, al revés | ✓ 4,14 | ✓ nube | programado `3vTK9EZLDlY` |
 | mié 02-12 | 13:00 | Short DATO | Un puertorriqueño produce más que un panameño. Y son menos | ✓ r2 4,29 | ✓ nube | programado `DzmImUcyySs` |
 | jue 03-12 | 13:00 | Short TRÁILER | En 2024, Argentina 208 % y Perú 5 %. En 1990, al revés | ✓ r2 4,14 | ✓ nube | programado `Lhk4vEHPttE` |
 | jue 03-12 | 19:00 | largo | **Perú tuvo peor inflación que Argentina. ¿Qué pasó?** (carátula GPT `salida/caratulas/peru-argentina.png`, revisada) | ✓ r2 4,43 | ✓ nube | programado `GPI5h-uw66M` (carátula GPT cargada; Studio lo dejó sin fecha → publishAt puesto por API) |
 | vie 04-12 | 13:00 | Short DATO | Singapur y Chile iban casi parejos en 1960. ¿Qué pasó? | ✓ 4,29 | ✓ nube | programado `aLEBv-UO1JE` (Studio lo dejó sin fecha; publishAt puesto por API) |
+| sáb 05-12 | 11:00 | Short TRÁILER | En 1954, Haití era más rico que su vecino. ¿Qué pasó? (tráiler de Haití, sin fotos: no necesitó re-render) | (filtros del 26-11) | ✓ nube | programado `EPyqg1wKfSc` (publishAt verificado por API) |
 | sáb 05-12 | 13:00 | Short DATO | Portugal producía 2,5 veces lo de Chile. Hoy, 1,4 | ✓ r2 4,29 | ✓ nube (re-render: Chile dorado en todo) | programado `zWQmrZk0pCY` |
+| sáb 05-12 | 19:00 | largo | **Haití era más rico que República Dominicana. ¿Qué pasó?** v2 (sin imágenes relámpago, gráfico de años grande; carátula GPT `salida/caratulas/haiti-rd-a.png`) | Haití 4,14 | ✓ nube v2 (run 46564272894) | programado `T1eBkqA59N4` (carátula GPT; Studio lo dejó sin fecha → publishAt puesto y verificado por API); borrador viejo `l-hAd_pfL_Q` privado "(versión anterior)" |
 | dom 06-12 | 13:00 | Short DATO | Costa Rica le ganaba a Panamá en 1990. ¿Qué pasó? | ✓ r2 4,29 | ✓ nube | programado `cICCR3RUX6c` |
 
 Por qué cambió el plan tentativo del 25-11: el largo del jueves pasó de Uruguay–Paraguay a **Perú vs Argentina (inflación)**, tema con outlier
@@ -116,7 +118,7 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
   "version": 1,
   "canal": "numeros-rojos",
   "zona": "America/Santiago",
-  "actualizado": "2026-11-27T05:00:00Z",
+  "actualizado": "2026-12-01T03:30:00Z",
   "semanas": [
     {
       "inicio": "2026-11-23",
@@ -639,38 +641,6 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "bloqueo": null
     },
     {
-      "fecha": "2026-11-30",
-      "hora": "13:00",
-      "formato": "short",
-      "plantilla": "grafico",
-      "tema": "Tráiler de Haití (EPyqg1wKfSc) o del respaldo Uruguay–Paraguay",
-      "tipo": "evergreen",
-      "serie": null,
-      "contingencia": null,
-      "estado": "renderizado",
-      "guion": "contenido/guiones/2026-11-26-grafico-haiti-iba-adelante-trailer.json",
-      "videoId": null,
-      "referente": null,
-      "porQue": "tráiler §4c-A",
-      "bloqueo": "decide Santiago: Haití en NR o en canal nuevo"
-    },
-    {
-      "fecha": "2026-11-30",
-      "hora": "19:00",
-      "formato": "largo",
-      "plantilla": "tesis",
-      "tema": "Haití era más rico que República Dominicana. ¿Qué pasó? (respaldo: ¿Por qué Uruguay es más rico que Paraguay?)",
-      "tipo": "evergreen",
-      "serie": null,
-      "contingencia": null,
-      "estado": "renderizado",
-      "guion": "contenido/guiones/2026-11-26-tesis-haiti-republica-dominicana.json",
-      "videoId": null,
-      "referente": "Mapas Mudos 1,62 M",
-      "porQue": "tema de mayor demanda medida del nicho",
-      "bloqueo": "decide Santiago (Haití); respaldo Uruguay–Paraguay en contenido/reserva, necesita ronda 3 del revisor"
-    },
-    {
       "fecha": "2026-12-01",
       "hora": "13:00",
       "formato": "short",
@@ -752,6 +722,22 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
     },
     {
       "fecha": "2026-12-05",
+      "hora": "11:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "En 1954, Haití era más rico que su vecino. ¿Qué pasó? (tráiler de Haití)",
+      "tipo": "evergreen",
+      "serie": null,
+      "contingencia": null,
+      "estado": "programado",
+      "guion": "contenido/guiones/2026-11-26-grafico-haiti-iba-adelante-trailer.json",
+      "videoId": "EPyqg1wKfSc",
+      "referente": null,
+      "porQue": "tráiler §4c-A",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-05",
       "hora": "13:00",
       "formato": "short",
       "plantilla": "grafico",
@@ -764,6 +750,22 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "videoId": "zWQmrZk0pCY",
       "referente": null,
       "porQue": "cola de reemplazos (Chile vs país europeo)",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-05",
+      "hora": "19:00",
+      "formato": "largo",
+      "plantilla": "tesis",
+      "tema": "Haití era más rico que República Dominicana. ¿Qué pasó?",
+      "tipo": "evergreen",
+      "serie": null,
+      "contingencia": null,
+      "estado": "programado",
+      "guion": "contenido/guiones/2026-11-26-tesis-haiti-republica-dominicana.json",
+      "videoId": "T1eBkqA59N4",
+      "referente": "Mapas Mudos 1,62 M",
+      "porQue": "tema de mayor demanda medida del nicho; Santiago lo aprobó el 30-11 (\"muy bueno\") pidiendo un mínimo de permanencia por imagen → re-render v2 en la nube",
       "bloqueo": null
     },
     {
