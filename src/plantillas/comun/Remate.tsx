@@ -19,7 +19,9 @@ export const Remate: React.FC<{ texto: string; frame: number; segundaEn: number;
   const e1 = spring({ frame, fps, config: { damping: 14, stiffness: 170 } });
   const e2 = spring({ frame: frame - segundaEn, fps, config: { damping: 11, stiffness: 190 } });
   const linea = interpolate(frame, [6, segundaEn], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
-  const estilo: React.CSSProperties = { fontFamily: TIPO.display, fontWeight: TIPO.pesoDisplay, fontSize: fs, lineHeight: 1.05, letterSpacing: -1.2, textAlign: 'center' };
+  const estilo: React.CSSProperties = { fontFamily: TIPO.display, fontWeight: TIPO.pesoDisplay, fontSize: fs, lineHeight: 1.05, letterSpacing: -1.2, textAlign: 'center',
+    // Renglones parejos: sin esto "…12 años malos de / 64." dejaba una palabra huérfana (Haití, 2026-11-30).
+    textWrap: 'balance' } as React.CSSProperties;
   const w = ancho * 0.5;
   return (
     <>

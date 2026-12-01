@@ -15,12 +15,16 @@ export const Anios: React.FC<PropsCuerpo> = ({ g, ps, ancho, alto, modo, progres
   const a0 = Math.min(...ps.map((p) => p.puntos[0].anio)), a1 = Math.max(...ps.map((p) => p.puntos[p.puntos.length - 1].anio));
   const n = a1 - a0 + 1;
   // Filas de cuadros por país: series largas (> 40 años) se parten en 2 renglones para que el cuadro sea grande.
-  const renglones = n > 40 ? 2 : 1;
-  const porRenglon = Math.ceil(n / renglones);
+  // 2026-11-30 (Haití: "gráfico de años chico", cuadros de ~29 px con media pantalla vacía): con > 40 años se prueban
+  // 2, 3 y 4 renglones y se queda el que da el cuadro más grande (la altura sobrante se usa en vez de dejarla vacía).
   const anchoNombre = Math.min(330, ancho * 0.19), anchoConteo = Math.min(300, ancho * 0.17);
-  const paso = (ancho - anchoNombre - anchoConteo - 20) / porRenglon;
   const altoPais = (alto - T.eje * 2.4) / ps.length;
-  const lado = Math.max(4, Math.min(paso - 4, (altoPais - 26) / renglones - 6, 64));
+  const medidas = (r: number) => {
+    const pr = Math.ceil(n / r);
+    const ps_ = (ancho - anchoNombre - anchoConteo - 20) / pr;
+    return { renglones: r, porRenglon: pr, paso: ps_, lado: Math.max(4, Math.min(ps_ - 4, (altoPais - 26) / r - 6, 64)) };
+  };
+  const { renglones, porRenglon, paso, lado } = (n > 40 ? [2, 3, 4] : [1]).map(medidas).reduce((a, z) => (z.lado > a.lado + 2 ? z : a));
   const pasoY = lado + 6;
   const altoFila = Math.min(altoPais, renglones * pasoY + 26);
   const y0 = (alto - T.eje * 2.4 - altoFila * ps.length) / 2;

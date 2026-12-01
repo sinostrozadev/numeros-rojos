@@ -430,6 +430,13 @@ validador de ritmo. **El guion de referencia es `contenido/guiones/2026-11-07-te
 8. **`dividido` con generosidad**: foto, mapa o iconos a la izquierda y el gráfico a la derecha es lo que mejor funcionó.
 9. **Si hace falta, se parte una escena** en dos del mismo tipo permitido (p. ej. `significado` → mapa + iconos), máximo 2 veces por
    video y respetando 3–8 escenas por capítulo. El texto de la voz no se toca.
+10. **Ninguna imagen relámpago (mínimo en pantalla; pedido de Santiago, 2026-11-30, al ver el largo de Haití).** Cada imagen se
+    queda al menos: **foto/ilustración 5 s** (más si el pie es largo: lectura del pie + 2 s), **mapa 4 s**, **iconos/versus 4 s**.
+    Vale para el gancho, la promesa y cada escena; en una escena `completo` con gráfico, la foto vive desde su entrada hasta el
+    `dice` del gráfico. Las del borrador de Haití de 3,2–4,8 s se sintieron "pasan muy rápido". Si no alcanza el tiempo, **se
+    fusiona o se quita una imagen** (o la escena pasa a `dividido`, donde la foto acompaña todo el gráfico); **nunca se estira la
+    voz ni se mete relleno**. El gancho con imágenes lleva como máximo tantas como quepan (3 en ~24 s). Los cortes rápidos se
+    reservan para lo trivial (sellos, ítems de `iconos`), nunca para una foto que hay que mirar. Lo mide `problemasDeRitmo` (2b/2c).
 
 Para revisar un guion ya escrito con los mismos chequeos del generador: `npx tsx scripts/generar-guiones.mts --revisar <guion.json>`.
 
@@ -549,7 +556,7 @@ cifras. Alternativa probada: pantalla partida con fotos documentales A | B (Pana
 - [ ] Visuales v3 (§7c): cada enumeración de ≥ 3 cosas con `iconos` o `versus` (`marca` donde algo falta o sobra); 2–4 `sellos`
       (≤ 3 por escena) en las cifras fuertes; ≤ 2 mapas con `viaje`, solo en los cambios grandes de país; ejemplos hablados con
       `iconos` propios; `dice` literal en sellos, ítems de versus, `apuesta` y `viaje`.
-- [ ] Ritmo (§7c, `problemasDeRitmo`): espera antes de cada gráfico ≤ 3 s; nada fijo > 12 s; `--revisar` sin errores.
+- [ ] Ritmo (§7c, `problemasDeRitmo`): espera antes de cada gráfico ≤ 3 s; nada fijo > 12 s; ninguna imagen bajo su mínimo (foto 5 s, mapa/iconos 4 s); `--revisar` sin errores.
 - [ ] Revisor independiente (`guiones-de-video` §6) con todos los cortes (Verdad = 5) y promedio ≥ 4,3.
 
 ## 12. Ejemplos completos (son el molde; NO copiar sus temas, títulos ni frases)

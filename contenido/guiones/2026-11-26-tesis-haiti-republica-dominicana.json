@@ -26,27 +26,6 @@
     {
      "tipo": "mapa",
      "destacar": [
-      "HTI"
-     ],
-     "zoom": 6.3,
-     "centro": [
-      -71.2,
-      18.9
-     ],
-     "etiquetas": [
-      {
-       "texto": "Puerto Príncipe",
-       "en": [
-        -72.34,
-        18.54
-       ]
-      }
-     ],
-     "dice": "Haití."
-    },
-    {
-     "tipo": "mapa",
-     "destacar": [
       "HTI",
       "DOM"
      ],
@@ -72,14 +51,6 @@
       }
      ],
      "dice": "isla,"
-    },
-    {
-     "tipo": "foto",
-     "busqueda": "Santo Domingo skyline",
-     "archivo": "File:DOM Santo Domingo, Paseo Marítimo Malecón 0019.jpg",
-     "pie": "Santo Domingo",
-     "sangrado": true,
-     "dice": "Hoy,"
     },
     {
      "tipo": "foto",
@@ -1059,7 +1030,7 @@
        "pie": "Punta Cana",
        "sangrado": true
       },
-      "disposicion": "completo",
+      "disposicion": "dividido",
       "grafico": {
        "tipo": "comparacion",
        "titulo": "Visitantes en 2019",

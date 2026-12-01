@@ -10,7 +10,7 @@
  *    lo que no se resuelve se avisa con ⚠ y la escena cae al gráfico previo (nunca bloquea el render),
  * 3) voz (msedge-tts) de lineasTesis → public/voz/<id>/ + tiempos.json,
  * 4) plan (tesis/plan.ts), control de duración (RITMO.largoMin–largoMax, 8:30–12:30) y de RITMO (`problemasDeRitmo`:
- *    esperas con tarjeta > 3 s, fotos > 12 s sin cambio, citas > 12 s, gráficos quietos > 20 s → ✗ y sale con 1, salvo
+ *    esperas con tarjeta > 3 s, fotos > 12 s sin cambio, imágenes bajo su mínimo (foto 5 s, mapa/iconos 4 s), citas > 12 s, gráficos quietos > 20 s → ✗ y sale con 1, salvo
  *    --permitir-ritmo; avisos con ⚠),
  * 5) cama + SFX → public/audio/generado/<id>.wav,
  * y escribe salida/trabajo/<id>.props.json (guion + datos + tiempos + audio + duracionFrames) y

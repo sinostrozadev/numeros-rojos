@@ -12,7 +12,7 @@
  * v3 (2026-11-07, correcciones de ritmo de Santiago al ver Chile-Corea v2): tarjetas legibles (`tiempoLectura`), sin
  * destellos (la tarjeta de espera de un gráfico solo existe si la espera es ≥ 1,5 s), sellos, `versus`, mapa con `viaje`,
  * cierre con fundido, y `problemasDeRitmo(plan, guion)`: el validador que rechaza esperas largas, fotos eternas, citas
- * eternas y gráficos congelados antes de renderizar.
+ * eternas, gráficos congelados e imágenes relámpago (mínimo por tipo, 2026-11-30) antes de renderizar.
  * Mid-roll = fin de cada `reenganche` (justo antes de la tarjeta del capítulo siguiente o del número final).
  *
  * Visuales v2 (2026-11-07): cada escena puede traer `visual` (foto/mapa/iconos/ilustración), `disposicion` y
@@ -471,6 +471,24 @@ export const RITMO_FOTO_MAX = 12;
 export const RITMO_CITA_MAX = 12;
 /** Un mismo gráfico sin ningún cambio (anotación, rótulo, sello, mascota, construcción): máximo (s). */
 export const RITMO_GRAFICO_QUIETO_MAX = 20;
+/**
+ * DURACIÓN MÍNIMA en pantalla de cada imagen (2026-11-30, pedido de Santiago al ver el borrador de Haití: "hay imágenes que
+ * pasan muy rápido, debería tener un mínimo"). Las más cortas de ese borrador duraban 3,2–4,8 s y se sintieron relámpago:
+ * una foto pide ~1,5 s para ubicarse (qué es, dónde mirar) y otro tanto para leer su pie mientras la voz sigue. Por eso:
+ * foto/ilustración ≥ 5 s (y más si el pie es largo: tiempoLectura(pie) + 2 s); mapa ≥ 4 s (se lee por colores y etiquetas);
+ * iconos/versus ≥ 4 s (entran ítem a ítem). Si no alcanza: se fusiona o se quita una imagen, nunca se estira la voz.
+ */
+export const RITMO_FOTO_MIN = 5;
+export const RITMO_MAPA_MIN = 4;
+export const RITMO_ICONOS_MIN = 4;
+/** Mínimo (s) que debe durar en pantalla un visual según su tipo (y su pie, si lo trae). */
+export const minimoVisual = (v: Visual) => {
+  if (v.tipo === 'foto' || v.tipo === 'ilustracion') {
+    const pie = (v as { pie?: string }).pie;
+    return Math.max(RITMO_FOTO_MIN, pie ? tiempoLectura(pie) + 2 : 0);
+  }
+  return v.tipo === 'mapa' ? RITMO_MAPA_MIN : RITMO_ICONOS_MIN;
+};
 /** Mapas con `viaje` por video: más es mareo (aviso). */
 export const RITMO_VIAJES_MAX = 2;
 
@@ -538,6 +556,20 @@ export const problemasDeRitmo = (plan: PlanTesis, g: GuionTesis): { errores: str
         if (s(peor) > RITMO_FOTO_MAX) errores.push(`${nombre(b)}: ${tipo === 'foto' ? 'foto' : 'ilustración'} a pantalla completa ${seg1(s(peor))} s sin que entre gráfico, sello, mascota ni rótulo (máx. ${RITMO_FOTO_MAX} s): parte el tramo con un sello/rótulo, un gráfico o un visual \`iconos\`/\`versus\``);
       }
     }
+    // (2b) Imagen relámpago: cada visual (gancho, promesa, escena) dura al menos `minimoVisual`.
+    const vistas: VistaVisual[] = [...(b.visualesGancho ?? []), ...(b.visual ? [b.visual] : [])];
+    for (const vv of vistas) {
+      const dur = s(vv.hasta - vv.desde), min = minimoVisual(vv.v);
+      if (dur + 0.05 < min) {
+        const que = vv.v.tipo === 'foto' ? `foto${(vv.v as { pie?: string }).pie ? ` «${(vv.v as { pie?: string }).pie}»` : ''}` : vv.v.tipo === 'ilustracion' ? 'ilustración' : `visual \`${vv.v.tipo}\``;
+        errores.push(`${b.tipo === 'gancho' ? `gancho (${vv.clave})` : nombre(b)}: ${que} solo ${seg1(dur)} s en pantalla (mín. ${seg1(min)} s, imagen relámpago): fusiónala con la anterior/siguiente, quítala, pásala a \`disposicion: "dividido"\` o mueve su \`dice\`; no estires la voz`);
+      }
+    }
+    if (!b.visual && suponerVisuales && b.tipo === 'escena' && e?.visual) {
+      // Estimación (generar-guiones, sin visuales resueltos): la foto `completo` con gráfico ocupa ~45 % de la escena.
+      const dur = s(e.grafico && (e.disposicion ?? 'dividido') === 'completo' ? 0.45 * (b.hasta - b.desde) : b.hasta - b.desde);
+      if (dur + 0.05 < minimoVisual(e.visual)) errores.push(`${nombre(b)}: su ${e.visual.tipo} quedaría ~${seg1(dur)} s en pantalla (mín. ${seg1(minimoVisual(e.visual))} s, imagen relámpago): alarga la escena con contenido real, fusiónala o quita la imagen`);
+    }
     // (3) Cita eterna.
     if (b.cita && s(b.hasta - b.desde) > RITMO_CITA_MAX && !(suponerVisuales && visualDeclarado(b))) {
       errores.push(`${nombre(b)}: ${seg1(s(b.hasta - b.desde))} s de frase grande sin gráfico ni visual propio (máx. ${RITMO_CITA_MAX} s): dale un visual o acórtala`);
@@ -589,6 +621,13 @@ export const problemasDeRitmo = (plan: PlanTesis, g: GuionTesis): { errores: str
       const b = plan.bloques.find((x) => desdePeor >= x.desde && desdePeor < x.hasta);
       errores.push(`${b ? nombre(b) : t.donde}: el gráfico «${t.titulo}» queda ${seg1(s(peor))} s sin ningún cambio (anotación, rótulo, sello, mascota ni construcción; máx. ${RITMO_GRAFICO_QUIETO_MAX} s): agrega un sello o una anotación con \`dice\``);
     }
+  }
+
+  // (2c) Estimación del gancho sin visuales resueltos: no caben más imágenes que (duración del gancho / mínimo de cada una).
+  const bg = plan.bloques.find((x) => x.tipo === 'gancho');
+  if (suponerVisuales && bg && g.gancho.visuales?.length) {
+    const necesita = g.gancho.visuales.reduce((a, v) => a + minimoVisual(v), 0);
+    if (s(bg.hasta - bg.desde) + 0.05 < necesita) errores.push(`gancho: ${g.gancho.visuales.length} imágenes en ${seg1(s(bg.hasta - bg.desde))} s (necesitan ≥ ${seg1(necesita)} s con el mínimo de cada una): quita o fusiona imágenes del gancho`);
   }
 
   // Aviso: demasiados viajes de mapa.
