@@ -1,0 +1,2295 @@
+{
+ "plantilla": "tesis",
+ "id": "pendiente-tesis-ecuador-peru-dolar",
+ "titulo": "Ecuador adoptó el dólar y Perú no. ¿Quién ganó?",
+ "descripcion": "¿Le fue mejor a Ecuador, que adoptó el dólar en 2000, o a Perú, que se quedó con su moneda?\n\nDel feriado bancario de marzo de 1999 en Quito al «Que Dios nos ayude» de Lima en 1990, y veinticinco años de datos del Banco Mundial con la misma vara para los dos. En 1990 un ecuatoriano producía casi una vez y media lo que un peruano; en 2010 las líneas se cruzaron y Perú no volvió a quedar abajo.\nEl dato que más sorprende: desde 2002, la inflación promedio de Perú (3,1 %) es casi igual a la de Ecuador (3,2 %), sin el dólar. En la última década, en cambio, Ecuador gana en precios y Perú en crecimiento.\n\nFuentes:\n- Banco Mundial, WDI (CC BY 4.0): NY.GDP.PCAP.KD, NY.GDP.PCAP.PP.KD, FP.CPI.TOTL.ZG, PA.NUS.FCRF, NY.GDP.PCAP.KD.ZG, SP.POP.TOTL https://data.worldbank.org\n- BCRP, Regulación 001-91-EF/90 (nuevo sol, 1991) https://www.bcrp.gob.pe\n- El Universo (fin del sucre, 2000); NPR / Radio Ambulante, «Que Dios nos ayude» (2022).\n\nVoz sintetizada. Guion, gráficos y montaje propios a partir de datos abiertos; fotos de Wikimedia Commons con su crédito abajo.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+ "hashtags": [
+  "#ecuador",
+  "#peru",
+  "#dolarizacion",
+  "#economia",
+  "#datos"
+ ],
+ "props": {
+  "id": "pendiente-tesis-ecuador-peru-dolar",
+  "cabecera": "ECUADOR Y PERÚ · 1960–2025",
+  "gancho": {
+   "texto": "Quito, marzo de 1999. Los bancos amanecen cerrados por decreto: iba a ser un día y fueron cinco. Cuando reabren, muchos ahorros quedan congelados por un año. Diez meses después, Ecuador renuncia a su moneda y adopta el dólar. Perú, que venía de algo peor, se quedó con la suya. ¿A quién le fue mejor?",
+   "rotulo": "QUITO, MARZO DE 1999",
+   "visuales": [
+    {
+     "tipo": "foto",
+     "busqueda": "Banco Central del Ecuador Quito",
+     "archivo": "File:Antiguo edificio del Banco Central del Ecuador, Quito 03.jpg",
+     "pie": "Antiguo edificio del Banco Central del Ecuador, Quito",
+     "sangrado": true
+    },
+    {
+     "tipo": "foto",
+     "busqueda": "Ecuador sucres banknote 1999",
+     "archivo": "File:Ecuador cinco mil sucres.jpg",
+     "pie": "Billete de cinco mil sucres (1999)",
+     "sangrado": true,
+     "dice": "ahorros"
+    },
+    {
+     "tipo": "mapa",
+     "destacar": [
+      "ECU",
+      "PER"
+     ],
+     "zoom": 4.2,
+     "centro": [
+      -77.5,
+      -6.0
+     ],
+     "etiquetas": [
+      {
+       "texto": "Quito",
+       "en": [
+        -78.47,
+        -0.18
+       ]
+      },
+      {
+       "texto": "Lima",
+       "en": [
+        -77.03,
+        -12.05
+       ]
+      }
+     ],
+     "dice": "Perú,"
+    }
+   ]
+  },
+  "promesa": "Mi sospecha es que aquí no hay un ganador limpio. El dólar le dio a Ecuador algo que a Perú le costó años conseguir, y le cobró otra cosa a cambio. La voy a poner a prueba con los dos países, año por año, empezando por la pregunta incómoda: si el dólar fue tan buena idea, ¿por qué hoy el peruano produce más?",
+  "promesaVisual": {
+   "tipo": "foto",
+   "busqueda": "Lima Peru skyline Miraflores",
+   "archivo": "File:Lima, Peru City -- Skyline (Miraflores).jpg",
+   "pie": "Lima, Perú (2013)",
+   "sangrado": true
+  },
+  "indice": [
+   "1999",
+   "Perú, 1990",
+   "Los cruces",
+   "2015"
+  ],
+  "estructura": "comparacion",
+  "capitulos": [
+   {
+    "titulo": "1999: el año en que Ecuador perdió el sucre",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Primero, Ecuador. En 1998 le caen tres golpes casi juntos. El Niño inunda la costa, el petróleo se abarata y varios bancos grandes quedan sin plata para devolver. La primera quiebra llega en abril, en un banco chico. Después caen nombres grandes, como Filanbanco.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🌊",
+         "texto": "El Niño inunda la costa",
+         "dice": "Niño"
+        },
+        {
+         "icono": "🛢️",
+         "texto": "Petróleo barato",
+         "dice": "petróleo"
+        },
+        {
+         "icono": "🏦",
+         "texto": "Bancos sin plata",
+         "dice": "bancos",
+         "marca": "no"
+        }
+       ],
+       "titulo": "Ecuador, 1998"
+      },
+      "disposicion": "completo"
+     },
+     {
+      "tipo": "dato",
+      "texto": "El primer termómetro es el precio del dólar en sucres, según el Banco Mundial. En 1995 un dólar costaba unos 2.600 sucres. En 1999, más de 11.000. Solo entre 1998 y 1999, el dólar se vuelve más del doble de caro.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "¿Cuántos sucres costaba un dólar?",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "PA.NUS.FCRF",
+        "paises": [
+         "ECU"
+        ],
+        "etiqueta": "Tipo de cambio oficial (sucres por dólar)",
+        "unidad": "sucres",
+        "desde": 1990,
+        "hasta": 1999
+       },
+       "destacar": {
+        "pais": "ECU"
+       },
+       "anotaciones": [
+        {
+         "anio": 1999,
+         "texto": "1999: más de 11.000",
+         "dice": "11.000."
+        }
+       ],
+       "formato": {
+        "decimales": 0
+       },
+       "dice": "dólar"
+      },
+      "cifras": [
+       {
+        "texto": "unos 2.600 sucres",
+        "valor": 2600,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "PA.NUS.FCRF",
+          "paises": [
+           "ECU"
+          ],
+          "etiqueta": "Tipo de cambio oficial (sucres por dólar)",
+          "unidad": "sucres",
+          "desde": 1990,
+          "hasta": 1999
+         },
+         "operacion": "valor",
+         "pais": "ECU",
+         "anio": 1995
+        }
+       },
+       {
+        "texto": "más de 11.000",
+        "valor": 11787,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "PA.NUS.FCRF",
+          "paises": [
+           "ECU"
+          ],
+          "etiqueta": "Tipo de cambio oficial (sucres por dólar)",
+          "unidad": "sucres",
+          "desde": 1990,
+          "hasta": 1999
+         },
+         "operacion": "valor",
+         "pais": "ECU",
+         "anio": 1999
+        }
+       },
+       {
+        "texto": "más del doble de caro",
+        "valor": 116,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "PA.NUS.FCRF",
+          "paises": [
+           "ECU"
+          ],
+          "etiqueta": "Tipo de cambio oficial (sucres por dólar)",
+          "unidad": "sucres",
+          "desde": 1990,
+          "hasta": 1999
+         },
+         "operacion": "variacion",
+         "pais": "ECU",
+         "anio": 1998,
+         "anioB": 1999
+        }
+       }
+      ],
+      "rotulo": {
+       "texto": "EL DÓLAR, AL DOBLE",
+       "dice": "doble"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "La inflación al consumidor sube detrás de la moneda. En 1998 ya pasaba del 36 %. En 1999 llega a más de 52 %.",
+      "grafico": {
+       "tipo": "area",
+       "titulo": "Precios al consumidor en Ecuador",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "ECU"
+        ],
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%",
+        "desde": 1990,
+        "hasta": 1999
+       },
+       "destacar": {
+        "pais": "ECU"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "inflación"
+      },
+      "cifras": [
+       {
+        "texto": "ya pasaba del 36 %",
+        "valor": 36.1,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "ECU"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 1990,
+          "hasta": 1999
+         },
+         "operacion": "valor",
+         "pais": "ECU",
+         "anio": 1998
+        }
+       },
+       {
+        "texto": "más de 52 %",
+        "valor": 52.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "ECU"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 1990,
+          "hasta": 1999
+         },
+         "operacion": "valor",
+         "pais": "ECU",
+         "anio": 1999
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Y la economía se encoge. Entre 1998 y 2000, lo que produce cada ecuatoriano cae un 7 %. Para una familia, es como perder casi un mes de ingresos de cada año.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Ecuador: producción por persona",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "ECU"
+        ],
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$",
+        "desde": 1990,
+        "hasta": 2002
+       },
+       "destacar": {
+        "pais": "ECU",
+        "anio": 1999,
+        "texto": "1999: la caída"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "encoge."
+      },
+      "cifras": [
+       {
+        "texto": "cae un 7 %",
+        "valor": -7.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "ECU"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2002
+         },
+         "operacion": "variacion",
+         "pais": "ECU",
+         "anio": 1998,
+         "anioB": 2000
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Mucha gente decide irse. En esos años salen del país cientos de miles de ecuatorianos, sobre todo a España y a Estados Unidos. Lo que mandan de vuelta crece rápido: en 2000, las remesas ya equivalen a uno de cada trece dólares de la economía.",
+      "grafico": {
+       "tipo": "area",
+       "titulo": "Remesas que llegan a Ecuador",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "BX.TRF.PWKR.DT.GD.ZS",
+        "paises": [
+         "ECU"
+        ],
+        "etiqueta": "Remesas recibidas (% del PIB)",
+        "unidad": "%",
+        "desde": 1990,
+        "hasta": 2010
+       },
+       "destacar": {
+        "pais": "ECU",
+        "anio": 2000
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "remesas"
+      },
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "ECU",
+        "ESP",
+        "USA"
+       ],
+       "flechas": [
+        {
+         "desde": "ESP",
+         "hasta": "ECU",
+         "texto": "remesas"
+        },
+        {
+         "desde": "USA",
+         "hasta": "ECU"
+        }
+       ],
+       "zoom": 1.6,
+       "centro": [
+        -40,
+        20
+       ]
+      },
+      "disposicion": "dividido",
+      "cifras": [
+       {
+        "texto": "uno de cada trece dólares",
+        "valor": 7.7,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "BX.TRF.PWKR.DT.GD.ZS",
+          "paises": [
+           "ECU"
+          ],
+          "etiqueta": "Remesas recibidas (% del PIB)",
+          "unidad": "%",
+          "desde": 1990,
+          "hasta": 2010
+         },
+         "operacion": "valor",
+         "pais": "ECU",
+         "anio": 2000
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "relato",
+      "texto": "El 9 de enero de 2000, el presidente Jamil Mahuad anuncia por cadena nacional que el país se dolariza. El cambio queda fijo: veinticinco mil sucres por un dólar. Antes de que termine enero, Mahuad ya no es presidente.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Plaza Grande Quito Carondelet",
+       "archivo": "File:Plaza Grande, Quito, Ecuador, 2015-07-22, DD 71.JPG",
+       "alternativas": [
+        "Plaza de la Independencia Quito",
+        "Palacio de Carondelet Quito"
+       ],
+       "pie": "Plaza Grande y Palacio de Carondelet, Quito",
+       "sangrado": true
+      },
+      "rotulo": {
+       "texto": "25.000 SUCRES = US$ 1",
+       "dice": "veinticinco"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "La idea era cortar la desconfianza de raíz. Si no hay sucre, no hay sucre que imprimir. A cambio, Ecuador pasa a usar una moneda que decide otro país, a miles de kilómetros.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🖨️",
+         "texto": "Sin sucre que imprimir",
+         "dice": "sucre,",
+         "marca": "no"
+        },
+        {
+         "icono": "🇺🇸",
+         "texto": "La moneda de otro país",
+         "dice": "moneda"
+        }
+       ],
+       "titulo": "La apuesta de 2000"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Durante meses, la gente sale a comprar con una tablita en el bolsillo para convertir los precios. El 9 de septiembre de 2000, el sucre deja de circular.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🧾",
+         "texto": "Tablita para convertir",
+         "dice": "tablita"
+        },
+        {
+         "icono": "📅",
+         "texto": "9-IX-2000: adiós al sucre",
+         "dice": "septiembre"
+        }
+       ],
+       "titulo": "2000, el año del canje"
+      }
+     },
+     {
+      "tipo": "giro",
+      "texto": "Pero el dólar no frenó los precios de un día para otro. En 2000, el primer año dolarizado, la inflación casi llega al 100 %: el peor año de toda la crisis. Recién en 2004 baja de 3 %.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "El dólar llegó y los precios siguieron",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "ECU"
+        ],
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%",
+        "desde": 1995,
+        "hasta": 2006
+       },
+       "destacar": {
+        "pais": "ECU",
+        "anio": 2000,
+        "texto": "2000: el primer año con dólar"
+       },
+       "anotaciones": [
+        {
+         "anio": 2004,
+         "texto": "2004: bajo 3 %",
+         "dice": "2004"
+        }
+       ],
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "precios"
+      },
+      "cifras": [
+       {
+        "texto": "casi llega al 100 %",
+        "valor": 96.1,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "ECU"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 1995,
+          "hasta": 2006
+         },
+         "operacion": "valor",
+         "pais": "ECU",
+         "anio": 2000
+        }
+       },
+       {
+        "texto": "el peor año de toda la crisis",
+        "valor": 96.1,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "ECU"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 1995,
+          "hasta": 2006
+         },
+         "operacion": "maximo",
+         "pais": "ECU"
+        }
+       },
+       {
+        "texto": "baja de 3 %",
+        "valor": 2.7,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "ECU"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 1995,
+          "hasta": 2006
+         },
+         "operacion": "valor",
+         "pais": "ECU",
+         "anio": 2004
+        }
+       }
+      ],
+      "sellos": [
+       {
+        "texto": "96 %",
+        "pais": "ECU",
+        "animo": "triste",
+        "dice": "100"
+       }
+      ],
+      "mascota": {
+       "pose": "sorpresa",
+       "bocadillo": "¿Con dólar y casi 100 %?",
+       "dice": "llega"
+      }
+     }
+    ]
+   },
+   {
+    "titulo": "Perú, 1990: la inflación de 7.500 %",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Ahora, el vecino del sur. Perú llegó a 1990 peor de lo que Ecuador estaría en su crisis. La noche del 8 de agosto, el ministro de Economía sale en televisión a anunciar los precios nuevos.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Plaza Mayor de Lima",
+       "archivo": "File:Palacio municipa Plaza Mayor, Lima Pérou en 2011.jpg",
+       "alternativas": [
+        "Plaza de Armas Lima",
+        "Lima historic centre"
+       ],
+       "pie": "Plaza Mayor de Lima (2011)",
+       "sangrado": true
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Una lata de leche evaporada pasa de ciento veinte mil a trescientos treinta mil intis. El ministro cierra con una frase que en Perú todavía se repite: «Que Dios nos ayude». Esa noche, los precios de casi todo cambian de golpe.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🥫",
+         "texto": "Leche: 120.000 intis",
+         "dice": "ciento"
+        },
+        {
+         "icono": "🥫",
+         "texto": "Al otro día: 330.000",
+         "dice": "trescientos"
+        }
+       ],
+       "titulo": "Lima, 8 de agosto de 1990"
+      },
+      "rotulo": {
+       "texto": "«QUE DIOS NOS AYUDE»",
+       "dice": "«Que"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Mira la inflación al consumidor de Perú, con datos del Banco Mundial. Va en escala que crece de a saltos, porque si no, no cabe. En 1989, los precios suben más de 3.000 %. En 1990, casi 7.500 %. Y en 1991, ya con el ajuste, todavía más de 400 %.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "area",
+       "titulo": "Precios al consumidor en Perú",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "PER"
+        ],
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%",
+        "desde": 1980,
+        "hasta": 1995
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 1990,
+        "texto": "1990: casi 7.500 %"
+       },
+       "anotaciones": [
+        {
+         "anio": 1985,
+         "texto": "Llega el inti"
+        }
+       ],
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0,
+        "escala": "log"
+       },
+       "dice": "inflación"
+      },
+      "cifras": [
+       {
+        "texto": "más de 3.000 %",
+        "valor": 3398.7,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 1980,
+          "hasta": 1995
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 1989
+        }
+       },
+       {
+        "texto": "casi 7.500 %",
+        "valor": 7481.7,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 1980,
+          "hasta": 1995
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 1990
+        }
+       },
+       {
+        "texto": "todavía más de 400 %",
+        "valor": 409.5,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 1980,
+          "hasta": 1995
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 1991
+        }
+       }
+      ],
+      "sellos": [
+       {
+        "texto": "7.500 %",
+        "pais": "PER",
+        "animo": "triste",
+        "dice": "7.500"
+       }
+      ]
+     },
+     {
+      "tipo": "relato",
+      "texto": "En vez de adoptar el dólar, Perú hace otra cosa. En julio de 1991 estrena el nuevo sol, que vale un millón de intis. Y la Constitución de 1993 le prohíbe a su banco central prestarle plata al gobierno.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Banco Central de Reserva del Peru Lima",
+       "archivo": "File:Banco Central de Reserva del Perú 10.jpg",
+       "alternativas": [
+        "Banco Central de Reserva Lima edificio",
+        "Lima Jiron Ancash bank building"
+       ],
+       "pie": "Banco Central de Reserva del Perú, Lima",
+       "sangrado": true
+      },
+      "rotulo": {
+       "texto": "1 SOL = 1 MILLÓN DE INTIS",
+       "dice": "millón"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Desde entonces, el gasto del Estado ya no se paga imprimiendo billetes. Con el sol nuevo y sin préstamos al gobierno, faltaba una pieza. Desde 2002, ese banco central anuncia una meta de inflación y tiene que cumplirla a la vista de todos. Es el camino largo: sin moneda ajena, con reglas.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🪙",
+         "texto": "Nuevo sol, 1991",
+         "dice": "sol"
+        },
+        {
+         "icono": "🚫",
+         "texto": "Sin préstamos al gobierno",
+         "dice": "préstamos",
+         "marca": "no"
+        },
+        {
+         "icono": "🎯",
+         "texto": "Meta de inflación, 2002",
+         "dice": "meta"
+        }
+       ],
+       "titulo": "El camino peruano"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Ahora junto las dos líneas, con la misma vara para los dos. En 2002, la inflación de Perú es de 0,2 %. La de Ecuador, ya con dos años de dólar, todavía de 12,5 %.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Precios al consumidor, Ecuador y Perú",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%",
+        "desde": 1995,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "ECU",
+        "anio": 2002,
+        "texto": "2002"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "líneas,"
+      },
+      "cifras": [
+       {
+        "texto": "de 0,2 %",
+        "valor": 0.19,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 1995,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2002
+        },
+        "tolerancia": 0.15
+       },
+       {
+        "texto": "todavía de 12,5 %",
+        "valor": 12.5,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 1995,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "ECU",
+         "anio": 2002
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "giro",
+      "texto": "Y el promedio da casi un empate. Si promedio todos los años desde 2002 hasta 2025, la inflación de Perú da un 3,1 % anual y la de Ecuador, un 3,2 %. Casi lo mismo, y Perú sin el dólar.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "Inflación promedio, 2002–2025",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "PER",
+         "ECU"
+        ],
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%",
+        "desde": 2002,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "promedio"
+      },
+      "cifras": [
+       {
+        "texto": "un 3,1 % anual",
+        "valor": 3.05,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER",
+           "ECU"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 2002,
+          "hasta": 2025
+         },
+         "operacion": "promedio",
+         "pais": "PER"
+        }
+       },
+       {
+        "texto": "un 3,2 %",
+        "valor": 3.24,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER",
+           "ECU"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 2002,
+          "hasta": 2025
+         },
+         "operacion": "promedio",
+         "pais": "ECU"
+        }
+       }
+      ],
+      "rotulo": {
+       "texto": "3,1 % CONTRA 3,2 %",
+       "dice": "mismo,"
+      },
+      "mascota": {
+       "pose": "piensa",
+       "bocadillo": "¿Empate en precios?",
+       "dice": "Casi"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Ojo, que los peruanos tampoco le hacían el quite al dólar. A fines de los noventa, la gran mayoría de los depósitos en sus bancos estaban en dólares. El país tenía su moneda y la gente ahorraba en la de Estados Unidos.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "💵",
+         "texto": "Ahorros en dólares",
+         "dice": "depósitos"
+        },
+        {
+         "icono": "🇵🇪",
+         "texto": "Moneda propia: el sol",
+         "dice": "moneda"
+        }
+       ],
+       "titulo": "Perú, fines de los noventa"
+      }
+     },
+     {
+      "tipo": "reenganche",
+      "texto": "Hasta acá, en precios, casi empatan. La diferencia está en otra línea, la de lo que produce cada persona. Y esas líneas se cruzan más de una vez."
+     }
+    ]
+   },
+   {
+    "titulo": "Ecuador y Perú: las veces que se cruzaron",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Ecuador tiene hoy unos dieciocho millones de habitantes. Perú tiene más de treinta y cuatro millones. Un país con el doble de gente casi siempre produce más en total. Por eso no comparo el tamaño de cada economía, sino lo que le toca a cada persona.",
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "ECU",
+        "PER"
+       ],
+       "zoom": 4.2,
+       "centro": [
+        -77.5,
+        -6.0
+       ],
+       "etiquetas": [
+        {
+         "texto": "Quito",
+         "en": [
+          -78.47,
+          -0.18
+         ]
+        },
+        {
+         "texto": "Guayaquil",
+         "en": [
+          -79.89,
+          -2.19
+         ]
+        },
+        {
+         "texto": "Lima",
+         "en": [
+          -77.03,
+          -12.05
+         ]
+        }
+       ],
+       "acercar": true
+      },
+      "cifras": [
+       {
+        "texto": "unos dieciocho millones",
+        "valor": 18289896,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.POP.TOTL",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Población",
+          "unidad": "personas",
+          "desde": 1960,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "ECU",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "más de treinta y cuatro",
+        "valor": 34576665,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.POP.TOTL",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Población",
+          "unidad": "personas",
+          "desde": 1960,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2025
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "El Banco Mundial lo mide en dólares de 2015, para que la inflación no engañe. La línea dorada es Ecuador. En 1960, el que iba adelante era Perú: producía algo más de un 10 % más por persona.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Producción por persona, 1960–2025",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$",
+        "desde": 1960,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "ECU"
+       },
+       "anotaciones": [
+        {
+         "anio": 1960,
+         "texto": "Perú, adelante",
+         "dice": "1960,"
+        }
+       ],
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "Banco"
+      },
+      "cifras": [
+       {
+        "texto": "algo más de un 10 % más",
+        "valor": 1.13,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1960,
+          "hasta": 2025
+         },
+         "operacion": "razon",
+         "pais": "PER",
+         "paisB": "ECU",
+         "anio": 1960
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "La primera vez que se cruzan es en 1978, en pleno auge del petróleo ecuatoriano. Después, Perú entra en su década más dura, con hiperinflación y con la violencia de Sendero Luminoso. Entre 1981 y 1990, lo que produce cada peruano cae casi un tercio.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "El primer cruce",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$",
+        "desde": 1975,
+        "hasta": 1995
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 1978,
+        "texto": "1978: se cruzan"
+       },
+       "anotaciones": [
+        {
+         "anio": 1990,
+         "texto": "Perú: casi un tercio menos",
+         "dice": "tercio."
+        }
+       ],
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "cruzan"
+      },
+      "cifras": [
+       {
+        "texto": "es en 1978",
+        "valor": 1.05,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1975,
+          "hasta": 1995
+         },
+         "operacion": "razon",
+         "pais": "ECU",
+         "paisB": "PER",
+         "anio": 1978
+        }
+       },
+       {
+        "texto": "cae casi un tercio",
+        "valor": -30.8,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1975,
+          "hasta": 1995
+         },
+         "operacion": "variacion",
+         "pais": "PER",
+         "anio": 1981,
+         "anioB": 1990
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "En 1990, un ecuatoriano producía casi una vez y media lo que un peruano. Si la historia terminara ese año, Ecuador sería el ganador claro.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "1990: Ecuador adelante",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$",
+        "desde": 1990,
+        "hasta": 1990
+       },
+       "destacar": {
+        "pais": "ECU"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "1990,"
+      },
+      "cifras": [
+       {
+        "texto": "casi una vez y media",
+        "valor": 1.45,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 1990
+         },
+         "operacion": "razon",
+         "pais": "ECU",
+         "paisB": "PER",
+         "anio": 1990
+        }
+       }
+      ],
+      "sellos": [
+       {
+        "texto": "×1,45",
+        "pais": "ECU",
+        "animo": "feliz",
+        "dice": "media"
+       }
+      ]
+     },
+     {
+      "tipo": "relato",
+      "texto": "Ecuador vive en buena parte del petróleo de la Amazonía, que exporta desde los años setenta. Cuando el crudo sube, el país crece. Cuando baja, lo siente enseguida.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🛢️",
+         "texto": "Crudo de la Amazonía",
+         "dice": "petróleo"
+        },
+        {
+         "icono": "📈",
+         "texto": "Sube: el país crece",
+         "dice": "sube,",
+         "marca": "si"
+        },
+        {
+         "icono": "📉",
+         "texto": "Baja: se siente enseguida",
+         "dice": "baja,",
+         "marca": "no"
+        }
+       ],
+       "titulo": "Ecuador y su petróleo"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Y con el crudo caro, Ecuador también crece. Entre 2004 y 2014, lo que produce cada ecuatoriano sube más de un tercio. El problema es que Perú, en esos mismos años, sube dos tercios.",
+      "grafico": {
+       "tipo": "barras",
+       "titulo": "Cuánto subió cada uno, 2004–2014",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$",
+        "desde": 2004,
+        "hasta": 2014
+       },
+       "destacar": {
+        "pais": "ECU"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "crudo"
+      },
+      "cifras": [
+       {
+        "texto": "sube más de un tercio",
+        "valor": 36.7,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 2004,
+          "hasta": 2014
+         },
+         "operacion": "variacion",
+         "pais": "ECU",
+         "anio": 2004,
+         "anioB": 2014
+        }
+       },
+       {
+        "texto": "sube dos tercios",
+        "valor": 67.7,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 2004,
+          "hasta": 2014
+         },
+         "operacion": "variacion",
+         "pais": "PER",
+         "anio": 2004,
+         "anioB": 2014
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "relato",
+      "texto": "A Perú le tocó el cobre. Con China comprando metales, en los Andes se abren minas enormes, y el país crece casi sin pausa hasta 2013.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Antamina mine Peru",
+       "archivo": "File:Botadero Sur de Antamina - panoramio.jpg",
+       "alternativas": [
+        "Cerro Verde mine Peru",
+        "copper mine Peru open pit"
+       ],
+       "pie": "Mina Antamina, Áncash, Perú",
+       "sangrado": true
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "La última vez que se cruzan es en 2010, ya con los dos países creciendo. Desde entonces, Perú no ha vuelto a quedar abajo.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "El último cruce",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$",
+        "desde": 1995,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 2010,
+        "texto": "2010: se cruzan otra vez"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "última"
+      },
+      "cifras": [
+       {
+        "texto": "es en 2010",
+        "valor": 1.03,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1995,
+          "hasta": 2025
+         },
+         "operacion": "razon",
+         "pais": "PER",
+         "paisB": "ECU",
+         "anio": 2010
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Si se corrige por lo que cuestan las cosas en cada país, en 2025 un peruano produce unos 16.100 dólares al año y un ecuatoriano, unos 14.300. Del lado peruano, un 12 % más. Dicho de otro modo: por cada nueve dólares de un peruano, un ecuatoriano produce unos ocho.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "2025, a precios comparables",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.PP.KD",
+        "paises": [
+         "PER",
+         "ECU"
+        ],
+        "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+        "unidad": "US$",
+        "desde": 2025,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "corrige"
+      },
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Malecon 2000 Guayaquil",
+       "archivo": "File:Malecón 2000 en Guayaquil.jpg",
+       "alternativas": [
+        "Guayaquil skyline",
+        "Guayaquil Ecuador river view"
+       ],
+       "pie": "Guayaquil desde el Malecón 2000 (2013)",
+       "sangrado": true
+      },
+      "disposicion": "dividido",
+      "cifras": [
+       {
+        "texto": "unos 16.100 dólares",
+        "valor": 16079,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.PP.KD",
+          "paises": [
+           "PER",
+           "ECU"
+          ],
+          "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "unos 14.300",
+        "valor": 14319,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.PP.KD",
+          "paises": [
+           "PER",
+           "ECU"
+          ],
+          "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "ECU",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "un 12 % más",
+        "valor": 1.12,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.PP.KD",
+          "paises": [
+           "PER",
+           "ECU"
+          ],
+          "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2025
+         },
+         "operacion": "razon",
+         "pais": "PER",
+         "paisB": "ECU",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "produce unos ocho",
+        "valor": 0.889,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.PP.KD",
+          "paises": [
+           "PER",
+           "ECU"
+          ],
+          "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2025
+         },
+         "operacion": "razon",
+         "pais": "ECU",
+         "paisB": "PER",
+         "anio": 2025
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "giro",
+      "texto": "En 2014 está lo que me hizo dudar de mi propia sospecha. Ese año, los dos producían prácticamente lo mismo por persona. Casi toda la ventaja peruana de hoy se abrió después. Hasta ahí, los dos caminos llegaban al mismo lugar.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "2014: empatados",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$",
+        "desde": 2004,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "ECU",
+        "anio": 2014,
+        "texto": "2014: empate"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "2014"
+      },
+      "cifras": [
+       {
+        "texto": "prácticamente lo mismo",
+        "valor": 1.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 2004,
+          "hasta": 2025
+         },
+         "operacion": "razon",
+         "pais": "PER",
+         "paisB": "ECU",
+         "anio": 2014
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "reenganche",
+      "texto": "¿Qué pasó en 2014? Se cayó el precio del petróleo, y ahí se vio para qué sirve tener una moneda propia, y qué pasa cuando no la tienes."
+     }
+    ]
+   },
+   {
+    "titulo": "2015: lo que el dólar no deja hacer",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Entre mediados de 2014 y comienzos de 2016, el crudo ecuatoriano se derrumba. Un país con moneda propia, en ese caso, deja que su moneda pierda valor: lo que exporta se abarata y aguanta mejor el golpe. Ecuador no tiene esa palanca.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🛢️",
+         "texto": "Crudo a la baja",
+         "dice": "crudo"
+        },
+        {
+         "icono": "📉",
+         "texto": "Moneda propia: se ajusta",
+         "dice": "pierda"
+        },
+        {
+         "icono": "🔒",
+         "texto": "Ecuador: sin palanca",
+         "dice": "palanca.",
+         "marca": "no"
+        }
+       ],
+       "titulo": "El golpe de 2014"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Perú sí la usó. El dólar en soles, según el Banco Mundial: entre 2013 y 2016 pasa de unos 2,7 a casi 3,4. El sol pierde valor, y la economía peruana sigue creciendo esos años.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "¿Cuántos soles costaba un dólar?",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "PA.NUS.FCRF",
+        "paises": [
+         "PER"
+        ],
+        "etiqueta": "Tipo de cambio oficial (soles por dólar)",
+        "unidad": "soles",
+        "desde": 2010,
+        "hasta": 2020
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 2016
+       },
+       "formato": {
+        "decimales": 2
+       },
+       "dice": "dólar"
+      },
+      "cifras": [
+       {
+        "texto": "unos 2,7",
+        "valor": 2.7,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "PA.NUS.FCRF",
+          "paises": [
+           "PER"
+          ],
+          "etiqueta": "Tipo de cambio oficial (soles por dólar)",
+          "unidad": "soles",
+          "desde": 2010,
+          "hasta": 2020
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2013
+        }
+       },
+       {
+        "texto": "casi 3,4",
+        "valor": 3.375,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "PA.NUS.FCRF",
+          "paises": [
+           "PER"
+          ],
+          "etiqueta": "Tipo de cambio oficial (soles por dólar)",
+          "unidad": "soles",
+          "desde": 2010,
+          "hasta": 2020
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2016
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Este gráfico cuenta los años malos. Cada cuadro es un año desde 2014. En rojo, los años en que cada persona produjo menos que el año anterior. Ecuador: seis de doce. Perú: dos.",
+      "grafico": {
+       "tipo": "anios",
+       "titulo": "Años en que cada persona terminó con menos",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD.ZG",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "etiqueta": "Años en que la producción por persona cayó",
+        "unidad": "% anual",
+        "desde": 2014,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "ECU"
+       },
+       "dice": "cuadro"
+      },
+      "cifras": [
+       {
+        "texto": "seis de doce",
+        "valor": 6,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD.ZG",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Años en que la producción por persona cayó",
+          "unidad": "% anual",
+          "desde": 2014,
+          "hasta": 2025
+         },
+         "operacion": "cuenta",
+         "pais": "ECU",
+         "anio": 2014,
+         "anioB": 2025
+        }
+       },
+       {
+        "texto": "Perú: dos",
+        "valor": 2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD.ZG",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Años en que la producción por persona cayó",
+          "unidad": "% anual",
+          "desde": 2014,
+          "hasta": 2025
+         },
+         "operacion": "cuenta",
+         "pais": "PER",
+         "anio": 2014,
+         "anioB": 2025
+        }
+       }
+      ],
+      "sellos": [
+       {
+        "texto": "6 DE 12",
+        "pais": "ECU",
+        "animo": "triste",
+        "dice": "seis"
+       }
+      ]
+     },
+     {
+      "tipo": "relato",
+      "texto": "No todo fue el petróleo. El 16 de abril de 2016, un terremoto golpea la costa de Manabí. No digo que la moneda lo explique todo. Digo que a Ecuador le faltó un amortiguador.",
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "ECU"
+       ],
+       "zoom": 6.5,
+       "centro": [
+        -79.6,
+        -0.8
+       ],
+       "etiquetas": [
+        {
+         "texto": "Pedernales",
+         "en": [
+          -80.05,
+          0.07
+         ]
+        },
+        {
+         "texto": "Portoviejo",
+         "en": [
+          -80.45,
+          -1.05
+         ]
+        },
+        {
+         "texto": "Manta",
+         "en": [
+          -80.72,
+          -0.95
+         ]
+        },
+        {
+         "texto": "Quito",
+         "en": [
+          -78.47,
+          -0.18
+         ]
+        }
+       ],
+       "acercar": true
+      },
+      "rotulo": {
+       "texto": "MANABÍ, ABRIL DE 2016",
+       "dice": "Manabí."
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "La deuda es la otra salida. Sin moneda propia, el gobierno no puede imprimir para cubrir lo que le falta: se endeuda. La deuda externa pública y privada del país pasa de menos de una quinta parte de su ingreso nacional en 2012 a más de tres quintos en 2020. Ahí pesa también cuánto gastó cada gobierno.",
+      "grafico": {
+       "tipo": "area",
+       "titulo": "Deuda externa de Ecuador",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "DT.DOD.DECT.GN.ZS",
+        "paises": [
+         "ECU"
+        ],
+        "etiqueta": "Deuda externa (% del ingreso nacional bruto)",
+        "unidad": "%",
+        "desde": 2005,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "ECU",
+        "anio": 2020
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "deuda"
+      },
+      "cifras": [
+       {
+        "texto": "menos de una quinta parte",
+        "valor": 18.8,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "DT.DOD.DECT.GN.ZS",
+          "paises": [
+           "ECU"
+          ],
+          "etiqueta": "Deuda externa (% del ingreso nacional bruto)",
+          "unidad": "%",
+          "desde": 2005,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "ECU",
+         "anio": 2012
+        }
+       },
+       {
+        "texto": "más de tres quintos",
+        "valor": 60.9,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "DT.DOD.DECT.GN.ZS",
+          "paises": [
+           "ECU"
+          ],
+          "etiqueta": "Deuda externa (% del ingreso nacional bruto)",
+          "unidad": "%",
+          "desde": 2005,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "ECU",
+         "anio": 2020
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "En 2020, la pandemia les pega a los dos. Ecuador pierde un 10 % por persona. Perú, con su moneda propia, pierde un 12 %. Esa palanca no sirve contra todo.",
+      "grafico": {
+       "tipo": "barras",
+       "titulo": "2020: cuánto cayó cada uno",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD.ZG",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "etiqueta": "Producción por persona (% anual)",
+        "unidad": "%",
+        "desde": 2020,
+        "hasta": 2020
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "2020,"
+      },
+      "cifras": [
+       {
+        "texto": "pierde un 10 %",
+        "valor": -10.3,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD.ZG",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (% anual)",
+          "unidad": "%",
+          "desde": 2020,
+          "hasta": 2020
+         },
+         "operacion": "valor",
+         "pais": "ECU",
+         "anio": 2020
+        }
+       },
+       {
+        "texto": "pierde un 12 %",
+        "valor": -12.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD.ZG",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (% anual)",
+          "unidad": "%",
+          "desde": 2020,
+          "hasta": 2020
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2020
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "giro",
+      "texto": "Ahora mira la última década, que es el otro lado de la cuenta. Entre 2016 y 2025, la inflación de Ecuador promedia un 1 % al año. La de Perú, un 3,5 %. En 2022, con precios subiendo en medio mundo, Ecuador marcó 3,5 % y Perú más de 8 %.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Precios al consumidor, 2014–2025",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%",
+        "desde": 2014,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "ECU",
+        "anio": 2022,
+        "texto": "2022"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "década,"
+      },
+      "cifras": [
+       {
+        "texto": "un 1 % al año",
+        "valor": 0.99,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 2016,
+          "hasta": 2025
+         },
+         "operacion": "promedio",
+         "pais": "ECU"
+        },
+        "tolerancia": 0.1
+       },
+       {
+        "texto": "un 3,5 %",
+        "valor": 3.49,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 2016,
+          "hasta": 2025
+         },
+         "operacion": "promedio",
+         "pais": "PER"
+        }
+       },
+       {
+        "texto": "Ecuador marcó 3,5 %",
+        "valor": 3.5,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 2014,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "ECU",
+         "anio": 2022
+        }
+       },
+       {
+        "texto": "Perú más de 8 %",
+        "valor": 8.3,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "ECU",
+           "PER"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 2014,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2022
+        }
+       }
+      ],
+      "rotulo": {
+       "texto": "1 % CONTRA 3,5 %",
+       "dice": "Perú,"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "En Ecuador se paga con billetes de Estados Unidos y con monedas de un dólar que allá casi no circulan, las de Sacagawea. Mucha gente las prefiere al billete.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Sacagawea dollar coin",
+       "archivo": "File:Sacagawea Dollar Coin Reverse (379468292).jpg",
+       "alternativas": [
+        "Sacagawea dollar reverse",
+        "United States dollar coin"
+       ],
+       "pie": "Moneda de un dólar de Sacagawea, Estados Unidos",
+       "sangrado": true
+      },
+      "rotulo": {
+       "texto": "MONEDAS DE UN DÓLAR",
+       "dice": "monedas"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Y hay otra cosa que pesa: buena parte de los ecuatorianos de hoy nunca usó un sucre. Las encuestas lo miden desde hace años, y el apoyo al dólar sale con una mayoría muy amplia.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🪙",
+         "texto": "El sucre: un recuerdo",
+         "dice": "sucre."
+        },
+        {
+         "icono": "🗳️",
+         "texto": "Apoyo amplio al dólar",
+         "dice": "apoyo"
+        }
+       ],
+       "titulo": "Ecuador, hoy"
+      }
+     },
+     {
+      "tipo": "significado",
+      "texto": "Lo que me llevo, para alguien que vive en Quito o en Lima. El dólar le dio a Ecuador precios quietos, y después de 1999 eso vale mucho. A cambio, cuando el petróleo cae, el país no tiene con qué amortiguar. Perú muestra que con moneda propia también se llega a precios estables, pero le costó una hiperinflación y una década de reglas. Si vives en Guayaquil, el dólar te protege de algo que tus padres vivieron. Si vives en Lima, tu moneda le dio al país un margen que Ecuador no tiene. Qué habría pasado con un Ecuador sin dólar, no lo sé, y desconfío de quien diga que lo sabe.",
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "ECU",
+        "PER"
+       ],
+       "zoom": 4.2,
+       "centro": [
+        -77.5,
+        -6.0
+       ],
+       "etiquetas": [
+        {
+         "texto": "Quito",
+         "en": [
+          -78.47,
+          -0.18
+         ]
+        },
+        {
+         "texto": "Lima",
+         "en": [
+          -77.03,
+          -12.05
+         ]
+        }
+       ],
+       "viaje": {
+        "desde": "ECU",
+        "hasta": "PER",
+        "dice": "Perú"
+       }
+      },
+      "rotulo": {
+       "texto": "PRECIOS QUIETOS, SIN PALANCA",
+       "dice": "amortiguar."
+      }
+     },
+     {
+      "tipo": "reenganche",
+      "texto": "Queda un número."
+     }
+    ]
+   }
+  ],
+  "numeroQueNadieMira": {
+   "texto": "Es 1,8 %. Eso subió lo que produce cada ecuatoriano en los once años que van de 2014 a 2025. En el mismo tramo, lo que produce cada peruano subió casi un 13 %.",
+   "grafico": {
+    "tipo": "lineas",
+    "titulo": "Once años: 2014–2025",
+    "datos": {
+     "fuente": "wdi",
+     "indicador": "NY.GDP.PCAP.KD",
+     "paises": [
+      "ECU",
+      "PER"
+     ],
+     "etiqueta": "Producción por persona (US$ constantes de 2015)",
+     "unidad": "US$",
+     "desde": 2014,
+     "hasta": 2025
+    },
+    "destacar": {
+     "pais": "ECU"
+    },
+    "anotaciones": [
+     {
+      "anio": 2025,
+      "texto": "Ecuador: +1,8 %",
+      "dice": "2025."
+     },
+     {
+      "anio": 2024,
+      "texto": "Perú: casi +13 %",
+      "dice": "13"
+     }
+    ],
+    "formato": {
+     "prefijo": "US$ ",
+     "decimales": 0
+    },
+    "dice": "1,8"
+   },
+   "cifras": [
+    {
+     "texto": "Es 1,8 %",
+     "valor": 1.8,
+     "calculo": {
+      "datos": {
+       "fuente": "wdi",
+       "indicador": "NY.GDP.PCAP.KD",
+       "paises": [
+        "ECU",
+        "PER"
+       ],
+       "etiqueta": "Producción por persona (US$ constantes de 2015)",
+       "unidad": "US$",
+       "desde": 2014,
+       "hasta": 2025
+      },
+      "operacion": "variacion",
+      "pais": "ECU",
+      "anio": 2014,
+      "anioB": 2025
+     }
+    },
+    {
+     "texto": "casi un 13 %",
+     "valor": 12.9,
+     "calculo": {
+      "datos": {
+       "fuente": "wdi",
+       "indicador": "NY.GDP.PCAP.KD",
+       "paises": [
+        "ECU",
+        "PER"
+       ],
+       "etiqueta": "Producción por persona (US$ constantes de 2015)",
+       "unidad": "US$",
+       "desde": 2014,
+       "hasta": 2025
+      },
+      "operacion": "variacion",
+      "pais": "PER",
+      "anio": 2014,
+      "anioB": 2025
+     }
+    }
+   ]
+  },
+  "remate": "Ecuador ganó en precios: 1 % al año desde 2016. Perú, en crecimiento: 13 % desde 2014.",
+  "siguiente": "Uruguay y Paraguay comparten río y frontera, y uno de los dos es bastante más rico que el otro. ¿Por qué?",
+  "miniatura": {
+   "texto": "¿QUIÉN GANÓ?"
+  },
+  "fuentes": [
+   {
+    "texto": "Banco Mundial, WDI: PIB por persona en US$ constantes de 2015 (NY.GDP.PCAP.KD) y en PPA (NY.GDP.PCAP.PP.KD), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD"
+   },
+   {
+    "texto": "Banco Mundial, WDI: inflación, precios al consumidor (FP.CPI.TOTL.ZG), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG"
+   },
+   {
+    "texto": "Banco Mundial, WDI: tipo de cambio oficial (PA.NUS.FCRF), crecimiento por persona (NY.GDP.PCAP.KD.ZG) y población (SP.POP.TOTL), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF"
+   },
+   {
+    "texto": "BCRP, Regulación 001-91-EF/90: el nuevo sol equivale a un millón de intis (1991)",
+    "url": "https://www.bcrp.gob.pe/docs/Transparencia/Normas-Legales/regulaciones/regulacion-001-91-EF-90.pdf"
+   },
+   {
+    "texto": "El Universo: 15 años del día en que el sucre dejó de circular (9-IX-2000)",
+    "url": "https://www.eluniverso.com/noticias/2015/09/09/nota/5115083/15-anos-dia-que-sucre-dejo-circular"
+   },
+   {
+    "texto": "NPR / Radio Ambulante: «Que Dios nos ayude» (8-VIII-1990)",
+    "url": "https://www.npr.org/2022/01/20/1074394188/que-dios-nos-ayude"
+   }
+  ]
+ }
+}

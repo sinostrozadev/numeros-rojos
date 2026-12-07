@@ -1,0 +1,220 @@
+{
+ "plantilla": "grafico",
+ "id": "pendiente-grafico-ecuador-usa-el-dolar-y-peru-no-sus",
+ "titulo": "Ecuador usa el dólar y Perú no. Su inflación, casi igual",
+ "descripcion": "Video completo: hoy a las 19:00 en el canal.\n\n¿Cómo puede Perú, con su propia moneda, tener casi la misma inflación que Ecuador, que usa el dólar?\n\nEn 2000, su primer año con dólar, Ecuador llegó a casi 100 % de inflación. Desde 2002, los dos promedian algo más de un 3 % al año. La diferencia de verdad está en otra línea: la de lo que produce cada persona.\nEl video largo de hoy recorre el feriado bancario de Quito, el «Que Dios nos ayude» de Lima y veinticinco años de datos con la misma vara para los dos.\n\nFuentes:\n- Banco Mundial, WDI: inflación, precios al consumidor (FP.CPI.TOTL.ZG), CC BY 4.0 https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=EC-PE\n- Banco Mundial, WDI: PIB por persona, US$ constantes de 2015 (NY.GDP.PCAP.KD), CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=EC-PE\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+ "hashtags": [
+  "#shorts",
+  "#economia",
+  "#ecuador",
+  "#peru",
+  "#dolarizacion"
+ ],
+ "props": {
+  "id": "pendiente-grafico-ecuador-usa-el-dolar-y-peru-no-sus",
+  "gancho": {
+   "texto": "Ecuador usa el dólar y Perú no, pero sus precios suben casi igual.",
+   "rotulo": "MISMOS PRECIOS, OTRA MONEDA"
+  },
+  "grafico": {
+   "tipo": "lineas",
+   "titulo": "¿Cuánto suben los precios cada año?",
+   "datos": {
+    "fuente": "wdi",
+    "indicador": "FP.CPI.TOTL.ZG",
+    "paises": [
+     "ECU",
+     "PER"
+    ],
+    "desde": 1995,
+    "hasta": 2025,
+    "etiqueta": "Inflación (precios al consumidor, % anual)",
+    "unidad": "%"
+   },
+   "destacar": {
+    "pais": "ECU",
+    "anio": 2000,
+    "texto": "2000: primer año con dólar"
+   },
+   "formato": {
+    "sufijo": " %",
+    "decimales": 0
+   }
+  },
+  "escenas": [
+   {
+    "tipo": "dato",
+    "texto": "Según el Banco Mundial, en 2000, su primer año con dólar, Ecuador llegó a casi 100 % de inflación. Perú ya estaba bajo 4 %.",
+    "usaGraficoPrincipal": true,
+    "fuenteEnVoz": true,
+    "cifras": [
+     {
+      "texto": "casi 100 %",
+      "valor": 96.1,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "desde": 1995,
+        "hasta": 2025,
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%"
+       },
+       "operacion": "valor",
+       "pais": "ECU",
+       "anio": 2000
+      }
+     },
+     {
+      "texto": "bajo 4 %",
+      "valor": 3.8,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "desde": 1995,
+        "hasta": 2025,
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%"
+       },
+       "operacion": "valor",
+       "pais": "PER",
+       "anio": 2000
+      },
+      "tolerancia": 0.1
+     }
+    ],
+    "sellos": [
+     {
+      "texto": "96 %",
+      "pais": "ECU",
+      "animo": "triste",
+      "dice": "100"
+     }
+    ]
+   },
+   {
+    "tipo": "giro",
+    "texto": "Pero desde 2002, la inflación promedio de Perú es 3,1 % al año. La de Ecuador, 3,2 %. Perú logra casi lo mismo, con moneda propia.",
+    "grafico": {
+     "tipo": "comparacion",
+     "titulo": "Inflación promedio, 2002–2025",
+     "datos": {
+      "fuente": "wdi",
+      "indicador": "FP.CPI.TOTL.ZG",
+      "paises": [
+       "PER",
+       "ECU"
+      ],
+      "desde": 2002,
+      "hasta": 2025,
+      "etiqueta": "Inflación (precios al consumidor, % anual)",
+      "unidad": "%"
+     },
+     "destacar": {
+      "pais": "PER"
+     },
+     "formato": {
+      "sufijo": " %",
+      "decimales": 1
+     },
+     "dice": "promedio"
+    },
+    "cifras": [
+     {
+      "texto": "3,1 % al año",
+      "valor": 3.05,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "PER",
+         "ECU"
+        ],
+        "desde": 2002,
+        "hasta": 2025,
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%"
+       },
+       "operacion": "promedio",
+       "pais": "PER"
+      }
+     },
+     {
+      "texto": "3,2 %",
+      "valor": 3.24,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "PER",
+         "ECU"
+        ],
+        "desde": 2002,
+        "hasta": 2025,
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%"
+       },
+       "operacion": "promedio",
+       "pais": "ECU"
+      }
+     }
+    ],
+    "rotulo": {
+     "texto": "3,1 CONTRA 3,2",
+     "dice": "mismo,"
+    }
+   },
+   {
+    "tipo": "dato",
+    "texto": "Donde no empatan es en lo que produce cada persona: ahí las líneas se cruzaron más de una vez.",
+    "grafico": {
+     "tipo": "lineas",
+     "titulo": "Lo que produce cada persona",
+     "datos": {
+      "fuente": "wdi",
+      "indicador": "NY.GDP.PCAP.KD",
+      "paises": [
+       "ECU",
+       "PER"
+      ],
+      "desde": 1960,
+      "hasta": 2025,
+      "etiqueta": "Producción por persona (US$ constantes de 2015)",
+      "unidad": "US$"
+     },
+     "destacar": {
+      "pais": "ECU"
+     },
+     "formato": {
+      "prefijo": "US$ ",
+      "decimales": 0
+     },
+     "dice": "produce"
+    }
+   }
+  ],
+  "remate": "¿Qué le dio el dólar a Ecuador y qué le cobró? Lo explico hoy en el video largo.",
+  "fuentes": [
+   {
+    "texto": "Banco Mundial, World Development Indicators: inflación, precios al consumidor (FP.CPI.TOTL.ZG), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=EC-PE"
+   },
+   {
+    "texto": "Banco Mundial, World Development Indicators: PIB por persona, US$ constantes de 2015 (NY.GDP.PCAP.KD), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=EC-PE"
+   }
+  ],
+  "enlaceLargo": "pendiente-tesis-ecuador-peru-dolar"
+ }
+}
