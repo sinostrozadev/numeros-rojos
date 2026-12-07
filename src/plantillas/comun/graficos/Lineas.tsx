@@ -39,7 +39,10 @@ export const Lineas: React.FC<PropsCuerpo & { area?: boolean }> = ({ g, serie, p
     d1 = Math.ceil((vMax * 1.04) / paso) * paso;
     marcas = marcasBonitas(d0, d1, modo === 'short' ? 4 : 5);
   }
-  const nombres = series.map((p) => p.pais);
+  // En Shorts la columna de etiquetas es angosta: nombres largos van en su forma corta (si no, la letra queda ilegible).
+  const CORTOS: Record<string, string> = { DOM: 'Dominicana', TTO: 'Trinidad y T.', BIH: 'Bosnia', ARE: 'Emiratos', GBR: 'Reino Unido' };
+  const nombreCorto = (p: { iso: string; pais: string }) => (modo === 'short' && p.pais.length > 14 && CORTOS[p.iso]) || p.pais;
+  const nombres = series.map((p) => nombreCorto(p));
   const anchoEtiq = Math.min(ancho * (modo === 'short' ? 0.27 : 0.2), Math.max(...nombres.map((n) => anchoTexto(n, T.etiqueta, 0.58))) + 40);
   const anchoY = Math.max(...marcas.map((m) => anchoTexto(formatear(m, { ...opc, compacto: true }), T.eje, 0.6))) + 22;
   const anots = (g.anotaciones ?? []).map((a, k) => ({ ...a, fDice: anotacionesFrame?.[k] })).filter((a) => a.anio >= a0 && a.anio <= a1).sort((a, b) => a.anio - b.anio);
@@ -124,8 +127,8 @@ export const Lineas: React.FC<PropsCuerpo & { area?: boolean }> = ({ g, serie, p
             <circle cx={x} cy={y} r={r} fill={colores[p.iso]} stroke={PALETA.fondo} strokeWidth={3} />
             {Math.abs(ly - y) > 6 && <line x1={x + r} y1={y} x2={lx - 4} y2={ly} stroke={colores[p.iso]} strokeOpacity={0.6} strokeWidth={2} />}
             {/* Nombres largos ("República Dominicana") se cortaban en el borde: se achica la letra hasta caber en anchoEtiq (2026-12-07). */}
-            <text x={lx} y={ly + (mostrarValor(p.iso) ? -T.etiqueta * 0.15 : T.etiqueta * 0.35)} fontSize={Math.min(T.etiqueta, T.etiqueta * (anchoEtiq - 40 - r) / Math.max(1, anchoTexto(p.pais, T.etiqueta, 0.58)))}
-              style={{ fontFamily: TIPO.texto, fontWeight: esDest ? 800 : 700 }} fill={esDest ? PALETA.tinta : PALETA.tintaSuave}>{p.pais}</text>
+            <text x={lx} y={ly + (mostrarValor(p.iso) ? -T.etiqueta * 0.15 : T.etiqueta * 0.35)} fontSize={Math.min(T.etiqueta, T.etiqueta * (anchoEtiq - 40 - r) / Math.max(1, anchoTexto(nombreCorto(p), T.etiqueta, 0.58)))}
+              style={{ fontFamily: TIPO.texto, fontWeight: esDest ? 800 : 700 }} fill={esDest ? PALETA.tinta : PALETA.tintaSuave}>{nombreCorto(p)}</text>
             {mostrarValor(p.iso) && (
               <g>
                 {rojo && <rect x={lx - 8} y={ly + T.etiqueta * 0.12} width={anchoTexto(valor, T.etiqueta * 0.95, 0.6) + 16} height={T.etiqueta * 1.15} rx={6} fill={PALETA.rojo} opacity={enfasis} />}
