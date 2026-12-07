@@ -1,0 +1,260 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-republica-dominicana-le-gana-a-brasil",
+  "titulo": "Brasil era más rico que Dominicana. ¿Qué pasó?",
+  "descripcion": "¿Cómo pasó República Dominicana a Brasil en producción por persona?\n\nEn 1990, un dominicano producía poco más de la mitad que un brasileño. En 2016, con Brasil en recesión, las líneas se cruzan, y desde entonces la dominicana no volvió a quedar abajo.\nAparte, lo que mandan los dominicanos que emigraron equivale a casi una décima parte de su economía. En Brasil, a dos de cada mil.\n\nFuentes:\n- Banco Mundial, WDI: PIB per cápita, PPA, US$ internacionales constantes de 2021 (NY.GDP.PCAP.PP.KD), CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=DO-BR\n- Banco Mundial, WDI: Remesas recibidas, % del PIB (BX.TRF.PWKR.DT.GD.ZS), CC BY 4.0 https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=DO-BR\n\nVoz sintetizada. Gráfico generado a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#republicadominicana",
+    "#brasil",
+    "#datos"
+  ],
+  "props": {
+    "id": "pendiente-grafico-republica-dominicana-le-gana-a-brasil",
+    "gancho": {
+      "texto": "Un dominicano producía poco más de la mitad que un brasileño; hoy produce más. La línea dorada es República Dominicana.",
+      "rotulo": "DOMINICANA PASÓ A BRASIL",
+      "cifras": [
+        {
+          "texto": "poco más de la mitad",
+          "valor": 0.58,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.PP.KD",
+              "paises": [
+                "DOM",
+                "BRA"
+              ],
+              "desde": 1990,
+              "hasta": 2025,
+              "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+              "unidad": "US$"
+            },
+            "operacion": "razon",
+            "pais": "DOM",
+            "paisB": "BRA",
+            "anio": 1990
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Dominicana y Brasil, 1990–2025",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.PP.KD",
+        "paises": [
+          "DOM",
+          "BRA"
+        ],
+        "desde": 1990,
+        "hasta": 2025,
+        "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+        "unidad": "US$"
+      },
+      "destacar": {
+        "pais": "DOM",
+        "anio": 2016,
+        "texto": "2016: se cruzan"
+      },
+      "anotaciones": [
+        {
+          "anio": 2016,
+          "texto": "Dominicana pasa a Brasil",
+          "dice": "cruza."
+        }
+      ],
+      "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Son datos del Banco Mundial, corregidos por lo que cuestan las cosas en cada país. Brasil iba arriba hasta 2015. En 2016, con Brasil en recesión, la línea dorada lo cruza.",
+        "usaGraficoPrincipal": true,
+        "cifras": [
+          {
+            "texto": "la línea dorada lo cruza",
+            "valor": 1.08,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "DOM",
+                  "BRA"
+                ],
+                "desde": 1990,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "DOM",
+              "paisB": "BRA",
+              "anio": 2016
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "2016",
+          "dice": "2016,"
+        },
+        "fuenteEnVoz": true
+      },
+      {
+        "tipo": "giro",
+        "texto": "Otra diferencia son las remesas, lo que mandan los dominicanos que emigraron: equivalen a casi una décima parte de su economía. En Brasil, a dos de cada mil.",
+        "grafico": {
+          "tipo": "barras",
+          "titulo": "Remesas recibidas, 2025",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "BX.TRF.PWKR.DT.GD.ZS",
+            "paises": [
+              "DOM",
+              "BRA"
+            ],
+            "desde": 2025,
+            "hasta": 2025,
+            "etiqueta": "Remesas recibidas (% del PIB)",
+            "unidad": "%"
+          },
+          "destacar": {
+            "pais": "DOM"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 1
+          },
+          "dice": "remesas,"
+        },
+        "cifras": [
+          {
+            "texto": "casi una décima parte",
+            "valor": 9.7,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "BX.TRF.PWKR.DT.GD.ZS",
+                "paises": [
+                  "DOM",
+                  "BRA"
+                ],
+                "desde": 2025,
+                "hasta": 2025,
+                "etiqueta": "Remesas recibidas (% del PIB)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "DOM",
+              "anio": 2025
+            }
+          },
+          {
+            "texto": "dos de cada mil",
+            "valor": 0.2,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "BX.TRF.PWKR.DT.GD.ZS",
+                "paises": [
+                  "DOM",
+                  "BRA"
+                ],
+                "desde": 2025,
+                "hasta": 2025,
+                "etiqueta": "Remesas recibidas (% del PIB)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "BRA",
+              "anio": 2025
+            },
+            "tolerancia": 0.1
+          }
+        ],
+        "rotulo": {
+          "texto": "CASI 1 DE CADA 10",
+          "dice": "décima"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "En 2025, un dominicano produce un 23 % más que un brasileño.",
+        "grafico": {
+          "tipo": "comparacion",
+          "titulo": "2025: Dominicana contra Brasil",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.PP.KD",
+            "paises": [
+              "DOM",
+              "BRA"
+            ],
+            "desde": 2025,
+            "hasta": 2025,
+            "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "DOM"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "2025,"
+        },
+        "cifras": [
+          {
+            "texto": "un 23 % más",
+            "valor": 1.23,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "DOM",
+                  "BRA"
+                ],
+                "desde": 1990,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "DOM",
+              "paisB": "BRA",
+              "anio": 2025
+            }
+          }
+        ],
+        "sellos": [
+          {
+            "texto": "+23 %",
+            "pais": "DOM",
+            "animo": "feliz",
+            "dice": "23"
+          }
+        ]
+      }
+    ],
+    "remate": "¿Y tu país? ¿Produce por persona más o menos que Brasil?",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, World Development Indicators: PIB per cápita, PPA, US$ internacionales constantes de 2021 (NY.GDP.PCAP.PP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=DO-BR"
+      },
+      {
+        "texto": "Banco Mundial, World Development Indicators: Remesas recibidas, % del PIB (BX.TRF.PWKR.DT.GD.ZS), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=DO-BR"
+      }
+    ]
+  }
+}

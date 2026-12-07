@@ -1,0 +1,251 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-bolivia-producia-2-5-veces-lo-de-vietnam",
+  "titulo": "Bolivia era más rica que Vietnam. ¿Qué pasó?",
+  "descripcion": "¿Cuándo pasó Vietnam a Bolivia en producción por persona?\n\nEn 1990, un boliviano producía unas dos veces y media lo de un vietnamita, ya corregido por lo que cuestan las cosas en cada país.\nVietnam subió todos los años, sin excepción. Las líneas se cruzan en 2020, y en 2025 Bolivia todavía no vuelve a su nivel de 2019.\nEn 2025, un vietnamita produce un 40 % más que un boliviano.\n\nFuente: Banco Mundial, World Development Indicators, NY.GDP.PCAP.PP.KD (CC BY 4.0) https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=VN-BO\n\nVoz sintetizada. Gráfico generado a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#bolivia",
+    "#vietnam",
+    "#datos"
+  ],
+  "props": {
+    "id": "pendiente-grafico-bolivia-producia-2-5-veces-lo-de-vietnam",
+    "gancho": {
+      "texto": "Un boliviano producía dos veces y media lo de un vietnamita; hoy va detrás. ¿Cuándo se dio vuelta?",
+      "rotulo": "BOLIVIA ×2,5",
+      "cifras": [
+        {
+          "texto": "dos veces y media",
+          "valor": 2.5,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.PP.KD",
+              "paises": [
+                "BOL",
+                "VNM"
+              ],
+              "desde": 1990,
+              "hasta": 2025,
+              "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+              "unidad": "US$"
+            },
+            "operacion": "razon",
+            "pais": "BOL",
+            "paisB": "VNM",
+            "anio": 1990
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Bolivia y Vietnam, 1990–2025",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.PP.KD",
+        "paises": [
+          "BOL",
+          "VNM"
+        ],
+        "desde": 1990,
+        "hasta": 2025,
+        "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+        "unidad": "US$"
+      },
+      "destacar": {
+        "pais": "BOL"
+      },
+      "anotaciones": [
+        {
+          "anio": 2020,
+          "texto": "Vietnam pasa"
+        }
+      ],
+      "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Son datos del Banco Mundial, corregidos por lo que cuestan las cosas en cada país. Bolivia arranca arriba. Vietnam sube todos los años, sin tropezar.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Bolivia y Vietnam, 1990–2025",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.PP.KD",
+            "paises": [
+              "BOL",
+              "VNM"
+            ],
+            "desde": 1990,
+            "hasta": 2025,
+            "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "BOL"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "datos"
+        },
+        "fuenteEnVoz": true
+      },
+      {
+        "tipo": "giro",
+        "texto": "En 2020 se cruzan. Bolivia cae, y en 2025 aún produce casi un 8 % menos que en 2019.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "2020: se cruzan",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.PP.KD",
+            "paises": [
+              "BOL",
+              "VNM"
+            ],
+            "desde": 2010,
+            "hasta": 2025,
+            "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "BOL",
+            "anio": 2020,
+            "texto": "2020: se cruzan"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "2020"
+        },
+        "cifras": [
+          {
+            "texto": "En 2020 se cruzan",
+            "valor": 1.15,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "BOL",
+                  "VNM"
+                ],
+                "desde": 1990,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "VNM",
+              "paisB": "BOL",
+              "anio": 2020
+            }
+          },
+          {
+            "texto": "casi un 8 % menos",
+            "valor": -7.8,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "BOL",
+                  "VNM"
+                ],
+                "desde": 1990,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+                "unidad": "US$"
+              },
+              "operacion": "variacion",
+              "pais": "BOL",
+              "anio": 2019,
+              "anioB": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "SE CRUZAN EN 2020",
+          "dice": "cruzan."
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "Para 2025, un vietnamita produce un 40 % más que un boliviano.",
+        "grafico": {
+          "tipo": "comparacion",
+          "titulo": "2025: Vietnam contra Bolivia",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.PP.KD",
+            "paises": [
+              "VNM",
+              "BOL"
+            ],
+            "desde": 2025,
+            "hasta": 2025,
+            "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "BOL"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "2025,"
+        },
+        "cifras": [
+          {
+            "texto": "un 40 % más",
+            "valor": 1.4,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "BOL",
+                  "VNM"
+                ],
+                "desde": 1990,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "VNM",
+              "paisB": "BOL",
+              "anio": 2025
+            }
+          }
+        ],
+        "sellos": [
+          {
+            "texto": "+40 %",
+            "pais": "VNM",
+            "animo": "feliz",
+            "dice": "40"
+          }
+        ]
+      }
+    ],
+    "remate": "¿Tu país está más cerca de Vietnam o de Bolivia?",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, World Development Indicators: PIB per cápita, PPA, US$ internacionales constantes de 2021 (NY.GDP.PCAP.PP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=VN-BO"
+      }
+    ]
+  }
+}
