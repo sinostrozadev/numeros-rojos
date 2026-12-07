@@ -1,0 +1,2368 @@
+{
+  "plantilla": "tesis",
+  "id": "pendiente-tesis-por-que-uruguay-se-hizo-rico-y-paraguay",
+  "titulo": "¿Por qué Uruguay se hizo rico y Paraguay no?",
+  "descripcion": "¿Por qué un uruguayo produce casi el doble que un paraguayo, si los dos países son chicos y viven del campo?\n\nEl recorrido va desde la guerra de 1864–1870 hasta 2025, con datos del Proyecto Maddison y del Banco Mundial: la ventaja de tres a uno en 1950, la década de Itaipú en que Paraguay casi duplicó su ingreso por persona, los veintiún años en que se quedó en el mismo lugar y el crecimiento rápido desde 2003.\nEl dato que complica la historia: desde 2003 la economía paraguaya creció más rápido que la uruguaya y, aun así, la distancia por persona se abrió.\n\nFuentes:\n- Maddison Project Database 2023 vía Our World in Data (CC BY 4.0) https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database\n- Banco Mundial, WDI: NY.GDP.PCAP.PP.KD, NY.GDP.PCAP.KD, NY.GDP.MKTP.KD.ZG, NY.GDP.PCAP.KD.ZG, NE.GDI.TOTL.ZS, NE.EXP.GNFS.ZS, FP.CPI.TOTL.ZG, SP.POP.TOTL, TX.VAL.MANF.ZS.UN, SI.POV.GINI, SP.DYN.LE00.IN, SP.DYN.IMRT.IN (CC BY 4.0) https://data.worldbank.org\n- Fotos: Wikimedia Commons (autor y licencia en pantalla).\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#economia",
+    "#uruguay",
+    "#paraguay",
+    "#itaipu",
+    "#datos"
+  ],
+  "props": {
+    "id": "pendiente-tesis-por-que-uruguay-se-hizo-rico-y-paraguay",
+    "cabecera": "URUGUAY VS PARAGUAY · 1870–2025",
+    "gancho": {
+      "texto": "Primero de marzo de 1870, Cerro Corá, Paraguay. Ahí termina una guerra contra la alianza de sus vecinos, y el país queda con muchas más mujeres que hombres. Río abajo, en Montevideo, la capital de uno de los aliados, salen barcos con cueros y carne salada. Hoy un uruguayo produce casi el doble que un paraguayo. ¿Por qué?",
+      "rotulo": "CERRO CORÁ, 1870",
+      "visuales": [
+        {
+          "tipo": "foto",
+          "busqueda": "Cerro Cora National Park",
+          "alternativas": [
+            "Cerro Cora Paraguay",
+            "Aquidaban river Cerro Cora"
+          ],
+          "pie": "Cerro Corá, Paraguay, donde terminó la guerra en 1870",
+          "encuadre": "ken-burns",
+          "sangrado": true
+        },
+        {
+          "tipo": "mapa",
+          "destacar": [
+            "PRY",
+            "BRA",
+            "ARG",
+            "URY"
+          ],
+          "zoom": 3,
+          "acercar": true,
+          "dice": "alianza"
+        },
+        {
+          "tipo": "foto",
+          "busqueda": "Montevideo 1865 photograph",
+          "alternativas": [
+            "Montevideo harbour 19th century",
+            "Puerto de Montevideo siglo XIX"
+          ],
+          "pie": "Montevideo, segunda mitad del siglo XIX",
+          "dice": "Montevideo,",
+          "encuadre": "ken-burns",
+          "sangrado": true
+        }
+      ],
+      "cifras": [
+        {
+          "texto": "casi el doble",
+          "valor": 1.9,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.PP.KD",
+              "paises": [
+                "URY",
+                "PRY"
+              ],
+              "desde": 1990,
+              "hasta": 2025,
+              "etiqueta": "PIB por persona (PPA, US$ de 2021)",
+              "unidad": "US$"
+            },
+            "operacion": "razon",
+            "pais": "URY",
+            "paisB": "PRY",
+            "anio": 2025
+          }
+        }
+      ]
+    },
+    "promesa": "La guerra pesa en el punto de partida. Después Paraguay tuvo su propio salto, con una de las represas más grandes del mundo, y durante unos años los dos se acercaron. Aun así, la distancia volvió a abrirse.",
+    "indice": [
+      "Casi el triple",
+      "Itaipú",
+      "Exportar y no crecer",
+      "Desde 2003"
+    ],
+    "estructura": "linea-de-tiempo",
+    "capitulos": [
+      {
+        "titulo": "1950: Uruguay, casi el triple que Paraguay",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "texto": "Mira lo que tenía cada uno a fines del siglo diecinueve. Uruguay, un puerto de mar, praderas abiertas y ganado. Paraguay, ninguna costa, bosques y yerba mate, y una salida al océano que depende de bajar por el río Paraná. Los dos, muy poca gente para tanto territorio.",
+            "visual": {
+              "tipo": "versus",
+              "titulo": "Fines del siglo XIX",
+              "dice": "Mira",
+              "lados": [
+                {
+                  "pais": "URY",
+                  "items": [
+                    {
+                      "icono": "⚓",
+                      "texto": "Puerto de mar",
+                      "marca": "si",
+                      "dice": "puerto"
+                    },
+                    {
+                      "icono": "🌾",
+                      "texto": "Praderas",
+                      "marca": "si",
+                      "dice": "praderas"
+                    },
+                    {
+                      "icono": "🐄",
+                      "texto": "Ganado",
+                      "marca": "si",
+                      "dice": "ganado."
+                    }
+                  ]
+                },
+                {
+                  "pais": "PRY",
+                  "items": [
+                    {
+                      "icono": "🌊",
+                      "texto": "Costa al mar",
+                      "marca": "no",
+                      "dice": "costa,"
+                    },
+                    {
+                      "icono": "🌳",
+                      "texto": "Bosques",
+                      "marca": "si",
+                      "dice": "bosques"
+                    },
+                    {
+                      "icono": "🧉",
+                      "texto": "Yerba mate",
+                      "marca": "si",
+                      "dice": "yerba"
+                    }
+                  ]
+                }
+              ]
+            },
+            "disposicion": "completo"
+          },
+          {
+            "tipo": "dato",
+            "texto": "Montevideo vivía de ese ganado. El Proyecto Maddison, de la Universidad de Groningen, reconstruye cuánto producía cada país hacia atrás, en dólares de 2011 y corregidos por lo que cuesta vivir en cada lugar. En 1870, el año en que termina la guerra, cada uruguayo producía unos 3.700 dólares. Para 1950, esa cifra casi se había duplicado.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Uruguay, de la guerra a 1950",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "gdp-per-capita-maddison-project-database",
+                "paises": [
+                  "URY"
+                ],
+                "desde": 1870,
+                "hasta": 1950,
+                "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "URY"
+              },
+              "anotaciones": [
+                {
+                  "anio": 1870,
+                  "texto": "Fin de la guerra"
+                }
+              ],
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "Maddison,"
+            },
+            "cifras": [
+              {
+                "texto": "unos 3.700 dólares",
+                "valor": 3677,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "gdp-per-capita-maddison-project-database",
+                    "paises": [
+                      "URY"
+                    ],
+                    "desde": 1870,
+                    "hasta": 1950,
+                    "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "valor",
+                  "pais": "URY",
+                  "anio": 1870
+                }
+              },
+              {
+                "texto": "casi se había duplicado",
+                "valor": 91,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "gdp-per-capita-maddison-project-database",
+                    "paises": [
+                      "URY"
+                    ],
+                    "desde": 1870,
+                    "hasta": 1950,
+                    "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "variacion",
+                  "pais": "URY",
+                  "anio": 1870,
+                  "anioB": 1950
+                }
+              }
+            ],
+            "fuenteEnVoz": true,
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Port of Montevideo 1910",
+              "alternativas": [
+                "Montevideo harbour 1900",
+                "Puerto de Montevideo 1920"
+              ],
+              "pie": "Puerto de Montevideo, principios del siglo XX",
+              "dice": "Montevideo",
+              "encuadre": "ken-burns"
+            },
+            "disposicion": "dividido"
+          },
+          {
+            "tipo": "dato",
+            "texto": "Para Paraguay, la base tiene datos desde 1939. En 1950, la foto de los dos es esta: un uruguayo producía casi el triple que un paraguayo. Unos 7.000 dólares contra unos 2.400. Tres a uno, entre dos países chicos que vivían de lo que daba la tierra.",
+            "grafico": {
+              "tipo": "barras",
+              "titulo": "1950: la distancia de partida",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "gdp-per-capita-maddison-project-database",
+                "paises": [
+                  "URY",
+                  "PRY"
+                ],
+                "desde": 1950,
+                "hasta": 1950,
+                "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "URY"
+              },
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "Paraguay,"
+            },
+            "cifras": [
+              {
+                "texto": "casi el triple",
+                "valor": 2.93,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "gdp-per-capita-maddison-project-database",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 1950,
+                    "hasta": 1950,
+                    "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "razon",
+                  "pais": "URY",
+                  "paisB": "PRY",
+                  "anio": 1950
+                }
+              },
+              {
+                "texto": "Unos 7.000 dólares",
+                "valor": 7015,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "gdp-per-capita-maddison-project-database",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 1950,
+                    "hasta": 1950,
+                    "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "valor",
+                  "pais": "URY",
+                  "anio": 1950
+                }
+              },
+              {
+                "texto": "unos 2.400",
+                "valor": 2391,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "gdp-per-capita-maddison-project-database",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 1950,
+                    "hasta": 1950,
+                    "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "valor",
+                  "pais": "PRY",
+                  "anio": 1950
+                }
+              },
+              {
+                "texto": "Tres a uno",
+                "valor": 3,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "gdp-per-capita-maddison-project-database",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 1950,
+                    "hasta": 1950,
+                    "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "razon",
+                  "pais": "URY",
+                  "paisB": "PRY",
+                  "anio": 1950
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "CASI EL TRIPLE",
+              "dice": "triple"
+            },
+            "sellos": [
+              {
+                "texto": "3 A 1",
+                "pais": "URY",
+                "animo": "feliz",
+                "dice": "Tres"
+              }
+            ]
+          },
+          {
+            "tipo": "respiro",
+            "texto": "",
+            "respiroSeg": 3.5
+          },
+          {
+            "tipo": "dato",
+            "texto": "Paraguay venía, encima, de dos guerras más. La del Chaco, contra Bolivia, entre 1932 y 1935, fue la más sangrienta de América del Sur en el siglo veinte. Después, una guerra civil en 1947. Según la misma base, ese año el ingreso por persona paraguayo cayó un 15 %. En 1950 seguía por debajo de 1946.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Paraguay entre guerras, 1939–1960",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "gdp-per-capita-maddison-project-database",
+                "paises": [
+                  "PRY"
+                ],
+                "desde": 1939,
+                "hasta": 1960,
+                "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "PRY",
+                "anio": 1947
+              },
+              "anotaciones": [
+                {
+                  "anio": 1947,
+                  "texto": "Guerra civil",
+                  "dice": "1947."
+                }
+              ],
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "guerras"
+            },
+            "cifras": [
+              {
+                "texto": "cayó un 15 %",
+                "valor": -15,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "gdp-per-capita-maddison-project-database",
+                    "paises": [
+                      "PRY"
+                    ],
+                    "desde": 1939,
+                    "hasta": 1960,
+                    "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "variacion",
+                  "pais": "PRY",
+                  "anio": 1946,
+                  "anioB": 1947
+                }
+              },
+              {
+                "texto": "por debajo de 1946",
+                "valor": -12.7,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "gdp-per-capita-maddison-project-database",
+                    "paises": [
+                      "PRY"
+                    ],
+                    "desde": 1939,
+                    "hasta": 1960,
+                    "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "variacion",
+                  "pais": "PRY",
+                  "anio": 1946,
+                  "anioB": 1950
+                }
+              }
+            ],
+            "visual": {
+              "tipo": "mapa",
+              "destacar": [
+                "PRY",
+                "BOL"
+              ],
+              "etiquetas": [
+                {
+                  "texto": "Chaco",
+                  "en": [
+                    -60.5,
+                    -22
+                  ]
+                }
+              ],
+              "acercar": true,
+              "dice": "Paraguay"
+            },
+            "disposicion": "dividido"
+          },
+          {
+            "tipo": "dato",
+            "texto": "Otro dato de partida, que más adelante pesa. En 1960, el primer año de la serie del Banco Mundial, Uruguay tenía unos 2,5 millones de habitantes. Paraguay, menos de 1,9 millones. El más rico de los dos era también el más poblado.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Habitantes, 1960–1975",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SP.POP.TOTL",
+                "paises": [
+                  "URY",
+                  "PRY"
+                ],
+                "desde": 1960,
+                "hasta": 1975,
+                "etiqueta": "Población",
+                "unidad": "personas"
+              },
+              "destacar": {
+                "pais": "URY"
+              },
+              "formato": {
+                "decimales": 0
+              },
+              "dice": "partida,"
+            },
+            "cifras": [
+              {
+                "texto": "unos 2,5 millones",
+                "valor": 2530000,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SP.POP.TOTL",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 1960,
+                    "hasta": 1975,
+                    "etiqueta": "Población",
+                    "unidad": "personas"
+                  },
+                  "operacion": "valor",
+                  "pais": "URY",
+                  "anio": 1960
+                }
+              },
+              {
+                "texto": "menos de 1,9 millones",
+                "valor": 1883514,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SP.POP.TOTL",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 1960,
+                    "hasta": 1975,
+                    "etiqueta": "Población",
+                    "unidad": "personas"
+                  },
+                  "operacion": "valor",
+                  "pais": "PRY",
+                  "anio": 1960
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "MÁS RICO Y MÁS POBLADO",
+              "dice": "poblado."
+            },
+            "fuenteEnVoz": true
+          },
+          {
+            "tipo": "giro",
+            "texto": "Ahora, un matiz sobre el rico de esta historia. Entre 1950 y 1970, el ingreso por persona uruguayo creció apenas un 14 %, en veinte años. La lana y la carne habían subido de precio con la guerra de Corea, y después bajaron. El paraguayo, en esos mismos años, creció un 18 %, desde mucho más abajo.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "1950–1975: el rico se frena",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "gdp-per-capita-maddison-project-database",
+                "paises": [
+                  "URY",
+                  "PRY"
+                ],
+                "desde": 1950,
+                "hasta": 1975,
+                "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "URY",
+                "anio": 1970
+              },
+              "anotaciones": [
+                {
+                  "anio": 1951,
+                  "texto": "Guerra de Corea: lana cara"
+                }
+              ],
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "rico"
+            },
+            "cifras": [
+              {
+                "texto": "apenas un 14 %",
+                "valor": 14.5,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "gdp-per-capita-maddison-project-database",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 1950,
+                    "hasta": 1975,
+                    "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "variacion",
+                  "pais": "URY",
+                  "anio": 1950,
+                  "anioB": 1970
+                }
+              },
+              {
+                "texto": "creció un 18 %",
+                "valor": 18.2,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "gdp-per-capita-maddison-project-database",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 1950,
+                    "hasta": 1975,
+                    "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "variacion",
+                  "pais": "PRY",
+                  "anio": 1950,
+                  "anioB": 1970
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "+14 % EN 20 AÑOS",
+              "dice": "14"
+            },
+            "mascota": {
+              "pose": "piensa",
+              "bocadillo": "¿El rico, casi quieto?",
+              "dice": "años."
+            }
+          }
+        ]
+      },
+      {
+        "titulo": "Itaipú: la década en que Paraguay corrió",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "texto": "Itaipú está sobre el río Paraná, en la frontera con Brasil. En 1973, los dos países firman un tratado para levantar ahí una represa compartida, mitad y mitad. Para hacerla, hay que desviar el río.",
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Itaipu Dam",
+              "alternativas": [
+                "Itaipu hydroelectric power plant",
+                "Usina Hidreletrica de Itaipu"
+              ],
+              "pie": "Represa de Itaipú, río Paraná (siglo XXI)",
+              "dice": "Itaipú",
+              "encuadre": "ken-burns"
+            },
+            "disposicion": "completo",
+            "rotulo": {
+              "texto": "ITAIPÚ, 1973",
+              "dice": "1973,"
+            }
+          },
+          {
+            "tipo": "dato",
+            "texto": "Máquinas, edificios, una represa: todo eso se cuenta como formación de capital. Según el Banco Mundial, en 1970 era menos de una sexta parte de la economía paraguaya. En 1981, casi tres de cada diez dólares.",
+            "grafico": {
+              "tipo": "area",
+              "titulo": "Paraguay: lo que se destina a construir",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NE.GDI.TOTL.ZS",
+                "paises": [
+                  "PRY"
+                ],
+                "desde": 1962,
+                "hasta": 1995,
+                "etiqueta": "Formación bruta de capital (% del PIB)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "PRY",
+                "anio": 1981
+              },
+              "anotaciones": [
+                {
+                  "anio": 1981,
+                  "texto": "Casi 29 %",
+                  "dice": "1981,"
+                }
+              ],
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "formación"
+            },
+            "cifras": [
+              {
+                "texto": "menos de una sexta parte",
+                "valor": 14.7,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.GDI.TOTL.ZS",
+                    "paises": [
+                      "PRY"
+                    ],
+                    "desde": 1962,
+                    "hasta": 1995,
+                    "etiqueta": "Formación bruta de capital (% del PIB)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PRY",
+                  "anio": 1970
+                }
+              },
+              {
+                "texto": "casi tres de cada diez dólares",
+                "valor": 28.8,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.GDI.TOTL.ZS",
+                    "paises": [
+                      "PRY"
+                    ],
+                    "desde": 1962,
+                    "hasta": 1995,
+                    "etiqueta": "Formación bruta de capital (% del PIB)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PRY",
+                  "anio": 1981
+                }
+              }
+            ],
+            "fuenteEnVoz": true,
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "Formación de capital",
+              "dice": "Máquinas,",
+              "items": [
+                {
+                  "icono": "⚙️",
+                  "texto": "Máquinas",
+                  "dice": "Máquinas,"
+                },
+                {
+                  "icono": "🏢",
+                  "texto": "Edificios",
+                  "dice": "edificios,"
+                },
+                {
+                  "icono": "🏞️",
+                  "texto": "Una represa",
+                  "dice": "represa:"
+                }
+              ]
+            },
+            "disposicion": "dividido"
+          },
+          {
+            "tipo": "dato",
+            "texto": "Con la obra en marcha, y con el algodón y la soja avanzando hacia el este del país, la economía despega. En la base de Maddison, entre 1970 y 1981 el ingreso por persona paraguayo casi se duplicó. El uruguayo, en el mismo tiempo, subió casi un tercio. En 1981, el paraguayo promedio producía más del doble que en 1950.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "La carrera de Paraguay, 1950–1985",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "gdp-per-capita-maddison-project-database",
+                "paises": [
+                  "PRY",
+                  "URY"
+                ],
+                "desde": 1950,
+                "hasta": 1985,
+                "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "PRY",
+                "anio": 1981
+              },
+              "anotaciones": [
+                {
+                  "anio": 1975,
+                  "texto": "Obras de Itaipú"
+                }
+              ],
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "obra"
+            },
+            "cifras": [
+              {
+                "texto": "casi se duplicó",
+                "valor": 92,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "gdp-per-capita-maddison-project-database",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 1950,
+                    "hasta": 1985,
+                    "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "variacion",
+                  "pais": "PRY",
+                  "anio": 1970,
+                  "anioB": 1981
+                }
+              },
+              {
+                "texto": "casi un tercio",
+                "valor": 32.5,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "gdp-per-capita-maddison-project-database",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 1950,
+                    "hasta": 1985,
+                    "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "variacion",
+                  "pais": "URY",
+                  "anio": 1970,
+                  "anioB": 1981
+                }
+              },
+              {
+                "texto": "más del doble que en 1950",
+                "valor": 127,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "gdp-per-capita-maddison-project-database",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 1950,
+                    "hasta": 1985,
+                    "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "variacion",
+                  "pais": "PRY",
+                  "anio": 1950,
+                  "anioB": 1981
+                }
+              }
+            ],
+            "fuenteEnVoz": true
+          },
+          {
+            "tipo": "dato",
+            "texto": "Año por año se ve mejor. El Banco Mundial registra que entre 1977 y 1980 la economía paraguaya creció más de un 11 % cada año, cuatro años seguidos. Uruguay, en esos mismos cuatro años, promedió algo menos del 5 %.",
+            "grafico": {
+              "tipo": "anios",
+              "titulo": "Crecimiento año por año, 1970–1990",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.MKTP.KD.ZG",
+                "paises": [
+                  "PRY",
+                  "URY"
+                ],
+                "desde": 1970,
+                "hasta": 1990,
+                "etiqueta": "Crecimiento del PIB (% anual)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "PRY"
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 1
+              },
+              "dice": "Año"
+            },
+            "cifras": [
+              {
+                "texto": "más de un 11 % cada año",
+                "valor": 11.4,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.MKTP.KD.ZG",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 1977,
+                    "hasta": 1980,
+                    "etiqueta": "Crecimiento del PIB (% anual)",
+                    "unidad": "%"
+                  },
+                  "operacion": "minimo",
+                  "pais": "PRY"
+                }
+              },
+              {
+                "texto": "algo menos del 5 %",
+                "valor": 4.65,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.MKTP.KD.ZG",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 1977,
+                    "hasta": 1980,
+                    "etiqueta": "Crecimiento del PIB (% anual)",
+                    "unidad": "%"
+                  },
+                  "operacion": "promedio",
+                  "pais": "URY"
+                }
+              }
+            ],
+            "sellos": [
+              {
+                "texto": "+11 %",
+                "pais": "PRY",
+                "animo": "feliz",
+                "dice": "11"
+              }
+            ]
+          },
+          {
+            "tipo": "dato",
+            "texto": "Los precios eran el problema de Montevideo en esos años. Según el Banco Mundial, entre 1971 y 1980 la inflación uruguaya promedió más del 60 % al año. La paraguaya, algo más de un 13 %. Con precios así, un sueldo uruguayo perdía valor de un mes al siguiente.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Inflación, 1971–1990 (% anual)",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "URY",
+                  "PRY"
+                ],
+                "desde": 1971,
+                "hasta": 1990,
+                "etiqueta": "Inflación, precios al consumidor (% anual)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "URY"
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "precios"
+            },
+            "cifras": [
+              {
+                "texto": "más del 60 % al año",
+                "valor": 63.9,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FP.CPI.TOTL.ZG",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 1971,
+                    "hasta": 1980,
+                    "etiqueta": "Inflación, precios al consumidor (% anual)",
+                    "unidad": "%"
+                  },
+                  "operacion": "promedio",
+                  "pais": "URY"
+                }
+              },
+              {
+                "texto": "algo más de un 13 %",
+                "valor": 13.3,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FP.CPI.TOTL.ZG",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 1971,
+                    "hasta": 1980,
+                    "etiqueta": "Inflación, precios al consumidor (% anual)",
+                    "unidad": "%"
+                  },
+                  "operacion": "promedio",
+                  "pais": "PRY"
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "PRECIOS QUE CORREN",
+              "dice": "sueldo"
+            },
+            "fuenteEnVoz": true
+          },
+          {
+            "tipo": "dato",
+            "texto": "Con Paraguay a ese ritmo, la distancia se encoge. En 1982 le llega a Uruguay su propia crisis de deuda, y su ingreso por persona cae dos años seguidos, más de un 10 % cada uno. En 1984, un uruguayo producía unas 1,8 veces lo que un paraguayo. En la base de Maddison, desde 1950 nunca estuvieron tan cerca.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "1975–1990: la distancia más corta",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "gdp-per-capita-maddison-project-database",
+                "paises": [
+                  "URY",
+                  "PRY"
+                ],
+                "desde": 1975,
+                "hasta": 1990,
+                "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "PRY",
+                "anio": 1984
+              },
+              "anotaciones": [
+                {
+                  "anio": 1982,
+                  "texto": "Crisis en Uruguay",
+                  "dice": "1982"
+                },
+                {
+                  "anio": 1984,
+                  "texto": "1,8 veces",
+                  "dice": "1984,"
+                }
+              ],
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "distancia"
+            },
+            "cifras": [
+              {
+                "texto": "más de un 10 % cada uno",
+                "valor": -10.1,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD.ZG",
+                    "paises": [
+                      "URY"
+                    ],
+                    "desde": 1982,
+                    "hasta": 1983,
+                    "etiqueta": "Crecimiento del PIB por persona (% anual)",
+                    "unidad": "%"
+                  },
+                  "operacion": "maximo",
+                  "pais": "URY"
+                }
+              },
+              {
+                "texto": "unas 1,8 veces",
+                "valor": 1.78,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "gdp-per-capita-maddison-project-database",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 1975,
+                    "hasta": 1990,
+                    "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "razon",
+                  "pais": "URY",
+                  "paisB": "PRY",
+                  "anio": 1984
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "LO MÁS CERCA",
+              "dice": "cerca."
+            }
+          },
+          {
+            "tipo": "giro",
+            "texto": "Pero mira qué pasa cuando las obras grandes se terminan. El ingreso por persona paraguayo también cae en 1982 y 1983. Y cuando la represa empieza a dar luz, en 1984, no vuelve a despegar. Entre 1981 y 2002, el ingreso por persona de Paraguay subió menos de un 3 %. Subió hasta 1997 y volvió a caer: veintiún años para terminar casi donde empezó.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Paraguay, 1975–2005: la línea se aplana",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PRY"
+                ],
+                "desde": 1975,
+                "hasta": 2005,
+                "etiqueta": "PIB por persona (US$ de 2015)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "PRY",
+                "anio": 1984
+              },
+              "anotaciones": [
+                {
+                  "anio": 1984,
+                  "texto": "Itaipú genera",
+                  "dice": "1984,"
+                }
+              ],
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "obras"
+            },
+            "cifras": [
+              {
+                "texto": "menos de un 3 %",
+                "valor": 2.6,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "PRY"
+                    ],
+                    "desde": 1975,
+                    "hasta": 2005,
+                    "etiqueta": "PIB por persona (US$ de 2015)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "variacion",
+                  "pais": "PRY",
+                  "anio": 1981,
+                  "anioB": 2002
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "VEINTIÚN AÑOS",
+              "dice": "empezó."
+            },
+            "mascota": {
+              "pose": "tapa-ojos",
+              "bocadillo": "¿Veintiún años casi quietos?",
+              "dice": "veintiún"
+            }
+          },
+          {
+            "tipo": "reenganche",
+            "texto": "La represa ya generaba electricidad. Y en las exportaciones de Paraguay, desde ese año, aparece una línea muy rara."
+          }
+        ]
+      },
+      {
+        "titulo": "Exportar más y crecer poco: 1984 a 2002",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "texto": "Ciudad del Este en los años ochenta y noventa, frente a Brasil. Por el Puente de la Amistad cruzan brasileños que vuelven a su país cargados de electrónica y ropa.",
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Friendship Bridge Ciudad del Este",
+              "alternativas": [
+                "Puente de la Amistad Paraguay",
+                "Ciudad del Este Paraguay"
+              ],
+              "pie": "Puente de la Amistad, Ciudad del Este, Paraguay (siglo XXI)",
+              "dice": "Ciudad",
+              "encuadre": "ken-burns"
+            },
+            "disposicion": "completo",
+            "rotulo": {
+              "texto": "CIUDAD DEL ESTE",
+              "dice": "Puente"
+            }
+          },
+          {
+            "tipo": "dato",
+            "texto": "Esta línea es el peso de las exportaciones en la economía paraguaya, según el Banco Mundial. En 1983 eran menos de una décima parte. En 1995, más de tres quintas partes. En 1999, todavía más de dos quintas partes. Una parte de esa cuenta es electricidad de Itaipú; otra, el comercio de esa frontera.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Exportaciones (% de la economía)",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NE.EXP.GNFS.ZS",
+                "paises": [
+                  "PRY",
+                  "URY"
+                ],
+                "desde": 1975,
+                "hasta": 2002,
+                "etiqueta": "Exportaciones (% del PIB)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "PRY"
+              },
+              "anotaciones": [
+                {
+                  "anio": 1984,
+                  "texto": "Itaipú genera"
+                }
+              ],
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "línea"
+            },
+            "cifras": [
+              {
+                "texto": "menos de una décima parte",
+                "valor": 9.2,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.EXP.GNFS.ZS",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 1975,
+                    "hasta": 2002,
+                    "etiqueta": "Exportaciones (% del PIB)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PRY",
+                  "anio": 1983
+                }
+              },
+              {
+                "texto": "más de tres quintas partes",
+                "valor": 61.7,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.EXP.GNFS.ZS",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 1975,
+                    "hasta": 2002,
+                    "etiqueta": "Exportaciones (% del PIB)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PRY",
+                  "anio": 1995
+                }
+              },
+              {
+                "texto": "más de dos quintas partes",
+                "valor": 42.7,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.EXP.GNFS.ZS",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 1975,
+                    "hasta": 2002,
+                    "etiqueta": "Exportaciones (% del PIB)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PRY",
+                  "anio": 1999
+                }
+              }
+            ],
+            "fuenteEnVoz": true,
+            "mascota": {
+              "pose": "sorpresa",
+              "bocadillo": "¿Tanto pesaba exportar?",
+              "dice": "partes."
+            }
+          },
+          {
+            "tipo": "dato",
+            "texto": "Uruguay, en 1995, exportaba algo menos de una quinta parte de lo que producía. Paraguay, más del triple que eso, en proporción. Sobre el papel, el que más dependía de colocar cosas afuera era Paraguay.",
+            "grafico": {
+              "tipo": "comparacion",
+              "titulo": "Exportaciones en 1995 (% de la economía)",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NE.EXP.GNFS.ZS",
+                "paises": [
+                  "PRY",
+                  "URY"
+                ],
+                "desde": 1995,
+                "hasta": 1995,
+                "etiqueta": "Exportaciones (% del PIB)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "PRY"
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 1
+              },
+              "dice": "Uruguay,"
+            },
+            "cifras": [
+              {
+                "texto": "algo menos de una quinta parte",
+                "valor": 18.9,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.EXP.GNFS.ZS",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 1995,
+                    "hasta": 1995,
+                    "etiqueta": "Exportaciones (% del PIB)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "URY",
+                  "anio": 1995
+                }
+              },
+              {
+                "texto": "más del triple",
+                "valor": 3.26,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.EXP.GNFS.ZS",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 1995,
+                    "hasta": 1995,
+                    "etiqueta": "Exportaciones (% del PIB)",
+                    "unidad": "%"
+                  },
+                  "operacion": "razon",
+                  "pais": "PRY",
+                  "paisB": "URY",
+                  "anio": 1995
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "MÁS DEL TRIPLE",
+              "dice": "triple"
+            }
+          },
+          {
+            "tipo": "dato",
+            "texto": "Mientras tanto, Montevideo frenaba por fin sus precios. Según el Banco Mundial, la inflación uruguaya pasó de más del 110 % en 1990 a menos del 6 % en 1999. Paraguay, que desde 1960 nunca había llegado a esos niveles, también bajó la suya.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Inflación, 1985–2005 (% anual)",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "URY",
+                  "PRY"
+                ],
+                "desde": 1985,
+                "hasta": 2005,
+                "etiqueta": "Inflación, precios al consumidor (% anual)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "URY",
+                "anio": 1999
+              },
+              "anotaciones": [
+                {
+                  "anio": 1990,
+                  "texto": "Más de 110 %",
+                  "dice": "1990"
+                }
+              ],
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "frenaba"
+            },
+            "cifras": [
+              {
+                "texto": "más del 110 %",
+                "valor": 112.5,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FP.CPI.TOTL.ZG",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 1985,
+                    "hasta": 2005,
+                    "etiqueta": "Inflación, precios al consumidor (% anual)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "URY",
+                  "anio": 1990
+                }
+              },
+              {
+                "texto": "menos del 6 %",
+                "valor": 5.6,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FP.CPI.TOTL.ZG",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 1985,
+                    "hasta": 2005,
+                    "etiqueta": "Inflación, precios al consumidor (% anual)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "URY",
+                  "anio": 1999
+                }
+              }
+            ],
+            "fuenteEnVoz": true
+          },
+          {
+            "tipo": "dato",
+            "texto": "El cambio de siglo fue duro para los dos. Paraguay encadenó cinco años seguidos con el ingreso por persona en baja, de 1998 a 2002. Uruguay cayó casi un 8 % solo en 2002, con una crisis bancaria que llegó desde Argentina.",
+            "grafico": {
+              "tipo": "anios",
+              "titulo": "Años de baja, 1995–2005",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD.ZG",
+                "paises": [
+                  "PRY",
+                  "URY"
+                ],
+                "desde": 1995,
+                "hasta": 2005,
+                "etiqueta": "Crecimiento del PIB por persona (% anual)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "PRY"
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 1
+              },
+              "dice": "duro"
+            },
+            "cifras": [
+              {
+                "texto": "cinco años seguidos",
+                "valor": 5,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD.ZG",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 1995,
+                    "hasta": 2005,
+                    "etiqueta": "Crecimiento del PIB por persona (% anual)",
+                    "unidad": "%"
+                  },
+                  "operacion": "cuenta",
+                  "umbral": 0,
+                  "pais": "PRY",
+                  "anio": 1998,
+                  "anioB": 2002
+                }
+              },
+              {
+                "texto": "casi un 8 %",
+                "valor": -7.8,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD.ZG",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 1995,
+                    "hasta": 2005,
+                    "etiqueta": "Crecimiento del PIB por persona (% anual)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "URY",
+                  "anio": 2002
+                }
+              }
+            ],
+            "sellos": [
+              {
+                "texto": "5 AÑOS",
+                "pais": "PRY",
+                "animo": "triste",
+                "dice": "cinco"
+              }
+            ]
+          },
+          {
+            "tipo": "giro",
+            "texto": "Falta la otra mitad de la cuenta: cuánta gente había para repartir. Entre 1981 y 2002, la población paraguaya creció más de dos tercios. La uruguaya, apenas un 11 %. Ya en 1979 Paraguay había pasado a Uruguay en habitantes, y lo que producía su economía se repartía entre cada vez más personas.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Habitantes, 1960–2002",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SP.POP.TOTL",
+                "paises": [
+                  "PRY",
+                  "URY"
+                ],
+                "desde": 1960,
+                "hasta": 2002,
+                "etiqueta": "Población",
+                "unidad": "personas"
+              },
+              "destacar": {
+                "pais": "PRY",
+                "anio": 1979,
+                "texto": "1979: se cruzan"
+              },
+              "formato": {
+                "decimales": 0
+              },
+              "dice": "cuenta:"
+            },
+            "cifras": [
+              {
+                "texto": "más de dos tercios",
+                "valor": 67.7,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SP.POP.TOTL",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 1960,
+                    "hasta": 2002,
+                    "etiqueta": "Población",
+                    "unidad": "personas"
+                  },
+                  "operacion": "variacion",
+                  "pais": "PRY",
+                  "anio": 1981,
+                  "anioB": 2002
+                }
+              },
+              {
+                "texto": "apenas un 11 %",
+                "valor": 10.7,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SP.POP.TOTL",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 1960,
+                    "hasta": 2002,
+                    "etiqueta": "Población",
+                    "unidad": "personas"
+                  },
+                  "operacion": "variacion",
+                  "pais": "URY",
+                  "anio": 1981,
+                  "anioB": 2002
+                }
+              },
+              {
+                "texto": "en 1979 Paraguay había pasado a Uruguay",
+                "valor": 1.01,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SP.POP.TOTL",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 1960,
+                    "hasta": 2002,
+                    "etiqueta": "Población",
+                    "unidad": "personas"
+                  },
+                  "operacion": "razon",
+                  "pais": "PRY",
+                  "paisB": "URY",
+                  "anio": 1979
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "MÁS GENTE PARA REPARTIR",
+              "dice": "personas."
+            }
+          },
+          {
+            "tipo": "reenganche",
+            "texto": "Desde 2003, la economía paraguaya crece más rápido que la uruguaya. Falta ver qué le pasa a la distancia por persona."
+          }
+        ]
+      },
+      {
+        "titulo": "Desde 2003: crecer más rápido y no alcanzar",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "texto": "Hoy, lo que cada uno exporta se parece. Paraguay: soja, carne y electricidad. Uruguay: celulosa, carne, soja y lácteos. Los dos siguen viviendo, sobre todo, de lo que sale de la tierra y de los ríos.",
+            "visual": {
+              "tipo": "versus",
+              "titulo": "Lo que exporta cada uno hoy",
+              "dice": "Hoy,",
+              "lados": [
+                {
+                  "pais": "PRY",
+                  "items": [
+                    {
+                      "icono": "🌱",
+                      "texto": "Soja",
+                      "marca": "si",
+                      "dice": "soja,"
+                    },
+                    {
+                      "icono": "🥩",
+                      "texto": "Carne",
+                      "marca": "si",
+                      "dice": "carne"
+                    },
+                    {
+                      "icono": "⚡",
+                      "texto": "Electricidad",
+                      "marca": "si",
+                      "dice": "electricidad."
+                    }
+                  ]
+                },
+                {
+                  "pais": "URY",
+                  "items": [
+                    {
+                      "icono": "🥩",
+                      "texto": "Carne",
+                      "marca": "si",
+                      "dice": "carne,"
+                    },
+                    {
+                      "icono": "🌲",
+                      "texto": "Celulosa",
+                      "marca": "si",
+                      "dice": "celulosa,"
+                    },
+                    {
+                      "icono": "🌱",
+                      "texto": "Soja",
+                      "marca": "si",
+                      "dice": "soja"
+                    },
+                    {
+                      "icono": "🥛",
+                      "texto": "Lácteos",
+                      "marca": "si",
+                      "dice": "lácteos."
+                    }
+                  ]
+                }
+              ]
+            },
+            "disposicion": "completo"
+          },
+          {
+            "tipo": "dato",
+            "texto": "Asunción ya no es la de 1950. Desde 2003, según el Banco Mundial, la economía paraguaya creció en promedio casi un 4 % al año. La uruguaya, algo más de un 3 %. Medida como un todo, la de Paraguay corrió más rápido durante más de veinte años.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Crecimiento de la economía, 2003–2025",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.MKTP.KD.ZG",
+                "paises": [
+                  "PRY",
+                  "URY"
+                ],
+                "desde": 2003,
+                "hasta": 2025,
+                "etiqueta": "Crecimiento del PIB (% anual)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "PRY"
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 1
+              },
+              "dice": "2003,"
+            },
+            "cifras": [
+              {
+                "texto": "casi un 4 % al año",
+                "valor": 3.87,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.MKTP.KD.ZG",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 2003,
+                    "hasta": 2025,
+                    "etiqueta": "Crecimiento del PIB (% anual)",
+                    "unidad": "%"
+                  },
+                  "operacion": "promedio",
+                  "pais": "PRY"
+                }
+              },
+              {
+                "texto": "algo más de un 3 %",
+                "valor": 3.16,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.MKTP.KD.ZG",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 2003,
+                    "hasta": 2025,
+                    "etiqueta": "Crecimiento del PIB (% anual)",
+                    "unidad": "%"
+                  },
+                  "operacion": "promedio",
+                  "pais": "URY"
+                }
+              }
+            ],
+            "fuenteEnVoz": true,
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Asuncion skyline",
+              "alternativas": [
+                "Asuncion Paraguay costanera",
+                "Asuncion downtown aerial"
+              ],
+              "pie": "Asunción, Paraguay (siglo XXI)",
+              "dice": "Asunción",
+              "encuadre": "ken-burns"
+            },
+            "disposicion": "dividido"
+          },
+          {
+            "tipo": "dato",
+            "texto": "Fray Bentos, junto al río Uruguay, fue uno de los frigoríficos más conocidos del mundo, y hoy es museo. Ni Uruguay ni Paraguay se volvieron fabricantes: en 2024, las manufacturas eran menos de una quinta parte de los bienes que exportaba Uruguay. En Paraguay, un 16 %.",
+            "grafico": {
+              "tipo": "barras",
+              "titulo": "2024: cuánto de lo exportado es fabricado",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "TX.VAL.MANF.ZS.UN",
+                "paises": [
+                  "URY",
+                  "PRY"
+                ],
+                "desde": 2024,
+                "hasta": 2024,
+                "etiqueta": "Manufacturas (% de exportaciones de bienes)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "PRY"
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "fabricantes:"
+            },
+            "cifras": [
+              {
+                "texto": "menos de una quinta parte",
+                "valor": 18.8,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "TX.VAL.MANF.ZS.UN",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 2024,
+                    "hasta": 2024,
+                    "etiqueta": "Manufacturas (% de exportaciones de bienes)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "URY",
+                  "anio": 2024
+                }
+              },
+              {
+                "texto": "un 16 %",
+                "valor": 16.1,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "TX.VAL.MANF.ZS.UN",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 2024,
+                    "hasta": 2024,
+                    "etiqueta": "Manufacturas (% de exportaciones de bienes)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PRY",
+                  "anio": 2024
+                }
+              }
+            ],
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Anglo Fray Bentos meat plant",
+              "alternativas": [
+                "Fray Bentos Industrial Landscape",
+                "Frigorifico Anglo Fray Bentos"
+              ],
+              "pie": "Antiguo frigorífico Anglo, Fray Bentos, Uruguay (siglo XXI)",
+              "dice": "Fray",
+              "encuadre": "ken-burns"
+            },
+            "disposicion": "dividido"
+          },
+          {
+            "tipo": "giro",
+            "texto": "Cambia la regla: esta es la cuenta del Banco Mundial, distinta de la de Maddison. Divide por habitante, y corrige por lo que cuestan las cosas. En 2003, un uruguayo producía unas 1,7 veces lo que un paraguayo. En 2025, casi el doble. Paraguay creció más rápido como economía, y la distancia por persona igual se abrió. La población paraguaya siguió sumando gente; la uruguaya casi no cambió.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Por habitante y con precios corregidos",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "URY",
+                  "PRY"
+                ],
+                "desde": 1990,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (PPA, US$ de 2021)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "PRY",
+                "anio": 2003
+              },
+              "anotaciones": [
+                {
+                  "anio": 2003,
+                  "texto": "1,7 veces",
+                  "dice": "2003,"
+                },
+                {
+                  "anio": 2025,
+                  "texto": "Casi el doble",
+                  "dice": "2025,"
+                }
+              ],
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "regla:"
+            },
+            "cifras": [
+              {
+                "texto": "unas 1,7 veces",
+                "valor": 1.69,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.PP.KD",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 1990,
+                    "hasta": 2025,
+                    "etiqueta": "PIB por persona (PPA, US$ de 2021)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "razon",
+                  "pais": "URY",
+                  "paisB": "PRY",
+                  "anio": 2003
+                }
+              },
+              {
+                "texto": "casi el doble",
+                "valor": 1.9,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.PP.KD",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 1990,
+                    "hasta": 2025,
+                    "etiqueta": "PIB por persona (PPA, US$ de 2021)",
+                    "unidad": "US$"
+                  },
+                  "operacion": "razon",
+                  "pais": "URY",
+                  "paisB": "PRY",
+                  "anio": 2025
+                }
+              }
+            ],
+            "sellos": [
+              {
+                "texto": "1,9×",
+                "pais": "URY",
+                "animo": "feliz",
+                "dice": "doble."
+              }
+            ],
+            "mascota": {
+              "pose": "sorpresa",
+              "bocadillo": "¿Corrió más y quedó más lejos?",
+              "dice": "abrió."
+            }
+          },
+          {
+            "tipo": "dato",
+            "texto": "El reparto también es distinto. El índice de Gini mide la desigualdad del ingreso: cuanto más alto, más desigual. En 2002, el de Paraguay pasaba de 57. En 2024, según el Banco Mundial, era de unos 44. El de Uruguay, de 40.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Desigualdad del ingreso, 2000–2024",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SI.POV.GINI",
+                "paises": [
+                  "PRY",
+                  "URY"
+                ],
+                "desde": 2000,
+                "hasta": 2024,
+                "etiqueta": "Índice de Gini",
+                "unidad": "índice"
+              },
+              "destacar": {
+                "pais": "PRY"
+              },
+              "formato": {
+                "decimales": 0
+              },
+              "dice": "reparto"
+            },
+            "cifras": [
+              {
+                "texto": "pasaba de 57",
+                "valor": 57.3,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SI.POV.GINI",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2024,
+                    "etiqueta": "Índice de Gini",
+                    "unidad": "índice"
+                  },
+                  "operacion": "valor",
+                  "pais": "PRY",
+                  "anio": 2002
+                }
+              },
+              {
+                "texto": "unos 44",
+                "valor": 44.2,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SI.POV.GINI",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2024,
+                    "etiqueta": "Índice de Gini",
+                    "unidad": "índice"
+                  },
+                  "operacion": "valor",
+                  "pais": "PRY",
+                  "anio": 2024
+                }
+              },
+              {
+                "texto": "de 40",
+                "valor": 40,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SI.POV.GINI",
+                    "paises": [
+                      "PRY",
+                      "URY"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2024,
+                    "etiqueta": "Índice de Gini",
+                    "unidad": "índice"
+                  },
+                  "operacion": "valor",
+                  "pais": "URY",
+                  "anio": 2024
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "44 CONTRA 40",
+              "dice": "44."
+            },
+            "fuenteEnVoz": true
+          },
+          {
+            "tipo": "significado",
+            "texto": "¿Qué quiere decir esto para alguien que vive en Asunción o en Montevideo? Que en estos datos crecer rápido no alcanzó para acercarse. Pesó cuánto le toca a cada habitante y cuánto se pierde en cada crisis. También se nota en la vida diaria: en 2024, un uruguayo vivía en promedio más de cuatro años más que un paraguayo.",
+            "grafico": {
+              "tipo": "comparacion",
+              "titulo": "Esperanza de vida al nacer, 2024",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SP.DYN.LE00.IN",
+                "paises": [
+                  "URY",
+                  "PRY"
+                ],
+                "desde": 2024,
+                "hasta": 2024,
+                "etiqueta": "Esperanza de vida al nacer (años)",
+                "unidad": "años"
+              },
+              "destacar": {
+                "pais": "PRY"
+              },
+              "formato": {
+                "decimales": 1
+              },
+              "dice": "2024,"
+            },
+            "cifras": [
+              {
+                "texto": "más de cuatro años más",
+                "valor": 4.3,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SP.DYN.LE00.IN",
+                    "paises": [
+                      "URY",
+                      "PRY"
+                    ],
+                    "desde": 2024,
+                    "hasta": 2024,
+                    "etiqueta": "Esperanza de vida al nacer (años)",
+                    "unidad": "años"
+                  },
+                  "operacion": "diferencia",
+                  "pais": "URY",
+                  "paisB": "PRY",
+                  "anio": 2024
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "POR HABITANTE",
+              "dice": "habitante"
+            },
+            "visual": {
+              "tipo": "mapa",
+              "destacar": [
+                "PRY",
+                "URY"
+              ],
+              "etiquetas": [
+                {
+                  "texto": "Asunción",
+                  "en": [
+                    -57.58,
+                    -25.28
+                  ]
+                },
+                {
+                  "texto": "Montevideo",
+                  "en": [
+                    -56.16,
+                    -34.9
+                  ]
+                }
+              ],
+              "viaje": {
+                "desde": "PRY",
+                "hasta": "URY",
+                "dice": "Montevideo?"
+              },
+              "dice": "quiere"
+            },
+            "disposicion": "dividido"
+          },
+          {
+            "tipo": "significado",
+            "texto": "Los datos no traen una receta. Dejan una pregunta para la próxima noticia de crecimiento récord: cuánto llega a cada persona."
+          },
+          {
+            "tipo": "reenganche",
+            "texto": "Queda una cifra de la vida diaria donde la distancia entre los dos, en vez de achicarse, creció."
+          }
+        ]
+      }
+    ],
+    "numeroQueNadieMira": {
+      "texto": "El número que nadie mira es el de los bebés que no llegan a su primer año. En 1960, la mortalidad infantil de Paraguay era apenas un 12 % más alta que la uruguaya. Desde entonces, las dos bajaron mucho, la uruguaya bastante más rápido. Pero en 2024, según el Banco Mundial, en Paraguay morían unos 14 de cada mil antes de cumplir un año. Más del doble que en Uruguay.",
+      "grafico": {
+        "tipo": "lineas",
+        "titulo": "Mortalidad infantil, 1960–2024",
+        "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.IMRT.IN",
+          "paises": [
+            "PRY",
+            "URY"
+          ],
+          "desde": 1960,
+          "hasta": 2024,
+          "etiqueta": "Mortalidad infantil (por 1.000 nacidos vivos)",
+          "unidad": "por 1.000"
+        },
+        "destacar": {
+          "pais": "PRY",
+          "anio": 2024
+        },
+        "anotaciones": [
+          {
+            "anio": 1960,
+            "texto": "Paraguay +12 %",
+            "dice": "1960,"
+          },
+          {
+            "anio": 2024,
+            "texto": "Más del doble",
+            "dice": "2024,"
+          }
+        ],
+        "formato": {
+          "decimales": 0
+        },
+        "dice": "número"
+      },
+      "cifras": [
+        {
+          "texto": "apenas un 12 % más alta",
+          "valor": 1.12,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "SP.DYN.IMRT.IN",
+              "paises": [
+                "PRY",
+                "URY"
+              ],
+              "desde": 1960,
+              "hasta": 2024,
+              "etiqueta": "Mortalidad infantil (por 1.000 nacidos vivos)",
+              "unidad": "por 1.000"
+            },
+            "operacion": "razon",
+            "pais": "PRY",
+            "paisB": "URY",
+            "anio": 1960
+          }
+        },
+        {
+          "texto": "unos 14 de cada mil",
+          "valor": 14,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "SP.DYN.IMRT.IN",
+              "paises": [
+                "PRY",
+                "URY"
+              ],
+              "desde": 1960,
+              "hasta": 2024,
+              "etiqueta": "Mortalidad infantil (por 1.000 nacidos vivos)",
+              "unidad": "por 1.000"
+            },
+            "operacion": "valor",
+            "pais": "PRY",
+            "anio": 2024
+          }
+        },
+        {
+          "texto": "Más del doble",
+          "valor": 2.34,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "SP.DYN.IMRT.IN",
+              "paises": [
+                "PRY",
+                "URY"
+              ],
+              "desde": 1960,
+              "hasta": 2024,
+              "etiqueta": "Mortalidad infantil (por 1.000 nacidos vivos)",
+              "unidad": "por 1.000"
+            },
+            "operacion": "razon",
+            "pais": "PRY",
+            "paisB": "URY",
+            "anio": 2024
+          }
+        }
+      ]
+    },
+    "remate": "Paraguay crece más rápido como país. Uruguay sigue más arriba por persona.",
+    "siguiente": "Paraguay y Bolivia no tienen mar y se enfrentaron en el Chaco. ¿Por qué uno quedó más atrás que el otro?",
+    "miniatura": {
+      "texto": "3 A 1 EN 1950",
+      "grafico": {
+        "tipo": "lineas",
+        "titulo": "Uruguay vs Paraguay",
+        "datos": {
+          "fuente": "owid",
+          "indicador": "gdp-per-capita-maddison-project-database",
+          "paises": [
+            "URY",
+            "PRY"
+          ],
+          "desde": 1950,
+          "hasta": 2022,
+          "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+          "unidad": "US$"
+        },
+        "destacar": {
+          "pais": "PRY"
+        }
+      }
+    },
+    "fuentes": [
+      {
+        "texto": "Our World in Data: PIB per cápita (Maddison Project Database 2023, Bolt y van Zanden), CC BY 4.0",
+        "url": "https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database"
+      },
+      {
+        "texto": "Banco Mundial, WDI: PIB per cápita, PPA, US$ internacionales constantes de 2021 (NY.GDP.PCAP.PP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=UY-PY"
+      },
+      {
+        "texto": "Banco Mundial, WDI: PIB per cápita, US$ constantes de 2015 (NY.GDP.PCAP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=UY-PY"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Crecimiento del PIB, % anual (NY.GDP.MKTP.KD.ZG), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=UY-PY"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Crecimiento del PIB per cápita, % anual (NY.GDP.PCAP.KD.ZG), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD.ZG?locations=UY-PY"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Formación bruta de capital, % del PIB (NE.GDI.TOTL.ZS), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NE.GDI.TOTL.ZS?locations=PY"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Exportaciones de bienes y servicios, % del PIB (NE.EXP.GNFS.ZS), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=UY-PY"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Inflación, precios al consumidor, % anual (FP.CPI.TOTL.ZG), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=UY-PY"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Población total (SP.POP.TOTL), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=UY-PY"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Exportaciones de manufacturas, % de las exportaciones de mercancías (TX.VAL.MANF.ZS.UN), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/TX.VAL.MANF.ZS.UN?locations=UY-PY"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Índice de Gini (SI.POV.GINI), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=UY-PY"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Esperanza de vida al nacer (SP.DYN.LE00.IN), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=UY-PY"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Mortalidad infantil por 1.000 nacidos vivos (SP.DYN.IMRT.IN), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=UY-PY"
+      }
+    ]
+  }
+}
