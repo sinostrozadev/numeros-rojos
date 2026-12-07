@@ -123,7 +123,8 @@ export const Lineas: React.FC<PropsCuerpo & { area?: boolean }> = ({ g, serie, p
             {rojo && <circle cx={x} cy={y} r={r + 10 + 14 * pulso} fill="none" stroke={PALETA.rojo} strokeWidth={4} opacity={enfasis * (1 - pulso * 0.6)} />}
             <circle cx={x} cy={y} r={r} fill={colores[p.iso]} stroke={PALETA.fondo} strokeWidth={3} />
             {Math.abs(ly - y) > 6 && <line x1={x + r} y1={y} x2={lx - 4} y2={ly} stroke={colores[p.iso]} strokeOpacity={0.6} strokeWidth={2} />}
-            <text x={lx} y={ly + (mostrarValor(p.iso) ? -T.etiqueta * 0.15 : T.etiqueta * 0.35)} fontSize={T.etiqueta}
+            {/* Nombres largos ("República Dominicana") se cortaban en el borde: se achica la letra hasta caber en anchoEtiq (2026-12-07). */}
+            <text x={lx} y={ly + (mostrarValor(p.iso) ? -T.etiqueta * 0.15 : T.etiqueta * 0.35)} fontSize={Math.min(T.etiqueta, T.etiqueta * (anchoEtiq - 40 - r) / Math.max(1, anchoTexto(p.pais, T.etiqueta, 0.58)))}
               style={{ fontFamily: TIPO.texto, fontWeight: esDest ? 800 : 700 }} fill={esDest ? PALETA.tinta : PALETA.tintaSuave}>{p.pais}</text>
             {mostrarValor(p.iso) && (
               <g>

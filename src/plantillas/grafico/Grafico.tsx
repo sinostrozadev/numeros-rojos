@@ -76,7 +76,11 @@ export const Grafico: React.FC<PropsGrafico> = (props) => {
   // Nada estático > 2 s: deriva lenta del gráfico + rejilla de fondo que se mueve.
   const deriva = `translate(${2.5 * Math.sin(t / 2.3)}px, ${2 * Math.cos(t / 3.1)}px) scale(${1 + 0.006 * Math.sin(t / 1.7)})`;
   // Rótulo: el del gancho (entero en el frame 0) hasta que una escena trae el suyo.
+  // Un rótulo solo acompaña al gráfico de su escena: si el gráfico cambia y la escena nueva no trae rótulo, no se arrastra el
+  // anterior (2026-12-07: "2003"/"2016" quedaban sobre el gráfico de exportaciones de la escena siguiente).
   const ultimoRotulo = [...plan.bloques].filter((x) => x.rotulo && frame >= x.rotulo.desde).pop();
+  const graficoDelRotulo = ultimoRotulo ? ultimoRotulo.graficoId : plan.bloques[0]?.graficoId;
+  const rotuloVigente = graficoDelRotulo === b.graficoId;
   const rotulo = ultimoRotulo?.rotulo ? { texto: ultimoRotulo.rotulo.texto, desde: ultimoRotulo.rotulo.desde, giro: ultimoRotulo.tipoEscena === 'giro' } : { texto: props.gancho.rotulo, desde: 0, giro: false };
   const vis = rotulo.desde === 0 ? 0.88 + 0.12 * spring({ frame, fps, config: { damping: 12, stiffness: 180 } }) : spring({ frame: frame - rotulo.desde, fps, config: { damping: 12, stiffness: 190 } });
   const Z = ZONA_GRAFICO.grafico;
@@ -90,7 +94,7 @@ export const Grafico: React.FC<PropsGrafico> = (props) => {
           anotacionesFrame={b.anotFrames?.map((x) => (x === undefined ? undefined : principal ? x + fps : x - b.graficoDesde))}
           sinSubtitulo pieVisible={pieVisible} />
       </div>
-      {!enRemate && (
+      {!enRemate && rotuloVigente && (
         <div style={{ position: 'absolute', left: S.lados, top: ZONA_GRAFICO.rotulo.y, maxWidth: W - S.lados * 2 }}>
           <RotuloCaja key={rotulo.texto} texto={rotulo.texto} visible={vis} fontSize={Math.min(rotulo.desde === 0 ? 84 : 72, (W - S.lados * 2 - 40) / Math.max(4, rotulo.texto.length * 0.66))} rojo={rotulo.giro} />
         </div>
