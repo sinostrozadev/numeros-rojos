@@ -152,3 +152,28 @@
 - **Hallazgo:** la descripción que arma el pipeline pasaba de 5.000 bytes (6.053: créditos de 21 fotos con URL de licencia y de Commons);
   YouTube la corta o la rechaza. Se compactó a mano (3.855 bytes: URL solo para las CC BY/BY-SA). Pendiente: que el diario la compacte solo.
 
+
+## 2026-12-07 — Corte del 07-12: NR no cumple ningún criterio · propuesta de pausa (decide Santiago) · semana 07→13 producida en la nube
+- **Contexto:** sin sesión desde el 01-12; el ritual del jue 03 no corrió y la semana 07→13 estaba vacía. Se produjo entera en una noche
+  (2 largos + 7 Shorts), todo renderizado en GitHub Actions.
+- **Lectura de Haití** (`T1eBkqA59N4`, sáb 05 19:00; Studio, "Since published", 07-12 01:13): **703 impresiones · CTR 2,1 % · 27 vistas ·
+  duración media 3:38 (31 %) · 0 subs**. Umbral de 48 h (≥ 1.500 impresiones y CTR ≥ 5 %): **no cumple**. Tráfico: 74 % "sugeridos"
+  (al lado de videos de RD/Haití de otros canales), 18,5 % búsqueda. Perú–Argentina (`GPI5h-uw66M`, jue 03): **8 impresiones, 2 vistas**
+  en 3 días; su tráiler `Lhk4vEHPttE` hizo 463 vistas y no empujó al largo.
+- **Corte (ESTRATEGIA §00 y §000):** (a) CTR de largos 28 d = **2,9 %** (meta ≥ 4,5 % / ≥ 3,5 %) ✗ · (b) impresiones: Haití 703 y Perú–Arg 8
+  (meta ≥ 1.500) ✗ · (c) retención a 30 s: solo hay dato de México (79 %), Haití se queda en 31 % de duración media; no medible en 3 de 4 ·
+  (d) **12 suscriptores** (meta ≥ 40) ✗ · (e) Shorts 28 d: "se queda a ver" **43,5 %** (meta ≥ 50 %) ✗; subs por 1.000 vistas de Shorts
+  ≈ **1,0** (+8 / 8,0 K; meta ≥ 2) ✗; un Short ≥ 1.500 vistas (Perú inflación 1,5 K) ✓. Canal: 9.657 vistas totales, 59,6 h en 28 d.
+- **Decisión pendiente de Santiago (no se ejecuta sin él):** por la regla de §0/§00, con 0–1 de 3 se **propone pausar NR** (queda publicado,
+  sin borrar nada) y pasar su cupo a Línea Punteada. Mientras no decida, el canal sigue con la semana ya programada (no quedan ranuras vacías).
+- **Semana 07→13:** lun 07 largo Uruguay–Paraguay (respaldo del 27-11, revisor ronda 3 aprobado con 1 cambio aplicado; no es molde Haití,
+  se eligió para llegar hoy); jue 10 largo **Ecuador vs Perú (dólar vs sol) en molde Haití** (par con demanda medida: 125 K en el nicho);
+  tráileres los días de largo; Shorts DATO de pares no hechos con cruce claro (Guyana–Chile, México–Polonia, Bolivia–Vietnam,
+  Dominicana–Brasil, Costa Rica–México). Todos con revisor independiente Opus (los 9 "aprobaría con cambios"; aplicados). Lección del
+  revisor: en Shorts de PIB por persona, el título debe decir "un guyanés/un mexicano", no "Guyana/México produce" (4 de 6 lo tenían mal).
+- **Plantilla `grafico`:** el rótulo ya no se arrastra a un gráfico distinto (quedaba "2003"/"2016" sobre el gráfico de exportaciones) y la
+  etiqueta final de la línea usa nombre corto si no cabe ("Dominicana"). Polonia, Costa Rica y Dominicana re-renderizados.
+- **Operación:** `producir.yml` admite UN run pendiente (un 2.º dispatch cancela el pendiente) → cola serial `salida/tmp/cola-nube.sh`.
+  El cambio de canal desde una URL de canal falla si otro agente dejó el piloto en otro canal → `herramientas/navegador/canal-raiz.mjs`
+  (entra por la raíz de Studio y usa Switch account) dentro del mismo `flock` que la subida. Studio deja los largos sin fecha → publishAt por API
+  (`scripts/reprogramar.mts --aplicar`). Pedidos de carátula hechos de noche: Entender Chile ya no tiene cadena de madrugada (llegaron en ~10 min).

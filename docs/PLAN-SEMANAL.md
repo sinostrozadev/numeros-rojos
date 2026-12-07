@@ -8,6 +8,27 @@
 > con guion, o termina, se hace el ritual de cierre y se arma la que viene. **Manda el bloque JSON del final** (lo leen
 > `estado.mts` y el panel de Santiago); la tabla es su vista legible.
 
+## 🔒 Semana 2026-12-07 (lun) → 2026-12-13 (dom) · producida el lun 07-12 de madrugada (el ritual del jue 03 no corrió)
+
+> **Corte del 07-12: no se cumple ningún criterio** (detalle en `docs/DECISIONES.md` 2026-12-07). Haití: 703 impresiones, CTR 2,1 %, 27 vistas.
+> **Decisión pendiente de Santiago:** pausar NR y pasar el cupo a Línea Punteada (propuesta por regla de ESTRATEGIA §0). Hasta que decida,
+> la semana sale tal cual. Todos los guiones: verificar-cifras + --revisar + revisor independiente Opus; render en GitHub Actions.
+
+| Día | Hora | Formato | Pieza | Revisor | Render | Video |
+|---|---|---|---|---|---|---|
+| lun 07-12 | 13:00 | Short TRÁILER | Paraguay crece más rápido que Uruguay. Y queda más lejos | r1 4,29 → cambios aplicados | ✓ nube | `7En5VDCaipY` · publishAt 2026-12-07T16:00:00Z verificado por API |
+| lun 07-12 | 19:00 | largo | ¿Por qué Uruguay se hizo rico y Paraguay no? (carátula GPT `salida/caratulas/uruguay-paraguay.png`) | r3 4,43 con cambio aplicado | ✓ nube | `1z-GqyVu2-0` · publishAt 2026-12-07T22:00:00Z (Studio lo dejó sin fecha → puesto por API) verificado por API |
+| mar 08-12 | 13:00 | Short DATO | Un guyanés producía menos que medio chileno. Hoy, 2,7 veces | r1 4,43 → ≈4,6 con cambios | ✓ nube | `BCjyOnKk1kA` · publishAt 2026-12-08T16:00:00Z verificado por API |
+| mié 09-12 | 13:00 | Short DATO | México era más rico que Polonia. ¿Qué pasó? | r1 4,0 → 4,29 con cambios (re-render: rótulo) | ✓ nube | `UQhBXRJ6xFo` · publishAt 2026-12-09T16:00:00Z verificado por API |
+| jue 10-12 | 13:00 | Short TRÁILER | Ecuador usa el dólar y Perú no. Su inflación, casi igual | r1 3,86 → ≈4,1 con cambios | ✓ nube | `PLp9KjKuZ88` · publishAt 2026-12-10T16:00:00Z verificado por API |
+| jue 10-12 | 19:00 | largo | **Ecuador adoptó el dólar y Perú no. ¿Quién ganó?** (molde Haití; carátula GPT `salida/caratulas/ecuador-peru.png`) | r1 4,29 → ≈4,6 con cambios | ✓ nube | `hRv0THGMPk4` · publishAt 2026-12-10T22:00:00Z (puesto por API) verificado por API |
+| vie 11-12 | 13:00 | Short DATO | Bolivia era más rica que Vietnam. ¿Qué pasó? | r1 4,14 → 4,43 con cambios | ✓ nube | `AjsFHND-spM` · publishAt 2026-12-11T16:00:00Z verificado por API |
+| sáb 12-12 | 13:00 | Short DATO | Brasil era más rico que Dominicana. ¿Qué pasó? | r1 3,86 → 4,14 con cambios (re-render: etiqueta) | ✓ nube | `n7YcWwqupvY` · publishAt 2026-12-12T16:00:00Z verificado por API |
+| dom 13-12 | 13:00 | Short DATO | Costa Rica era más pobre que México. ¿Qué pasó? | r1 3,86 → 4,14 con cambios (re-render: rótulo) | ✓ nube | `Y0YuFr1AWwo` · publishAt 2026-12-13T16:00:00Z verificado por API |
+
+**Semana siguiente 14→20 (esqueleto, sujeto a la decisión de pausa):** largos lun 14 y jue 17 19:00 (molde Haití; candidatos de la cola:
+"¿Por qué Canadá se hizo rica y Argentina no?" y "Santa Cruz vs La Paz"), tráileres esos días y Shorts DATO los otros 5. Guiones el jue 10-12 17:00.
+
 ## 🔒 Hito del jue 2026-11-26 17:00 → semana 2026-11-30 (lun) → 2026-12-06 (dom) · preparado el 25-11 noche
 
 > **2026-11-25: VUELVE EL SHORT DIARIO** (orden de Santiago: "todos los canales deben tener shorts para los suscriptores y largos para
@@ -118,16 +139,16 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
   "version": 1,
   "canal": "numeros-rojos",
   "zona": "America/Santiago",
-  "actualizado": "2026-12-01T03:30:00Z",
+  "actualizado": "2026-12-07T05:30:00Z",
   "semanas": [
     {
-      "inicio": "2026-11-23",
-      "fin": "2026-11-29",
+      "inicio": "2026-12-07",
+      "fin": "2026-12-13",
       "rol": "en-curso"
     },
     {
-      "inicio": "2026-11-30",
-      "fin": "2026-12-06",
+      "inicio": "2026-12-14",
+      "fin": "2026-12-20",
       "rol": "siguiente"
     }
   ],
@@ -782,6 +803,150 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "videoId": "cICCR3RUX6c",
       "referente": "largo Panamá CTR 6,5 %",
       "porQue": "rivalidad de vecinos",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-07",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "Paraguay crece más rápido que Uruguay. Y queda más lejos",
+      "tipo": "evergreen",
+      "serie": null,
+      "contingencia": null,
+      "estado": "programado",
+      "guion": "contenido/guiones/2026-12-07-grafico-paraguay-crece-mas-rapido-que-uruguay.json",
+      "videoId": "7En5VDCaipY",
+      "referente": null,
+      "porQue": "tráiler del largo del día",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-07",
+      "hora": "19:00",
+      "formato": "largo",
+      "plantilla": "tesis",
+      "tema": "¿Por qué Uruguay se hizo rico y Paraguay no?",
+      "tipo": "evergreen",
+      "serie": null,
+      "contingencia": null,
+      "estado": "programado",
+      "guion": "contenido/guiones/2026-12-07-tesis-por-que-uruguay-se-hizo-rico-y-paraguay.json",
+      "videoId": "1z-GqyVu2-0",
+      "referente": null,
+      "porQue": "respaldo aprobado (rivalidad de vecinos)",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-08",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "Un guyanés producía menos que medio chileno. Hoy, 2,7 veces",
+      "tipo": "evergreen",
+      "serie": null,
+      "contingencia": null,
+      "estado": "programado",
+      "guion": "contenido/guiones/2026-12-07-grafico-guyana-producia-menos-de-la-mitad.json",
+      "videoId": "BCjyOnKk1kA",
+      "referente": null,
+      "porQue": "Short DATO: par no hecho con cruce claro",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-09",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "México era más rico que Polonia. ¿Qué pasó?",
+      "tipo": "evergreen",
+      "serie": null,
+      "contingencia": null,
+      "estado": "programado",
+      "guion": "contenido/guiones/2026-12-07-grafico-mexico-superaba-a-polonia-hoy-polonia-lo.json",
+      "videoId": "UQhBXRJ6xFo",
+      "referente": null,
+      "porQue": "Short DATO: par no hecho con cruce claro",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-10",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "Ecuador usa el dólar y Perú no. Su inflación, casi igual",
+      "tipo": "evergreen",
+      "serie": null,
+      "contingencia": null,
+      "estado": "programado",
+      "guion": "contenido/guiones/2026-12-07-grafico-ecuador-usa-el-dolar-y-peru-no-sus.json",
+      "videoId": "PLp9KjKuZ88",
+      "referente": null,
+      "porQue": "tráiler del largo del día",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-10",
+      "hora": "19:00",
+      "formato": "largo",
+      "plantilla": "tesis",
+      "tema": "Ecuador adoptó el dólar y Perú no. ¿Quién ganó?",
+      "tipo": "evergreen",
+      "serie": null,
+      "contingencia": null,
+      "estado": "programado",
+      "guion": "contenido/guiones/2026-12-07-tesis-ecuador-peru-dolar.json",
+      "videoId": "hRv0THGMPk4",
+      "referente": "competidor 125 K (Ecuador vs Perú dólar)",
+      "porQue": "molde Haití, par con demanda medida",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-11",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "Bolivia era más rica que Vietnam. ¿Qué pasó?",
+      "tipo": "evergreen",
+      "serie": null,
+      "contingencia": null,
+      "estado": "programado",
+      "guion": "contenido/guiones/2026-12-07-grafico-bolivia-producia-2-5-veces-lo-de-vietnam.json",
+      "videoId": "AjsFHND-spM",
+      "referente": null,
+      "porQue": "Short DATO: par no hecho con cruce claro",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-12",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "Brasil era más rico que Dominicana. ¿Qué pasó?",
+      "tipo": "evergreen",
+      "serie": null,
+      "contingencia": null,
+      "estado": "programado",
+      "guion": "contenido/guiones/2026-12-07-grafico-republica-dominicana-le-gana-a-brasil.json",
+      "videoId": "n7YcWwqupvY",
+      "referente": null,
+      "porQue": "Short DATO: par no hecho con cruce claro",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-13",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "Costa Rica era más pobre que México. ¿Qué pasó?",
+      "tipo": "evergreen",
+      "serie": null,
+      "contingencia": null,
+      "estado": "programado",
+      "guion": "contenido/guiones/2026-12-07-grafico-costa-rica-paso-a-mexico-en-2016-y-vive.json",
+      "videoId": "Y0YuFr1AWwo",
+      "referente": null,
+      "porQue": "Short DATO: par no hecho con cruce claro",
       "bloqueo": null
     }
   ]
