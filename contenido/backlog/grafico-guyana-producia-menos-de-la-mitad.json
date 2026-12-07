@@ -1,0 +1,277 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-guyana-producia-menos-de-la-mitad",
+  "titulo": "Un guyanés producía menos que medio chileno. Hoy, 2,7 veces",
+  "descripcion": "¿Cómo pasó un guyanés de producir menos de la mitad que un chileno a casi el triple en diez años?\n\nDatos del Banco Mundial, corregidos por lo que cuestan las cosas en cada país: en 2015 un guyanés producía unos 12.000 dólares por año y un chileno casi 28.000.\nA fines de 2019 empezó a salir petróleo del mar de Guyana; en 2022 su línea cruzó la de Chile.\nOjo: el indicador mide lo que produce el país por habitante, petróleo incluido, no lo que gasta cada familia.\n\nFuente: Banco Mundial, WDI, NY.GDP.PCAP.PP.KD (CC BY 4.0) https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=GY-CL\n\nVoz sintetizada. Gráfico generado a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#guyana",
+    "#chile",
+    "#petroleo",
+    "#datos"
+  ],
+  "props": {
+    "id": "pendiente-grafico-guyana-producia-menos-de-la-mitad",
+    "gancho": {
+      "texto": "Un guyanés producía menos de la mitad que un chileno. Hoy, 2,7 veces lo que un chileno.",
+      "rotulo": "GUYANA ×2,7 CHILE",
+      "cifras": [
+        {
+          "texto": "menos de la mitad",
+          "valor": 0.43,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.PP.KD",
+              "paises": [
+                "GUY",
+                "CHL"
+              ],
+              "desde": 2010,
+              "hasta": 2025,
+              "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+              "unidad": "US$"
+            },
+            "operacion": "razon",
+            "pais": "GUY",
+            "paisB": "CHL",
+            "anio": 2015
+          }
+        },
+        {
+          "texto": "2,7 veces",
+          "valor": 2.71,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.PP.KD",
+              "paises": [
+                "GUY",
+                "CHL"
+              ],
+              "desde": 2010,
+              "hasta": 2025,
+              "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+              "unidad": "US$"
+            },
+            "operacion": "razon",
+            "pais": "GUY",
+            "paisB": "CHL",
+            "anio": 2025
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Guyana pasó a Chile en 2022",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.PP.KD",
+        "paises": [
+          "GUY",
+          "CHL"
+        ],
+        "desde": 2010,
+        "hasta": 2025,
+        "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+        "unidad": "US$"
+      },
+      "destacar": {
+        "pais": "GUY",
+        "anio": 2022,
+        "texto": "2022: se cruzan"
+      },
+      "anotaciones": [
+        {
+          "anio": 2019,
+          "texto": "Sale el primer petróleo"
+        },
+        {
+          "anio": 2022,
+          "texto": "Guyana pasa a Chile"
+        }
+      ],
+      "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Son datos del Banco Mundial, corregidos por lo que cuestan las cosas. En 2015, un guyanés producía unos 12.000 dólares al año. Un chileno, casi 28.000.",
+        "usaGraficoPrincipal": true,
+        "fuenteEnVoz": true,
+        "cifras": [
+          {
+            "texto": "unos 12.000 dólares",
+            "valor": 12040,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "GUY",
+                  "CHL"
+                ],
+                "desde": 2010,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+                "unidad": "US$"
+              },
+              "operacion": "valor",
+              "pais": "GUY",
+              "anio": 2015
+            }
+          },
+          {
+            "texto": "casi 28.000",
+            "valor": 27818,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "GUY",
+                  "CHL"
+                ],
+                "desde": 2010,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+                "unidad": "US$"
+              },
+              "operacion": "valor",
+              "pais": "CHL",
+              "anio": 2015
+            }
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "A fines de 2019 empieza a salir petróleo del mar de Guyana. En 2022, su línea cruza la de Chile.",
+        "usaGraficoPrincipal": true,
+        "enfasis": {
+          "pais": "GUY"
+        },
+        "rotulo": {
+          "texto": "PETRÓLEO DESDE 2019",
+          "dice": "petróleo"
+        },
+        "cifras": [
+          {
+            "texto": "En 2022, su línea cruza",
+            "valor": 1.25,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "GUY",
+                  "CHL"
+                ],
+                "desde": 2010,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "GUY",
+              "paisB": "CHL",
+              "anio": 2022
+            }
+          }
+        ]
+      },
+      {
+        "tipo": "dato",
+        "texto": "Ojo, mide lo que produce el país por habitante, petróleo incluido. En 2025, un guyanés produce unos 84.000 dólares; un chileno, unos 31.000.",
+        "grafico": {
+          "tipo": "comparacion",
+          "titulo": "2025: Guyana contra Chile",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.PP.KD",
+            "paises": [
+              "GUY",
+              "CHL"
+            ],
+            "desde": 2025,
+            "hasta": 2025,
+            "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "GUY"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "2025,"
+        },
+        "sellos": [
+          {
+            "texto": "2,7×",
+            "pais": "GUY",
+            "animo": "feliz",
+            "dice": "84.000"
+          }
+        ],
+        "cifras": [
+          {
+            "texto": "unos 84.000 dólares",
+            "valor": 83659,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "GUY",
+                  "CHL"
+                ],
+                "desde": 2010,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+                "unidad": "US$"
+              },
+              "operacion": "valor",
+              "pais": "GUY",
+              "anio": 2025
+            }
+          },
+          {
+            "texto": "unos 31.000",
+            "valor": 30863,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "GUY",
+                  "CHL"
+                ],
+                "desde": 2010,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (PPA, US$ internacionales de 2021)",
+                "unidad": "US$"
+              },
+              "operacion": "valor",
+              "pais": "CHL",
+              "anio": 2025
+            }
+          }
+        ]
+      }
+    ],
+    "remate": "¿Tú crees que un guyanés ya vive mejor que un chileno?",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, World Development Indicators: PIB per cápita, PPA, US$ internacionales constantes de 2021 (NY.GDP.PCAP.PP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=GY-CL"
+      }
+    ]
+  }
+}

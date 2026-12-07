@@ -1,0 +1,249 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-paraguay-crece-mas-rapido-que-uruguay",
+  "titulo": "Paraguay crece más rápido que Uruguay. Y queda más lejos",
+  "descripcion": "Video completo: hoy a las 19:00 en el canal.\n\n¿Cómo puede Paraguay crecer más rápido que Uruguay y aun así quedar más lejos por persona?\n\nDesde 2003 la economía paraguaya creció más rápido que la uruguaya. Medido por habitante y con precios corregidos, la distancia pasó de 1,7 veces a casi el doble.\nEn 1950, según el Proyecto Maddison, la ventaja uruguaya era de casi tres a uno. La historia completa, con Itaipú y los veintiún años quietos, está en el video largo.\n\nFuentes:\n- Banco Mundial, WDI: NY.GDP.PCAP.PP.KD y NY.GDP.MKTP.KD.ZG (CC BY 4.0) https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=UY-PY\n- Maddison Project Database 2023 vía Our World in Data (CC BY 4.0) https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#paraguay",
+    "#uruguay",
+    "#datos"
+  ],
+  "props": {
+    "id": "pendiente-grafico-paraguay-crece-mas-rapido-que-uruguay",
+    "gancho": {
+      "texto": "Paraguay crece más rápido que Uruguay, y aun así la distancia se abre. ¿Por qué?",
+      "rotulo": "CRECE MÁS, QUEDA ATRÁS"
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Por persona, la distancia se abre",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.PP.KD",
+        "paises": [
+          "URY",
+          "PRY"
+        ],
+        "desde": 1990,
+        "hasta": 2025,
+        "etiqueta": "PIB por persona (PPA, US$ de 2021)",
+        "unidad": "US$"
+      },
+      "destacar": {
+        "pais": "PRY",
+        "anio": 2003
+      },
+      "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Entre 2003 y 2025, la economía de Paraguay sumó casi un 4 % por año, según el Banco Mundial. La de Uruguay, algo más de un 3 %.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Crecimiento de la economía, 2003–2025",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.MKTP.KD.ZG",
+            "paises": [
+              "PRY",
+              "URY"
+            ],
+            "desde": 2003,
+            "hasta": 2025,
+            "etiqueta": "Crecimiento del PIB (% anual)",
+            "unidad": "%"
+          },
+          "destacar": {
+            "pais": "PRY"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 1
+          },
+          "dice": "2003"
+        },
+        "cifras": [
+          {
+            "texto": "casi un 4 % por año",
+            "valor": 3.87,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.MKTP.KD.ZG",
+                "paises": [
+                  "PRY",
+                  "URY"
+                ],
+                "desde": 2003,
+                "hasta": 2025,
+                "etiqueta": "Crecimiento del PIB (% anual)",
+                "unidad": "%"
+              },
+              "operacion": "promedio",
+              "pais": "PRY"
+            }
+          },
+          {
+            "texto": "algo más de un 3 %",
+            "valor": 3.16,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.MKTP.KD.ZG",
+                "paises": [
+                  "PRY",
+                  "URY"
+                ],
+                "desde": 2003,
+                "hasta": 2025,
+                "etiqueta": "Crecimiento del PIB (% anual)",
+                "unidad": "%"
+              },
+              "operacion": "promedio",
+              "pais": "URY"
+            }
+          }
+        ],
+        "fuenteEnVoz": true
+      },
+      {
+        "tipo": "giro",
+        "texto": "Ahora, por persona y corregido por precios: en 2003 cada uruguayo producía unas 1,7 veces lo de un paraguayo. Para 2025, casi el doble.",
+        "usaGraficoPrincipal": true,
+        "cifras": [
+          {
+            "texto": "unas 1,7 veces",
+            "valor": 1.69,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "URY",
+                  "PRY"
+                ],
+                "desde": 1990,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (PPA, US$ de 2021)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "URY",
+              "paisB": "PRY",
+              "anio": 2003
+            }
+          },
+          {
+            "texto": "casi el doble",
+            "valor": 1.9,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "URY",
+                  "PRY"
+                ],
+                "desde": 1990,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (PPA, US$ de 2021)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "URY",
+              "paisB": "PRY",
+              "anio": 2025
+            }
+          }
+        ],
+        "sellos": [
+          {
+            "texto": "1,9×",
+            "pais": "URY",
+            "animo": "feliz",
+            "dice": "doble."
+          }
+        ]
+      },
+      {
+        "tipo": "dato",
+        "texto": "Viene de antes. Con otra base, la de Maddison, en 1950, un uruguayo tenía casi el triple.",
+        "grafico": {
+          "tipo": "barras",
+          "titulo": "1950: el punto de partida",
+          "datos": {
+            "fuente": "owid",
+            "indicador": "gdp-per-capita-maddison-project-database",
+            "paises": [
+              "URY",
+              "PRY"
+            ],
+            "desde": 1950,
+            "hasta": 1950,
+            "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "URY"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "1950,"
+        },
+        "cifras": [
+          {
+            "texto": "casi el triple",
+            "valor": 2.93,
+            "calculo": {
+              "datos": {
+                "fuente": "owid",
+                "indicador": "gdp-per-capita-maddison-project-database",
+                "paises": [
+                  "URY",
+                  "PRY"
+                ],
+                "desde": 1950,
+                "hasta": 1950,
+                "etiqueta": "Ingreso por persona (Maddison, US$ de 2011)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "URY",
+              "paisB": "PRY",
+              "anio": 1950
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "1950: CASI 3 A 1",
+          "dice": "triple"
+        },
+        "fuenteEnVoz": true
+      }
+    ],
+    "remate": "¿Qué crees que frena a Paraguay? La respuesta, hoy a las 19:00 en el video largo.",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, WDI: PIB per cápita, PPA, US$ internacionales constantes de 2021 (NY.GDP.PCAP.PP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=UY-PY"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Crecimiento del PIB, % anual (NY.GDP.MKTP.KD.ZG), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=UY-PY"
+      },
+      {
+        "texto": "Our World in Data: PIB per cápita (Maddison Project Database 2023, Bolt y van Zanden), CC BY 4.0",
+        "url": "https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database"
+      }
+    ],
+    "enlaceLargo": "pendiente-tesis-por-que-uruguay-se-hizo-rico-y-paraguay"
+  }
+}
