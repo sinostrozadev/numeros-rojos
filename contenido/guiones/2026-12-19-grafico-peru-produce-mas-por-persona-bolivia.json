@@ -1,0 +1,279 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-peru-produce-mas-por-persona-bolivia",
+  "titulo": "Perú produce más. Bolivia tenía menos pobreza en 2024",
+  "descripcion": "¿Cómo puede haber menos pobreza en Bolivia si Perú produce más por persona?\n\nLa comparación completa, con producción, precios, reservas, inversión y pobreza, está en el video largo del canal: «Perú abrió, Bolivia nacionalizó. ¿Quién ganó?».\n\nCon la línea de 8,30 dólares al día del Banco Mundial (PPA 2021), en 2024 era pobre el 17,4 % de los bolivianos y el 36,2 % de los peruanos. En 2006 eran el 44,6 % y el 60,6 %: la distancia ya estaba ahí.\nDos cuidados al leerlo: cada país levanta su propia encuesta de hogares, y cada uno tiene además una línea nacional distinta. Con la suya, Bolivia marcó 38 % en 2024 y casi 45 % en 2025. Las líneas nacionales no se comparan entre países; por eso aquí se usa la misma para los dos.\n\nFuentes:\n- Banco Mundial, WDI: SI.POV.UMIC (CC BY 4.0) https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BO-PE\n- Banco Mundial, WDI: NY.GDP.PCAP.PP.KD (CC BY 4.0) https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=BO-PE\n- Banco Mundial, WDI: SI.POV.NAHC (CC BY 4.0) https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BO\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#bolivia",
+    "#peru",
+    "#pobreza"
+  ],
+  "props": {
+    "id": "pendiente-grafico-peru-produce-mas-por-persona-bolivia",
+    "gancho": {
+      "texto": "En 2024, la pobreza en Bolivia era menos de la mitad que en Perú.",
+      "rotulo": "MENOS DE LA MITAD",
+      "cifras": [
+        {
+          "texto": "menos de la mitad",
+          "valor": 0.48,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "SI.POV.UMIC",
+              "paises": [
+                "BOL",
+                "PER"
+              ],
+              "desde": 2004,
+              "hasta": 2024,
+              "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+              "unidad": "% de la población"
+            },
+            "operacion": "razon",
+            "pais": "BOL",
+            "paisB": "PER",
+            "anio": 2024
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Pobreza con la misma línea: 8,30 dólares al día",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.UMIC",
+        "paises": [
+          "BOL",
+          "PER"
+        ],
+        "desde": 2004,
+        "hasta": 2024,
+        "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+        "unidad": "% de la población"
+      },
+      "destacar": {
+        "pais": "BOL"
+      },
+      "formato": {
+        "sufijo": " %",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Es la misma línea para los dos, del Banco Mundial: 8,30 dólares al día, ajustados por precios. Bolivia, 17 %. Perú, 36 %.",
+        "fuenteEnVoz": true,
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Pobreza con la misma línea: 8,30 dólares al día",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "SI.POV.UMIC",
+            "paises": [
+              "BOL",
+              "PER"
+            ],
+            "desde": 2004,
+            "hasta": 2024,
+            "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+            "unidad": "% de la población"
+          },
+          "destacar": {
+            "pais": "BOL"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 0
+          },
+          "dice": "línea"
+        },
+        "cifras": [
+          {
+            "texto": "Bolivia, 17 %",
+            "valor": 17.4,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SI.POV.UMIC",
+                "paises": [
+                  "BOL",
+                  "PER"
+                ],
+                "desde": 2004,
+                "hasta": 2024,
+                "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+                "unidad": "% de la población"
+              },
+              "operacion": "valor",
+              "pais": "BOL",
+              "anio": 2024
+            }
+          },
+          {
+            "texto": "Perú, 36 %",
+            "valor": 36.2,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SI.POV.UMIC",
+                "paises": [
+                  "BOL",
+                  "PER"
+                ],
+                "desde": 2004,
+                "hasta": 2024,
+                "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+                "unidad": "% de la población"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 2024
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "17 % CONTRA 36 %",
+          "dice": "Perú,"
+        }
+      },
+      {
+        "tipo": "giro",
+        "texto": "Ese mismo año, corregido por precios, un peruano producía casi un 40 % más que un boliviano.",
+        "grafico": {
+          "tipo": "comparacion",
+          "titulo": "2024: lo que produce cada persona",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.PP.KD",
+            "paises": [
+              "PER",
+              "BOL"
+            ],
+            "desde": 2024,
+            "hasta": 2024,
+            "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "PER"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "año,"
+        },
+        "cifras": [
+          {
+            "texto": "casi un 40 % más",
+            "valor": 1.39,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "PER",
+                  "BOL"
+                ],
+                "desde": 2024,
+                "hasta": 2024,
+                "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "PER",
+              "paisB": "BOL",
+              "anio": 2024
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "PERÚ PRODUCE MÁS",
+          "dice": "peruano"
+        },
+        "enfasis": {
+          "pais": "PER"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "La brecha viene de antes: en 2006 ya existía, y desde entonces la pobreza bajó en ambos. Ojo: cada país hace su propia encuesta, y eso puede pesar.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "La pobreza bajó en los dos países",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "SI.POV.UMIC",
+            "paises": [
+              "BOL",
+              "PER"
+            ],
+            "desde": 2004,
+            "hasta": 2024,
+            "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+            "unidad": "% de la población"
+          },
+          "destacar": {
+            "pais": "BOL",
+            "anio": 2006,
+            "texto": "2006: la brecha ya existía"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 0
+          },
+          "dice": "brecha"
+        },
+        "cifras": [
+          {
+            "texto": "en 2006 ya existía",
+            "valor": 16,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SI.POV.UMIC",
+                "paises": [
+                  "BOL",
+                  "PER"
+                ],
+                "desde": 2004,
+                "hasta": 2024,
+                "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+                "unidad": "% de la población"
+              },
+              "operacion": "diferencia",
+              "pais": "PER",
+              "paisB": "BOL",
+              "anio": 2006
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "BAJÓ EN AMBOS",
+          "dice": "bajó"
+        }
+      }
+    ],
+    "remate": "Perú produce más. En 2024, Bolivia tenía menos pobreza. ¿Qué dato pesa más para ti?",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, WDI: pobreza con US$ 8,30 al día, PPA 2021 (SI.POV.UMIC), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BO-PE"
+      },
+      {
+        "texto": "Banco Mundial, WDI: PIB por persona, PPA, US$ internacionales de 2021 (NY.GDP.PCAP.PP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=BO-PE"
+      },
+      {
+        "texto": "Banco Mundial, WDI: pobreza con la línea nacional (SI.POV.NAHC), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=BO"
+      }
+    ],
+    "enlaceLargo": "pendiente-tesis-peru-bolivia"
+  }
+}

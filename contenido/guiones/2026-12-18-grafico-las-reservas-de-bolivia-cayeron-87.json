@@ -1,0 +1,350 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-las-reservas-de-bolivia-cayeron-87",
+  "titulo": "Las reservas de Bolivia cayeron 87 %. Las de Perú subieron",
+  "descripcion": "¿Qué pasó con el colchón de dólares de Bolivia entre 2014 y 2024, y con el de Perú?\n\nLa comparación completa entre los dos países, de 1990 a 2025, está en el video largo del canal: «Perú abrió, Bolivia nacionalizó. ¿Quién ganó?».\n\nLas reservas netas de Bolivia pasaron de 15.123 millones de dólares al cierre de 2014 a 1.977 millones al cierre de 2024, según su Banco Central. En 2025 cerraron en 3.713 millones, sobre todo por el precio del oro.\nNota de método: la cifra de Bolivia son reservas netas, publicadas por su Banco Central (comunicado del 5 de febrero de 2026). La de Perú son reservas totales, con oro, del Banco Mundial. Por eso se compara cuánto cambió cada una y no su tamaño.\n\nFuentes:\n- Banco Central de Bolivia, CP 5/2026 (5-II-2026) https://www.bcb.gob.bo/webdocs/11_comunicados/5feb26%20CP%205%20RI%20%282%29.pdf\n- Banco Central de Bolivia, Administración de las RIN 2014 https://www.bcb.gob.bo/webdocs/files_noticias/Adm_RIN%202014.pdf\n- Banco Mundial, WDI: FI.RES.TOTL.CD (CC BY 4.0) https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=PE\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#bolivia",
+    "#peru",
+    "#reservas"
+  ],
+  "props": {
+    "id": "pendiente-grafico-las-reservas-de-bolivia-cayeron-87",
+    "gancho": {
+      "texto": "Por cada quince dólares que Bolivia guardaba en 2014, en 2024 quedaban dos.",
+      "rotulo": "DE 15 A 2",
+      "cifras": [
+        {
+          "texto": "en 2024 quedaban dos",
+          "valor": -86.7,
+          "calculo": {
+            "datos": {
+              "fuente": "manual",
+              "indicador": "rin-bcb",
+              "paises": [
+                "BOL"
+              ],
+              "etiqueta": "Reservas internacionales netas del BCB (millones de US$, cierre de año)",
+              "unidad": "millones de US$",
+              "valores": {
+                "BOL": [
+                  [
+                    2014,
+                    15122.8
+                  ],
+                  [
+                    2024,
+                    1976.5
+                  ],
+                  [
+                    2025,
+                    3713.2
+                  ]
+                ]
+              },
+              "fuenteTexto": "Banco Central de Bolivia: RIN al cierre de 2014, 2024 y 2025 (CP 5/2026, 5-II-2026)",
+              "fuenteUrl": "https://www.bcb.gob.bo/webdocs/11_comunicados/5feb26%20CP%205%20RI%20%282%29.pdf"
+            },
+            "operacion": "variacion",
+            "pais": "BOL",
+            "anio": 2014,
+            "anioB": 2024
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "barras",
+      "titulo": "Reservas netas de Bolivia (millones de US$)",
+      "datos": {
+        "fuente": "manual",
+        "indicador": "rin-bcb",
+        "paises": [
+          "BOL"
+        ],
+        "etiqueta": "Reservas internacionales netas del BCB (millones de US$, cierre de año)",
+        "unidad": "millones de US$",
+        "valores": {
+          "BOL": [
+            [
+              2014,
+              15122.8
+            ],
+            [
+              2024,
+              1976.5
+            ],
+            [
+              2025,
+              3713.2
+            ]
+          ]
+        },
+        "fuenteTexto": "Banco Central de Bolivia: RIN al cierre de 2014, 2024 y 2025 (CP 5/2026, 5-II-2026)",
+        "fuenteUrl": "https://www.bcb.gob.bo/webdocs/11_comunicados/5feb26%20CP%205%20RI%20%282%29.pdf"
+      },
+      "destacar": {
+        "pais": "BOL",
+        "anio": 2024
+      },
+      "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Según el Banco Central de Bolivia, sus reservas netas cayeron un 87 %. Es el colchón con que el país paga importaciones y sostiene su moneda.",
+        "fuenteEnVoz": true,
+        "grafico": {
+          "tipo": "barras",
+          "titulo": "Reservas netas de Bolivia (millones de US$)",
+          "datos": {
+            "fuente": "manual",
+            "indicador": "rin-bcb",
+            "paises": [
+              "BOL"
+            ],
+            "etiqueta": "Reservas internacionales netas del BCB (millones de US$, cierre de año)",
+            "unidad": "millones de US$",
+            "valores": {
+              "BOL": [
+                [
+                  2014,
+                  15122.8
+                ],
+                [
+                  2024,
+                  1976.5
+                ],
+                [
+                  2025,
+                  3713.2
+                ]
+              ]
+            },
+            "fuenteTexto": "Banco Central de Bolivia: RIN al cierre de 2014, 2024 y 2025 (CP 5/2026, 5-II-2026)",
+            "fuenteUrl": "https://www.bcb.gob.bo/webdocs/11_comunicados/5feb26%20CP%205%20RI%20%282%29.pdf"
+          },
+          "destacar": {
+            "pais": "BOL",
+            "anio": 2024
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "Banco"
+        },
+        "cifras": [
+          {
+            "texto": "cayeron un 87 %",
+            "valor": -86.9,
+            "calculo": {
+              "datos": {
+                "fuente": "manual",
+                "indicador": "rin-bcb",
+                "paises": [
+                  "BOL"
+                ],
+                "etiqueta": "Reservas internacionales netas del BCB (millones de US$, cierre de año)",
+                "unidad": "millones de US$",
+                "valores": {
+                  "BOL": [
+                    [
+                      2014,
+                      15122.8
+                    ],
+                    [
+                      2024,
+                      1976.5
+                    ],
+                    [
+                      2025,
+                      3713.2
+                    ]
+                  ]
+                },
+                "fuenteTexto": "Banco Central de Bolivia: RIN al cierre de 2014, 2024 y 2025 (CP 5/2026, 5-II-2026)",
+                "fuenteUrl": "https://www.bcb.gob.bo/webdocs/11_comunicados/5feb26%20CP%205%20RI%20%282%29.pdf"
+              },
+              "operacion": "variacion",
+              "pais": "BOL",
+              "anio": 2014,
+              "anioB": 2024
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "−87 % EN DIEZ AÑOS",
+          "dice": "87"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "Perú hizo el camino contrario. Sus reservas totales, en la cuenta del Banco Mundial, crecieron un 27 % en esos diez años.",
+        "fuenteEnVoz": true,
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Reservas totales de Perú, 2014–2024 (Banco Mundial)",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "FI.RES.TOTL.CD",
+            "paises": [
+              "PER"
+            ],
+            "desde": 2014,
+            "hasta": 2024,
+            "etiqueta": "Reservas internacionales, con oro (US$ corrientes)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "PER",
+            "anio": 2024
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "Perú"
+        },
+        "cifras": [
+          {
+            "texto": "crecieron un 27 %",
+            "valor": 26.7,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FI.RES.TOTL.CD",
+                "paises": [
+                  "PER"
+                ],
+                "desde": 2014,
+                "hasta": 2024,
+                "etiqueta": "Reservas internacionales, con oro (US$ corrientes)",
+                "unidad": "US$"
+              },
+              "operacion": "variacion",
+              "pais": "PER",
+              "anio": 2014,
+              "anioB": 2024
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "PERÚ: +27 %",
+          "dice": "27"
+        }
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero mira la última barra. En 2025, las de Bolivia casi se duplican. Sobre todo, porque subió el precio del oro que guarda.",
+        "grafico": {
+          "tipo": "barras",
+          "titulo": "2025: el oro empuja las reservas de Bolivia",
+          "datos": {
+            "fuente": "manual",
+            "indicador": "rin-bcb",
+            "paises": [
+              "BOL"
+            ],
+            "etiqueta": "Reservas internacionales netas del BCB (millones de US$, cierre de año)",
+            "unidad": "millones de US$",
+            "valores": {
+              "BOL": [
+                [
+                  2014,
+                  15122.8
+                ],
+                [
+                  2024,
+                  1976.5
+                ],
+                [
+                  2025,
+                  3713.2
+                ]
+              ]
+            },
+            "fuenteTexto": "Banco Central de Bolivia: RIN al cierre de 2014, 2024 y 2025 (CP 5/2026, 5-II-2026)",
+            "fuenteUrl": "https://www.bcb.gob.bo/webdocs/11_comunicados/5feb26%20CP%205%20RI%20%282%29.pdf"
+          },
+          "destacar": {
+            "pais": "BOL",
+            "anio": 2025
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "mira"
+        },
+        "cifras": [
+          {
+            "texto": "casi se duplican",
+            "valor": 88,
+            "calculo": {
+              "datos": {
+                "fuente": "manual",
+                "indicador": "rin-bcb",
+                "paises": [
+                  "BOL"
+                ],
+                "etiqueta": "Reservas internacionales netas del BCB (millones de US$, cierre de año)",
+                "unidad": "millones de US$",
+                "valores": {
+                  "BOL": [
+                    [
+                      2014,
+                      15122.8
+                    ],
+                    [
+                      2024,
+                      1976.5
+                    ],
+                    [
+                      2025,
+                      3713.2
+                    ]
+                  ]
+                },
+                "fuenteTexto": "Banco Central de Bolivia: RIN al cierre de 2014, 2024 y 2025 (CP 5/2026, 5-II-2026)",
+                "fuenteUrl": "https://www.bcb.gob.bo/webdocs/11_comunicados/5feb26%20CP%205%20RI%20%282%29.pdf"
+              },
+              "operacion": "variacion",
+              "pais": "BOL",
+              "anio": 2024,
+              "anioB": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "SUBIÓ EL ORO",
+          "dice": "oro"
+        },
+        "enfasis": {
+          "pais": "BOL"
+        }
+      }
+    ],
+    "remate": "Perú agrandó su colchón. Bolivia usó el suyo. ¿Qué hizo tu país en los años buenos?",
+    "fuentes": [
+      {
+        "texto": "Banco Central de Bolivia, CP 5/2026 (5-II-2026): reservas internacionales netas al cierre de 2024 y 2025",
+        "url": "https://www.bcb.gob.bo/webdocs/11_comunicados/5feb26%20CP%205%20RI%20%282%29.pdf"
+      },
+      {
+        "texto": "Banco Central de Bolivia, Administración de las RIN 2014: reservas internacionales netas al 31-XII-2014",
+        "url": "https://www.bcb.gob.bo/webdocs/files_noticias/Adm_RIN%202014.pdf"
+      },
+      {
+        "texto": "Banco Mundial, WDI: reservas totales, incluido el oro (FI.RES.TOTL.CD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=PE"
+      }
+    ],
+    "enlaceLargo": "pendiente-tesis-peru-bolivia"
+  }
+}

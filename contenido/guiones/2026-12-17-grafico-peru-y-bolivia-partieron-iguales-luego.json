@@ -1,0 +1,295 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-peru-y-bolivia-partieron-iguales-luego",
+  "titulo": "Perú y Bolivia partieron iguales. Luego, rumbos opuestos",
+  "descripcion": "Video completo: hoy en el canal, a las 17:00 de Perú (18:00 en Bolivia, 19:00 en Chile).\n\n¿Qué pasa cuando dos vecinos que producen casi lo mismo toman caminos opuestos?\n\nPerú y Bolivia salieron de 1990 casi a la par en producción por persona. Uno mantuvo la apertura; el otro nacionalizó los hidrocarburos en 2006.\nEl detalle que suele quedar fuera: en los noventa Bolivia también abrió, y en 1999 recibió más inversión extranjera, en proporción a su economía, que Perú en 1994.\nEste Short deja la pregunta planteada. El marcador hasta 2025, con producción, precios, reservas, inversión y pobreza, está en el video largo.\n\nFuentes:\n- Banco Mundial, WDI (CC BY 4.0): NY.GDP.PCAP.PP.KD, BX.KLT.DINV.WD.GD.ZS, SI.POV.UMIC https://data.worldbank.org\n- Decreto Supremo 28701 (1-V-2006) https://www.lexivox.org/norms/BO-DS-28701.html\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#peru",
+    "#bolivia",
+    "#datos"
+  ],
+  "props": {
+    "id": "pendiente-grafico-peru-y-bolivia-partieron-iguales-luego",
+    "gancho": {
+      "texto": "Perú y Bolivia partieron casi empatados. Uno abrió su economía, el otro nacionalizó su gas.",
+      "rotulo": "PARTIERON EMPATADOS",
+      "cifras": [
+        {
+          "texto": "casi empatados",
+          "valor": 1,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.PP.KD",
+              "paises": [
+                "PER",
+                "BOL"
+              ],
+              "desde": 1990,
+              "hasta": 1990,
+              "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+              "unidad": "US$"
+            },
+            "operacion": "razon",
+            "pais": "PER",
+            "paisB": "BOL",
+            "anio": 1990
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "comparacion",
+      "titulo": "1990: Perú y Bolivia, casi iguales",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.PP.KD",
+        "paises": [
+          "PER",
+          "BOL"
+        ],
+        "desde": 1990,
+        "hasta": 1990,
+        "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+        "unidad": "US$"
+      },
+      "destacar": {
+        "pais": "PER"
+      },
+      "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "En 1990, según el Banco Mundial, un peruano producía unos 6.300 dólares, ajustados por costo de vida. Un boliviano, unos 6.200.",
+        "fuenteEnVoz": true,
+        "grafico": {
+          "tipo": "comparacion",
+          "titulo": "1990: Perú y Bolivia, casi iguales",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.PP.KD",
+            "paises": [
+              "PER",
+              "BOL"
+            ],
+            "desde": 1990,
+            "hasta": 1990,
+            "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "PER"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "1990,"
+        },
+        "cifras": [
+          {
+            "texto": "unos 6.300 dólares",
+            "valor": 6300,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "PER",
+                  "BOL"
+                ],
+                "desde": 1990,
+                "hasta": 1990,
+                "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+                "unidad": "US$"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 1990
+            }
+          },
+          {
+            "texto": "unos 6.200",
+            "valor": 6200,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.PP.KD",
+                "paises": [
+                  "PER",
+                  "BOL"
+                ],
+                "desde": 1990,
+                "hasta": 1990,
+                "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+                "unidad": "US$"
+              },
+              "operacion": "valor",
+              "pais": "BOL",
+              "anio": 1990
+            }
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero Bolivia también abrió. En 1999, la inversión extranjera que recibió pasó del 12 % de su economía. El máximo de Perú, en 1994, fue un 7 %.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Inversión extranjera que entra a cada país",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "BX.KLT.DINV.WD.GD.ZS",
+            "paises": [
+              "PER",
+              "BOL"
+            ],
+            "desde": 1990,
+            "hasta": 1999,
+            "etiqueta": "Inversión extranjera directa (% del PIB)",
+            "unidad": "%"
+          },
+          "destacar": {
+            "pais": "BOL",
+            "anio": 1999,
+            "texto": "1999: Bolivia, más del 12 %"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 1
+          },
+          "dice": "Bolivia"
+        },
+        "cifras": [
+          {
+            "texto": "pasó del 12 %",
+            "valor": 12.2,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "BX.KLT.DINV.WD.GD.ZS",
+                "paises": [
+                  "PER",
+                  "BOL"
+                ],
+                "desde": 1990,
+                "hasta": 1999,
+                "etiqueta": "Inversión extranjera directa (% del PIB)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "BOL",
+              "anio": 1999
+            }
+          },
+          {
+            "texto": "un 7 %",
+            "valor": 7.3,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "BX.KLT.DINV.WD.GD.ZS",
+                "paises": [
+                  "PER",
+                  "BOL"
+                ],
+                "desde": 1990,
+                "hasta": 1999,
+                "etiqueta": "Inversión extranjera directa (% del PIB)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 1994
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "BOLIVIA TAMBIÉN ABRIÓ",
+          "dice": "abrió."
+        },
+        "enfasis": {
+          "pais": "BOL"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "Bolivia nacionaliza en 2006. Con el gas caro, su pobreza cae casi a la mitad hasta 2014. Perú también crecía.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Bolivia: pobreza con 8,30 dólares al día",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "SI.POV.UMIC",
+            "paises": [
+              "BOL"
+            ],
+            "desde": 2005,
+            "hasta": 2014,
+            "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+            "unidad": "% de la población"
+          },
+          "destacar": {
+            "pais": "BOL",
+            "anio": 2006,
+            "texto": "2006: nacionalización"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 0
+          },
+          "dice": "nacionaliza"
+        },
+        "cifras": [
+          {
+            "texto": "casi a la mitad",
+            "valor": -49.3,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SI.POV.UMIC",
+                "paises": [
+                  "BOL"
+                ],
+                "desde": 2005,
+                "hasta": 2014,
+                "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+                "unidad": "% de la población"
+              },
+              "operacion": "variacion",
+              "pais": "BOL",
+              "anio": 2006,
+              "anioB": 2014
+            }
+          }
+        ]
+      }
+    ],
+    "remate": "Perú abrió. Bolivia nacionalizó. ¿Cuál llegó mejor? Lo explico en el video largo de hoy.",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, WDI: PIB por persona, PPA, US$ internacionales de 2021 (NY.GDP.PCAP.PP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=PE-BO"
+      },
+      {
+        "texto": "Banco Mundial, WDI: inversión extranjera directa, entradas, % del PIB (BX.KLT.DINV.WD.GD.ZS), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS?locations=PE-BO"
+      },
+      {
+        "texto": "Banco Mundial, WDI: pobreza con US$ 8,30 al día, PPA 2021 (SI.POV.UMIC), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=BO"
+      },
+      {
+        "texto": "Decreto Supremo 28701 (1-V-2006), nacionalización de los hidrocarburos",
+        "url": "https://www.lexivox.org/norms/BO-DS-28701.html"
+      }
+    ],
+    "enlaceLargo": "pendiente-tesis-peru-bolivia"
+  }
+}
