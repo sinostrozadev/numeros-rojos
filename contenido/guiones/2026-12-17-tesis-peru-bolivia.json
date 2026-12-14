@@ -29,18 +29,6 @@
      "sangrado": true
     },
     {
-     "tipo": "foto",
-     "busqueda": "YPFB building La Paz",
-     "archivo": "File:Edificio YPFB, La Paz.jpg",
-     "alternativas": [
-      "YPFB Headquarters",
-      "Yacimientos Petroliferos Fiscales Bolivianos"
-     ],
-     "pie": "Edificio de YPFB, la petrolera estatal, La Paz",
-     "sangrado": true,
-     "dice": "soldados"
-    },
-    {
      "tipo": "mapa",
      "destacar": [
       "PER",

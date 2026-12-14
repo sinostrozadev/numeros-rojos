@@ -101,8 +101,6 @@ gancho = {
     'visuales': [
         foto('File:Bolivia - La Paz - Plaza Murillo - palazzo del governo.jpg', 'Palacio de Gobierno Plaza Murillo La Paz',
              alternativas=['Plaza Murillo La Paz', 'Palacio Quemado La Paz'], pie='Palacio de Gobierno, plaza Murillo, La Paz'),
-        foto('File:Edificio YPFB, La Paz.jpg', 'YPFB building La Paz', alternativas=['YPFB Headquarters', 'Yacimientos Petroliferos Fiscales Bolivianos'],
-             pie='Edificio de YPFB, la petrolera estatal, La Paz', dice='soldados'),
         mapa([P, B], zoom=4.3, centro=CENTRO2, etiquetas=[LIMA, LAPAZ], dice='Perú'),
     ],
 }
