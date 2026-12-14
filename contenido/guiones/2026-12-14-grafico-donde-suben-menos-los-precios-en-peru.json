@@ -1,0 +1,323 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-donde-suben-menos-los-precios-en-peru",
+  "titulo": "¿Dónde suben menos los precios: en Perú o en Ecuador?",
+  "descripcion": "¿Dónde suben menos los precios, en Perú con su sol o en Ecuador con el dólar?\n\nLa respuesta cambia según los años que mires. Entre 2005 y 2015, la inflación promedio de Perú fue menor. Desde 2016, la de Ecuador ha sido más baja todos los años.\nEn 2025 las dos son bajas: Perú, con moneda propia y la meta de inflación de su Banco Central de Reserva; Ecuador, sin emitir la moneda que usa.\nLa comparación completa está en el video largo del canal: «Ecuador adoptó el dólar y Perú no. ¿Quién ganó?».\n\nFuentes:\n- Banco Mundial, WDI: inflación, precios al consumidor (FP.CPI.TOTL.ZG), CC BY 4.0 https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PE-EC\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#peru",
+    "#ecuador",
+    "#inflacion"
+  ],
+  "props": {
+    "id": "pendiente-grafico-donde-suben-menos-los-precios-en-peru",
+    "gancho": {
+      "texto": "En 2001, los precios subieron 38 % en Ecuador y 2 % en Perú. Hoy Ecuador sube menos.",
+      "rotulo": "38 % CONTRA 2 %",
+      "cifras": [
+        {
+          "texto": "38 %",
+          "valor": 37.7,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "FP.CPI.TOTL.ZG",
+              "paises": [
+                "PER",
+                "ECU"
+              ],
+              "desde": 2001,
+              "hasta": 2025,
+              "etiqueta": "Inflación (precios al consumidor, % anual)",
+              "unidad": "%"
+            },
+            "operacion": "valor",
+            "pais": "ECU",
+            "anio": 2001
+          }
+        },
+        {
+          "texto": "2 % en Perú",
+          "valor": 2,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "FP.CPI.TOTL.ZG",
+              "paises": [
+                "PER",
+                "ECU"
+              ],
+              "desde": 2001,
+              "hasta": 2025,
+              "etiqueta": "Inflación (precios al consumidor, % anual)",
+              "unidad": "%"
+            },
+            "operacion": "valor",
+            "pais": "PER",
+            "anio": 2001
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "¿Cuánto suben los precios cada año?",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+          "PER",
+          "ECU"
+        ],
+        "desde": 2001,
+        "hasta": 2025,
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%"
+      },
+      "destacar": {
+        "pais": "PER"
+      },
+      "anotaciones": [
+        {
+          "anio": 2001,
+          "texto": "Ecuador: 38 %"
+        }
+      ],
+      "formato": {
+        "sufijo": " %",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Según el Banco Mundial, entre 2005 y 2015 la inflación en Perú promedió 2,9 %. Ecuador, con el dólar, 4,1 %.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "2005–2015: Perú, más abajo en promedio",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "FP.CPI.TOTL.ZG",
+            "paises": [
+              "PER",
+              "ECU"
+            ],
+            "desde": 2005,
+            "hasta": 2015,
+            "etiqueta": "Inflación (precios al consumidor, % anual)",
+            "unidad": "%"
+          },
+          "destacar": {
+            "pais": "PER"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 1
+          }
+        },
+        "fuenteEnVoz": true,
+        "cifras": [
+          {
+            "texto": "2,9 %",
+            "valor": 2.9,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "desde": 2005,
+                "hasta": 2015,
+                "etiqueta": "Inflación (precios al consumidor, % anual)",
+                "unidad": "%"
+              },
+              "operacion": "promedio",
+              "pais": "PER"
+            }
+          },
+          {
+            "texto": "4,1 %",
+            "valor": 4.1,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "desde": 2005,
+                "hasta": 2015,
+                "etiqueta": "Inflación (precios al consumidor, % anual)",
+                "unidad": "%"
+              },
+              "operacion": "promedio",
+              "pais": "ECU"
+            }
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero desde 2016 se invirtió. En 2022, con alzas en medio mundo, Ecuador marcó 3,5 % y Perú, más de 8 %.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Desde 2016, Ecuador va más abajo",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "FP.CPI.TOTL.ZG",
+            "paises": [
+              "PER",
+              "ECU"
+            ],
+            "desde": 2014,
+            "hasta": 2025,
+            "etiqueta": "Inflación (precios al consumidor, % anual)",
+            "unidad": "%"
+          },
+          "destacar": {
+            "pais": "ECU",
+            "anio": 2016,
+            "texto": "2016: se invierte"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 1
+          },
+          "dice": "2016"
+        },
+        "cifras": [
+          {
+            "texto": "3,5 %",
+            "valor": 3.5,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "desde": 2014,
+                "hasta": 2025,
+                "etiqueta": "Inflación (precios al consumidor, % anual)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "ECU",
+              "anio": 2022
+            }
+          },
+          {
+            "texto": "más de 8 %",
+            "valor": 8.3,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "desde": 2014,
+                "hasta": 2025,
+                "etiqueta": "Inflación (precios al consumidor, % anual)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 2022
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "SE INVIRTIÓ",
+          "dice": "invirtió."
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "En 2025, los dos bajo 2 %: Perú con su sol, Ecuador con el dólar.",
+        "grafico": {
+          "tipo": "barras",
+          "titulo": "2025: los dos, bajo 2 %",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "FP.CPI.TOTL.ZG",
+            "paises": [
+              "PER",
+              "ECU"
+            ],
+            "desde": 2025,
+            "hasta": 2025,
+            "etiqueta": "Inflación (precios al consumidor, % anual)",
+            "unidad": "%"
+          },
+          "destacar": {
+            "pais": "PER"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 1
+          },
+          "dice": "2025,"
+        },
+        "cifras": [
+          {
+            "texto": "los dos bajo 2 %",
+            "valor": 1.53,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "desde": 2025,
+                "hasta": 2025,
+                "etiqueta": "Inflación (precios al consumidor, % anual)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 2025
+            }
+          },
+          {
+            "texto": "bajo 2 %",
+            "valor": 0.71,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "desde": 2025,
+                "hasta": 2025,
+                "etiqueta": "Inflación (precios al consumidor, % anual)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "ECU",
+              "anio": 2025
+            }
+          }
+        ]
+      }
+    ],
+    "remate": "¿Dólar o moneda propia? Los comparo en el video largo.",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, World Development Indicators: inflación, precios al consumidor (FP.CPI.TOTL.ZG), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PE-EC"
+      }
+    ],
+    "enlaceLargo": "pendiente-tesis-ecuador-peru-dolar"
+  }
+}

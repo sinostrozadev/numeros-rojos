@@ -177,3 +177,36 @@
   El cambio de canal desde una URL de canal falla si otro agente dejó el piloto en otro canal → `herramientas/navegador/canal-raiz.mjs`
   (entra por la raíz de Studio y usa Switch account) dentro del mismo `flock` que la subida. Studio deja los largos sin fecha → publishAt por API
   (`scripts/reprogramar.mts --aplicar`). Pedidos de carátula hechos de noche: Entender Chile ya no tiene cadena de madrugada (llegaron en ~10 min).
+
+## 2026-12-13 — Ecuador–Perú se hizo viral: la pausa se anula; diagnóstico y semana 14→20
+
+- **Lo que pasó:** `hRv0THGMPk4` "Ecuador adoptó el dólar y Perú no. ¿Quién ganó?" (jue 10, 19:00) tiene **43,1 K vistas, 167,8 K
+  impresiones, CTR 5,5 %, duración media 5:49 (48 %), +51 subs** en 3 días (Studio, dom 13 22:20). 27,8 K vistas en las últimas 48 h, todavía subiendo.
+  El canal pasó de 12 a ~70 subs. Uruguay–Paraguay `1z-GqyVu2-0`, mismo molde y misma semana: 210 impresiones, CTR 2,9 %, 13 vistas.
+  **La propuesta de pausar NR del 07-12 queda anulada.**
+- **De dónde viene el tráfico:** Browse 84,6 % y Suggested 13,5 %; búsqueda solo 0,2 %; notificaciones 0.
+  - Público: **Perú 77 %**, EE. UU. 9 %, España 2 %; 99 % espectadores nuevos; grupo principal hombres de 55–64.
+  - Lo sugieren videos del cúmulo "orgullo peruano": "Chilenos le piden a experto que explique por qué Perú los está pasando en puertos y economía",
+    los F-16 de Perú, el panetón peruano.
+  - A Uruguay–Paraguay lo sugirieron videos sin relación (jubilarse en la playa, una Nissan Navara).
+- **Qué los separa:**
+  1. **Tema:** el video le habla a un público grande y activo en YouTube (Perú, 34 M) que sale bien parado. Uruguay y Paraguay son públicos chicos,
+     y en Haití–RD ningún público sale bien parado.
+  2. **Título:** "X hizo [decisión concreta] y Y no. ¿Quién ganó?" plantea un partido entre vecinos. "¿Por qué X se hizo rico y Y no?" y
+     "¿Qué pasó?" suenan a clase.
+  3. **Carátula:** dos rivales iguales; la moneda como protagonista (DÓLAR verde vs SOL dorado); "¿QUIÉN GANÓ?".
+  4. **Primeros 30 s:** no explican la diferencia, porque los dos videos usan el molde Haití. La diferencia ocurre antes del clic.
+- **Comentarios (25 hilos, casi todos peruanos):** elogian al BCRP y a Julio Velarde (hilo más votado, 20 likes) y discuten si las privatizaciones
+  de Fujimori explican el crecimiento (19 likes, 8 respuestas). También aparecen la soberanía monetaria, el dólar MUC de los 80 y
+  "Ecuador está más desarrollado fuera de Lima" (10 respuestas).
+  - Piden: comparar las decisiones de un gobierno peruano con las de un vecino.
+  - Respondido con fuente: quién dio la autonomía al BCRP (DL 26123 de 1992 y art. 84 de la Constitución de 1993).
+  - El comentario fijado del canal y la pantalla final (Suscribirse + "Best for viewer") están puestos.
+- **Decisión:** dos largos hermanos con el eje andino y el mismo título:
+  - jue 17 19:00 "Perú abrió su economía y Bolivia nacionalizó. ¿Quién ganó?"
+  - dom 20 19:00 "Perú vendió sus empresas y Chile se quedó con Codelco. ¿Quién ganó?"
+  - Premisa exacta: Chile privatizó mucho en los 80 y mantuvo Codelco.
+  - Cuidados (del coordinador): la conclusión la mandan los datos aunque Perú pierda; nada de orgullo nacional ni de burla al vecino; la crisis de
+    dólares de Bolivia se muestra con fuente oficial fechada (BCB/INE).
+  - Perú–Argentina `GPI5h-uw66M` (03-12) no se repite: se empuja como Related video de los Shorts.
+- **Shorts 13:00:** derivados de Ecuador–Perú y de los dos largos, cada uno con Related video a su largo. Si no hay calidad, la ranura queda vacía.

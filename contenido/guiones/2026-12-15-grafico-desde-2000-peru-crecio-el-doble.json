@@ -1,0 +1,293 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-desde-2000-peru-crecio-el-doble",
+  "titulo": "Desde 2000, Perú creció casi el doble que Ecuador",
+  "descripcion": "¿Cuánto creció lo que produce cada persona en Perú y en Ecuador desde 2000?\n\nEn 2000, Ecuador iba adelante. Veinticinco años después, lo que produce cada peruano subió cerca de 110 % y lo que produce cada ecuatoriano, 56 %, descontada la inflación.\nEl detalle está en 2014: ese año los dos iban empatados. Desde entonces, los dos crecen mucho más lento, y Ecuador casi no se movió.\nEl recorrido completo, con el dólar, el petróleo y el cobre, está en el video largo del canal: «Ecuador adoptó el dólar y Perú no. ¿Quién ganó?».\n\nFuentes:\n- Banco Mundial, WDI: PIB por persona, US$ constantes de 2015 (NY.GDP.PCAP.KD), CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=PE-EC\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#peru",
+    "#ecuador",
+    "#datos"
+  ],
+  "props": {
+    "id": "pendiente-grafico-desde-2000-peru-crecio-el-doble",
+    "gancho": {
+      "texto": "En 2000, un ecuatoriano producía 20 % más que un peruano. Hoy va detrás.",
+      "rotulo": "ECUADOR IBA ADELANTE",
+      "cifras": [
+        {
+          "texto": "20 % más",
+          "valor": 1.2,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.KD",
+              "paises": [
+                "PER",
+                "ECU"
+              ],
+              "desde": 2000,
+              "hasta": 2025,
+              "etiqueta": "Producción por persona (US$ constantes de 2015)",
+              "unidad": "US$"
+            },
+            "operacion": "razon",
+            "pais": "ECU",
+            "paisB": "PER",
+            "anio": 2000
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Lo que produce cada persona, 2000–2025",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+          "PER",
+          "ECU"
+        ],
+        "desde": 2000,
+        "hasta": 2025,
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$"
+      },
+      "destacar": {
+        "pais": "PER"
+      },
+      "anotaciones": [
+        {
+          "anio": 2000,
+          "texto": "Ecuador, adelante"
+        }
+      ],
+      "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Descontada la inflación, cada peruano produce hoy más del doble que entonces, según el Banco Mundial. Cada ecuatoriano, 56 % más.",
+        "usaGraficoPrincipal": true,
+        "fuenteEnVoz": true,
+        "cifras": [
+          {
+            "texto": "más del doble",
+            "valor": 109.7,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "variacion",
+              "pais": "PER",
+              "anio": 2000,
+              "anioB": 2025
+            }
+          },
+          {
+            "texto": "56 % más",
+            "valor": 56,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "variacion",
+              "pais": "ECU",
+              "anio": 2000,
+              "anioB": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "PERÚ: MÁS DEL DOBLE",
+          "dice": "doble"
+        }
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero mira 2014: estaban empatados. Desde ahí, en once años, Ecuador sumó 1,8 %. Perú también frenó: 13 %.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Desde el empate de 2014",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.KD",
+            "paises": [
+              "PER",
+              "ECU"
+            ],
+            "desde": 2014,
+            "hasta": 2025,
+            "etiqueta": "Producción por persona (US$ constantes de 2015)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "ECU",
+            "anio": 2014,
+            "texto": "2014: empate"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "2014:"
+        },
+        "cifras": [
+          {
+            "texto": "estaban empatados",
+            "valor": 1,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "desde": 2014,
+                "hasta": 2025,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "PER",
+              "paisB": "ECU",
+              "anio": 2014
+            }
+          },
+          {
+            "texto": "1,8 %",
+            "valor": 1.8,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "desde": 2014,
+                "hasta": 2025,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "variacion",
+              "pais": "ECU",
+              "anio": 2014,
+              "anioB": 2025
+            }
+          },
+          {
+            "texto": "13 %",
+            "valor": 13,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "desde": 2014,
+                "hasta": 2025,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "variacion",
+              "pais": "PER",
+              "anio": 2014,
+              "anioB": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "1,8 % CONTRA 13 %",
+          "dice": "frenó:"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "En 2025, un peruano produce 12 % más que un ecuatoriano.",
+        "grafico": {
+          "tipo": "comparacion",
+          "titulo": "2025: Perú, adelante",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.KD",
+            "paises": [
+              "PER",
+              "ECU"
+            ],
+            "desde": 2025,
+            "hasta": 2025,
+            "etiqueta": "Producción por persona (US$ constantes de 2015)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "PER"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "2025,"
+        },
+        "cifras": [
+          {
+            "texto": "12 % más",
+            "valor": 1.12,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "desde": 2025,
+                "hasta": 2025,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "PER",
+              "paisB": "ECU",
+              "anio": 2025
+            }
+          }
+        ]
+      }
+    ],
+    "remate": "¿Cuánto pesó el dólar? Lo pongo a prueba en el video largo.",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, World Development Indicators: PIB por persona, US$ constantes de 2015 (NY.GDP.PCAP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=PE-EC"
+      }
+    ],
+    "enlaceLargo": "pendiente-tesis-ecuador-peru-dolar"
+  }
+}
