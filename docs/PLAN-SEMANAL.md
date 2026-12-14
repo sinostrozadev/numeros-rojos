@@ -19,11 +19,11 @@
 | lun 14-12 | 13:00 | Short DATO (derivado del viral) | ¿Dónde suben menos los precios: en Perú o en Ecuador? | r2 4,0 | ✓ nube | `k5B0LfgnuuA` · publishAt 2026-12-14T16:00:00Z verificado por API |
 | mar 15-12 | 13:00 | Short DATO (derivado del viral) | Desde 2000, Perú creció casi el doble que Ecuador | r2 4,14 | ✓ nube | `BYvpBTIjuCQ` · publishAt 2026-12-15T16:00:00Z verificado por API |
 | mié 16-12 | 13:00 | — | vacía (sin pieza con calidad; no se rellena) | — | — | — |
-| jue 17-12 | 13:00 | Short TRÁILER | Perú y Bolivia partieron iguales. Luego, rumbos opuestos | r2 4,14 | ✓ nube | `pendiente` · publishAt por verificar |
+| jue 17-12 | 13:00 | Short TRÁILER | Perú y Bolivia partieron iguales. Luego, rumbos opuestos | r2 4,14 | ✓ nube | `GHKEowWs0_A` · publishAt 2026-12-17T16:00:00Z verificado por API |
 | jue 17-12 | 19:00 | largo | **Perú abrió, Bolivia nacionalizó. ¿Quién ganó?** (carátula GPT `salida/caratulas/peru-bolivia.png`) | r2 4,43 (V5) | ✓ nube | `3AvxhLm01zQ` · publishAt 2026-12-17T22:00:00Z verificado por API, carátula GPT |
-| vie 18-12 | 13:00 | Short DATO | Las reservas de Bolivia cayeron 87 %. Las de Perú subieron | r2 4,29 | ✓ nube | `pendiente` · publishAt por verificar |
-| sáb 19-12 | 13:00 | Short DATO | Perú produce más. Bolivia tenía menos pobreza en 2024 | r2 4,29 | ✓ nube | `pendiente` · publishAt por verificar |
-| dom 20-12 | 13:00 | Short TRÁILER | En 1994 Perú vendió sus teléfonos… (tráiler Perú–Chile) | r2 4,14 | ✓ nube | `pendiente` · publishAt por verificar |
+| vie 18-12 | 13:00 | Short DATO | Las reservas de Bolivia cayeron 87 %. Las de Perú subieron | r2 4,29 | ✓ nube | `wQ82W0qI01w` · publishAt 2026-12-18T16:00:00Z (puesto por API) verificado |
+| sáb 19-12 | 13:00 | Short DATO | Perú produce más. Bolivia tenía menos pobreza en 2024 | r2 4,29 | ✓ nube | `XMkdjtQvwyw` · publishAt 2026-12-19T16:00:00Z verificado por API |
+| dom 20-12 | 13:00 | Short TRÁILER | En 1994 Perú vendió sus teléfonos… (tráiler Perú–Chile) | r2 4,14 | ✓ nube | `x3uu8pvszYU` · publishAt 2026-12-20T16:00:00Z verificado por API |
 | dom 20-12 | 19:00 | largo | **Chile guardó Codelco y Perú vendió. ¿Quién ganó?** (carátula GPT `salida/caratulas/peru-chile.png`) | r2 4,43 (V5) | ✓ nube | `HjK40z0q9Us` · publishAt 2026-12-20T22:00:00Z verificado por API, carátula GPT |
 
 ## 🔒 Semana 2026-12-07 (lun) → 2026-12-13 (dom) · producida el lun 07-12 de madrugada (el ritual del jue 03 no corrió)
@@ -155,7 +155,7 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
   "version": 1,
   "canal": "numeros-rojos",
   "zona": "America/Santiago",
-  "actualizado": "2026-12-14T06:30:00Z",
+  "actualizado": "2026-12-14T07:30:00Z",
   "semanas": [
     {
       "inicio": "2026-12-14",
@@ -1022,9 +1022,9 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "tipo": "evergreen",
       "serie": "Vecinos: ¿quién ganó?",
       "contingencia": "viral Ecuador–Perú (13-12)",
-      "estado": "en-produccion",
+      "estado": "programado",
       "guion": "contenido/guiones/2026-12-17-grafico-peru-y-bolivia-partieron-iguales-luego.json",
-      "videoId": null,
+      "videoId": "GHKEowWs0_A",
       "referente": "hRv0THGMPk4 (viral propio)",
       "porQue": "eje andino tras el viral",
       "bloqueo": null
@@ -1054,9 +1054,9 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "tipo": "evergreen",
       "serie": "Vecinos: ¿quién ganó?",
       "contingencia": "viral Ecuador–Perú (13-12)",
-      "estado": "en-produccion",
+      "estado": "programado",
       "guion": "contenido/guiones/2026-12-18-grafico-las-reservas-de-bolivia-cayeron-87.json",
-      "videoId": null,
+      "videoId": "wQ82W0qI01w",
       "referente": "hRv0THGMPk4 (viral propio)",
       "porQue": "eje andino tras el viral",
       "bloqueo": null
@@ -1070,9 +1070,9 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "tipo": "evergreen",
       "serie": "Vecinos: ¿quién ganó?",
       "contingencia": "viral Ecuador–Perú (13-12)",
-      "estado": "en-produccion",
+      "estado": "programado",
       "guion": "contenido/guiones/2026-12-19-grafico-peru-produce-mas-por-persona-bolivia.json",
-      "videoId": null,
+      "videoId": "XMkdjtQvwyw",
       "referente": "hRv0THGMPk4 (viral propio)",
       "porQue": "eje andino tras el viral",
       "bloqueo": null
@@ -1086,9 +1086,9 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "tipo": "evergreen",
       "serie": "Vecinos: ¿quién ganó?",
       "contingencia": "viral Ecuador–Perú (13-12)",
-      "estado": "en-produccion",
+      "estado": "programado",
       "guion": "contenido/guiones/2026-12-20-grafico-en-1994-peru-vendio-sus-telefonos-chile.json",
-      "videoId": null,
+      "videoId": "x3uu8pvszYU",
       "referente": "hRv0THGMPk4 (viral propio)",
       "porQue": "eje andino tras el viral",
       "bloqueo": null
