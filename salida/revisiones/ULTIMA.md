@@ -1,31 +1,36 @@
-# Revisión 2026-12-07 — corte del 07-12 y semana 07→13 producida en una noche
+# Revisión 2026-12-14 — En Números Rojos (agente de producción)
 
 ## Detectado
-- **El corte no se cumple.** Haití (`T1eBkqA59N4`): 703 impresiones, CTR 2,1 %, 27 vistas, duración media 3:38 (31 %) a ~30 h (umbral:
-  1.500 y 5 %). Perú–Argentina: 8 impresiones y 2 vistas en 3 días. Largos a 28 días: CTR 2,9 %. 12 suscriptores. Shorts: 43,5 % "se queda",
-  ≈ 1,0 sub por cada 1.000 vistas. Propuesta de pausar NR → decide Santiago (`docs/DECISIONES.md`).
-- El revisor independiente rechazó en la ronda 1 los 9 guiones nuevos, todos por arreglos chicos. Patrón: 5 Shorts decían "Guyana/México
-  produce" con un dato por persona; tráileres que copiaban frases del largo (B7).
-- Defectos de render: el rótulo de un año ("2003", "2016") quedaba sobre el gráfico de la escena siguiente; "República Dominicana" se
-  cortaba en el borde.
-- `producir.yml`: un 2.º dispatch cancela el run pendiente. Studio: el "Switch account" desde una URL de canal falla cuando otro agente dejó
-  el piloto en otro canal; los largos quedan sin fecha.
+- Ecuador–Perú `hRv0THGMPk4` se hizo viral: 43,1 K vistas, 167,8 K impresiones, CTR 5,5 %, +51 subs en 3 días. Browse 84,6 %, público de **Perú 77 %**,
+  y lo sugieren videos de "orgullo peruano" (por ejemplo, Perú vs Chile en puertos y economía). Uruguay–Paraguay, con el mismo molde: 210 impresiones.
+- Lo que hizo la diferencia ocurrió antes del clic: un tema que deja bien parado a un público grande, título de partido entre vecinos ("¿Quién ganó?")
+  y carátula de rivales parejos. En los comentarios se pide hablar del BCRP, de Velarde y de las privatizaciones de Fujimori.
+- La nube rechazó el largo Perú–Bolivia por una foto que estaba 2,8 s en el gancho (preparar-tesis valida mejor que `--revisar`).
 
 ## Mejorado
-- Plantilla `grafico`: el rótulo solo acompaña a su gráfico; la etiqueta final usa el nombre corto si no cabe. Polonia, Costa Rica y
-  Dominicana re-renderizados con el arreglo.
-- Subida: `herramientas/navegador/canal-raiz.mjs` (entra por la raíz de Studio) dentro del mismo `flock` que `subir-studio.mjs`;
-  reintentos automáticos (`salida/tmp/subir-reintentos.sh`).
+- La pausa de NR quedó anulada. Semana 14→20 con eje andino:
+  - Largos Perú–Bolivia (jue 17) y Perú–Chile/Codelco (dom 20).
+  - Dos Shorts derivados del viral y cuatro Shorts de los largos nuevos, cada uno con Related video a su largo.
+- Revisor independiente en todo: los 8 guiones pasaron en ronda 2. Errores que corrigió la ronda 1:
+  - Fecha de separación de las series PPA.
+  - Reservas netas comparadas con reservas totales sin decirlo.
+  - Inversión extranjera "en los noventa".
+  - Fecha de la Ley Reservada.
+  - "Chile no privatizó".
+- Respondida con fuente oficial la pregunta del público sobre el BCRP (DL 26123 y Constitución de 1993, art. 84).
 
 ## Herramientas exploradas
-- Analytics de Studio por video: la URL con `period-since_publish` da "Oops"; `period-lifetime` funciona entrando primero por la raíz.
-- Cola serial para GitHub Actions (`salida/tmp/cola-nube.sh`): 9 renders en ~50 min sin perder ninguno.
+- Lectura de Studio por video: `tab-reach_viewers` y `tab-audience` (lifetime). Muestran fuentes de tráfico, el contenido que sugiere el video y la geografía.
+- Pantalla final leída desde `ytInitialPlayerResponse.endscreen` en la página del video. Es más fiable que el editor de Studio.
 
 ## Agregado
-- Semana 07→13 completa y verificada por API: 2 largos (Uruguay–Paraguay; Ecuador–Perú en molde Haití, ambos con carátula GPT) + 7 Shorts.
-- Guiones en `contenido/guiones/2026-12-07-*`, veredictos en `salida/revisiones/guiones/`, carátulas y prompts en `salida/caratulas/`.
+- `salida/tmp/largos-auto.sh`: espera el render, lo baja, pone la carátula, sube bajo flock, fija publishAt y lo verifica.
+- `salida/tmp/short-auto.sh`: lo mismo para Shorts, con hoja de contacto.
+- `salida/tmp/tras-estreno.sh` + `enlazar-viral.mts`: tras el estreno ponen el Related video y el enlace en la descripción y en el comentario fijado.
+- `salida/tmp/comentarios.mts` y `responder.mts`: leer y responder comentarios por API.
+- `contenido/fuentes-guion/`: los generadores Python de los largos, versionados.
 
 ## Pendiente
-- Decisión de Santiago: pausar NR o seguir.
-- Si sigue: guiones de la semana 14→20 el jue 10-12 17:00; medir Ecuador–Perú (molde Haití) a 48 h el sáb 12-12.
-- "Related video" de cada tráiler → su largo y comentario fijado el día de salida.
+- Mié 16 vacía.
+- Verificar los ids de jue 17 13:00, vie 18, sáb 19 y dom 20 13:00 (subidas en curso).
+- Semana 21→27: seguir el eje andino (Perú–Colombia, Ecuador–Colombia), con la conclusión según los datos.
