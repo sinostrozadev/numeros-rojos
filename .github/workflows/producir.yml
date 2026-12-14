@@ -176,7 +176,8 @@ jobs:
         env:
           RAMA: ${{ github.ref_name }}
         run: |
-          .github/scripts/commit-bot.sh "bot: subida $(basename "$GUION" .json)" salida/subidas
+          # + la hoja de contacto (la revisa una sesión o rutina antes de la hora; el video queda privado hasta publishAt)
+          .github/scripts/commit-bot.sh "bot: subida $(basename "$GUION" .json)" salida/subidas salida/revisiones/hojas
 
       - name: Publicar logs
         if: always() && steps.diario.outcome != 'skipped'
