@@ -14,7 +14,9 @@ import { EnvoltorioGrafico, lineasDeVozGrafico, palabrasGrafico, type GuionGrafi
 import { claveDeRef, type DatoRef, type DatosResueltos, type SerieResuelta } from '../src/plantillas/comun/datos';
 import { serieFixture } from '../src/plantillas/comun/graficos/fixture';
 import { lineasGrafico, planGrafico } from '../src/plantillas/grafico/plan';
-import { RITMO } from '../src/marca/tokens';
+import { FORMATO_SHORT, RITMO } from '../src/marca/tokens';
+import { columnaEtiquetas } from '../src/plantillas/comun/graficos/Lineas';
+import { paisesDe, serieDe } from '../src/plantillas/comun/graficos/serie';
 
 const args = process.argv.slice(2);
 const iFix = args.indexOf('--fixture');
@@ -59,6 +61,21 @@ const prepararDatos = async (refs: DatoRef[], fixture: string | undefined, refre
 
 const refs = [guion.grafico, ...guion.escenas.flatMap((e) => (e.grafico ? [e.grafico] : []))].map((g) => g.datos);
 const { datos, fixture } = await prepararDatos(refs, rutaFixture, args.includes('--refrescar'));
+
+// Etiquetas de las cabezas (nombre + valor final) en el borde derecho: la plantilla achica la letra para que quepan;
+// bajo 70 % ya no se lee en un celular → error (2026-12-14: "US$ 79 mil M" salió cortado en el Short de reservas).
+{
+  const anchoCuerpo = FORMATO_SHORT.ancho - FORMATO_SHORT.seguro.lados * 2 - 40;
+  let malas = 0;
+  for (const g of [guion.grafico, ...guion.escenas.flatMap((e) => (e.grafico ? [e.grafico] : []))]) {
+    if (g.tipo !== 'lineas' && g.tipo !== 'area') continue;
+    const serie = serieDe(g, datos);
+    const { escala } = columnaEtiquetas(g, serie, paisesDe(g, serie), anchoCuerpo, 'short');
+    if (escala < 0.7) { malas++; console.error(`✗ etiquetas: «${g.titulo}»: el valor/nombre final necesita letra al ${Math.round(escala * 100)} % para caber (mín. 70 %). Usa unidad más corta (formato.divisor/sufijo) o menos decimales.`); }
+    else if (escala < 1) console.log(`⚠ etiquetas: «${g.titulo}»: letra de la etiqueta final al ${Math.round(escala * 100)} % para caber`);
+  }
+  if (malas && !args.includes('--permitir-ritmo')) process.exit(1);
+}
 
 const lineas = lineasGrafico(guion);
 const contrato = lineasDeVozGrafico(guion);
