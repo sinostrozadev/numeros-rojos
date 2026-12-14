@@ -1,0 +1,255 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-en-1994-peru-vendio-sus-telefonos-chile",
+  "titulo": "En 1994 Perú vendió sus teléfonos. Chile, nunca Codelco",
+  "descripcion": "Video completo: hoy en el canal, a las 17:00 de Perú (19:00 en Chile).\n\n¿A quién le fue mejor: a Perú, que vendió buena parte de sus empresas estatales, o a Chile, que también privatizó mucho pero se quedó con Codelco?\n\nEste Short mira una sola pista: la inversión extranjera que entró a cada país entre 1985 y 2000, como parte de su economía. En Perú salta en 1994, el año de la venta de los teléfonos. En 1996, los dos países reciben casi lo mismo en proporción.\nLa respuesta, con treinta y cinco años de datos para los dos países, está en el video largo.\n\nFuentes:\n- Banco Mundial, WDI, BX.KLT.DINV.WD.GD.ZS (CC BY 4.0) https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS?locations=PE-CL\n- Banco Mundial, WDI, NY.GDP.PCAP.KD, en dólares constantes de 2015 (CC BY 4.0) https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=PE-CL\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#peru",
+    "#chile",
+    "#codelco",
+    "#economia"
+  ],
+  "props": {
+    "id": "pendiente-grafico-en-1994-peru-vendio-sus-telefonos-chile",
+    "gancho": {
+      "texto": "Perú vendió sus minas estatales. Chile se guardó Codelco. ¿A quién le fue mejor?",
+      "rotulo": "¿VENDER O GUARDAR?"
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Inversión extranjera que entra a cada país",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "BX.KLT.DINV.WD.GD.ZS",
+        "paises": [
+          "PER",
+          "CHL"
+        ],
+        "desde": 1985,
+        "hasta": 2000,
+        "etiqueta": "Inversión extranjera directa que entra (% del PIB)",
+        "unidad": "%"
+      },
+      "destacar": {
+        "pais": "PER",
+        "anio": 1994,
+        "texto": "1994: los teléfonos"
+      },
+      "formato": {
+        "sufijo": " %",
+        "decimales": 1
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Esta línea es la inversión extranjera que llega a Perú. Según el Banco Mundial, casi nada en 1990. En 1994, cuando vende los teléfonos, un 7 % de su economía.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Inversión extranjera que entra a cada país",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "BX.KLT.DINV.WD.GD.ZS",
+            "paises": [
+              "PER",
+              "CHL"
+            ],
+            "desde": 1985,
+            "hasta": 2000,
+            "etiqueta": "Inversión extranjera directa que entra (% del PIB)",
+            "unidad": "%"
+          },
+          "destacar": {
+            "pais": "PER",
+            "anio": 1994,
+            "texto": "1994: los teléfonos"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 1
+          },
+          "dice": "línea"
+        },
+        "cifras": [
+          {
+            "texto": "casi nada en 1990",
+            "valor": 0.155,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "BX.KLT.DINV.WD.GD.ZS",
+                "paises": [
+                  "PER",
+                  "CHL"
+                ],
+                "desde": 1985,
+                "hasta": 2000,
+                "etiqueta": "Inversión extranjera directa que entra (% del PIB)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 1990
+            }
+          },
+          {
+            "texto": "un 7 %",
+            "valor": 7.3,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "BX.KLT.DINV.WD.GD.ZS",
+                "paises": [
+                  "PER",
+                  "CHL"
+                ],
+                "desde": 1985,
+                "hasta": 2000,
+                "etiqueta": "Inversión extranjera directa que entra (% del PIB)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 1994
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "PERÚ, 1994",
+          "dice": "teléfonos,"
+        },
+        "fuenteEnVoz": true
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero Chile también había vendido mucho en los ochenta. Y en 1996, sin vender Codelco, recibió en proporción casi lo mismo que Perú.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "1996: Chile y Perú, casi lo mismo",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "BX.KLT.DINV.WD.GD.ZS",
+            "paises": [
+              "PER",
+              "CHL"
+            ],
+            "desde": 1985,
+            "hasta": 2000,
+            "etiqueta": "Inversión extranjera directa que entra (% del PIB)",
+            "unidad": "%"
+          },
+          "destacar": {
+            "pais": "CHL",
+            "anio": 1996,
+            "texto": "1996: casi iguales"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 1
+          },
+          "dice": "Chile"
+        },
+        "cifras": [
+          {
+            "texto": "casi lo mismo que Perú",
+            "valor": 0.98,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "BX.KLT.DINV.WD.GD.ZS",
+                "paises": [
+                  "PER",
+                  "CHL"
+                ],
+                "desde": 1985,
+                "hasta": 2000,
+                "etiqueta": "Inversión extranjera directa que entra (% del PIB)",
+                "unidad": "%"
+              },
+              "operacion": "razon",
+              "pais": "CHL",
+              "paisB": "PER",
+              "anio": 1996
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "CASI LO MISMO",
+          "dice": "mismo"
+        },
+        "enfasis": {
+          "pais": "CHL"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "¿Y la gente? En 1990, en dólares de 2015, un chileno producía casi el doble que un peruano. ¿Esa distancia creció o se achicó?",
+        "grafico": {
+          "tipo": "comparacion",
+          "titulo": "Lo que producía cada persona en 1990",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.KD",
+            "paises": [
+              "CHL",
+              "PER"
+            ],
+            "desde": 1990,
+            "hasta": 1990,
+            "etiqueta": "Producción por persona (US$ constantes de 2015)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "CHL"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "gente?"
+        },
+        "cifras": [
+          {
+            "texto": "casi el doble",
+            "valor": 1.95,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "CHL",
+                  "PER"
+                ],
+                "desde": 1990,
+                "hasta": 1990,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "CHL",
+              "paisB": "PER",
+              "anio": 1990
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "¿CRECIÓ O SE ACHICÓ?",
+          "dice": "distancia"
+        }
+      }
+    ],
+    "remate": "Perú vendió. Chile guardó Codelco. ¿Quién ganó? Está en el video largo de hoy.",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, World Development Indicators: Inversión extranjera directa, entradas netas, % del PIB (BX.KLT.DINV.WD.GD.ZS), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS?locations=PE-CL"
+      },
+      {
+        "texto": "Banco Mundial, World Development Indicators: PIB per cápita, US$ constantes de 2015 (NY.GDP.PCAP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=PE-CL"
+      }
+    ],
+    "enlaceLargo": "pendiente-tesis-peru-chile-codelco"
+  }
+}
