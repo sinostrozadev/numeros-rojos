@@ -166,7 +166,7 @@ jobs:
           [ ${#mp4s[@]} -eq 1 ] && [ -f "${mp4s[0]}" ] || { echo "::error::Se esperaba exactamente 1 mp4 en la bandeja del runner"; ls salida/bandeja; exit 1; }
           id=$(basename "${mp4s[0]}" .mp4)
           clave=$(basename "$GUION" .json)
-          a=(subir --meta "salida/bandeja/$id.json" --mp4 "${mp4s[0]}" --clave "$clave" --tipo "$TIPO")
+          a=(subir --meta "salida/bandeja/$id.json" --mp4 "${mp4s[0]}" --clave "$clave" --tipo "$TIPO" --hoja "salida/revisiones/hojas/$id.jpg")
           if [ -n "$PUBLICAR_EN" ]; then a+=(--publicar-en "$PUBLICAR_EN"); else a+=(--ranura-de "$GUION"); fi
           [ -n "$MINIATURA" ] && a+=(--miniatura "$MINIATURA")
           npx tsx scripts/subir-nube.mts "${a[@]}"
