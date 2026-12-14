@@ -1,0 +1,361 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-peru-tiene-banco-central-autonomo-se",
+  "titulo": "Perú tiene banco central autónomo. ¿Se nota en los precios?",
+  "descripcion": "¿Cómo quedó la inflación de Perú frente a la de sus vecinos desde que su banco central trabaja con metas?\n\nEl Banco Central de Reserva del Perú es autónomo por la Constitución de 1993 (artículo 84) y por su ley orgánica de 1992 (Decreto Ley 26123). Desde 2002 usa metas de inflación.\nPromedio anual 2002–2025: Perú 3,1 %, Ecuador 3,2 %, Chile 3,8 %, Bolivia 4,9 %, Colombia 5,1 % y Brasil 6,2 %.\nEl resultado depende del año de partida: en 2002 Ecuador todavía bajaba de la inflación de su crisis. Si se cuenta desde 2003, el promedio más bajo de los seis es el de Ecuador, que usa el dólar.\nLos datos muestran cómo quedó cada país; no prueban que la autonomía sea la única causa. Chile y Colombia también tienen banco central autónomo.\nLa comparación completa está en el video largo del canal: «Ecuador adoptó el dólar y Perú no. ¿Quién ganó?».\n\nFuentes:\n- Banco Mundial, WDI: inflación, precios al consumidor (FP.CPI.TOTL.ZG), CC BY 4.0 https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PE-EC-CL-BO-CO-BR\n- Los promedios son cálculo propio: media simple de las tasas anuales de cada país.\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#peru",
+    "#inflacion",
+    "#bcrp"
+  ],
+  "props": {
+    "id": "pendiente-grafico-peru-tiene-banco-central-autonomo-se",
+    "gancho": {
+      "texto": "En Brasil los precios suben 6 % al año; en Perú, 3 %. ¿Es por su banco central?",
+      "rotulo": "PERÚ 3 % · BRASIL 6 %",
+      "cifras": [
+        {
+          "texto": "6 % al año",
+          "valor": 6.2,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "FP.CPI.TOTL.ZG",
+              "paises": [
+                "PER",
+                "ECU",
+                "CHL",
+                "BOL",
+                "COL",
+                "BRA"
+              ],
+              "desde": 2002,
+              "hasta": 2025,
+              "etiqueta": "Inflación (precios al consumidor, % anual)",
+              "unidad": "%"
+            },
+            "operacion": "promedio",
+            "pais": "BRA"
+          }
+        },
+        {
+          "texto": "en Perú, 3 %",
+          "valor": 3,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "FP.CPI.TOTL.ZG",
+              "paises": [
+                "PER",
+                "ECU",
+                "CHL",
+                "BOL",
+                "COL",
+                "BRA"
+              ],
+              "desde": 2002,
+              "hasta": 2025,
+              "etiqueta": "Inflación (precios al consumidor, % anual)",
+              "unidad": "%"
+            },
+            "operacion": "promedio",
+            "pais": "PER"
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "barras",
+      "titulo": "Cuánto suben los precios al año: promedio 2002–2025",
+      "datos": {
+        "fuente": "manual",
+        "indicador": "inflacion-promedio-2002-2025",
+        "paises": [
+          "PER",
+          "ECU",
+          "CHL",
+          "BOL",
+          "COL",
+          "BRA"
+        ],
+        "etiqueta": "Inflación promedio anual, 2002–2025 (%)",
+        "unidad": "%",
+        "valores": {
+          "PER": [
+            [
+              2025,
+              3.05
+            ]
+          ],
+          "ECU": [
+            [
+              2025,
+              3.24
+            ]
+          ],
+          "CHL": [
+            [
+              2025,
+              3.8
+            ]
+          ],
+          "BOL": [
+            [
+              2025,
+              4.92
+            ]
+          ],
+          "COL": [
+            [
+              2025,
+              5.1
+            ]
+          ],
+          "BRA": [
+            [
+              2025,
+              6.17
+            ]
+          ]
+        },
+        "fuenteTexto": "Promedio 2002–2025 calculado con datos del Banco Mundial, WDI (FP.CPI.TOTL.ZG), CC BY 4.0",
+        "fuenteUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PE-EC-CL-BO-CO-BR"
+      },
+      "destacar": {
+        "pais": "PER"
+      },
+      "formato": {
+        "sufijo": " %",
+        "decimales": 1
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Según el Banco Mundial, es el promedio desde 2002, cuando Perú estrenó sus metas de inflación. Su banco central es autónomo por ley. De los seis, Perú es el más bajo, por poco.",
+        "usaGraficoPrincipal": true,
+        "fuenteEnVoz": true,
+        "cifras": [
+          {
+            "texto": "Perú es el más bajo",
+            "valor": 6,
+            "calculo": {
+              "datos": {
+                "fuente": "manual",
+                "indicador": "inflacion-promedio-2002-2025",
+                "paises": [
+                  "PER",
+                  "ECU",
+                  "CHL",
+                  "BOL",
+                  "COL",
+                  "BRA"
+                ],
+                "etiqueta": "Inflación promedio anual, 2002–2025 (%)",
+                "unidad": "%",
+                "valores": {
+                  "PER": [
+                    [
+                      2025,
+                      3.05
+                    ]
+                  ],
+                  "ECU": [
+                    [
+                      2025,
+                      3.24
+                    ]
+                  ],
+                  "CHL": [
+                    [
+                      2025,
+                      3.8
+                    ]
+                  ],
+                  "BOL": [
+                    [
+                      2025,
+                      4.92
+                    ]
+                  ],
+                  "COL": [
+                    [
+                      2025,
+                      5.1
+                    ]
+                  ],
+                  "BRA": [
+                    [
+                      2025,
+                      6.17
+                    ]
+                  ]
+                },
+                "fuenteTexto": "Promedio 2002–2025 calculado con datos del Banco Mundial, WDI (FP.CPI.TOTL.ZG), CC BY 4.0",
+                "fuenteUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PE-EC-CL-BO-CO-BR"
+              },
+              "operacion": "ranking",
+              "pais": "PER",
+              "anio": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "METAS DESDE 2002",
+          "dice": "metas"
+        }
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero si se cuenta desde 2003, el más bajo es Ecuador, con el dólar: 2,8 % contra 3,2 %.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "El año de partida cambia el resultado",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "FP.CPI.TOTL.ZG",
+            "paises": [
+              "ECU",
+              "PER"
+            ],
+            "desde": 2002,
+            "hasta": 2025,
+            "etiqueta": "Inflación (precios al consumidor, % anual)",
+            "unidad": "%"
+          },
+          "destacar": {
+            "pais": "ECU"
+          },
+          "anotaciones": [
+            {
+              "anio": 2002,
+              "texto": "Ecuador: 12 %"
+            }
+          ],
+          "formato": {
+            "sufijo": " %",
+            "decimales": 0
+          }
+        },
+        "cifras": [
+          {
+            "texto": "2,8 %",
+            "valor": 2.8,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "ECU",
+                  "PER"
+                ],
+                "desde": 2003,
+                "hasta": 2025,
+                "etiqueta": "Inflación (precios al consumidor, % anual)",
+                "unidad": "%"
+              },
+              "operacion": "promedio",
+              "pais": "ECU"
+            }
+          },
+          {
+            "texto": "3,2 %",
+            "valor": 3.2,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "ECU",
+                  "PER"
+                ],
+                "desde": 2003,
+                "hasta": 2025,
+                "etiqueta": "Inflación (precios al consumidor, % anual)",
+                "unidad": "%"
+              },
+              "operacion": "promedio",
+              "pais": "PER"
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "DESDE 2003, ECUADOR",
+          "dice": "Ecuador,"
+        },
+        "enfasis": {
+          "pais": "ECU"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "La ley sola no lo explica: Chile y Colombia también tienen banco central autónomo y metas, y promedian más.",
+        "usaGraficoPrincipal": true,
+        "cifras": [
+          {
+            "texto": "promedian más",
+            "valor": 3.8,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "PER",
+                  "ECU",
+                  "CHL",
+                  "BOL",
+                  "COL",
+                  "BRA"
+                ],
+                "desde": 2002,
+                "hasta": 2025,
+                "etiqueta": "Inflación (precios al consumidor, % anual)",
+                "unidad": "%"
+              },
+              "operacion": "promedio",
+              "pais": "CHL"
+            }
+          },
+          {
+            "texto": "Colombia también tienen banco central autónomo y metas",
+            "valor": 5.1,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "PER",
+                  "ECU",
+                  "CHL",
+                  "BOL",
+                  "COL",
+                  "BRA"
+                ],
+                "desde": 2002,
+                "hasta": 2025,
+                "etiqueta": "Inflación (precios al consumidor, % anual)",
+                "unidad": "%"
+              },
+              "operacion": "promedio",
+              "pais": "COL"
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "NO ES SOLO LA LEY",
+          "dice": "explica:"
+        }
+      }
+    ],
+    "remate": "Ecuador adoptó el dólar y Perú no. ¿Quién ganó? Está en el video largo.",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, World Development Indicators: inflación, precios al consumidor (FP.CPI.TOTL.ZG), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PE-EC-CL-BO-CO-BR"
+      }
+    ],
+    "enlaceLargo": "pendiente-tesis-ecuador-peru-dolar"
+  }
+}
