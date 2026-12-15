@@ -14,7 +14,7 @@
   "id": "pendiente-tesis-bolivia-gas",
   "cabecera": "PERÚ Y BOLIVIA · 1990–2025",
   "gancho": {
-   "texto": "La Paz, 1 de mayo de 2006. Evo Morales firma el decreto que nacionaliza el gas y el petróleo, y ese mismo día entran soldados a los campos de gas. En Perú, el gas de Camisea seguía en manos de un consorcio privado. Y Perú llevaba dieciséis años abriendo su economía y vendiendo empresas del Estado. ¿A quién le fue mejor?",
+   "texto": "La Paz, 1 de mayo de 2006. Evo Morales firma el decreto que nacionaliza el gas y el petróleo, y ese mismo día entran soldados a los campos de gas. En Perú, el gas de Camisea lo explotaba un consorcio privado. Y Perú llevaba dieciséis años abriendo su economía y vendiendo empresas del Estado. ¿A quién le fue mejor?",
    "rotulo": "LA PAZ, 1 DE MAYO DE 2006",
    "visuales": [
     {
@@ -640,7 +640,7 @@
      },
      {
       "tipo": "relato",
-      "texto": "Lo incómodo: el gasoducto para llevar ese gas al sur se firmó en 2014, y en 2017 el Estado terminó la concesión. En 2025 seguía pagando la custodia de lo que quedó.",
+      "texto": "Pero el gasoducto para llevar ese gas al sur se firmó en 2014, y en 2017 el Estado terminó la concesión. En 2025 seguía pagando la custodia de lo que quedó.",
       "visual": {
        "tipo": "iconos",
        "items": [
@@ -666,7 +666,7 @@
      },
      {
       "tipo": "dato",
-      "texto": "El momento ayuda. El gas y los minerales suben de precio, y Brasil y Argentina compran gas boliviano. Según el Banco Mundial, en 2012 lo que Bolivia exporta llega a casi la mitad de su economía.",
+      "texto": "A Bolivia el momento la ayuda. El gas y los minerales suben de precio, y Brasil y Argentina compran gas boliviano. Según el Banco Mundial, en 2012 lo que Bolivia exporta llega a casi la mitad de su economía.",
       "fuenteEnVoz": true,
       "grafico": {
        "tipo": "lineas",

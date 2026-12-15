@@ -95,7 +95,7 @@ RESP = wdi('FI.RES.TOTL.CD', [P], 'Reservas internacionales (US$ corrientes)', '
 # ------------------------------------------------------------------ gancho y promesa
 gancho = {
     'texto': ('La Paz, 1 de mayo de 2006. Evo Morales firma el decreto que nacionaliza el gas y el petróleo, y ese mismo día entran soldados a los campos de gas. '
-              'En Perú, el gas de Camisea seguía en manos de un consorcio privado. '
+              'En Perú, el gas de Camisea lo explotaba un consorcio privado. '
               'Y Perú llevaba dieciséis años abriendo su economía y vendiendo empresas del Estado. ¿A quién le fue mejor?'),
     'rotulo': 'LA PAZ, 1 DE MAYO DE 2006',
     'visuales': [
@@ -166,10 +166,10 @@ cap2 = {'titulo': 'Bolivia, 2006: el gas vuelve al Estado', 'escenas': [
         visual=mapa([P], zoom=5.2, centro=[-74.5, -12.0], etiquetas=[('Camisea', [-72.94, -11.86]), LIMA], acercar=True, dice='Camisea,'),
         rotulo={'texto': 'CAMISEA, CUSCO', 'dice': 'Cusco,'}),
     esc('relato',
-        'Lo incómodo: el gasoducto para llevar ese gas al sur se firmó en 2014, y en 2017 el Estado terminó la concesión. En 2025 seguía pagando la custodia de lo que quedó.',
+        'Pero el gasoducto para llevar ese gas al sur se firmó en 2014, y en 2017 el Estado terminó la concesión. En 2025 seguía pagando la custodia de lo que quedó.',
         visual=iconos([('🔵', 'Gasoducto al sur, 2014', 'firmó'), ('⛔', 'Concesión terminada en 2017', 'terminó', 'no'), ('🧾', '2025: custodia del Estado', 'custodia')], titulo='Gasoducto Sur Peruano')),
     esc('dato',
-        'El momento ayuda. El gas y los minerales suben de precio, y Brasil y Argentina compran gas boliviano. Según el Banco Mundial, en 2012 lo que Bolivia exporta llega a casi la mitad de su economía.',
+        'A Bolivia el momento la ayuda. El gas y los minerales suben de precio, y Brasil y Argentina compran gas boliviano. Según el Banco Mundial, en 2012 lo que Bolivia exporta llega a casi la mitad de su economía.',
         fuenteEnVoz=True,
         grafico=graf('lineas', 'Lo que cada país vende afuera', EXP, 'momento', destacar={'pais': B, 'anio': 2012, 'texto': '2012: 47 %'}, formato=PCT0),
         cifras=[cifra('casi la mitad', 47.2, EXP, 'valor', pais=B, anio=2012)]),
