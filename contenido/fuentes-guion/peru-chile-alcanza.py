@@ -94,7 +94,7 @@ gancho = {
     'rotulo': 'PERÚ: 94 % DE CHILE',
     'visuales': [
         mapa([P, C], zoom=2.8, centro=[-72.0, -24.0], etiquetas=[LIMA, STGO]),
-        foto(None, 'Santiago Chile skyline Costanera Center', alternativas=['Santiago de Chile skyline Andes', 'Sanhattan Santiago Chile'], pie='Santiago de Chile', dice='repartes'),
+        foto('File:Gran Santiago Tower, Views from San Critóbal Hill - Santiago - Chile 08.jpg', 'Santiago Chile skyline Costanera Center', alternativas=['Santiago de Chile skyline Andes', 'Sanhattan Santiago Chile'], pie='Santiago de Chile', dice='repartes'),
     ],
 }
 promesa = ('Mi sospecha: los dos caminos que tomaron con sus empresas, lo que Perú vendió y lo que Chile se guardó, explican menos de lo que parece. '
@@ -106,7 +106,7 @@ L60 = KD(1960, 1990)
 cap1 = {'titulo': 'Chile vendió mucho, pero se guardó Codelco', 'escenas': [
     esc('planteamiento',
         'Primero, Chile. El 11 de julio de 1971, una reforma a la Constitución nacionaliza la gran minería del cobre, que hasta entonces explotaban empresas de Estados Unidos como Anaconda y Kennecott. Cinco años después, en 1976, el gobierno militar junta esas minas en una sola empresa del Estado: Codelco.',
-        visual=foto(None, 'Sewell mining town Chile', alternativas=['Sewell Machali Chile', 'El Teniente mine Rancagua'], pie='Sewell, campamento de la mina El Teniente, Región de O\'Higgins'),
+        visual=foto('File:Mining Town Sewell Chile - panoramio (6).jpg', 'Sewell mining town Chile', alternativas=['Sewell Machali Chile', 'El Teniente mine Rancagua'], pie='Sewell, campamento de la mina El Teniente, Región de O\'Higgins'),
         rotulo={'texto': 'CODELCO, 1976', 'dice': 'Kennecott.'}),
     esc('relato',
         'Ese mismo gobierno, en la segunda mitad de los ochenta, privatiza buena parte de lo demás. Pasan a manos privadas la eléctrica Endesa, las telefónicas, la siderúrgica CAP, la salitrera Soquimich y la aerolínea LAN.',
@@ -136,7 +136,7 @@ cap1 = {'titulo': 'Chile vendió mucho, pero se guardó Codelco', 'escenas': [
     esc('giro',
         'Pero ojo con la palabra «guardó». En 1990 empieza a producir Escondida, una mina privada en Antofagasta. La inversión extranjera directa en Chile pasa de menos de 1 % de su economía en 1985 a más de 6 % en 1996. Hoy, la mayor parte del cobre chileno sale de minas privadas.',
         grafico=graf('area', 'Inversión extranjera que entra a Chile', IED(1980, 2000, (C,)), 'inversión', destacar={'pais': C, 'anio': 1996}, formato=PCT),
-        visual=foto(None, 'Escondida mine Chile', alternativas=['Minera Escondida Antofagasta', 'Escondida copper mine aerial'], pie='Mina Escondida, Región de Antofagasta, Chile'),
+        visual=foto('File:Escondida Mine, Chile (ASTER).jpg', 'Escondida mine Chile', alternativas=['Minera Escondida Antofagasta', 'Escondida copper mine aerial'], pie='Mina Escondida, Región de Antofagasta, Chile'),
         disposicion='dividido',
         cifras=[cifra('menos de 1 %', 0.80, IED(1980, 2000, (C,)), 'valor', pais=C, anio=1985),
                 cifra('más de 6 %', 6.13, IED(1980, 2000, (C,)), 'valor', pais=C, anio=1996)],
@@ -155,7 +155,7 @@ cap2 = {'titulo': 'Perú, 1991: la gran venta', 'escenas': [
         visual=iconos([('⛏️', '1992: Hierro Perú', '1992,'), ('☎️', '1994: los teléfonos', 'Telefónica'), ('🏔️', '1996: Antamina', 'Antamina.')], titulo='Lo que pasó a privados')),
     esc('relato',
         'La Constitución de 1993 lo deja por escrito. El Estado peruano solo puede hacer empresa de forma subsidiaria y con una ley que lo autorice. No todo se vendió. La petrolera estatal Petroperú sigue siendo del Estado.',
-        visual=foto(None, 'Palacio Legislativo Lima Peru', alternativas=['Congreso del Peru Lima building', 'Plaza Bolivar Lima congress'], pie='Palacio Legislativo, Lima'),
+        visual=foto('File:Palacio del Congreso del Perú, Lima - panoramio.jpg', 'Palacio Legislativo Lima Peru', alternativas=['Congreso del Peru Lima building', 'Plaza Bolivar Lima congress'], pie='Palacio Legislativo, Lima'),
         rotulo={'texto': 'EMPRESA ESTATAL: SUBSIDIARIA', 'dice': 'subsidiaria'}),
     esc('dato',
         'Son datos del Banco Mundial. La inversión extranjera directa que entra a Perú pasa de prácticamente nada en 1990 a más de 7 % de su economía en 1994, el año de los teléfonos. Ese mismo año, Chile recibe un 4,5 %.',

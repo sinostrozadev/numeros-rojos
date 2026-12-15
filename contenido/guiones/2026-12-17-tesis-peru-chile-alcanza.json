@@ -48,6 +48,7 @@
     {
      "tipo": "foto",
      "busqueda": "Santiago Chile skyline Costanera Center",
+     "archivo": "File:Gran Santiago Tower, Views from San Critóbal Hill - Santiago - Chile 08.jpg",
      "alternativas": [
       "Santiago de Chile skyline Andes",
       "Sanhattan Santiago Chile"
@@ -87,6 +88,7 @@
       "visual": {
        "tipo": "foto",
        "busqueda": "Sewell mining town Chile",
+       "archivo": "File:Mining Town Sewell Chile - panoramio (6).jpg",
        "alternativas": [
         "Sewell Machali Chile",
         "El Teniente mine Rancagua"
@@ -406,6 +408,7 @@
       "visual": {
        "tipo": "foto",
        "busqueda": "Escondida mine Chile",
+       "archivo": "File:Escondida Mine, Chile (ASTER).jpg",
        "alternativas": [
         "Minera Escondida Antofagasta",
         "Escondida copper mine aerial"
@@ -548,6 +551,7 @@
       "visual": {
        "tipo": "foto",
        "busqueda": "Palacio Legislativo Lima Peru",
+       "archivo": "File:Palacio del Congreso del Perú, Lima - panoramio.jpg",
        "alternativas": [
         "Congreso del Peru Lima building",
         "Plaza Bolivar Lima congress"
