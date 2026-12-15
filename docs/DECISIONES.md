@@ -228,3 +228,7 @@
   - enlace en la descripción y en el comentario fijado del viral;
   - el elemento de video de la pantalla final del viral pasa de "Best for viewer" a este largo (`herramientas/navegador/pantalla-final-video.mjs`, nuevo);
   - Related video de los 3 Shorts de Bolivia.
+- **Reemplazo con Camisea (15-12, 09:15):** el título promete "y Perú no" y el video no hablaba del gas peruano. Se agregaron dos escenas en el cap. 2 y, en el gancho, los dos caminos del gas:
+  - Camisea opera con licencia privada (DS 021-2000-EM), produce desde agosto de 2004 (DS 107-2004-EF), y el Estado cobra regalías y parte vuelve a Cusco como canon.
+  - Lo incómodo: el Gasoducto Sur, firmado en 2014, perdió la concesión en 2017, y en 2025 el Estado seguía pagando la custodia (DU 007-2025).
+  - El revisor lo aprobó en ronda 2 (4,43, V5). El nuevo video es `3zvq8JBgSpM` (19:00, verificado); `3AvxhLm01zQ` quedó privado sin fecha "(versión anterior)", sin borrar.

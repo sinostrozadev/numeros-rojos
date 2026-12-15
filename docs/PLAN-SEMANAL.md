@@ -18,7 +18,7 @@
 |---|---|---|---|---|---|---|
 | lun 14-12 | 13:00 | Short DATO (derivado del viral) | ¿Dónde suben menos los precios: en Perú o en Ecuador? | r2 4,0 | ✓ nube | `k5B0LfgnuuA` · publishAt 2026-12-14T16:00:00Z verificado por API |
 | mar 15-12 | 13:00 | Short TRÁILER (adelantado el 15-12) | Perú y Bolivia partieron iguales. Luego, rumbos opuestos | r2 4,14 | ✓ nube | `GHKEowWs0_A` · publishAt 2026-12-15T16:00:00Z verificado por API (dice "video largo de hoy": cuadra) |
-| mar 15-12 | 19:00 | largo (adelantado el 15-12, orden de Santiago) | **Bolivia nacionalizó el gas y Perú no. ¿Quién ganó?** (carátula GPT nueva `salida/caratulas/bolivia-gas.png`) | r2 4,43 (V5) | ✓ nube | `3AvxhLm01zQ` · publishAt 2026-12-15T22:00:00Z verificado por API, carátula releída desde YouTube |
+| mar 15-12 | 19:00 | largo (adelantado el 15-12, orden de Santiago) | **Bolivia nacionalizó el gas y Perú no. ¿Quién ganó?** (con Camisea en el cap. 2; carátula GPT `salida/caratulas/bolivia-gas.png`) | r2 4,43 (V5) | ✓ nube | `3zvq8JBgSpM` · publishAt 2026-12-15T22:00:00Z, processed, 11:36, verificado por API (la versión sin Camisea `3AvxhLm01zQ` quedó privada sin fecha "(versión anterior)") |
 | mié 16-12 | 13:00 | Short DATO (pedido del público) | Perú tiene banco central autónomo. ¿Se nota en los precios? | r2 4,14 | ✓ nube | `l-0E0wkMBd0` · publishAt 2026-12-16T16:00:00Z verificado por API; related→hRv0THGMPk4 |
 | jue 17-12 | 13:00 | Short DATO (corrido del mar 15) | Desde 2000, Perú creció casi el doble que Ecuador | r2 4,14 | ✓ nube | `BYvpBTIjuCQ` · publishAt 2026-12-17T16:00:00Z verificado por API |
 | jue 17-12 | 19:00 | largo | Perú–Chile rehecho sobre el guion de Codelco (apertura y marcador nuevos) — EN CURSO | — | — | ranura libre hasta verificar |
@@ -1040,8 +1040,8 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "serie": "Vecinos: ¿quién ganó?",
       "contingencia": "viral Ecuador–Perú (13-12)",
       "estado": "programado",
-      "guion": "contenido/guiones/2026-12-17-tesis-peru-bolivia.json",
-      "videoId": "3AvxhLm01zQ",
+      "guion": "contenido/guiones/2026-12-15-tesis-bolivia-gas.json",
+      "videoId": "3zvq8JBgSpM",
       "referente": "hRv0THGMPk4 (viral propio)",
       "porQue": "eje andino tras el viral",
       "bloqueo": null
