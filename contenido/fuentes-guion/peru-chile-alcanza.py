@@ -260,7 +260,7 @@ cap4 = {'titulo': 'El marcador: ¿ya lo alcanzó?', 'escenas': [
         rotulo={'texto': 'POR PERSONA: CHILE', 'dice': 'doble.'}),
     esc('dato',
         'En pobreza la distancia es más grande. Con la misma línea para los dos, la del Banco Mundial de 8,30 dólares al día en dólares PPA de 2021, en 2024 era pobre el 36 % de los peruanos y menos del 5 % de los chilenos. No es la cifra oficial: el INEI, con la línea peruana, midió 27,6 % ese año.',
-        grafico=graf('comparacion', 'Pobreza 2024, misma línea: US$ 8,30/día PPA', POBRE24, 'pobreza', destacar={'pais': P}, formato=PCT0),
+        grafico=graf('comparacion', 'Pobreza 2024, misma línea: US$ 8,30/día PPA', POBRE24, 'pobreza', destacar={'pais': P}, formato=PCT),
         cifras=[cifra('el 36 %', 36.2, POBRE24, 'valor', pais=P, anio=2024),
                 cifra('menos del 5 %', 4.5, POBRE24, 'valor', pais=C, anio=2024),
                 cifra('midió 27,6 %', 27.6, POBRE_NAC, 'valor', pais=P, anio=2024)],

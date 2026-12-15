@@ -1773,7 +1773,7 @@
        },
        "formato": {
         "sufijo": " %",
-        "decimales": 0
+        "decimales": 1
        },
        "dice": "pobreza"
       },
