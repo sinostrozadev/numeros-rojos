@@ -210,3 +210,21 @@
     dólares de Bolivia se muestra con fuente oficial fechada (BCB/INE).
   - Perú–Argentina `GPI5h-uw66M` (03-12) no se repite: se empuja como Related video de los Shorts.
 - **Shorts 13:00:** derivados de Ecuador–Perú y de los dos largos, cada uno con Related video a su largo. Si no hay calidad, la ranura queda vacía.
+
+## 2026-12-15 — Perú–Bolivia se adelanta a HOY mar 15 19:00 con título y carátula de gas (orden de Santiago vía coordinador)
+- **Por qué:** el viral Ecuador–Perú `hRv0THGMPk4` va en 55,9 K vistas a 500–700/h y 82 subs. Hay que poner un largo hermano mientras el algoritmo todavía empuja el canal (`_propuestas/2026-12-15-investigacion-largos.md`). Sin re-render.
+- **Título:** "Bolivia nacionalizó el gas y Perú no. ¿Quién ganó?", con la misma estructura que el viral. Lo comprobé contra el guion:
+  - El gas es el eje del capítulo 2.
+  - El gancho lo dice a los ~12 s ("soldados entran a los campos de gas", DS 28701 del 1-V-2006).
+  - "Perú no" es exacto: Camisea opera por contrato de licencia con un consorcio privado, y la nacionalización de 1968 fue del petróleo (IPC), no del gas. El video no habla del gas peruano. La promesa que sí cumple es la de comparar los dos rumbos.
+- **Carátula:** GPT nueva `salida/caratulas/bolivia-gas.png`, con el molde de Ecuador–Perú: BOLIVIA/ESTADO a la izquierda, PERÚ/PRIVADO a la derecha y la llama de gas al centro. La comparé a 160 px con la anterior (peru-bolivia.png) y con la del viral, y gana porque la llama azul se ve sola y las 4 etiquetas se leen. La puse por API y la releí desde ytimg.
+- **Descripción:** la primera línea lleva la pregunta y el enlace al viral, y siguen los capítulos.
+- **Movimientos:**
+  - El tráiler `GHKEowWs0_A` pasa a mar 15 13:00. Dice "video largo de hoy", así que sigue siendo verdad.
+  - El Short `BYvpBTIjuCQ` pasa al jue 17 13:00.
+  - Jue 17 19:00 queda para rehacer Perú–Chile.
+- **Tras el estreno** (`salida/tmp/tras-estreno.sh`):
+  - comentario con pregunta, fijado;
+  - enlace en la descripción y en el comentario fijado del viral;
+  - el elemento de video de la pantalla final del viral pasa de "Best for viewer" a este largo (`herramientas/navegador/pantalla-final-video.mjs`, nuevo);
+  - Related video de los 3 Shorts de Bolivia.
