@@ -1,0 +1,2264 @@
+{
+ "plantilla": "tesis",
+ "id": "pendiente-tesis-peru-chile-alcanza",
+ "titulo": "Perú casi alcanza a Chile. ¿Quién vive mejor?",
+ "descripcion": "¿Ya alcanzó Perú a Chile? En tamaño, casi: en 2025 la economía peruana es el 94 % de la chilena. Por persona, el chileno produce casi el doble. Antes, Ecuador contra Perú: https://youtu.be/hRv0THGMPk4\n\nTreinta y cinco años de datos del Banco Mundial con la misma vara para los dos: lo que Perú vendió en los noventa, lo que Chile se guardó (Codelco), la década del cobre caro en que Perú acortó distancia, y el marcador de hoy en tamaño, producción por persona, pobreza, salud y desigualdad (donde gana Perú).\n\nFuentes:\n- Banco Mundial, WDI (CC BY 4.0): NY.GDP.MKTP.CD, SP.POP.TOTL, NY.GDP.PCAP.KD, NY.GDP.PCAP.PP.KD, BX.KLT.DINV.WD.GD.ZS, NY.GDP.MINR.RT.ZS, TX.VAL.MMTL.ZS.UN, SI.POV.UMIC, SI.POV.GINI, SP.DYN.LE00.IN https://data.worldbank.org\n- MEF Perú, Decreto Legislativo 674 (COPRI, 1991) https://www.mef.gob.pe\n- BCN Chile, Ley 21.174 (2019) https://www.bcn.cl\n- Codelco, historia y resultados 2023 https://www.codelco.com\n\nVoz sintetizada. Guion, gráficos y montaje propios a partir de datos abiertos; fotos de Wikimedia Commons con su crédito abajo.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+ "hashtags": [
+  "#peru",
+  "#chile",
+  "#codelco",
+  "#economia",
+  "#datos"
+ ],
+ "props": {
+  "id": "pendiente-tesis-peru-chile-alcanza",
+  "cabecera": "PERÚ Y CHILE · 1990–2025",
+  "gancho": {
+   "texto": "En 1990, la economía peruana entera valía cuatro quintos de la chilena. En 2025 ya es el 94 %. Perú casi alcanza a Chile. Pero Perú tiene casi 35 millones de habitantes y Chile, menos de 20. Si repartes esa plata entre la gente, aparece otro marcador. ¿Quién vive mejor?",
+   "rotulo": "PERÚ: 94 % DE CHILE",
+   "visuales": [
+    {
+     "tipo": "mapa",
+     "destacar": [
+      "PER",
+      "CHL"
+     ],
+     "zoom": 2.8,
+     "centro": [
+      -72.0,
+      -24.0
+     ],
+     "etiquetas": [
+      {
+       "texto": "Lima",
+       "en": [
+        -77.03,
+        -12.05
+       ]
+      },
+      {
+       "texto": "Santiago",
+       "en": [
+        -70.65,
+        -33.45
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "foto",
+     "busqueda": "Santiago Chile skyline Costanera Center",
+     "alternativas": [
+      "Santiago de Chile skyline Andes",
+      "Sanhattan Santiago Chile"
+     ],
+     "pie": "Santiago de Chile",
+     "sangrado": true,
+     "dice": "repartes"
+    }
+   ]
+  },
+  "promesa": "Mi sospecha: los dos caminos que tomaron con sus empresas, lo que Perú vendió y lo que Chile se guardó, explican menos de lo que parece. Lo pongo a prueba desde 1990, con la misma vara para los dos, empezando por la empresa que Chile no vendió: Codelco.",
+  "promesaVisual": {
+   "tipo": "foto",
+   "busqueda": "Antamina mine Peru",
+   "archivo": "File:Botadero Sur de Antamina - panoramio.jpg",
+   "alternativas": [
+    "Antamina Huari Ancash",
+    "copper mine Peru open pit"
+   ],
+   "pie": "Mina Antamina, Áncash, Perú",
+   "sangrado": true
+  },
+  "indice": [
+   "Codelco, 1971",
+   "Perú, 1991",
+   "El cobre caro",
+   "El marcador"
+  ],
+  "estructura": "comparacion",
+  "capitulos": [
+   {
+    "titulo": "Chile vendió mucho, pero se guardó Codelco",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Primero, Chile. El 11 de julio de 1971, una reforma a la Constitución nacionaliza la gran minería del cobre, que hasta entonces explotaban empresas de Estados Unidos como Anaconda y Kennecott. Cinco años después, en 1976, el gobierno militar junta esas minas en una sola empresa del Estado: Codelco.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Sewell mining town Chile",
+       "alternativas": [
+        "Sewell Machali Chile",
+        "El Teniente mine Rancagua"
+       ],
+       "pie": "Sewell, campamento de la mina El Teniente, Región de O'Higgins",
+       "sangrado": true
+      },
+      "rotulo": {
+       "texto": "CODELCO, 1976",
+       "dice": "Kennecott."
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Ese mismo gobierno, en la segunda mitad de los ochenta, privatiza buena parte de lo demás. Pasan a manos privadas la eléctrica Endesa, las telefónicas, la siderúrgica CAP, la salitrera Soquimich y la aerolínea LAN.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "⚡",
+         "texto": "Endesa: electricidad",
+         "dice": "Endesa,"
+        },
+        {
+         "icono": "☎️",
+         "texto": "Las telefónicas",
+         "dice": "telefónicas,"
+        },
+        {
+         "icono": "🏭",
+         "texto": "CAP: acero",
+         "dice": "CAP,"
+        },
+        {
+         "icono": "✈️",
+         "texto": "LAN: aerolínea",
+         "dice": "LAN."
+        }
+       ],
+       "titulo": "Chile privatiza, 1985–1989"
+      },
+      "disposicion": "completo"
+     },
+     {
+      "tipo": "relato",
+      "texto": "Codelco queda afuera de la venta, como la petrolera ENAP, Enami, BancoEstado y la ferroviaria EFE. Una ley reservada de 1958, reformada en los setenta, le entregaba a las Fuerzas Armadas una décima parte de lo que Codelco vendía en cobre al exterior. Esa ley recién se derogó en 2019.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🪨",
+         "texto": "Codelco sigue del Estado",
+         "dice": "afuera"
+        },
+        {
+         "icono": "🔒",
+         "texto": "Ley reservada del cobre",
+         "dice": "reservada"
+        },
+        {
+         "icono": "📜",
+         "texto": "Derogada en 2019",
+         "dice": "derogó"
+        }
+       ],
+       "titulo": "Lo que no se vendió"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Ahora, con qué partía cada uno. El Banco Mundial mide lo que produce cada persona en dólares de 2015, para que la inflación no engañe. En 1990, un chileno producía casi el doble que un peruano.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "1990: Chile adelante",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "CHL",
+         "PER"
+        ],
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$",
+        "desde": 1990,
+        "hasta": 1990
+       },
+       "destacar": {
+        "pais": "CHL"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "Ahora,"
+      },
+      "cifras": [
+       {
+        "texto": "casi el doble",
+        "valor": 1.95,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 1990
+         },
+         "operacion": "razon",
+         "pais": "CHL",
+         "paisB": "PER",
+         "anio": 1990
+        }
+       }
+      ],
+      "sellos": [
+       {
+        "texto": "×1,95",
+        "pais": "CHL",
+        "animo": "feliz",
+        "dice": "doble"
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Esa distancia es reciente. En 1975, con Chile en plena recesión, el peruano producía un 15 % más. Entre 1973 y 1990, lo que produce cada peruano cae un 25 %, entre la crisis de la deuda y la hiperinflación.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Producción por persona, 1960–1990",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "CHL",
+         "PER"
+        ],
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$",
+        "desde": 1960,
+        "hasta": 1990
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 1975,
+        "texto": "1975: Perú adelante"
+       },
+       "anotaciones": [
+        {
+         "anio": 1990,
+         "texto": "Chile, casi el doble",
+         "dice": "hiperinflación."
+        }
+       ],
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "1975,"
+      },
+      "cifras": [
+       {
+        "texto": "un 15 % más",
+        "valor": 1.15,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1960,
+          "hasta": 1990
+         },
+         "operacion": "razon",
+         "pais": "PER",
+         "paisB": "CHL",
+         "anio": 1975
+        }
+       },
+       {
+        "texto": "cae un 25 %",
+        "valor": -25.3,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1960,
+          "hasta": 1990
+         },
+         "operacion": "variacion",
+         "pais": "PER",
+         "anio": 1973,
+         "anioB": 1990
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Chile también cambia lo que exporta. En 1970, minerales y metales eran casi nueve de cada diez dólares que el país exportaba en bienes. En 1990, algo más de la mitad. El cobre pesa menos, aunque sigue mandando.",
+      "grafico": {
+       "tipo": "area",
+       "titulo": "Chile: minerales y metales en lo que exporta",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "TX.VAL.MMTL.ZS.UN",
+        "paises": [
+         "CHL"
+        ],
+        "etiqueta": "Minerales y metales (% de las exportaciones de bienes)",
+        "unidad": "%",
+        "desde": 1970,
+        "hasta": 1990
+       },
+       "destacar": {
+        "pais": "CHL",
+        "anio": 1990
+       },
+       "anotaciones": [
+        {
+         "anio": 1970,
+         "texto": "Casi 9 de cada 10",
+         "dice": "diez"
+        }
+       ],
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "exporta."
+      },
+      "cifras": [
+       {
+        "texto": "casi nueve de cada diez",
+        "valor": 88.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "TX.VAL.MMTL.ZS.UN",
+          "paises": [
+           "CHL"
+          ],
+          "etiqueta": "Minerales y metales (% de las exportaciones de bienes)",
+          "unidad": "%",
+          "desde": 1970,
+          "hasta": 1990
+         },
+         "operacion": "valor",
+         "pais": "CHL",
+         "anio": 1970
+        }
+       },
+       {
+        "texto": "algo más de la mitad",
+        "valor": 53.1,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "TX.VAL.MMTL.ZS.UN",
+          "paises": [
+           "CHL"
+          ],
+          "etiqueta": "Minerales y metales (% de las exportaciones de bienes)",
+          "unidad": "%",
+          "desde": 1970,
+          "hasta": 1990
+         },
+         "operacion": "valor",
+         "pais": "CHL",
+         "anio": 1990
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "giro",
+      "texto": "Pero ojo con la palabra «guardó». En 1990 empieza a producir Escondida, una mina privada en Antofagasta. La inversión extranjera directa en Chile pasa de menos de 1 % de su economía en 1985 a más de 6 % en 1996. Hoy, la mayor parte del cobre chileno sale de minas privadas.",
+      "grafico": {
+       "tipo": "area",
+       "titulo": "Inversión extranjera que entra a Chile",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "BX.KLT.DINV.WD.GD.ZS",
+        "paises": [
+         "CHL"
+        ],
+        "etiqueta": "Inversión extranjera directa que entra (% del PIB)",
+        "unidad": "%",
+        "desde": 1980,
+        "hasta": 2000
+       },
+       "destacar": {
+        "pais": "CHL",
+        "anio": 1996
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "inversión"
+      },
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Escondida mine Chile",
+       "alternativas": [
+        "Minera Escondida Antofagasta",
+        "Escondida copper mine aerial"
+       ],
+       "pie": "Mina Escondida, Región de Antofagasta, Chile",
+       "sangrado": true
+      },
+      "disposicion": "dividido",
+      "cifras": [
+       {
+        "texto": "menos de 1 %",
+        "valor": 0.8,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "BX.KLT.DINV.WD.GD.ZS",
+          "paises": [
+           "CHL"
+          ],
+          "etiqueta": "Inversión extranjera directa que entra (% del PIB)",
+          "unidad": "%",
+          "desde": 1980,
+          "hasta": 2000
+         },
+         "operacion": "valor",
+         "pais": "CHL",
+         "anio": 1985
+        }
+       },
+       {
+        "texto": "más de 6 %",
+        "valor": 6.13,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "BX.KLT.DINV.WD.GD.ZS",
+          "paises": [
+           "CHL"
+          ],
+          "etiqueta": "Inversión extranjera directa que entra (% del PIB)",
+          "unidad": "%",
+          "desde": 1980,
+          "hasta": 2000
+         },
+         "operacion": "valor",
+         "pais": "CHL",
+         "anio": 1996
+        }
+       }
+      ],
+      "mascota": {
+       "pose": "piensa",
+       "bocadillo": "¿Guardó todo el cobre?",
+       "dice": "privadas."
+      }
+     }
+    ]
+   },
+   {
+    "titulo": "Perú, 1991: la gran venta",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Perú, en cambio, tenía mucho que vender. Entre 1968 y 1975, otro gobierno militar había estatizado el petróleo de Talara, las minas de Cerro de Pasco y el hierro de Marcona.",
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "PER"
+       ],
+       "zoom": 4.6,
+       "centro": [
+        -76.0,
+        -9.5
+       ],
+       "etiquetas": [
+        {
+         "texto": "Talara",
+         "en": [
+          -81.27,
+          -4.58
+         ]
+        },
+        {
+         "texto": "Cerro de Pasco",
+         "en": [
+          -76.26,
+          -10.68
+         ]
+        },
+        {
+         "texto": "Marcona",
+         "en": [
+          -75.17,
+          -15.35
+         ]
+        },
+        {
+         "texto": "Lima",
+         "en": [
+          -77.03,
+          -12.05
+         ]
+        }
+       ],
+       "acercar": true
+      },
+      "rotulo": {
+       "texto": "PERÚ, 1968–1975",
+       "dice": "estatizado"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "En septiembre de 1991, el gobierno de Alberto Fujimori crea por decreto la COPRI, la comisión que va a vender esas empresas. En 1992, Hierro Perú pasa a una siderúrgica china. En 1994, Telefónica de España se queda con las dos telefónicas del Estado. En 1996, Antamina.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "⛏️",
+         "texto": "1992: Hierro Perú",
+         "dice": "1992,"
+        },
+        {
+         "icono": "☎️",
+         "texto": "1994: los teléfonos",
+         "dice": "Telefónica"
+        },
+        {
+         "icono": "🏔️",
+         "texto": "1996: Antamina",
+         "dice": "Antamina."
+        }
+       ],
+       "titulo": "Lo que pasó a privados"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "La Constitución de 1993 lo deja por escrito. El Estado peruano solo puede hacer empresa de forma subsidiaria y con una ley que lo autorice. No todo se vendió. La petrolera estatal Petroperú sigue siendo del Estado.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Palacio Legislativo Lima Peru",
+       "alternativas": [
+        "Congreso del Peru Lima building",
+        "Plaza Bolivar Lima congress"
+       ],
+       "pie": "Palacio Legislativo, Lima",
+       "sangrado": true
+      },
+      "rotulo": {
+       "texto": "EMPRESA ESTATAL: SUBSIDIARIA",
+       "dice": "subsidiaria"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Son datos del Banco Mundial. La inversión extranjera directa que entra a Perú pasa de prácticamente nada en 1990 a más de 7 % de su economía en 1994, el año de los teléfonos. Ese mismo año, Chile recibe un 4,5 %.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Inversión extranjera directa que entra (% del PIB)",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "BX.KLT.DINV.WD.GD.ZS",
+        "paises": [
+         "PER",
+         "CHL"
+        ],
+        "etiqueta": "Inversión extranjera directa que entra (% del PIB)",
+        "unidad": "%",
+        "desde": 1985,
+        "hasta": 2000
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 1994,
+        "texto": "1994: los teléfonos"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "inversión"
+      },
+      "cifras": [
+       {
+        "texto": "más de 7 %",
+        "valor": 7.33,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "BX.KLT.DINV.WD.GD.ZS",
+          "paises": [
+           "PER",
+           "CHL"
+          ],
+          "etiqueta": "Inversión extranjera directa que entra (% del PIB)",
+          "unidad": "%",
+          "desde": 1985,
+          "hasta": 2000
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 1994
+        }
+       },
+       {
+        "texto": "un 4,5 %",
+        "valor": 4.5,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "BX.KLT.DINV.WD.GD.ZS",
+          "paises": [
+           "PER",
+           "CHL"
+          ],
+          "etiqueta": "Inversión extranjera directa que entra (% del PIB)",
+          "unidad": "%",
+          "desde": 1985,
+          "hasta": 2000
+         },
+         "operacion": "valor",
+         "pais": "CHL",
+         "anio": 1994
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "relato",
+      "texto": "Antamina es el caso más grande de esa década. Un consorcio de dos mineras canadienses gana la subasta en 1996, construye la mina en los Andes de Áncash y empieza a producir en 2001. Cobre y zinc, sobre todo.",
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "PER"
+       ],
+       "zoom": 5.2,
+       "centro": [
+        -77.0,
+        -10.5
+       ],
+       "etiquetas": [
+        {
+         "texto": "Antamina",
+         "en": [
+          -77.05,
+          -9.54
+         ]
+        },
+        {
+         "texto": "Lima",
+         "en": [
+          -77.03,
+          -12.05
+         ]
+        }
+       ],
+       "acercar": true
+      },
+      "rotulo": {
+       "texto": "ANTAMINA, 2001",
+       "dice": "2001."
+      }
+     },
+     {
+      "tipo": "giro",
+      "texto": "En la década de las ventas, Perú crece menos que Chile. Entre 1990 y 2002, lo que produce cada peruano sube un 26 %. Cada chileno, un 67 %. En 2002, el chileno ya produce más de dos veces y media.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Producción por persona, 1990–2002",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "CHL",
+         "PER"
+        ],
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$",
+        "desde": 1990,
+        "hasta": 2002
+       },
+       "destacar": {
+        "pais": "CHL",
+        "anio": 2002,
+        "texto": "2002: ×2,6"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "década"
+      },
+      "cifras": [
+       {
+        "texto": "sube un 26 %",
+        "valor": 25.6,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2002
+         },
+         "operacion": "variacion",
+         "pais": "PER",
+         "anio": 1990,
+         "anioB": 2002
+        }
+       },
+       {
+        "texto": "un 67 %",
+        "valor": 66.5,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2002
+         },
+         "operacion": "variacion",
+         "pais": "CHL",
+         "anio": 1990,
+         "anioB": 2002
+        }
+       },
+       {
+        "texto": "más de dos veces y media",
+        "valor": 2.59,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2002
+         },
+         "operacion": "razon",
+         "pais": "CHL",
+         "paisB": "PER",
+         "anio": 2002
+        }
+       }
+      ],
+      "mascota": {
+       "pose": "sorpresa",
+       "bocadillo": "¿Vendió y se alejó?",
+       "dice": "menos"
+      }
+     },
+     {
+      "tipo": "reenganche",
+      "texto": "Hasta 2002, la venta no había acortado la distancia. Lo que movió el marcador llegó de afuera, desde el otro lado del Pacífico."
+     }
+    ]
+   },
+   {
+    "titulo": "2002 a 2013: los años en que Perú acortó distancia",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Desde comienzos de los dos mil, China pide metales como nunca. El precio del cobre sube, y en los Andes de los dos países se abren y se amplían minas.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🇨🇳",
+         "texto": "China pide metales",
+         "dice": "China"
+        },
+        {
+         "icono": "📈",
+         "texto": "El cobre sube",
+         "dice": "precio"
+        },
+        {
+         "icono": "⛏️",
+         "texto": "Minas nuevas y más grandes",
+         "dice": "minas."
+        }
+       ],
+       "titulo": "Desde 2002"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "El Banco Mundial estima cuánto deja la minería por sobre lo que cuesta sacar el mineral, como parte de cada economía. En Perú, en 2002, era menos de 1 %. En 2007, casi 13 %. En Chile, ese mismo año, casi 17 %.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Lo que deja la minería (% de la economía)",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.MINR.RT.ZS",
+        "paises": [
+         "CHL",
+         "PER"
+        ],
+        "etiqueta": "Rentas de la minería (% del PIB)",
+        "unidad": "%",
+        "desde": 1995,
+        "hasta": 2021
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 2007,
+        "texto": "2007"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "estima"
+      },
+      "cifras": [
+       {
+        "texto": "menos de 1 %",
+        "valor": 0.79,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.MINR.RT.ZS",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Rentas de la minería (% del PIB)",
+          "unidad": "%",
+          "desde": 1995,
+          "hasta": 2021
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2002
+        }
+       },
+       {
+        "texto": "casi 13 %",
+        "valor": 12.6,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.MINR.RT.ZS",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Rentas de la minería (% del PIB)",
+          "unidad": "%",
+          "desde": 1995,
+          "hasta": 2021
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2007
+        }
+       },
+       {
+        "texto": "casi 17 %",
+        "valor": 16.6,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.MINR.RT.ZS",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Rentas de la minería (% del PIB)",
+          "unidad": "%",
+          "desde": 1995,
+          "hasta": 2021
+         },
+         "operacion": "valor",
+         "pais": "CHL",
+         "anio": 2007
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Con ese viento, Perú despega. Entre 2002 y 2013, lo que produce cada peruano sube un 77 %. Cada chileno, un 50 %. En esos años, Perú crece más rápido que Chile casi todos los años.",
+      "grafico": {
+       "tipo": "barras",
+       "titulo": "Cuánto subió cada uno, 2002–2013",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "CHL",
+         "PER"
+        ],
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$",
+        "desde": 2002,
+        "hasta": 2013
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "despega."
+      },
+      "cifras": [
+       {
+        "texto": "sube un 77 %",
+        "valor": 77.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 2002,
+          "hasta": 2013
+         },
+         "operacion": "variacion",
+         "pais": "PER",
+         "anio": 2002,
+         "anioB": 2013
+        }
+       },
+       {
+        "texto": "un 50 %",
+        "valor": 49.6,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 2002,
+          "hasta": 2013
+         },
+         "operacion": "variacion",
+         "pais": "CHL",
+         "anio": 2002,
+         "anioB": 2013
+        }
+       }
+      ],
+      "sellos": [
+       {
+        "texto": "+77 %",
+        "pais": "PER",
+        "animo": "feliz",
+        "dice": "77"
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "El metal vuelve a pesar en lo que venden afuera. Entre 2002 y 2007, minerales y metales pasan de unos 32 % a casi 50 % de las exportaciones de bienes de Perú. En Chile, de unos 41 % a unos 64 %.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Minerales y metales en lo que exportan",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "TX.VAL.MMTL.ZS.UN",
+        "paises": [
+         "PER",
+         "CHL"
+        ],
+        "etiqueta": "Minerales y metales (% de las exportaciones de bienes)",
+        "unidad": "%",
+        "desde": 2000,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 2007,
+        "texto": "2007"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "metal"
+      },
+      "cifras": [
+       {
+        "texto": "unos 32 %",
+        "valor": 32.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "TX.VAL.MMTL.ZS.UN",
+          "paises": [
+           "PER",
+           "CHL"
+          ],
+          "etiqueta": "Minerales y metales (% de las exportaciones de bienes)",
+          "unidad": "%",
+          "desde": 2000,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2002
+        }
+       },
+       {
+        "texto": "casi 50 %",
+        "valor": 49.6,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "TX.VAL.MMTL.ZS.UN",
+          "paises": [
+           "PER",
+           "CHL"
+          ],
+          "etiqueta": "Minerales y metales (% de las exportaciones de bienes)",
+          "unidad": "%",
+          "desde": 2000,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2007
+        }
+       },
+       {
+        "texto": "unos 41 %",
+        "valor": 40.6,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "TX.VAL.MMTL.ZS.UN",
+          "paises": [
+           "PER",
+           "CHL"
+          ],
+          "etiqueta": "Minerales y metales (% de las exportaciones de bienes)",
+          "unidad": "%",
+          "desde": 2000,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "CHL",
+         "anio": 2002
+        }
+       },
+       {
+        "texto": "unos 64 %",
+        "valor": 64.3,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "TX.VAL.MMTL.ZS.UN",
+          "paises": [
+           "PER",
+           "CHL"
+          ],
+          "etiqueta": "Minerales y metales (% de las exportaciones de bienes)",
+          "unidad": "%",
+          "desde": 2000,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "CHL",
+         "anio": 2007
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "La distancia se achica. En 2002, el chileno producía más de dos veces y media lo que el peruano. En 2013, menos de 2,2 veces. Es el tramo en que Perú le descuenta más a Chile desde 1990.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "La distancia se achica",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "CHL",
+         "PER"
+        ],
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$",
+        "desde": 1995,
+        "hasta": 2015
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 2013,
+        "texto": "2013: ×2,2"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "achica."
+      },
+      "cifras": [
+       {
+        "texto": "más de dos veces y media",
+        "valor": 2.59,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1995,
+          "hasta": 2015
+         },
+         "operacion": "razon",
+         "pais": "CHL",
+         "paisB": "PER",
+         "anio": 2002
+        }
+       },
+       {
+        "texto": "menos de 2,2 veces",
+        "valor": 2.19,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1995,
+          "hasta": 2015
+         },
+         "operacion": "razon",
+         "pais": "CHL",
+         "paisB": "PER",
+         "anio": 2013
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "relato",
+      "texto": "Las minas que empujan ese salto en Perú son privadas: Antamina en Áncash, la ampliación de Cerro Verde en Arequipa y las minas de Southern en Tacna y Moquegua. El Estado cobra impuestos y regalías, pero no es el dueño.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "⛏️",
+         "texto": "Antamina, Áncash",
+         "dice": "Antamina"
+        },
+        {
+         "icono": "⛏️",
+         "texto": "Cerro Verde, Arequipa",
+         "dice": "Cerro"
+        },
+        {
+         "icono": "⛏️",
+         "texto": "Toquepala y Cuajone, sur",
+         "dice": "Southern"
+        }
+       ],
+       "titulo": "Minas privadas en Perú"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Hay un detalle en ese gráfico: el viento sopló para los dos. Chile, con Codelco y con sus minas privadas, también vivió su mejor década de cobre caro.",
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "PER",
+        "CHL"
+       ],
+       "zoom": 2.8,
+       "centro": [
+        -72.0,
+        -24.0
+       ],
+       "etiquetas": [
+        {
+         "texto": "Antamina",
+         "en": [
+          -77.05,
+          -9.54
+         ]
+        },
+        {
+         "texto": "Chuquicamata",
+         "en": [
+          -68.9,
+          -22.29
+         ]
+        },
+        {
+         "texto": "Escondida",
+         "en": [
+          -69.07,
+          -24.27
+         ]
+        }
+       ],
+       "acercar": true
+      }
+     },
+     {
+      "tipo": "giro",
+      "texto": "Y aquí, un matiz que pesa. La pobreza baja fuerte en Perú. Con la línea que el Banco Mundial usa para países de ingreso medio alto, en 2004 eran pobres casi dos de cada tres peruanos. En 2019, uno de cada tres. En Chile, con la misma vara, se pasa de un 43 % en 2003 a un 9 % en 2017.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Pobreza con la misma vara (% de la población)",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.UMIC",
+        "paises": [
+         "PER",
+         "CHL"
+        ],
+        "etiqueta": "Pobreza, línea del Banco Mundial para ingreso medio alto (% de la población)",
+        "unidad": "%",
+        "desde": 2000,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 2019,
+        "texto": "2019"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "pobreza"
+      },
+      "cifras": [
+       {
+        "texto": "casi dos de cada tres",
+        "valor": 64.3,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "PER",
+           "CHL"
+          ],
+          "etiqueta": "Pobreza, línea del Banco Mundial para ingreso medio alto (% de la población)",
+          "unidad": "%",
+          "desde": 2000,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2004
+        }
+       },
+       {
+        "texto": "uno de cada tres",
+        "valor": 33.6,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "PER",
+           "CHL"
+          ],
+          "etiqueta": "Pobreza, línea del Banco Mundial para ingreso medio alto (% de la población)",
+          "unidad": "%",
+          "desde": 2000,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2019
+        }
+       },
+       {
+        "texto": "un 43 %",
+        "valor": 43.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "PER",
+           "CHL"
+          ],
+          "etiqueta": "Pobreza, línea del Banco Mundial para ingreso medio alto (% de la población)",
+          "unidad": "%",
+          "desde": 2000,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "CHL",
+         "anio": 2003
+        }
+       },
+       {
+        "texto": "un 9 %",
+        "valor": 9.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "PER",
+           "CHL"
+          ],
+          "etiqueta": "Pobreza, línea del Banco Mundial para ingreso medio alto (% de la población)",
+          "unidad": "%",
+          "desde": 2000,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "CHL",
+         "anio": 2017
+        }
+       }
+      ],
+      "mascota": {
+       "pose": "piensa",
+       "bocadillo": "¿Y Chile?",
+       "dice": "Chile,"
+      }
+     },
+     {
+      "tipo": "reenganche",
+      "texto": "Desde 2012, el precio del cobre baja. Ahí se ve cuánto del avance era del metal y cuánto de cada país."
+     }
+    ]
+   },
+   {
+    "titulo": "El marcador: ¿ya lo alcanzó?",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Desde 2014, el cobre ya no sube como antes. Sin el viento a favor, toca el marcador, con la misma vara para los dos: tamaño, producción por persona, pobreza, salud y desigualdad.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "📏",
+         "texto": "Tamaño",
+         "dice": "tamaño,"
+        },
+        {
+         "icono": "👤",
+         "texto": "Por persona",
+         "dice": "persona,"
+        },
+        {
+         "icono": "🏚️",
+         "texto": "Pobreza",
+         "dice": "pobreza,"
+        },
+        {
+         "icono": "🩺",
+         "texto": "Salud",
+         "dice": "salud"
+        },
+        {
+         "icono": "⚖️",
+         "texto": "Desigualdad",
+         "dice": "desigualdad."
+        }
+       ],
+       "titulo": "El marcador"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Según el Banco Mundial, de 2014 a 2025 lo que produce cada chileno sube un 12 %. Cada peruano, un 13 %. Once años y prácticamente un empate.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "barras",
+       "titulo": "Cuánto subió cada uno, 2014–2025",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "CHL",
+         "PER"
+        ],
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$",
+        "desde": 2014,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "Banco"
+      },
+      "cifras": [
+       {
+        "texto": "sube un 12 %",
+        "valor": 12.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 2014,
+          "hasta": 2025
+         },
+         "operacion": "variacion",
+         "pais": "CHL",
+         "anio": 2014,
+         "anioB": 2025
+        }
+       },
+       {
+        "texto": "un 13 %",
+        "valor": 12.9,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 2014,
+          "hasta": 2025
+         },
+         "operacion": "variacion",
+         "pais": "PER",
+         "anio": 2014,
+         "anioB": 2025
+        }
+       }
+      ],
+      "rotulo": {
+       "texto": "12 % CONTRA 13 %",
+       "dice": "empate."
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Primero, el tamaño. Sumado todo, en dólares de cada año, la economía peruana valía el 79 % de la chilena en 1990 y el 66 % en 2000. En 2025 llega al 94 %. En tamaño, Perú casi alcanzó a Chile.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "El tamaño de cada economía, 1990–2025",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.MKTP.CD",
+        "paises": [
+         "CHL",
+         "PER"
+        ],
+        "etiqueta": "Tamaño de la economía (PIB, US$ corrientes)",
+        "unidad": "US$",
+        "desde": 1990,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 2025,
+        "texto": "2025: 94 %"
+       },
+       "formato": {
+        "prefijo": "US$ "
+       },
+       "dice": "tamaño."
+      },
+      "cifras": [
+       {
+        "texto": "el 79 %",
+        "valor": 0.79,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.MKTP.CD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Tamaño de la economía (PIB, US$ corrientes)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2025
+         },
+         "operacion": "razon",
+         "pais": "PER",
+         "paisB": "CHL",
+         "anio": 1990
+        }
+       },
+       {
+        "texto": "el 66 %",
+        "valor": 0.661,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.MKTP.CD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Tamaño de la economía (PIB, US$ corrientes)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2025
+         },
+         "operacion": "razon",
+         "pais": "PER",
+         "paisB": "CHL",
+         "anio": 2000
+        }
+       },
+       {
+        "texto": "llega al 94 %",
+        "valor": 0.937,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.MKTP.CD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Tamaño de la economía (PIB, US$ corrientes)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2025
+         },
+         "operacion": "razon",
+         "pais": "PER",
+         "paisB": "CHL",
+         "anio": 2025
+        }
+       }
+      ],
+      "rotulo": {
+       "texto": "TAMAÑO: CASI EMPATE",
+       "dice": "alcanzó"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Pero esa economía se reparte entre casi 35 millones de peruanos, y la chilena, entre menos de 20 millones. Corregido por lo que cuestan las cosas en cada país, en 2025 un chileno produce unos 30.900 dólares al año y un peruano, unos 16.100. Casi el doble.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "2025, por persona y a precios comparables",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.PP.KD",
+        "paises": [
+         "CHL",
+         "PER"
+        ],
+        "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+        "unidad": "US$",
+        "desde": 2025,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "CHL"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "economía"
+      },
+      "cifras": [
+       {
+        "texto": "casi 35 millones",
+        "valor": 34576665,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.POP.TOTL",
+          "paises": [
+           "PER",
+           "CHL"
+          ],
+          "etiqueta": "Población",
+          "unidad": "personas",
+          "desde": 2025,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "menos de 20 millones",
+        "valor": 19859921,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.POP.TOTL",
+          "paises": [
+           "PER",
+           "CHL"
+          ],
+          "etiqueta": "Población",
+          "unidad": "personas",
+          "desde": 2025,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "CHL",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "unos 30.900 dólares",
+        "valor": 30863,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.PP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+          "unidad": "US$",
+          "desde": 2025,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "CHL",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "unos 16.100",
+        "valor": 16079,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.PP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+          "unidad": "US$",
+          "desde": 2025,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "Casi el doble",
+        "valor": 1.92,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.PP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+          "unidad": "US$",
+          "desde": 2025,
+          "hasta": 2025
+         },
+         "operacion": "razon",
+         "pais": "CHL",
+         "paisB": "PER",
+         "anio": 2025
+        }
+       }
+      ],
+      "rotulo": {
+       "texto": "POR PERSONA: CHILE",
+       "dice": "doble."
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "En pobreza la distancia es más grande. Con la línea del Banco Mundial de 8,30 dólares al día, en 2024 era pobre el 36 % de los peruanos y menos del 5 % de los chilenos.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "Pobreza con 8,30 dólares al día, 2024",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.UMIC",
+        "paises": [
+         "PER",
+         "CHL"
+        ],
+        "etiqueta": "Pobreza con US$ 8,30 al día (PPA 2021, % de la población)",
+        "unidad": "%",
+        "desde": 2024,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "pobreza"
+      },
+      "cifras": [
+       {
+        "texto": "el 36 %",
+        "valor": 36.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "PER",
+           "CHL"
+          ],
+          "etiqueta": "Pobreza con US$ 8,30 al día (PPA 2021, % de la población)",
+          "unidad": "%",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "menos del 5 %",
+        "valor": 4.5,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "PER",
+           "CHL"
+          ],
+          "etiqueta": "Pobreza con US$ 8,30 al día (PPA 2021, % de la población)",
+          "unidad": "%",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "CHL",
+         "anio": 2024
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "En salud también gana Chile. Un chileno nacido en 2024 puede esperar vivir unos 81 años. Un peruano, unos 78.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "Esperanza de vida al nacer, 2024",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SP.DYN.LE00.IN",
+        "paises": [
+         "CHL",
+         "PER"
+        ],
+        "etiqueta": "Esperanza de vida al nacer (años)",
+        "unidad": "años",
+        "desde": 2024,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "CHL"
+       },
+       "formato": {
+        "decimales": 1,
+        "sufijo": " años"
+       },
+       "dice": "salud"
+      },
+      "cifras": [
+       {
+        "texto": "unos 81 años",
+        "valor": 81.36,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "CHL",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "unos 78",
+        "valor": 77.94,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2024
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "En desigualdad gana Perú. Su índice de Gini en 2024 es 40, y el de Chile, 43. Cero sería que todos ganan lo mismo: en Perú, lo que hay está algo menos concentrado.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "Desigualdad (Gini), 2024",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.GINI",
+        "paises": [
+         "CHL",
+         "PER"
+        ],
+        "etiqueta": "Índice de Gini (0 = igualdad total)",
+        "unidad": "0–100",
+        "desde": 2024,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "decimales": 0
+       },
+       "dice": "desigualdad"
+      },
+      "cifras": [
+       {
+        "texto": "es 40",
+        "valor": 40.1,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.GINI",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Índice de Gini (0 = igualdad total)",
+          "unidad": "0–100",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "de Chile, 43",
+        "valor": 43.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.GINI",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Índice de Gini (0 = igualdad total)",
+          "unidad": "0–100",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "CHL",
+         "anio": 2024
+        }
+       }
+      ],
+      "rotulo": {
+       "texto": "DESIGUALDAD: PERÚ",
+       "dice": "Perú."
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Y la empresa que Chile se guardó tampoco garantiza nada. En 2023, Codelco produjo su menor cantidad de cobre propio desde 1998, con las cifras de la propia empresa. Su peso dentro del cobre chileno lleva décadas bajando.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Chuquicamata mine Chile",
+       "archivo": "File:Mina de Chuquicamata, Calama, Chile, 2016-02-01, DD 121.JPG",
+       "alternativas": [
+        "Chuquicamata open pit",
+        "Codelco Chuquicamata"
+       ],
+       "pie": "Mina de Chuquicamata, Codelco, Calama (2016)",
+       "sangrado": true
+      },
+      "rotulo": {
+       "texto": "CODELCO: LO MENOR DESDE 1998",
+       "dice": "menor"
+      }
+     },
+     {
+      "tipo": "giro",
+      "texto": "En el partido entero, desde 1990, el resultado no favorece a Perú. Lo que produce cada chileno sube un 182 %. Cada peruano, un 155 %. Medida en dólares de 2015, la distancia de hoy es algo mayor que la de 1990.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "El partido entero, 1990–2025",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "CHL",
+         "PER"
+        ],
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$",
+        "desde": 1990,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "CHL",
+        "anio": 2025,
+        "texto": "2025: ×2,2"
+       },
+       "anotaciones": [
+        {
+         "anio": 2013,
+         "texto": "Perú acorta",
+         "dice": "Perú."
+        }
+       ],
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "entero,"
+      },
+      "cifras": [
+       {
+        "texto": "sube un 182 %",
+        "valor": 181.7,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2025
+         },
+         "operacion": "variacion",
+         "pais": "CHL",
+         "anio": 1990,
+         "anioB": 2025
+        }
+       },
+       {
+        "texto": "un 155 %",
+        "valor": 154.6,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2025
+         },
+         "operacion": "variacion",
+         "pais": "PER",
+         "anio": 1990,
+         "anioB": 2025
+        }
+       },
+       {
+        "texto": "algo mayor que la de 1990",
+        "valor": 2.16,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "CHL",
+           "PER"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2025
+         },
+         "operacion": "razon",
+         "pais": "CHL",
+         "paisB": "PER",
+         "anio": 2025
+        }
+       }
+      ],
+      "sellos": [
+       {
+        "texto": "+182 %",
+        "pais": "CHL",
+        "animo": "feliz",
+        "dice": "182"
+       },
+       {
+        "texto": "+155 %",
+        "pais": "PER",
+        "animo": "triste",
+        "dice": "155"
+       }
+      ]
+     },
+     {
+      "tipo": "significado",
+      "texto": "Qué significa esto para alguien que vive en Lima o en Santiago. En tamaño, Perú casi alcanzó a Chile, porque son más y porque tuvo una década en que creció más rápido. Por persona, Chile sigue muy adelante. Perú gana en reparto. Ninguno de los dos se explica por una sola empresa vendida o guardada. Si vives en Lima, la pregunta no es si ya alcanzaron a Chile, sino cuánto tarda eso en llegar a cada persona. Y eso los datos todavía no lo responden.",
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "PER",
+        "CHL"
+       ],
+       "zoom": 2.8,
+       "centro": [
+        -72.0,
+        -24.0
+       ],
+       "etiquetas": [
+        {
+         "texto": "Lima",
+         "en": [
+          -77.03,
+          -12.05
+         ]
+        },
+        {
+         "texto": "Santiago",
+         "en": [
+          -70.65,
+          -33.45
+         ]
+        }
+       ],
+       "viaje": {
+        "desde": "PER",
+        "hasta": "CHL",
+        "dice": "Santiago."
+       }
+      },
+      "rotulo": {
+       "texto": "TAMAÑO NO ES BIENESTAR",
+       "dice": "persona,"
+      }
+     },
+     {
+      "tipo": "reenganche",
+      "texto": "Queda un número."
+     }
+    ]
+   }
+  ],
+  "numeroQueNadieMira": {
+   "texto": "Es 56 %. En 2024, de cada cien dólares que Chile vendió al mundo en bienes, unos 56 fueron minerales y metales. En Perú, que vendió sus minas estatales, unos 48. El que se guardó la minera estatal depende todavía más de lo que sale de la tierra.",
+   "grafico": {
+    "tipo": "comparacion",
+    "titulo": "Minerales y metales en las exportaciones, 2024",
+    "datos": {
+     "fuente": "wdi",
+     "indicador": "TX.VAL.MMTL.ZS.UN",
+     "paises": [
+      "CHL",
+      "PER"
+     ],
+     "etiqueta": "Minerales y metales (% de las exportaciones de bienes)",
+     "unidad": "%",
+     "desde": 2024,
+     "hasta": 2024
+    },
+    "destacar": {
+     "pais": "CHL"
+    },
+    "formato": {
+     "sufijo": " %",
+     "decimales": 1
+    },
+    "dice": "56"
+   },
+   "cifras": [
+    {
+     "texto": "Es 56 %",
+     "valor": 55.7,
+     "calculo": {
+      "datos": {
+       "fuente": "wdi",
+       "indicador": "TX.VAL.MMTL.ZS.UN",
+       "paises": [
+        "PER",
+        "CHL"
+       ],
+       "etiqueta": "Minerales y metales (% de las exportaciones de bienes)",
+       "unidad": "%",
+       "desde": 2000,
+       "hasta": 2024
+      },
+      "operacion": "valor",
+      "pais": "CHL",
+      "anio": 2024
+     }
+    },
+    {
+     "texto": "unos 56 fueron",
+     "valor": 55.7,
+     "calculo": {
+      "datos": {
+       "fuente": "wdi",
+       "indicador": "TX.VAL.MMTL.ZS.UN",
+       "paises": [
+        "PER",
+        "CHL"
+       ],
+       "etiqueta": "Minerales y metales (% de las exportaciones de bienes)",
+       "unidad": "%",
+       "desde": 2000,
+       "hasta": 2024
+      },
+      "operacion": "valor",
+      "pais": "CHL",
+      "anio": 2024
+     }
+    },
+    {
+     "texto": "unos 48",
+     "valor": 47.8,
+     "calculo": {
+      "datos": {
+       "fuente": "wdi",
+       "indicador": "TX.VAL.MMTL.ZS.UN",
+       "paises": [
+        "PER",
+        "CHL"
+       ],
+       "etiqueta": "Minerales y metales (% de las exportaciones de bienes)",
+       "unidad": "%",
+       "desde": 2000,
+       "hasta": 2024
+      },
+      "operacion": "valor",
+      "pais": "PER",
+      "anio": 2024
+     }
+    }
+   ]
+  },
+  "remate": "En tamaño, Perú casi alcanzó a Chile. Por persona, el chileno sigue produciendo casi el doble.",
+  "siguiente": "Perú y Bolivia partieron casi empatados en 1990. Esa comparación ya está en el canal.",
+  "miniatura": {
+   "texto": "¿YA LO ALCANZÓ?"
+  },
+  "fuentes": [
+   {
+    "texto": "Banco Mundial, WDI: PIB por persona en US$ constantes de 2015 (NY.GDP.PCAP.KD) y en PPA (NY.GDP.PCAP.PP.KD), crecimiento por persona (NY.GDP.PCAP.KD.ZG), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD"
+   },
+   {
+    "texto": "Banco Mundial, WDI: inversión extranjera directa (BX.KLT.DINV.WD.GD.ZS), rentas mineras (NY.GDP.MINR.RT.ZS), minerales y metales en exportaciones (TX.VAL.MMTL.ZS.UN), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS"
+   },
+   {
+    "texto": "Banco Mundial, WDI: pobreza con línea de ingreso medio alto (SI.POV.UMIC), Gini (SI.POV.GINI), esperanza de vida (SP.DYN.LE00.IN), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC"
+   },
+   {
+    "texto": "Banco Mundial, WDI: PIB en US$ corrientes (NY.GDP.MKTP.CD) y población (SP.POP.TOTL), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+   },
+   {
+    "texto": "MEF Perú: Decreto Legislativo 674 (1991), crea la COPRI",
+    "url": "https://www.mef.gob.pe/contenidos/inv_privada/normas/inv_priv/D_Leg_674.pdf"
+   },
+   {
+    "texto": "BCN Chile: Ley 21.174 (2019), deroga la Ley Reservada del Cobre",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1136740"
+   },
+   {
+    "texto": "Codelco: historia (nacionalización de 1971, creación en 1976) y resultados 2023",
+    "url": "https://www.codelco.com/historia/prontus_codelco/2011-02-25/103555.html"
+   }
+  ]
+ }
+}
