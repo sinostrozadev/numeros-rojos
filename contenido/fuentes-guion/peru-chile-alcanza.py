@@ -88,7 +88,7 @@ GINI = wdi('SI.POV.GINI', [C, P], 'Índice de Gini (0 = igualdad total)', '0–1
 
 # ------------------------------------------------------------------ gancho y promesa
 gancho = {
-    'texto': ('En 1990, la economía peruana entera valía cuatro quintos de la chilena. En 2025 ya es el 94 %. '
+    'texto': ('En 2000, la economía peruana entera valía dos tercios de la chilena. En 2025 ya es el 94 %. '
               'Perú casi alcanza a Chile. Pero Perú tiene casi 35 millones de habitantes y Chile, menos de 20. '
               'Si repartes esa plata entre la gente, aparece otro marcador. ¿Quién vive mejor?'),
     'rotulo': 'PERÚ: 94 % DE CHILE',
@@ -242,11 +242,12 @@ cap4 = {'titulo': 'El marcador: ¿ya lo alcanzó?', 'escenas': [
                 cifra('un 13 %', 12.9, L14, 'variacion', pais=P, anio=2014, anioB=2025)],
         rotulo={'texto': '12 % CONTRA 13 %', 'dice': 'empate.'}),
     esc('dato',
-        'Primero, el tamaño. Sumado todo, en dólares de cada año, la economía peruana valía el 79 % de la chilena en 1990 y el 66 % en 2000. En 2025 llega al 94 %. En tamaño, Perú casi alcanzó a Chile.',
+        'Primero, el tamaño. Sumado todo, en dólares de cada año, la economía peruana valía el 79 % de la chilena en 1990 y el 66 % en 2000. En 2025 llega al 94 %. Ojo: en dólares de cada año, el número se mueve con las monedas; en 2023 era el 80 %. Aun así, en tamaño, Perú casi alcanzó a Chile.',
         grafico=graf('lineas', 'El tamaño de cada economía, 1990–2025', PIB, 'tamaño.', destacar={'pais': P, 'anio': 2025, 'texto': '2025: 94 %'}, formato={'prefijo': 'US$ '}),
         cifras=[cifra('el 79 %', 0.790, PIB, 'razon', pais=P, paisB=C, anio=1990),
                 cifra('el 66 %', 0.661, PIB, 'razon', pais=P, paisB=C, anio=2000),
-                cifra('llega al 94 %', 0.937, PIB, 'razon', pais=P, paisB=C, anio=2025)],
+                cifra('llega al 94 %', 0.937, PIB, 'razon', pais=P, paisB=C, anio=2025),
+                cifra('era el 80 %', 0.798, PIB, 'razon', pais=P, paisB=C, anio=2023)],
         rotulo={'texto': 'TAMAÑO: CASI EMPATE', 'dice': 'alcanzó'}),
     esc('dato',
         'Pero esa economía se reparte entre casi 35 millones de peruanos, y la chilena, entre menos de 20 millones. Corregido por lo que cuestan las cosas en cada país, en 2025 un chileno produce unos 30.900 dólares al año y un peruano, unos 16.100. Casi el doble.',
@@ -284,9 +285,9 @@ cap4 = {'titulo': 'El marcador: ¿ya lo alcanzó?', 'escenas': [
         cifras=[cifra('sube un 182 %', 181.7, LTOT, 'variacion', pais=C, anio=1990, anioB=2025),
                 cifra('un 155 %', 154.6, LTOT, 'variacion', pais=P, anio=1990, anioB=2025),
                 cifra('algo mayor que la de 1990', 2.16, LTOT, 'razon', pais=C, paisB=P, anio=2025)],
-        sellos=[{'texto': '+182 %', 'pais': C, 'animo': 'feliz', 'dice': '182'}, {'texto': '+155 %', 'pais': P, 'animo': 'triste', 'dice': '155'}]),
+        sellos=[{'texto': '+182 %', 'pais': C, 'dice': '182'}, {'texto': '+155 %', 'pais': P, 'dice': '155'}]),
     esc('significado',
-        'Qué significa esto para alguien que vive en Lima o en Santiago. En tamaño, Perú casi alcanzó a Chile, porque son más y porque tuvo una década en que creció más rápido. Por persona, Chile sigue muy adelante. Perú gana en reparto. Ninguno de los dos se explica por una sola empresa vendida o guardada. Si vives en Lima, la pregunta no es si ya alcanzaron a Chile, sino cuánto tarda eso en llegar a cada persona. Y eso los datos todavía no lo responden.',
+        'Qué significa esto para alguien que vive en Lima o en Santiago. En tamaño, Perú casi alcanzó a Chile: son más, desde 2000 su economía creció más rápido y, en los últimos años, también ayudaron las monedas. Por persona, Chile sigue muy adelante. Perú gana en reparto. Ninguno de los dos se explica por una sola empresa vendida o guardada. Si vives en Lima, el tamaño casi está. Lo que todavía falta es que llegue a cada persona: ahí la distancia sigue siendo de casi el doble.',
         visual=mapa([P, C], zoom=2.8, centro=[-72.0, -24.0], etiquetas=[LIMA, STGO], viaje={'desde': P, 'hasta': C, 'dice': 'Santiago.'}),
         rotulo={'texto': 'TAMAÑO NO ES BIENESTAR', 'dice': 'persona,'}),
     esc('reenganche', 'Queda un número.'),
@@ -324,7 +325,7 @@ props = {
     ],
 }
 
-descripcion = '''¿Ya alcanzó Perú a Chile? En tamaño, casi: en 2025 la economía peruana es el 94 % de la chilena. Por persona, el chileno produce casi el doble. Antes, Ecuador contra Perú: https://youtu.be/hRv0THGMPk4
+descripcion = '''¿Ya alcanzó Perú a Chile? En tamaño, casi: en 2025, en dólares de cada año, la economía peruana es el 94 % de la chilena. Por persona, el chileno produce casi el doble. Antes, Ecuador contra Perú: https://youtu.be/hRv0THGMPk4
 
 Treinta y cinco años de datos del Banco Mundial con la misma vara para los dos: lo que Perú vendió en los noventa, lo que Chile se guardó (Codelco), la década del cobre caro en que Perú acortó distancia, y el marcador de hoy en tamaño, producción por persona, pobreza, salud y desigualdad (donde gana Perú).
 
