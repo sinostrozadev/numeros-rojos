@@ -1,8 +1,8 @@
 {
  "plantilla": "tesis",
  "id": "pendiente-tesis-peru-chile-alcanza",
- "titulo": "Perú casi alcanza a Chile. ¿Quién vive mejor?",
- "descripcion": "¿Ya alcanzó Perú a Chile? En tamaño, casi: en 2025, en dólares de cada año, la economía peruana es el 94 % de la chilena. Por persona, el chileno produce casi el doble. Antes, Ecuador contra Perú: https://youtu.be/hRv0THGMPk4\n\nTreinta y cinco años de datos del Banco Mundial con la misma vara para los dos: lo que Perú vendió en los noventa, lo que Chile se guardó (Codelco), la década del cobre caro en que Perú acortó distancia, y el marcador de hoy en tamaño, producción por persona, pobreza, salud y desigualdad (donde gana Perú).\n\nFuentes:\n- Banco Mundial, WDI (CC BY 4.0): NY.GDP.MKTP.CD, SP.POP.TOTL, NY.GDP.PCAP.KD, NY.GDP.PCAP.PP.KD, BX.KLT.DINV.WD.GD.ZS, NY.GDP.MINR.RT.ZS, TX.VAL.MMTL.ZS.UN, SI.POV.UMIC, SI.POV.GINI, SP.DYN.LE00.IN https://data.worldbank.org\n- MEF Perú, Decreto Legislativo 674 (COPRI, 1991) https://www.mef.gob.pe\n- BCN Chile, Ley 21.174 (2019) https://www.bcn.cl\n- Codelco, historia y resultados 2023 https://www.codelco.com\n\nVoz sintetizada. Guion, gráficos y montaje propios a partir de datos abiertos; fotos de Wikimedia Commons con su crédito abajo.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+ "titulo": "Perú casi alcanza a Chile en tamaño. ¿Quién vive mejor?",
+ "descripcion": "¿Ya alcanzó Perú a Chile? En tamaño, casi: en 2025, en dólares de cada año, la economía peruana es el 94 % de la chilena. Por persona, el chileno produce casi el doble. Antes, Ecuador contra Perú: https://youtu.be/hRv0THGMPk4\n\nTreinta y cinco años de datos del Banco Mundial con la misma vara para los dos: lo que Perú vendió en los noventa, lo que Chile se guardó (Codelco), la década del cobre caro en que Perú acortó distancia, y el marcador de hoy en tamaño, producción por persona, pobreza (con la misma línea del Banco Mundial, US$ 8,30 al día PPA 2021, para los dos; no es la cifra oficial del INEI), salud y desigualdad (donde gana Perú).\n\nFuentes:\n- Banco Mundial, WDI (CC BY 4.0): NY.GDP.MKTP.CD, SP.POP.TOTL, NY.GDP.PCAP.KD, NY.GDP.PCAP.PP.KD, BX.KLT.DINV.WD.GD.ZS, NY.GDP.MINR.RT.ZS, TX.VAL.MMTL.ZS.UN, SI.POV.UMIC, SI.POV.GINI, SP.DYN.LE00.IN https://data.worldbank.org\n- MEF Perú, Decreto Legislativo 674 (COPRI, 1991) https://www.mef.gob.pe\n- BCN Chile, Ley 21.174 (2019) https://www.bcn.cl\n- Codelco, historia y resultados 2023 https://www.codelco.com\n\nVoz sintetizada. Guion, gráficos y montaje propios a partir de datos abiertos; fotos de Wikimedia Commons con su crédito abajo.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
  "hashtags": [
   "#peru",
   "#chile",
@@ -14,7 +14,7 @@
   "id": "pendiente-tesis-peru-chile-alcanza",
   "cabecera": "PERÚ Y CHILE · 1990–2025",
   "gancho": {
-   "texto": "En 2000, la economía peruana entera valía dos tercios de la chilena. En 2025 ya es el 94 %. Perú casi alcanza a Chile. Pero Perú tiene casi 35 millones de habitantes y Chile, menos de 20. Si repartes esa plata entre la gente, aparece otro marcador. ¿Quién vive mejor?",
+   "texto": "En 2000, la economía peruana entera valía dos tercios de la chilena. En 2025 ya es el 94 %. Perú casi alcanza a Chile en tamaño, no por persona. Pero Perú tiene casi 35 millones de habitantes y Chile, menos de 20. Si repartes esa plata entre la gente, aparece otro marcador. ¿Quién vive mejor?",
    "rotulo": "PERÚ: 94 % DE CHILE",
    "visuales": [
     {
@@ -1752,10 +1752,10 @@
      },
      {
       "tipo": "dato",
-      "texto": "En pobreza la distancia es más grande. Con la línea del Banco Mundial de 8,30 dólares al día, en 2024 era pobre el 36 % de los peruanos y menos del 5 % de los chilenos.",
+      "texto": "En pobreza la distancia es más grande. Con la misma línea para los dos, la del Banco Mundial de 8,30 dólares al día en dólares PPA de 2021, en 2024 era pobre el 36 % de los peruanos y menos del 5 % de los chilenos. No es la cifra oficial: el INEI, con la línea peruana, midió 27,6 % ese año.",
       "grafico": {
        "tipo": "comparacion",
-       "titulo": "Pobreza con 8,30 dólares al día, 2024",
+       "titulo": "Pobreza 2024, misma línea: US$ 8,30/día PPA",
        "datos": {
         "fuente": "wdi",
         "indicador": "SI.POV.UMIC",
@@ -1819,8 +1819,32 @@
          "pais": "CHL",
          "anio": 2024
         }
+       },
+       {
+        "texto": "midió 27,6 %",
+        "valor": 27.6,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.NAHC",
+          "paises": [
+           "PER"
+          ],
+          "etiqueta": "Pobreza según la línea oficial de Perú (INEI, % de la población)",
+          "unidad": "%",
+          "desde": 2010,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2024
+        }
        }
-      ]
+      ],
+      "rotulo": {
+       "texto": "MISMA LÍNEA PARA LOS DOS",
+       "dice": "misma"
+      }
      },
      {
       "tipo": "dato",

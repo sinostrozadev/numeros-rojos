@@ -89,7 +89,7 @@ GINI = wdi('SI.POV.GINI', [C, P], 'Índice de Gini (0 = igualdad total)', '0–1
 # ------------------------------------------------------------------ gancho y promesa
 gancho = {
     'texto': ('En 2000, la economía peruana entera valía dos tercios de la chilena. En 2025 ya es el 94 %. '
-              'Perú casi alcanza a Chile. Pero Perú tiene casi 35 millones de habitantes y Chile, menos de 20. '
+              'Perú casi alcanza a Chile en tamaño, no por persona. Pero Perú tiene casi 35 millones de habitantes y Chile, menos de 20. '
               'Si repartes esa plata entre la gente, aparece otro marcador. ¿Quién vive mejor?'),
     'rotulo': 'PERÚ: 94 % DE CHILE',
     'visuales': [
@@ -259,10 +259,12 @@ cap4 = {'titulo': 'El marcador: ¿ya lo alcanzó?', 'escenas': [
                 cifra('Casi el doble', 1.92, PPA, 'razon', pais=C, paisB=P, anio=2025)],
         rotulo={'texto': 'POR PERSONA: CHILE', 'dice': 'doble.'}),
     esc('dato',
-        'En pobreza la distancia es más grande. Con la línea del Banco Mundial de 8,30 dólares al día, en 2024 era pobre el 36 % de los peruanos y menos del 5 % de los chilenos.',
-        grafico=graf('comparacion', 'Pobreza con 8,30 dólares al día, 2024', POBRE24, 'pobreza', destacar={'pais': P}, formato=PCT0),
+        'En pobreza la distancia es más grande. Con la misma línea para los dos, la del Banco Mundial de 8,30 dólares al día en dólares PPA de 2021, en 2024 era pobre el 36 % de los peruanos y menos del 5 % de los chilenos. No es la cifra oficial: el INEI, con la línea peruana, midió 27,6 % ese año.',
+        grafico=graf('comparacion', 'Pobreza 2024, misma línea: US$ 8,30/día PPA', POBRE24, 'pobreza', destacar={'pais': P}, formato=PCT0),
         cifras=[cifra('el 36 %', 36.2, POBRE24, 'valor', pais=P, anio=2024),
-                cifra('menos del 5 %', 4.5, POBRE24, 'valor', pais=C, anio=2024)]),
+                cifra('menos del 5 %', 4.5, POBRE24, 'valor', pais=C, anio=2024),
+                cifra('midió 27,6 %', 27.6, POBRE_NAC, 'valor', pais=P, anio=2024)],
+        rotulo={'texto': 'MISMA LÍNEA PARA LOS DOS', 'dice': 'misma'}),
     esc('dato',
         'En salud también gana Chile. Un chileno nacido en 2024 puede esperar vivir unos 81 años. Un peruano, unos 78.',
         grafico=graf('comparacion', 'Esperanza de vida al nacer, 2024', VIDA, 'salud', destacar={'pais': C}, formato={'decimales': 1, 'sufijo': ' años'}),
@@ -327,7 +329,7 @@ props = {
 
 descripcion = '''¿Ya alcanzó Perú a Chile? En tamaño, casi: en 2025, en dólares de cada año, la economía peruana es el 94 % de la chilena. Por persona, el chileno produce casi el doble. Antes, Ecuador contra Perú: https://youtu.be/hRv0THGMPk4
 
-Treinta y cinco años de datos del Banco Mundial con la misma vara para los dos: lo que Perú vendió en los noventa, lo que Chile se guardó (Codelco), la década del cobre caro en que Perú acortó distancia, y el marcador de hoy en tamaño, producción por persona, pobreza, salud y desigualdad (donde gana Perú).
+Treinta y cinco años de datos del Banco Mundial con la misma vara para los dos: lo que Perú vendió en los noventa, lo que Chile se guardó (Codelco), la década del cobre caro en que Perú acortó distancia, y el marcador de hoy en tamaño, producción por persona, pobreza (con la misma línea del Banco Mundial, US$ 8,30 al día PPA 2021, para los dos; no es la cifra oficial del INEI), salud y desigualdad (donde gana Perú).
 
 Fuentes:
 - Banco Mundial, WDI (CC BY 4.0): NY.GDP.MKTP.CD, SP.POP.TOTL, NY.GDP.PCAP.KD, NY.GDP.PCAP.PP.KD, BX.KLT.DINV.WD.GD.ZS, NY.GDP.MINR.RT.ZS, TX.VAL.MMTL.ZS.UN, SI.POV.UMIC, SI.POV.GINI, SP.DYN.LE00.IN https://data.worldbank.org
@@ -338,7 +340,7 @@ Fuentes:
 Voz sintetizada. Guion, gráficos y montaje propios a partir de datos abiertos; fotos de Wikimedia Commons con su crédito abajo.
 No es asesoría financiera: el video describe lo que muestran los datos.'''
 
-guion = {'plantilla': 'tesis', 'id': ID, 'titulo': 'Perú casi alcanza a Chile. ¿Quién vive mejor?', 'descripcion': descripcion,
+guion = {'plantilla': 'tesis', 'id': ID, 'titulo': 'Perú casi alcanza a Chile en tamaño. ¿Quién vive mejor?', 'descripcion': descripcion,
          'hashtags': ['#peru', '#chile', '#codelco', '#economia', '#datos'], 'props': props}
 
 # ---- chequeo local: cada `dice` es palabra literal de su texto
