@@ -3,7 +3,7 @@
    python3 guion.py > /home/santiago/projects/yt/numeros-rojos/contenido/backlog/tesis-peru-bolivia.json"""
 import json, re, sys
 
-ID = 'pendiente-tesis-peru-bolivia'
+ID = 'pendiente-tesis-bolivia-gas'
 P, B = 'PER', 'BOL'
 
 def wdi(ind, paises, etiqueta, unidad, desde=None, hasta=None):
@@ -94,9 +94,9 @@ RESP = wdi('FI.RES.TOTL.CD', [P], 'Reservas internacionales (US$ corrientes)', '
 
 # ------------------------------------------------------------------ gancho y promesa
 gancho = {
-    'texto': ('La Paz, 1 de mayo de 2006. Evo Morales firma un decreto que dice: «se nacionalizan los recursos naturales hidrocarburíferos del país». '
-              'Ese mismo día, soldados entran a los campos de gas. '
-              'Perú llevaba dieciséis años haciendo lo contrario: abrir su economía y vender empresas del Estado. ¿A quién le fue mejor?'),
+    'texto': ('La Paz, 1 de mayo de 2006. Evo Morales firma el decreto que nacionaliza el gas y el petróleo, y ese mismo día entran soldados a los campos de gas. '
+              'En Perú, el gas de Camisea seguía en manos de un consorcio privado. '
+              'Y Perú llevaba dieciséis años abriendo su economía y vendiendo empresas del Estado. ¿A quién le fue mejor?'),
     'rotulo': 'LA PAZ, 1 DE MAYO DE 2006',
     'visuales': [
         foto('File:Bolivia - La Paz - Plaza Murillo - palazzo del governo.jpg', 'Palacio de Gobierno Plaza Murillo La Paz',
@@ -161,6 +161,13 @@ cap2 = {'titulo': 'Bolivia, 2006: el gas vuelve al Estado', 'escenas': [
     esc('relato',
         'El decreto de mayo de 2006 les da a las petroleras extranjeras un plazo para firmar contratos nuevos con YPFB. Las que no firman, no pueden seguir operando. Firman todas las grandes, y el Estado pasa a quedarse con una parte mucho mayor de lo que deja el gas.',
         visual=iconos([('📜', 'Contratos nuevos con YPFB', 'contratos'), ('⛔', 'Sin contrato, fuera', 'operando.', 'no'), ('🔥', 'Más renta para el Estado', 'Estado')], titulo='Decreto 28701')),
+    esc('relato',
+        'Perú hizo lo contrario. Su gas de Camisea, en Cusco, lo explota desde 2004 un consorcio privado que opera Pluspetrol, con licencia del año 2000. El Estado cobra regalías, y una parte vuelve a Cusco como canon.',
+        visual=mapa([P], zoom=5.2, centro=[-74.5, -12.0], etiquetas=[('Camisea', [-72.94, -11.86]), LIMA], acercar=True, dice='Camisea,'),
+        rotulo={'texto': 'CAMISEA, CUSCO', 'dice': 'Cusco,'}),
+    esc('relato',
+        'Lo incómodo: el gasoducto para llevar ese gas al sur se firmó en 2014, y en 2017 el Estado terminó la concesión. En 2025 seguía pagando la custodia de lo que quedó.',
+        visual=iconos([('🔵', 'Gasoducto al sur, 2014', 'firmó'), ('⛔', 'Concesión terminada en 2017', 'terminó', 'no'), ('🧾', '2025: custodia del Estado', 'custodia')], titulo='Gasoducto Sur Peruano')),
     esc('dato',
         'El momento ayuda. El gas y los minerales suben de precio, y Brasil y Argentina compran gas boliviano. Según el Banco Mundial, en 2012 lo que Bolivia exporta llega a casi la mitad de su economía.',
         fuenteEnVoz=True,
@@ -335,10 +342,13 @@ props = {
         {'texto': 'INE Bolivia (6-I-2026): IPC, variación acumulada de 2025', 'url': URL_INE},
         {'texto': 'Banco Central de Bolivia, RD 88/2026 (26-VI-2026) y NP 15/2026 (30-VII-2026): régimen cambiario flexible', 'url': 'https://www.bcb.gob.bo/webdocs/files_noticias/NP15-30%20JULIO.pdf'},
         {'texto': 'Decreto Supremo 28701 (1-V-2006), nacionalización de los hidrocarburos', 'url': 'https://www.lexivox.org/norms/BO-DS-28701.html'},
+        {'texto': 'Perú, Decreto Supremo 021-2000-EM: contrato de licencia del Lote 88 (Camisea), Pluspetrol como operador', 'url': 'https://cdn.www.gob.pe/uploads/document/file/5981364/5137543-decreto-supremo-n-021-2000-em.pdf'},
+        {'texto': 'Perú, Decreto Supremo 107-2004-EF: explotación comercial del gas de Camisea desde agosto de 2004', 'url': 'https://www.mef.gob.pe/es/por-instrumento/decreto-supremo/1228-d-s-n-107-2004-ef/file'},
+        {'texto': 'Perú, Decreto de Urgencia 007-2025 (El Peruano, 28-VI-2025): bienes del ex Gasoducto Sur Peruano; contrato del 23-VII-2014, terminado por RS 004-2017-EM', 'url': 'https://busquedas.elperuano.pe/dispositivo/NL/2414183-1'},
     ],
 }
 
-descripcion = '''¿Le fue mejor a Perú, que abrió su economía en 1990, o a Bolivia, que nacionalizó los hidrocarburos en 2006?
+descripcion = '''¿Le fue mejor a Bolivia, que nacionalizó el gas en 2006, o a Perú, que abrió su economía en 1990 y no lo nacionalizó? Antes, Ecuador contra Perú: https://youtu.be/hRv0THGMPk4
 
 Del decreto del 1 de mayo de 2006 en La Paz al fujishock de agosto de 1990 en Lima, y treinta y cinco años de datos del Banco Mundial con la misma vara para los dos. En 1990, un peruano y un boliviano producían prácticamente lo mismo por persona; en 2025, el peruano produce casi una vez y media.
 El marcador no es parejo: Perú gana en producción, reservas e inversión; Bolivia redujo más la desigualdad y en 2024 medía menos pobreza con la línea de 8,30 dólares al día. Entre fines de 2014 y fines de 2024, las reservas netas de Bolivia cayeron un 87 %, según su Banco Central.
@@ -352,7 +362,7 @@ Fuentes:
 Voz sintetizada. Guion, gráficos y montaje propios a partir de datos abiertos; fotos de Wikimedia Commons con su crédito abajo.
 No es asesoría financiera: el video describe lo que muestran los datos.'''
 
-guion = {'plantilla': 'tesis', 'id': ID, 'titulo': 'Perú abrió, Bolivia nacionalizó. ¿Quién ganó?', 'descripcion': descripcion,
+guion = {'plantilla': 'tesis', 'id': ID, 'titulo': 'Bolivia nacionalizó el gas y Perú no. ¿Quién ganó?', 'descripcion': descripcion,
          'hashtags': ['#peru', '#bolivia', '#economia', '#nacionalizacion', '#datos'], 'props': props}
 
 # ---- chequeo local: cada `dice` es palabra literal de su texto

@@ -1,0 +1,2462 @@
+{
+ "plantilla": "tesis",
+ "id": "pendiente-tesis-bolivia-gas",
+ "titulo": "Bolivia nacionalizó el gas y Perú no. ¿Quién ganó?",
+ "descripcion": "¿Le fue mejor a Bolivia, que nacionalizó el gas en 2006, o a Perú, que abrió su economía en 1990 y no lo nacionalizó? Antes, Ecuador contra Perú: https://youtu.be/hRv0THGMPk4\n\nDel decreto del 1 de mayo de 2006 en La Paz al fujishock de agosto de 1990 en Lima, y treinta y cinco años de datos del Banco Mundial con la misma vara para los dos. En 1990, un peruano y un boliviano producían prácticamente lo mismo por persona; en 2025, el peruano produce casi una vez y media.\nEl marcador no es parejo: Perú gana en producción, reservas e inversión; Bolivia redujo más la desigualdad y en 2024 medía menos pobreza con la línea de 8,30 dólares al día. Entre fines de 2014 y fines de 2024, las reservas netas de Bolivia cayeron un 87 %, según su Banco Central.\n\nFuentes:\n- Banco Mundial, WDI (CC BY 4.0): NY.GDP.PCAP.PP.KD, NY.GDP.PCAP.KD, NY.GDP.PCAP.KD.ZG, FP.CPI.TOTL.ZG, FI.RES.TOTL.CD, FI.RES.TOTL.MO, PA.NUS.FCRF, SI.POV.UMIC, SI.POV.NAHC, SI.POV.GINI, BX.KLT.DINV.WD.GD.ZS, NE.EXP.GNFS.ZS, NY.GDP.TOTL.RT.ZS, SP.POP.TOTL https://data.worldbank.org\n- Banco Central de Bolivia: CP 5/2026 (RIN 2024 y 2025), Administración de las RIN 2014, RD 88/2026 y NP 15/2026 (régimen cambiario) https://www.bcb.gob.bo\n- INE Bolivia: IPC diciembre de 2025 (6-I-2026) https://www.ine.gob.bo\n- Decreto Supremo 28701 (1-V-2006).\n\nVoz sintetizada. Guion, gráficos y montaje propios a partir de datos abiertos; fotos de Wikimedia Commons con su crédito abajo.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+ "hashtags": [
+  "#peru",
+  "#bolivia",
+  "#economia",
+  "#nacionalizacion",
+  "#datos"
+ ],
+ "props": {
+  "id": "pendiente-tesis-bolivia-gas",
+  "cabecera": "PERÚ Y BOLIVIA · 1990–2025",
+  "gancho": {
+   "texto": "La Paz, 1 de mayo de 2006. Evo Morales firma el decreto que nacionaliza el gas y el petróleo, y ese mismo día entran soldados a los campos de gas. En Perú, el gas de Camisea seguía en manos de un consorcio privado. Y Perú llevaba dieciséis años abriendo su economía y vendiendo empresas del Estado. ¿A quién le fue mejor?",
+   "rotulo": "LA PAZ, 1 DE MAYO DE 2006",
+   "visuales": [
+    {
+     "tipo": "foto",
+     "busqueda": "Palacio de Gobierno Plaza Murillo La Paz",
+     "archivo": "File:Bolivia - La Paz - Plaza Murillo - palazzo del governo.jpg",
+     "alternativas": [
+      "Plaza Murillo La Paz",
+      "Palacio Quemado La Paz"
+     ],
+     "pie": "Palacio de Gobierno, plaza Murillo, La Paz",
+     "sangrado": true
+    },
+    {
+     "tipo": "mapa",
+     "destacar": [
+      "PER",
+      "BOL"
+     ],
+     "zoom": 4.3,
+     "centro": [
+      -71.5,
+      -13.5
+     ],
+     "etiquetas": [
+      {
+       "texto": "Lima",
+       "en": [
+        -77.03,
+        -12.05
+       ]
+      },
+      {
+       "texto": "La Paz",
+       "en": [
+        -68.15,
+        -16.5
+       ]
+      }
+     ],
+     "dice": "Perú"
+    }
+   ]
+  },
+  "promesa": "Mi sospecha es que el marcador depende del año en que lo mires. Bolivia creció rápido justo después del decreto, y Perú también. La voy a poner a prueba con los dos países, con la misma vara, desde 1990 hasta 2025.",
+  "promesaVisual": {
+   "tipo": "foto",
+   "busqueda": "Lake Titicaca reed boats",
+   "archivo": "File:Balsas en el lago Titicaca desde el lado boliviana.jpg",
+   "alternativas": [
+    "Lago Titicaca Puno",
+    "Lake Titicaca Bolivia"
+   ],
+   "pie": "Lago Titicaca, frontera entre Perú y Bolivia",
+   "sangrado": true
+  },
+  "indice": [
+   "Perú, 1990",
+   "Bolivia, 2006",
+   "Sin dólares",
+   "El marcador"
+  ],
+  "estructura": "comparacion",
+  "capitulos": [
+   {
+    "titulo": "Perú, 1990: abrir la economía de golpe",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Primero, la línea de partida. Perú y Bolivia comparten el lago Titicaca y buena parte del altiplano. Perú tiene hoy más de treinta y cuatro millones de habitantes. Bolivia tiene unos doce millones y medio. Por eso no comparo economías enteras, sino lo que produce cada persona.",
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "PER",
+        "BOL"
+       ],
+       "zoom": 4.3,
+       "centro": [
+        -71.5,
+        -13.5
+       ],
+       "etiquetas": [
+        {
+         "texto": "Lima",
+         "en": [
+          -77.03,
+          -12.05
+         ]
+        },
+        {
+         "texto": "Puno",
+         "en": [
+          -70.02,
+          -15.84
+         ]
+        },
+        {
+         "texto": "La Paz",
+         "en": [
+          -68.15,
+          -16.5
+         ]
+        },
+        {
+         "texto": "Santa Cruz",
+         "en": [
+          -63.18,
+          -17.78
+         ]
+        }
+       ],
+       "acercar": true
+      },
+      "cifras": [
+       {
+        "texto": "más de treinta y cuatro millones",
+        "valor": 34576665,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.POP.TOTL",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Población",
+          "unidad": "personas",
+          "desde": 1990,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "unos doce millones y medio",
+        "valor": 12500000,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.POP.TOTL",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Población",
+          "unidad": "personas",
+          "desde": 1990,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2025
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "El Banco Mundial lo mide corrigiendo por lo que cuestan las cosas en cada país. En 1990, un peruano producía unos 6.300 dólares al año. Un boliviano, unos 6.200. Prácticamente lo mismo.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "1990: dos vecinos empatados",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.PP.KD",
+        "paises": [
+         "PER",
+         "BOL"
+        ],
+        "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+        "unidad": "US$",
+        "desde": 1990,
+        "hasta": 1990
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "Banco"
+      },
+      "cifras": [
+       {
+        "texto": "unos 6.300 dólares",
+        "valor": 6316,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.PP.KD",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 1990
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 1990
+        }
+       },
+       {
+        "texto": "unos 6.200",
+        "valor": 6247,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.PP.KD",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 1990
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 1990
+        }
+       },
+       {
+        "texto": "Prácticamente lo mismo",
+        "valor": 1.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.PP.KD",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 1990
+         },
+         "operacion": "razon",
+         "pais": "PER",
+         "paisB": "BOL",
+         "anio": 1990
+        }
+       }
+      ],
+      "rotulo": {
+       "texto": "1990: EMPATE",
+       "dice": "Prácticamente"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Perú llega a 1990 con los precios fuera de control. Ese año, la inflación al consumidor pasa de 7.000 %. El 8 de agosto, el gobierno de Alberto Fujimori sube de golpe los precios que controlaba el Estado. En Lima lo llaman el fujishock.",
+      "grafico": {
+       "tipo": "area",
+       "titulo": "Precios al consumidor en Perú",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "PER"
+        ],
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%",
+        "desde": 1985,
+        "hasta": 1995
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 1990,
+        "texto": "1990: más de 7.000 %"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0,
+        "escala": "log"
+       },
+       "dice": "precios"
+      },
+      "cifras": [
+       {
+        "texto": "pasa de 7.000 %",
+        "valor": 7481.7,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 1985,
+          "hasta": 1995
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 1990
+        }
+       }
+      ],
+      "rotulo": {
+       "texto": "EL FUJISHOCK",
+       "dice": "fujishock."
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Después viene la apertura. Bajan los aranceles, el precio del dólar queda libre y, desde 1991, el Estado pone en venta sus empresas. En 1994, la compañía telefónica estatal pasa a manos de la española Telefónica.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "📦",
+         "texto": "Aranceles más bajos",
+         "dice": "aranceles,"
+        },
+        {
+         "icono": "💵",
+         "texto": "Dólar sin precio fijo",
+         "dice": "dólar"
+        },
+        {
+         "icono": "🏭",
+         "texto": "Empresas del Estado en venta",
+         "dice": "venta"
+        }
+       ],
+       "titulo": "Perú, 1990–1994"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Las minas también cambian de dueño. Una es Cerro Verde, en Arequipa, que pasa a manos privadas en los noventa y hoy es una de las minas de cobre más grandes del país.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Cerro Verde mine Peru",
+       "archivo": "File:Cerro Verde mine Peru.jpg",
+       "alternativas": [
+        "Cerro Verde Arequipa copper mine",
+        "open pit copper mine Peru"
+       ],
+       "pie": "Mina Cerro Verde, Arequipa, Perú",
+       "sangrado": true
+      },
+      "rotulo": {
+       "texto": "CERRO VERDE, AREQUIPA",
+       "dice": "cobre"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Falta la pieza del dinero. La Constitución de 1993 le prohíbe al Banco Central de Reserva prestarle plata al gobierno. El gasto del Estado deja de pagarse imprimiendo billetes. Desde 2006, ese banco lo preside Julio Velarde.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🏦",
+         "texto": "Sin préstamos al gobierno",
+         "dice": "prohíbe",
+         "marca": "no"
+        },
+        {
+         "icono": "🖨️",
+         "texto": "Sin imprimir para gastar",
+         "dice": "imprimiendo"
+        },
+        {
+         "icono": "👤",
+         "texto": "Velarde, desde 2006",
+         "dice": "Velarde."
+        }
+       ],
+       "titulo": "El Banco Central de Reserva"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "La inversión de empresas de afuera llega rápido. En 1994, la que entra a Perú equivale a más del 7 % de su economía, cuando a comienzos de la década casi no llegaba.",
+      "grafico": {
+       "tipo": "barras",
+       "titulo": "Inversión extranjera que entra a Perú",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "BX.KLT.DINV.WD.GD.ZS",
+        "paises": [
+         "PER"
+        ],
+        "etiqueta": "Inversión extranjera directa (% del PIB)",
+        "unidad": "%",
+        "desde": 1988,
+        "hasta": 2000
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 1994
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "inversión"
+      },
+      "cifras": [
+       {
+        "texto": "más del 7 %",
+        "valor": 7.3,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "BX.KLT.DINV.WD.GD.ZS",
+          "paises": [
+           "PER"
+          ],
+          "etiqueta": "Inversión extranjera directa (% del PIB)",
+          "unidad": "%",
+          "desde": 1988,
+          "hasta": 2000
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 1994
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "giro",
+      "texto": "Pero Bolivia no estaba en la vereda de enfrente. En 1985 tuvo su propia hiperinflación, de casi 12.000 %, y abrió su economía con el Decreto 21060. En los noventa entregó a socios privados sus grandes empresas, incluida la petrolera YPFB. En 1999, la inversión extranjera que entraba a Bolivia superaba el 12 % de su economía.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Inversión extranjera, Perú y Bolivia",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "BX.KLT.DINV.WD.GD.ZS",
+        "paises": [
+         "PER",
+         "BOL"
+        ],
+        "etiqueta": "Inversión extranjera directa (% del PIB)",
+        "unidad": "%",
+        "desde": 1985,
+        "hasta": 2005
+       },
+       "destacar": {
+        "pais": "BOL",
+        "anio": 1999,
+        "texto": "1999: Bolivia, más del 12 %"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "Bolivia"
+      },
+      "cifras": [
+       {
+        "texto": "casi 12.000 %",
+        "valor": 11749.6,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 1985,
+          "hasta": 1985
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 1985
+        }
+       },
+       {
+        "texto": "superaba el 12 %",
+        "valor": 12.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "BX.KLT.DINV.WD.GD.ZS",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Inversión extranjera directa (% del PIB)",
+          "unidad": "%",
+          "desde": 1985,
+          "hasta": 2005
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 1999
+        }
+       }
+      ],
+      "mascota": {
+       "pose": "sorpresa",
+       "bocadillo": "¿Bolivia también abrió?",
+       "dice": "vereda"
+      }
+     }
+    ]
+   },
+   {
+    "titulo": "Bolivia, 2006: el gas vuelve al Estado",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "El cambio boliviano llega veinte años después de su ajuste. En octubre de 2003, las protestas contra un plan para exportar gas por un puerto de Chile dejan decenas de muertos en El Alto y La Paz. El presidente renuncia. En diciembre de 2005 gana Evo Morales.",
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "BOL",
+        "CHL"
+       ],
+       "zoom": 5.5,
+       "centro": [
+        -67.5,
+        -17.5
+       ],
+       "etiquetas": [
+        {
+         "texto": "El Alto",
+         "en": [
+          -68.19,
+          -16.51
+         ]
+        },
+        {
+         "texto": "La Paz",
+         "en": [
+          -68.15,
+          -16.5
+         ]
+        },
+        {
+         "texto": "Arica",
+         "en": [
+          -70.31,
+          -18.48
+         ]
+        }
+       ],
+       "acercar": true
+      },
+      "rotulo": {
+       "texto": "EL ALTO, OCTUBRE DE 2003",
+       "dice": "Alto"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "El decreto de mayo de 2006 les da a las petroleras extranjeras un plazo para firmar contratos nuevos con YPFB. Las que no firman, no pueden seguir operando. Firman todas las grandes, y el Estado pasa a quedarse con una parte mucho mayor de lo que deja el gas.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "📜",
+         "texto": "Contratos nuevos con YPFB",
+         "dice": "contratos"
+        },
+        {
+         "icono": "⛔",
+         "texto": "Sin contrato, fuera",
+         "dice": "operando.",
+         "marca": "no"
+        },
+        {
+         "icono": "🔥",
+         "texto": "Más renta para el Estado",
+         "dice": "Estado"
+        }
+       ],
+       "titulo": "Decreto 28701"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Perú hizo lo contrario. Su gas de Camisea, en Cusco, lo explota desde 2004 un consorcio privado que opera Pluspetrol, con licencia del año 2000. El Estado cobra regalías, y una parte vuelve a Cusco como canon.",
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "PER"
+       ],
+       "zoom": 5.2,
+       "centro": [
+        -74.5,
+        -12.0
+       ],
+       "etiquetas": [
+        {
+         "texto": "Camisea",
+         "en": [
+          -72.94,
+          -11.86
+         ]
+        },
+        {
+         "texto": "Lima",
+         "en": [
+          -77.03,
+          -12.05
+         ]
+        }
+       ],
+       "acercar": true,
+       "dice": "Camisea,"
+      },
+      "rotulo": {
+       "texto": "CAMISEA, CUSCO",
+       "dice": "Cusco,"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Lo incómodo: el gasoducto para llevar ese gas al sur se firmó en 2014, y en 2017 el Estado terminó la concesión. En 2025 seguía pagando la custodia de lo que quedó.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🔵",
+         "texto": "Gasoducto al sur, 2014",
+         "dice": "firmó"
+        },
+        {
+         "icono": "⛔",
+         "texto": "Concesión terminada en 2017",
+         "dice": "terminó",
+         "marca": "no"
+        },
+        {
+         "icono": "🧾",
+         "texto": "2025: custodia del Estado",
+         "dice": "custodia"
+        }
+       ],
+       "titulo": "Gasoducto Sur Peruano"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "El momento ayuda. El gas y los minerales suben de precio, y Brasil y Argentina compran gas boliviano. Según el Banco Mundial, en 2012 lo que Bolivia exporta llega a casi la mitad de su economía.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Lo que cada país vende afuera",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NE.EXP.GNFS.ZS",
+        "paises": [
+         "BOL",
+         "PER"
+        ],
+        "etiqueta": "Exportaciones (% del PIB)",
+        "unidad": "%",
+        "desde": 2000,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "BOL",
+        "anio": 2012,
+        "texto": "2012: 47 %"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "momento"
+      },
+      "cifras": [
+       {
+        "texto": "casi la mitad",
+        "valor": 47.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NE.EXP.GNFS.ZS",
+          "paises": [
+           "BOL",
+           "PER"
+          ],
+          "etiqueta": "Exportaciones (% del PIB)",
+          "unidad": "%",
+          "desde": 2000,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2012
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Con esos ingresos, el banco central boliviano junta dólares. Sus reservas pasan de menos de dos mil millones de dólares en 2005 a más de quince mil millones en 2014.",
+      "grafico": {
+       "tipo": "area",
+       "titulo": "Las reservas de Bolivia en el auge",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FI.RES.TOTL.CD",
+        "paises": [
+         "BOL"
+        ],
+        "etiqueta": "Reservas internacionales (US$ corrientes)",
+        "unidad": "US$",
+        "desde": 2000,
+        "hasta": 2014
+       },
+       "destacar": {
+        "pais": "BOL",
+        "anio": 2014
+       },
+       "formato": {
+        "prefijo": "US$ "
+       },
+       "dice": "ingresos,"
+      },
+      "cifras": [
+       {
+        "texto": "menos de dos mil millones",
+        "valor": 1790000000,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FI.RES.TOTL.CD",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Reservas internacionales (US$ corrientes)",
+          "unidad": "US$",
+          "desde": 2000,
+          "hasta": 2014
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2005
+        }
+       },
+       {
+        "texto": "más de quince mil millones",
+        "valor": 15130000000,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FI.RES.TOTL.CD",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Reservas internacionales (US$ corrientes)",
+          "unidad": "US$",
+          "desde": 2000,
+          "hasta": 2014
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2014
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "relato",
+      "texto": "Parte de esa plata se ve en la calle. En 2014 se inaugura Mi Teleférico, que une La Paz con El Alto por el aire. Antes, en 2006 y 2008, habían nacido un bono para escolares y una renta para los mayores de sesenta años.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Mi Teleferico La Paz",
+       "archivo": "File:Línea Roja de Mi Teleférico en La Paz, Bolivia.jpg",
+       "alternativas": [
+        "Mi Teleferico El Alto",
+        "La Paz cable car"
+       ],
+       "pie": "Línea Roja de Mi Teleférico, La Paz",
+       "sangrado": true
+      },
+      "rotulo": {
+       "texto": "MI TELEFÉRICO, 2014",
+       "dice": "Alto"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "La pobreza baja rápido. Con la línea del Banco Mundial de 8,30 dólares al día, corregida por precios, en 2006 era pobre casi el 45 % de los bolivianos. En 2014, menos del 23 %.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Bolivia: pobreza con 8,30 dólares al día",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.UMIC",
+        "paises": [
+         "BOL"
+        ],
+        "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+        "unidad": "% de la población",
+        "desde": 2004,
+        "hasta": 2014
+       },
+       "destacar": {
+        "pais": "BOL",
+        "anio": 2014
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "pobreza"
+      },
+      "cifras": [
+       {
+        "texto": "casi el 45 %",
+        "valor": 44.6,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+          "unidad": "% de la población",
+          "desde": 2004,
+          "hasta": 2014
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2006
+        }
+       },
+       {
+        "texto": "menos del 23 %",
+        "valor": 22.6,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+          "unidad": "% de la población",
+          "desde": 2004,
+          "hasta": 2014
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2014
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "También se achica la distancia entre ricos y pobres. El índice de Gini mide la desigualdad: cero sería que todos ganan lo mismo. En Bolivia cae de casi 57 en 2006 a menos de 48 en 2014.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Desigualdad en Bolivia (Gini)",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.GINI",
+        "paises": [
+         "BOL"
+        ],
+        "etiqueta": "Índice de Gini (0 = igualdad total)",
+        "unidad": "0–100",
+        "desde": 2005,
+        "hasta": 2014
+       },
+       "destacar": {
+        "pais": "BOL"
+       },
+       "formato": {
+        "decimales": 0
+       },
+       "dice": "achica"
+      },
+      "cifras": [
+       {
+        "texto": "de casi 57",
+        "valor": 56.7,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.GINI",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Índice de Gini (0 = igualdad total)",
+          "unidad": "0–100",
+          "desde": 2005,
+          "hasta": 2014
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2006
+        }
+       },
+       {
+        "texto": "a menos de 48",
+        "valor": 47.8,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.GINI",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Índice de Gini (0 = igualdad total)",
+          "unidad": "0–100",
+          "desde": 2005,
+          "hasta": 2014
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2014
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "giro",
+      "texto": "Ahora el otro lado de la cuenta. A Perú también le tocó un auge, el del cobre, y en esos mismos años creció más rápido por persona. Entre 2006 y 2014, lo que produce cada boliviano sube casi un tercio. Lo que produce cada peruano, casi la mitad.",
+      "grafico": {
+       "tipo": "barras",
+       "titulo": "Cuánto subió cada uno, 2006–2014",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "PER",
+         "BOL"
+        ],
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$",
+        "desde": 2006,
+        "hasta": 2014
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "cuenta."
+      },
+      "cifras": [
+       {
+        "texto": "casi un tercio",
+        "valor": 30.6,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 2006,
+          "hasta": 2014
+         },
+         "operacion": "variacion",
+         "pais": "BOL",
+         "anio": 2006,
+         "anioB": 2014
+        }
+       },
+       {
+        "texto": "casi la mitad",
+        "valor": 49.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 2006,
+          "hasta": 2014
+         },
+         "operacion": "variacion",
+         "pais": "PER",
+         "anio": 2006,
+         "anioB": 2014
+        }
+       }
+      ],
+      "mascota": {
+       "pose": "piensa",
+       "bocadillo": "¿Los dos ganaban?",
+       "dice": "cobre,"
+      }
+     },
+     {
+      "tipo": "reenganche",
+      "texto": "Hasta 2014, a los dos les iba bien. Ese año se derrumbó el precio de lo que vendía Bolivia, y el país decidió no tocar su moneda."
+     }
+    ]
+   },
+   {
+    "titulo": "Bolivia sin dólares: de 2014 a la crisis",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Desde noviembre de 2011, el boliviano está fijo frente al dólar: unos 6,9 por cada dólar, durante casi quince años. Para la gente, eso significó precios quietos. Para el banco central, una promesa que había que pagar con reservas.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🔒",
+         "texto": "Cambio fijo desde 2011",
+         "dice": "fijo"
+        },
+        {
+         "icono": "🛒",
+         "texto": "Precios quietos",
+         "dice": "precios"
+        },
+        {
+         "icono": "🏦",
+         "texto": "Se paga con reservas",
+         "dice": "reservas."
+        }
+       ],
+       "titulo": "La moneda boliviana"
+      },
+      "cifras": [
+       {
+        "texto": "unos 6,9 por cada dólar",
+        "valor": 6.91,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "PA.NUS.FCRF",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Tipo de cambio oficial (bolivianos por dólar)",
+          "unidad": "bolivianos",
+          "desde": 2005,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2015
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "El golpe llega en 2015. Según el Banco Mundial, lo que Bolivia gana por sus recursos naturales pasa de un 14 % de su economía en 2011 a menos de 3 % en 2016.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "area",
+       "titulo": "Lo que dejan los recursos naturales a Bolivia",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.TOTL.RT.ZS",
+        "paises": [
+         "BOL"
+        ],
+        "etiqueta": "Rentas de recursos naturales (% del PIB)",
+        "unidad": "%",
+        "desde": 2004,
+        "hasta": 2021
+       },
+       "destacar": {
+        "pais": "BOL",
+        "anio": 2016
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "golpe"
+      },
+      "cifras": [
+       {
+        "texto": "de un 14 %",
+        "valor": 14.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.TOTL.RT.ZS",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Rentas de recursos naturales (% del PIB)",
+          "unidad": "%",
+          "desde": 2004,
+          "hasta": 2021
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2011
+        }
+       },
+       {
+        "texto": "a menos de 3 %",
+        "valor": 2.97,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.TOTL.RT.ZS",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Rentas de recursos naturales (% del PIB)",
+          "unidad": "%",
+          "desde": 2004,
+          "hasta": 2021
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2016
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Entran menos dólares, el cambio sigue quieto y las reservas se van gastando. En 2008 alcanzaban para pagar casi catorce meses de importaciones. En 2023, para un mes y medio.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "¿Para cuántos meses de compras alcanzan?",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FI.RES.TOTL.MO",
+        "paises": [
+         "BOL"
+        ],
+        "etiqueta": "Reservas en meses de importaciones",
+        "unidad": "meses",
+        "desde": 2005,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "BOL",
+        "anio": 2023,
+        "texto": "2023: un mes y medio"
+       },
+       "formato": {
+        "decimales": 1
+       },
+       "dice": "dólares,"
+      },
+      "cifras": [
+       {
+        "texto": "casi catorce meses",
+        "valor": 13.9,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FI.RES.TOTL.MO",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Reservas en meses de importaciones",
+          "unidad": "meses",
+          "desde": 2005,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2008
+        }
+       },
+       {
+        "texto": "para un mes y medio",
+        "valor": 1.5,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FI.RES.TOTL.MO",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Reservas en meses de importaciones",
+          "unidad": "meses",
+          "desde": 2005,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2023
+        }
+       }
+      ],
+      "sellos": [
+       {
+        "texto": "1,5 MESES",
+        "pais": "BOL",
+        "animo": "triste",
+        "dice": "mes"
+       }
+      ]
+     },
+     {
+      "tipo": "giro",
+      "texto": "Ojo con un matiz. Mientras hubo reservas, la moneda fija sí dio precios más quietos que en Perú. Entre 2015 y 2024, la inflación de Bolivia promedió 2,6 % al año. La de Perú, 3,7 %. En 2022, Bolivia marcó 1,7 % y Perú más de 8 %.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Precios al consumidor, 2015–2024",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "PER",
+         "BOL"
+        ],
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%",
+        "desde": 2015,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "BOL",
+        "anio": 2022,
+        "texto": "2022"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "matiz."
+      },
+      "cifras": [
+       {
+        "texto": "promedió 2,6 % al año",
+        "valor": 2.57,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 2015,
+          "hasta": 2024
+         },
+         "operacion": "promedio",
+         "pais": "BOL"
+        }
+       },
+       {
+        "texto": "La de Perú, 3,7 %",
+        "valor": 3.68,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 2015,
+          "hasta": 2024
+         },
+         "operacion": "promedio",
+         "pais": "PER"
+        }
+       },
+       {
+        "texto": "Bolivia marcó 1,7 %",
+        "valor": 1.7,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 2015,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2022
+        }
+       },
+       {
+        "texto": "Perú más de 8 %",
+        "valor": 8.3,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 2015,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2022
+        }
+       }
+      ],
+      "rotulo": {
+       "texto": "2,6 % CONTRA 3,7 %",
+       "dice": "promedió"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Desde 2023 los dólares escasean. Los bancos limitan cuánto se puede sacar o enviar afuera, aparece un precio paralelo y en varias ciudades hay filas para cargar diésel.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🏧",
+         "texto": "Dólares racionados",
+         "dice": "limitan",
+         "marca": "no"
+        },
+        {
+         "icono": "💱",
+         "texto": "Un precio paralelo",
+         "dice": "paralelo"
+        },
+        {
+         "icono": "⛽",
+         "texto": "Filas por diésel",
+         "dice": "diésel."
+        }
+       ],
+       "titulo": "Bolivia, desde 2023"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Y los precios se sueltan. El Instituto Nacional de Estadística de Bolivia informó el 6 de enero de 2026 que los precios al consumidor subieron un 20,4 % durante 2025. Medida como promedio del año, casi un 20 %. En Perú, ese año, fue de 1,5 %.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Precios al consumidor, 2015–2025",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "PER",
+         "BOL"
+        ],
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%",
+        "desde": 2015,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "BOL",
+        "anio": 2025,
+        "texto": "2025"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "sueltan."
+      },
+      "cifras": [
+       {
+        "texto": "subieron un 20,4 %",
+        "valor": 20.4,
+        "calculo": {
+         "datos": {
+          "fuente": "manual",
+          "indicador": "ipc-ine-bolivia-2025",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "IPC Bolivia, variación acumulada del año (%)",
+          "unidad": "%",
+          "valores": {
+           "BOL": [
+            [
+             2025,
+             20.4
+            ]
+           ]
+          },
+          "fuenteTexto": "INE Bolivia: IPC, variación acumulada enero–diciembre de 2025 (6-I-2026)",
+          "fuenteUrl": "https://www.ine.gob.bo/index.php/el-indice-de-precios-al-consumidor-registro-una-variacion-positiva-en-diciembre-2025/"
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "casi un 20 %",
+        "valor": 19.5,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 2015,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "fue de 1,5 %",
+        "valor": 1.53,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 2015,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2025
+        }
+       }
+      ],
+      "sellos": [
+       {
+        "texto": "20,4 %",
+        "pais": "BOL",
+        "animo": "triste",
+        "dice": "subieron"
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "La producción también se resiente. En 2024 y 2025, lo que produce cada boliviano cae dos años seguidos: un 2,5 % y casi un 3 %. Frente a 2019, ya es un 8 % menos.",
+      "grafico": {
+       "tipo": "barras",
+       "titulo": "Bolivia: producción por persona, % anual",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD.ZG",
+        "paises": [
+         "BOL"
+        ],
+        "etiqueta": "Producción por persona (% anual)",
+        "unidad": "%",
+        "desde": 2015,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "BOL",
+        "anio": 2025
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "producción"
+      },
+      "cifras": [
+       {
+        "texto": "un 2,5 %",
+        "valor": -2.5,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD.ZG",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Producción por persona (% anual)",
+          "unidad": "%",
+          "desde": 2015,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "casi un 3 %",
+        "valor": -2.9,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD.ZG",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Producción por persona (% anual)",
+          "unidad": "%",
+          "desde": 2015,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "un 8 % menos",
+        "valor": -7.8,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$",
+          "desde": 2019,
+          "hasta": 2025
+         },
+         "operacion": "variacion",
+         "pais": "BOL",
+         "anio": 2019,
+         "anioB": 2025
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Con su propia línea de pobreza, la que define cada país, Bolivia pasa de 38 % en 2024 a casi 45 % en 2025. Parte de lo que se ganó en el auge se está perdiendo.",
+      "grafico": {
+       "tipo": "area",
+       "titulo": "Bolivia: pobreza con su línea nacional",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.NAHC",
+        "paises": [
+         "BOL"
+        ],
+        "etiqueta": "Pobreza (línea nacional de cada país)",
+        "unidad": "% de la población",
+        "desde": 2016,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "BOL",
+        "anio": 2025
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "pobreza,"
+      },
+      "cifras": [
+       {
+        "texto": "de 38 %",
+        "valor": 38.1,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.NAHC",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Pobreza (línea nacional de cada país)",
+          "unidad": "% de la población",
+          "desde": 2016,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "a casi 45 %",
+        "valor": 44.7,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.NAHC",
+          "paises": [
+           "BOL"
+          ],
+          "etiqueta": "Pobreza (línea nacional de cada país)",
+          "unidad": "% de la población",
+          "desde": 2016,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2025
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "relato",
+      "texto": "A fines de junio de 2026, el Banco Central de Bolivia deja el cambio fijo y pasa a uno flexible: el precio oficial del dólar se calcula cada día con lo que se transa en los bancos. Lo que haga ese cambio todavía no aparece en los datos anuales.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Banco Central de Bolivia La Paz",
+       "archivo": "File:Banco Central de Bolivia, La Paz.jpg",
+       "alternativas": [
+        "Banco Central de Bolivia building",
+        "La Paz Bolivia central bank"
+       ],
+       "pie": "Banco Central de Bolivia, La Paz",
+       "sangrado": true
+      },
+      "rotulo": {
+       "texto": "FIN DEL CAMBIO FIJO, 2026",
+       "dice": "flexible:"
+      }
+     },
+     {
+      "tipo": "reenganche",
+      "texto": "Con todo esto sobre la mesa, toca el marcador. Y no todas las categorías las gana el mismo país."
+     }
+    ]
+   },
+   {
+    "titulo": "Perú contra Bolivia: el marcador con datos",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Para el marcador uso datos del Banco Mundial, con la misma vara para los dos, desde 1990, cuando partían empatados. Miro producción, precios, colchón de dólares, inversión y pobreza.",
+      "fuenteEnVoz": true,
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🏭",
+         "texto": "Producción",
+         "dice": "producción,"
+        },
+        {
+         "icono": "🛒",
+         "texto": "Precios",
+         "dice": "precios,"
+        },
+        {
+         "icono": "💵",
+         "texto": "Colchón de dólares",
+         "dice": "colchón"
+        },
+        {
+         "icono": "📈",
+         "texto": "Inversión",
+         "dice": "inversión"
+        },
+        {
+         "icono": "🧺",
+         "texto": "Pobreza",
+         "dice": "pobreza."
+        }
+       ],
+       "titulo": "El marcador"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Primero, producción por persona, corregida por precios. Las líneas se separan desde comienzos de los dos mil. En 2025, un peruano produce unos 16.100 dólares al año. Un boliviano, unos 11.000. Casi una vez y media.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Producción por persona, 1990–2025",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.PP.KD",
+        "paises": [
+         "PER",
+         "BOL"
+        ],
+        "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+        "unidad": "US$",
+        "desde": 1990,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "anotaciones": [
+        {
+         "anio": 1990,
+         "texto": "1990: empate",
+         "dice": "separan"
+        },
+        {
+         "anio": 2025,
+         "texto": "2025: ×1,46",
+         "dice": "media."
+        }
+       ],
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "producción"
+      },
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Lima Peru skyline Miraflores",
+       "archivo": "File:Lima, Peru City -- Skyline (Miraflores).jpg",
+       "alternativas": [
+        "Miraflores Skyline Lima Peru",
+        "Lima Peru coast skyline"
+       ],
+       "pie": "Lima, Perú (2013)",
+       "sangrado": true
+      },
+      "disposicion": "dividido",
+      "cifras": [
+       {
+        "texto": "unos 16.100 dólares",
+        "valor": 16079,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.PP.KD",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "unos 11.000",
+        "valor": 11000,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.PP.KD",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "Casi una vez y media",
+        "valor": 1.46,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.PP.KD",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+          "unidad": "US$",
+          "desde": 1990,
+          "hasta": 2025
+         },
+         "operacion": "razon",
+         "pais": "PER",
+         "paisB": "BOL",
+         "anio": 2025
+        }
+       }
+      ],
+      "sellos": [
+       {
+        "texto": "×1,46",
+        "pais": "PER",
+        "animo": "feliz",
+        "dice": "Casi"
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "En precios, sumando los veinte años desde el decreto, de 2006 a 2025, la inflación promedio de Bolivia da 5,2 % anual. La de Perú, 3,3 %.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "Inflación promedio, 2006–2025",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "PER",
+         "BOL"
+        ],
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%",
+        "desde": 2006,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "precios,"
+      },
+      "cifras": [
+       {
+        "texto": "5,2 % anual",
+        "valor": 5.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 2006,
+          "hasta": 2025
+         },
+         "operacion": "promedio",
+         "pais": "BOL"
+        }
+       },
+       {
+        "texto": "Perú, 3,3 %",
+        "valor": 3.28,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Inflación (precios al consumidor, % anual)",
+          "unidad": "%",
+          "desde": 2006,
+          "hasta": 2025
+         },
+         "operacion": "promedio",
+         "pais": "PER"
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "En colchón de dólares, la distancia es grande. En 2024, las reservas de Perú alcanzaban para pagar más de diez meses de importaciones. Las de Bolivia, para menos de dos.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "2024: meses de compras que cubren las reservas",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FI.RES.TOTL.MO",
+        "paises": [
+         "PER",
+         "BOL"
+        ],
+        "etiqueta": "Reservas en meses de importaciones",
+        "unidad": "meses",
+        "desde": 2024,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "decimales": 1
+       },
+       "dice": "colchón"
+      },
+      "cifras": [
+       {
+        "texto": "más de diez meses",
+        "valor": 10.5,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FI.RES.TOTL.MO",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Reservas en meses de importaciones",
+          "unidad": "meses",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "para menos de dos",
+        "valor": 1.8,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FI.RES.TOTL.MO",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Reservas en meses de importaciones",
+          "unidad": "meses",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2024
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "La inversión de afuera cuenta algo parecido. Entre 2015 y 2024, la que entró a Perú promedió casi un 3 % de su economía cada año. La que entró a Bolivia, menos de medio punto.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Inversión extranjera, 2015–2024",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "BX.KLT.DINV.WD.GD.ZS",
+        "paises": [
+         "PER",
+         "BOL"
+        ],
+        "etiqueta": "Inversión extranjera directa (% del PIB)",
+        "unidad": "%",
+        "desde": 2015,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "BOL"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "inversión"
+      },
+      "cifras": [
+       {
+        "texto": "casi un 3 %",
+        "valor": 2.85,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "BX.KLT.DINV.WD.GD.ZS",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Inversión extranjera directa (% del PIB)",
+          "unidad": "%",
+          "desde": 2015,
+          "hasta": 2024
+         },
+         "operacion": "promedio",
+         "pais": "PER"
+        }
+       },
+       {
+        "texto": "menos de medio punto",
+        "valor": 0.41,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "BX.KLT.DINV.WD.GD.ZS",
+          "paises": [
+           "PER",
+           "BOL"
+          ],
+          "etiqueta": "Inversión extranjera directa (% del PIB)",
+          "unidad": "%",
+          "desde": 2015,
+          "hasta": 2024
+         },
+         "operacion": "promedio",
+         "pais": "BOL"
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "giro",
+      "texto": "En pobreza, el marcador se da vuelta. Con la misma línea de 8,30 dólares al día, en 2024 era pobre el 17 % de los bolivianos y el 36 % de los peruanos. Desde 2006, el Gini de Bolivia cayó casi 16 puntos. El de Perú, unos 10.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "2024: pobreza con 8,30 dólares al día",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.UMIC",
+        "paises": [
+         "BOL",
+         "PER"
+        ],
+        "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+        "unidad": "% de la población",
+        "desde": 2024,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "BOL"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "pobreza,"
+      },
+      "cifras": [
+       {
+        "texto": "el 17 %",
+        "valor": 17.4,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "BOL",
+           "PER"
+          ],
+          "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+          "unidad": "% de la población",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "BOL",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "el 36 %",
+        "valor": 36.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "BOL",
+           "PER"
+          ],
+          "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+          "unidad": "% de la población",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "cayó casi 16 puntos",
+        "valor": -15.8,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.GINI",
+          "paises": [
+           "BOL",
+           "PER"
+          ],
+          "etiqueta": "Índice de Gini (0 = igualdad total)",
+          "unidad": "0–100",
+          "desde": 2006,
+          "hasta": 2024
+         },
+         "operacion": "diferencia",
+         "pais": "BOL",
+         "anio": 2006,
+         "anioB": 2024
+        }
+       },
+       {
+        "texto": "unos 10",
+        "valor": -10.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.GINI",
+          "paises": [
+           "BOL",
+           "PER"
+          ],
+          "etiqueta": "Índice de Gini (0 = igualdad total)",
+          "unidad": "0–100",
+          "desde": 2006,
+          "hasta": 2024
+         },
+         "operacion": "diferencia",
+         "pais": "PER",
+         "anio": 2006,
+         "anioB": 2024
+        }
+       }
+      ],
+      "sellos": [
+       {
+        "texto": "17 %",
+        "pais": "BOL",
+        "animo": "feliz",
+        "dice": "vuelta."
+       }
+      ],
+      "mascota": {
+       "pose": "sorpresa",
+       "bocadillo": "¿Menos pobreza en Bolivia?",
+       "dice": "bolivianos"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Con producción tan distinta, no sé explicarlo del todo. Una parte puede estar en cómo cada encuesta mide precios e ingresos. Y Perú tampoco tiene la pobreza resuelta: con su propia línea, pasó de 20 % en 2019 a casi 26 % en 2025.",
+      "grafico": {
+       "tipo": "area",
+       "titulo": "Perú: pobreza con su línea nacional",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.NAHC",
+        "paises": [
+         "PER"
+        ],
+        "etiqueta": "Pobreza (línea nacional de cada país)",
+        "unidad": "% de la población",
+        "desde": 2015,
+        "hasta": 2025
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 2025
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "producción"
+      },
+      "cifras": [
+       {
+        "texto": "de 20 %",
+        "valor": 20.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.NAHC",
+          "paises": [
+           "PER"
+          ],
+          "etiqueta": "Pobreza (línea nacional de cada país)",
+          "unidad": "% de la población",
+          "desde": 2015,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2019
+        }
+       },
+       {
+        "texto": "a casi 26 %",
+        "valor": 25.7,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.NAHC",
+          "paises": [
+           "PER"
+          ],
+          "etiqueta": "Pobreza (línea nacional de cada país)",
+          "unidad": "% de la población",
+          "desde": 2015,
+          "hasta": 2025
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2025
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "significado",
+      "texto": "Lo que me llevo, para alguien en La Paz o en Lima. Perú ganó en producción, en reservas y en inversión, y tiene más colchón para un mal año. Bolivia, en su década de gas caro, bajó la desigualdad más que Perú y en 2024 medía menos pobreza con la misma línea. Lo difícil fue sostenerlo cuando el gas se abarató, con la moneda fija y las reservas gastándose. Los dos vivieron de lo que sacaban del suelo, cobre en un caso y gas en el otro. Lo que muestran los datos es quién llegó a 2025 con colchón.",
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "PER",
+        "BOL"
+       ],
+       "zoom": 4.3,
+       "centro": [
+        -71.5,
+        -13.5
+       ],
+       "etiquetas": [
+        {
+         "texto": "La Paz",
+         "en": [
+          -68.15,
+          -16.5
+         ]
+        },
+        {
+         "texto": "Lima",
+         "en": [
+          -77.03,
+          -12.05
+         ]
+        }
+       ],
+       "viaje": {
+        "desde": "BOL",
+        "hasta": "PER",
+        "dice": "Lima."
+       }
+      },
+      "rotulo": {
+       "texto": "PRODUCCIÓN CONTRA REPARTO",
+       "dice": "desigualdad"
+      }
+     },
+     {
+      "tipo": "reenganche",
+      "texto": "Queda un número."
+     }
+    ]
+   }
+  ],
+  "numeroQueNadieMira": {
+   "texto": "Es 87 %. Eso cayeron las reservas netas de Bolivia entre fines de 2014 y fines de 2024, según su Banco Central. En 2025 se recuperaron en parte, sobre todo porque subió el precio del oro que guarda. Las reservas totales de Perú, con la cuenta del Banco Mundial, crecieron un 27 % en esos diez años.",
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Reservas netas de Bolivia (millones de US$)",
+    "datos": {
+     "fuente": "manual",
+     "indicador": "rin-bcb",
+     "paises": [
+      "BOL"
+     ],
+     "etiqueta": "Reservas internacionales netas del BCB (millones de US$, cierre de año)",
+     "unidad": "millones de US$",
+     "valores": {
+      "BOL": [
+       [
+        2014,
+        15122.8
+       ],
+       [
+        2024,
+        1976.5
+       ],
+       [
+        2025,
+        3713.2
+       ]
+      ]
+     },
+     "fuenteTexto": "Banco Central de Bolivia: RIN al cierre de 2014, 2024 y 2025 (CP 5/2026, 5-II-2026)",
+     "fuenteUrl": "https://www.bcb.gob.bo/webdocs/11_comunicados/5feb26%20CP%205%20RI%20%282%29.pdf"
+    },
+    "destacar": {
+     "pais": "BOL",
+     "anio": 2024
+    },
+    "anotaciones": [
+     {
+      "anio": 2024,
+      "texto": "2024: −87 %",
+      "dice": "2024,"
+     },
+     {
+      "anio": 2025,
+      "texto": "2025: sube el oro",
+      "dice": "oro"
+     }
+    ],
+    "formato": {
+     "prefijo": "US$ ",
+     "decimales": 0
+    },
+    "dice": "87"
+   },
+   "cifras": [
+    {
+     "texto": "Es 87 %",
+     "valor": -86.9,
+     "calculo": {
+      "datos": {
+       "fuente": "manual",
+       "indicador": "rin-bcb",
+       "paises": [
+        "BOL"
+       ],
+       "etiqueta": "Reservas internacionales netas del BCB (millones de US$, cierre de año)",
+       "unidad": "millones de US$",
+       "valores": {
+        "BOL": [
+         [
+          2014,
+          15122.8
+         ],
+         [
+          2024,
+          1976.5
+         ],
+         [
+          2025,
+          3713.2
+         ]
+        ]
+       },
+       "fuenteTexto": "Banco Central de Bolivia: RIN al cierre de 2014, 2024 y 2025 (CP 5/2026, 5-II-2026)",
+       "fuenteUrl": "https://www.bcb.gob.bo/webdocs/11_comunicados/5feb26%20CP%205%20RI%20%282%29.pdf"
+      },
+      "operacion": "variacion",
+      "pais": "BOL",
+      "anio": 2014,
+      "anioB": 2024
+     }
+    },
+    {
+     "texto": "crecieron un 27 %",
+     "valor": 26.7,
+     "calculo": {
+      "datos": {
+       "fuente": "wdi",
+       "indicador": "FI.RES.TOTL.CD",
+       "paises": [
+        "PER"
+       ],
+       "etiqueta": "Reservas internacionales (US$ corrientes)",
+       "unidad": "US$",
+       "desde": 2014,
+       "hasta": 2024
+      },
+      "operacion": "variacion",
+      "pais": "PER",
+      "anio": 2014,
+      "anioB": 2024
+     }
+    }
+   ]
+  },
+  "remate": "Perú ganó en producción y en reservas. Bolivia ganó en reparto, hasta que le faltaron los dólares.",
+  "siguiente": "Chile y Perú venden cobre al mismo mundo y comparten frontera. ¿Por qué a uno le rinde más que al otro?",
+  "miniatura": {
+   "texto": "¿QUIÉN GANÓ?"
+  },
+  "fuentes": [
+   {
+    "texto": "Banco Mundial, WDI: PIB por persona en PPA (NY.GDP.PCAP.PP.KD) y en US$ de 2015 (NY.GDP.PCAP.KD), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD"
+   },
+   {
+    "texto": "Banco Mundial, WDI: inflación (FP.CPI.TOTL.ZG), reservas (FI.RES.TOTL.CD, FI.RES.TOTL.MO), tipo de cambio (PA.NUS.FCRF), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/FI.RES.TOTL.MO"
+   },
+   {
+    "texto": "Banco Mundial, WDI: pobreza (SI.POV.UMIC, SI.POV.NAHC), Gini (SI.POV.GINI), inversión extranjera, exportaciones y rentas de recursos, CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC"
+   },
+   {
+    "texto": "Banco Central de Bolivia, CP 5/2026 (5-II-2026): RIN al cierre de 2025 y 2024",
+    "url": "https://www.bcb.gob.bo/webdocs/11_comunicados/5feb26%20CP%205%20RI%20%282%29.pdf"
+   },
+   {
+    "texto": "Banco Central de Bolivia, Administración de las RIN 2014: RIN al 31-XII-2014",
+    "url": "https://www.bcb.gob.bo/webdocs/files_noticias/Adm_RIN%202014.pdf"
+   },
+   {
+    "texto": "INE Bolivia (6-I-2026): IPC, variación acumulada de 2025",
+    "url": "https://www.ine.gob.bo/index.php/el-indice-de-precios-al-consumidor-registro-una-variacion-positiva-en-diciembre-2025/"
+   },
+   {
+    "texto": "Banco Central de Bolivia, RD 88/2026 (26-VI-2026) y NP 15/2026 (30-VII-2026): régimen cambiario flexible",
+    "url": "https://www.bcb.gob.bo/webdocs/files_noticias/NP15-30%20JULIO.pdf"
+   },
+   {
+    "texto": "Decreto Supremo 28701 (1-V-2006), nacionalización de los hidrocarburos",
+    "url": "https://www.lexivox.org/norms/BO-DS-28701.html"
+   },
+   {
+    "texto": "Perú, Decreto Supremo 021-2000-EM: contrato de licencia del Lote 88 (Camisea), Pluspetrol como operador",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/5981364/5137543-decreto-supremo-n-021-2000-em.pdf"
+   },
+   {
+    "texto": "Perú, Decreto Supremo 107-2004-EF: explotación comercial del gas de Camisea desde agosto de 2004",
+    "url": "https://www.mef.gob.pe/es/por-instrumento/decreto-supremo/1228-d-s-n-107-2004-ef/file"
+   },
+   {
+    "texto": "Perú, Decreto de Urgencia 007-2025 (El Peruano, 28-VI-2025): bienes del ex Gasoducto Sur Peruano; contrato del 23-VII-2014, terminado por RS 004-2017-EM",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2414183-1"
+   }
+  ]
+ }
+}
