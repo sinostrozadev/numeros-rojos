@@ -1,17 +1,17 @@
 {
   "fecha": "2026-12-16",
-  "generadoEn": "2026-12-16T04:34:01.401Z",
+  "generadoEn": "2026-12-16T19:41:22.432Z",
   "fuente": "Data API v3 + YouTube Analytics API v2 (metricas.yml)",
   "nota": "Analytics llega con 1–2 días de retraso; \"hoy\" no está. Impresiones y CTR NO salen por esta API (solo Studio).",
   "canal": {
     "id": "UC8uOwislkGbnnfoqsJ_FgAw",
     "titulo": "En Números Rojos",
-    "suscriptores": 90,
-    "vistas": 75149,
-    "videos": 50
+    "suscriptores": 92,
+    "vistas": 77919,
+    "videos": 51
   },
   "ypp": {
-    "suscriptores": 90,
+    "suscriptores": 92,
     "metaSuscriptores": 1000,
     "horasLargos365": 2283,
     "metaHoras": 4000,
@@ -230,8 +230,8 @@
     },
     {
       "day": "2026-12-12",
-      "views": 14766,
-      "estimatedMinutesWatched": 51102,
+      "views": 14724,
+      "estimatedMinutesWatched": 50971,
       "subscribersGained": 23,
       "subscribersLost": 0
     },
@@ -246,33 +246,33 @@
   "trafico28": [
     {
       "insightTrafficSourceType": "SUBSCRIBER",
-      "views": 38906,
-      "estimatedMinutesWatched": 85594
+      "views": 38964,
+      "estimatedMinutesWatched": 85927
     },
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 8604,
+      "views": 8605,
       "estimatedMinutesWatched": 1556
     },
     {
       "insightTrafficSourceType": "RELATED_VIDEO",
-      "views": 6741,
-      "estimatedMinutesWatched": 46406
+      "views": 6817,
+      "estimatedMinutesWatched": 46914
     },
     {
       "insightTrafficSourceType": "NO_LINK_OTHER",
-      "views": 505,
-      "estimatedMinutesWatched": 2673
+      "views": 329,
+      "estimatedMinutesWatched": 1688
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 314,
-      "estimatedMinutesWatched": 303
+      "views": 312,
+      "estimatedMinutesWatched": 291
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 213,
-      "estimatedMinutesWatched": 688
+      "views": 214,
+      "estimatedMinutesWatched": 713
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
@@ -303,11 +303,11 @@
   "porVideo28": [
     {
       "video": "hRv0THGMPk4",
-      "views": 46108,
-      "estimatedMinutesWatched": 134715,
+      "views": 46066,
+      "estimatedMinutesWatched": 134584,
       "averageViewDuration": 348,
       "averageViewPercentage": 48.81,
-      "subscribersGained": 53,
+      "subscribersGained": 55,
       "likes": 203,
       "comments": 30,
       "shares": 20
@@ -832,15 +832,26 @@
   ],
   "videos": [
     {
+      "id": "l-0E0wkMBd0",
+      "titulo": "Perú tiene banco central autónomo. ¿Se nota en los precios?",
+      "publicado": "2026-12-16T16:00:08Z",
+      "duracion": "PT44S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 121,
+      "likes": 2,
+      "comentarios": 0
+    },
+    {
       "id": "3zvq8JBgSpM",
       "titulo": "Bolivia nacionalizó el gas y Perú no. ¿Quién ganó?",
       "publicado": "2026-12-15T22:00:04Z",
       "duracion": "PT11M36S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 17,
-      "likes": 1,
-      "comentarios": 0
+      "vistas": 91,
+      "likes": 3,
+      "comentarios": 2
     },
     {
       "id": "GHKEowWs0_A",
@@ -849,8 +860,8 @@
       "duracion": "PT53S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 814,
-      "likes": 7,
+      "vistas": 1051,
+      "likes": 10,
       "comentarios": 0
     },
     {
@@ -860,20 +871,9 @@
       "duracion": "PT42S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 93,
+      "vistas": 96,
       "likes": 0,
       "comentarios": 1
-    },
-    {
-      "id": "l-0E0wkMBd0",
-      "titulo": "Perú tiene banco central autónomo. ¿Se nota en los precios?",
-      "publicado": "2026-12-14T06:14:46Z",
-      "duracion": "PT44S",
-      "privacidad": "private",
-      "publishAt": "2026-12-16T16:00:00Z",
-      "vistas": 0,
-      "likes": 0,
-      "comentarios": 0
     },
     {
       "id": "-YjLB2KgTIY",
@@ -959,7 +959,7 @@
       "duracion": "PT44S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 203,
+      "vistas": 205,
       "likes": 0,
       "comentarios": 1
     },
@@ -992,9 +992,9 @@
       "duracion": "PT11M55S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 63713,
-      "likes": 305,
-      "comentarios": 114
+      "vistas": 66221,
+      "likes": 329,
+      "comentarios": 124
     },
     {
       "id": "PLp9KjKuZ88",
@@ -1058,7 +1058,7 @@
       "duracion": "PT49S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 185,
+      "vistas": 188,
       "likes": 0,
       "comentarios": 1
     },
