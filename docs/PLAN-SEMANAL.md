@@ -1,5 +1,8 @@
 # En Números Rojos — Plan semanal (rodante)
 
+> **Desde 2026-12-17: lo que está en `contenido/semana/` lo sube SOLO la nube (GitHub Actions). Las sesiones locales no lo suben por Studio.** Lo aprobado se programa en el acto, con plan B fechado (ver `CLAUDE.md`).
+
+
 > **2026-11-15 (agente de producción):** semana 16→22 producida y programada; ids verificados en YouTube/Studio según la tabla JSON. Revisor independiente aplicado a cada guion (veredictos en `salida/revisiones/guiones/`).
 
 > Actualizado **2026-11-06 09:10** (America/Santiago) por Claude (agente de documentación). Método: skill global `plan-semanal`.
