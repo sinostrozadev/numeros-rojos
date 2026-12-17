@@ -38,7 +38,10 @@ Calcula la semana objetivo: el lunes siguiente a hoy (jueves + 4 días) hasta el
    (≥ 2 piezas), cambia y anótalo en `docs/DECISIONES.md` con el dato.
 
 ## 2. Ranuras de la semana (copia la grilla de la semana en curso de PLAN-SEMANAL salvo decisión nueva)
-- 1 Short `grafico` 9:16 por día a las 13:00 (lun→dom).
+- 1 Short `grafico` 9:16 por día a las 13:00 (lun→dom). **Molde también en Shorts: "X hizo esto y Y no. ¿Quién ganó?"**
+  (dos países, una decisión, el resultado en datos). **No repitas un tema que ya tenga 3 piezas publicadas o
+  programadas** (revisa `api.json` → `videos[]` y `contenido/semana/`): al 17-12 la inflación Perú–Ecuador ya está
+  gastada, así que no se hace un cuarto Short de eso. Rota el par de países y la variable.
 - 2 largos `tesis` 16:9 a las 19:00 (9–12 min). Los días los fija la sección superior de PLAN-SEMANAL (al 14-12: jueves y
   domingo). El Short de las 13:00 de un día de largo es su **tráiler** (mismo tema).
 - Una ranura sin pieza con calidad queda vacía (decisión vigente: no se rellena).
