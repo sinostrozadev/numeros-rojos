@@ -1,0 +1,47 @@
+{
+  "id": "pendiente-grafico-peru-colombia-trailer",
+  "canal": "numeros-rojos",
+  "titulo": "Perú dejó de pagar y Colombia no. Hoy casi empatan",
+  "ranura": "2026-12-24 13:00 Chile (tráiler del largo pendiente-tesis-peru-colombia-deuda, 19:00 Chile = 17:00 Lima)",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "verificar_cifras": "schema zod ✓; 3 referencias resueltas; 7 cifras, 0 fuera de tolerancia (máx. desvío 0,2 %)",
+    "revisar": "✓ sin problemas",
+    "palabras_habladas": "88 tokens escritos (gancho + 3 escenas + remate); más al leer los años en palabras; zod de Short pasa (85–120)",
+    "duracion_estimada_s": "≈ 38–45",
+    "enlaceLargo": "pendiente-tesis-peru-colombia-deuda (coincide con el id del largo)",
+    "solape_con_largo": "cruce de 4-gramas de todo el texto contra el largo: en voz solo quedan 'Perú dejó de pagar su deuda' (la paradoja del largo, que §4c.A.1 pide tal cual), 'más que un peruano', 'según el Banco Mundial', 'más de 5 %' y 'suben 1,5 % … al año en'. Textos de pantalla idénticos: rótulo 'PAGAR O NO PAGAR' (= miniatura del largo) y anotación '2014: empate'. Fuentes idénticas (esperable). Las copias literales de la ronda 1 (escenas 1 y 2, título del gráfico de precios) desaparecieron."
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 5,
+    "ritmo_visual": 4,
+    "giro": 4,
+    "cierre": 4,
+    "parecido_ecomonos": 4
+  },
+  "promedio": 4.14,
+  "motivos": [
+    "B7 pasa: las frases de la voz son nuevas respecto del largo (mismos hechos, otra redacción, otro orden). Lo que coincide es la paradoja del título del largo (permitido por §4c.A.1), muletillas genéricas y dos textos cortos de pantalla.",
+    "Verdad = 5: 'El Perú dejó de pagar su deuda; Colombia nunca' se sostiene como default de hecho. Belaúnde inició una moratoria silenciosa en agosto de 1983 (CIA), García la formalizó con el tope del 10 % el 28-07-1985 y suspendió pagos al FMI (Cambridge, Heritage la califica de default de hecho). Colombia es 'la única gran economía latinoamericana que no cayó en default en los 80', pero reprogramó (Caselli et al., JEEA 24(2): 517–566, 2026, verificado en econpapers). La descripción matiza con 'le puso tope' y 'renegoció plazos, pero nunca suspendió los pagos'. Las 7 cifras cuadran (WDI en caché); 'Cuarenta años después' (1985 → 2025) y 'casi empatan' (Colombia 1,2 % arriba en 2025) son exactos.",
+    "Formato §4c.A: 1.ª frase de 9 palabras con los dos países y sin fuente ni jerga; 3 escenas con dato nuevo; exactamente 1 giro con cifra (80 % contra 51 %); fuente nombrada en voz (escena 1); cierre con pregunta + remisión al largo y horario correcto (diciembre: Chile UTC-3, Lima/Bogotá UTC-5); descripción abre con 'Video completo', fuentes enlazadas, 'Voz sintetizada' y aviso de no asesoría. Sin FMI, OCDE, Numbeo ni Banco Central de Chile como fuente de datos. Sin burla ni bando político.",
+    "No cierra la pregunta: 'casi empatan' no dice quién va adelante, y el dato de precios abre la duda sin dar el remate del largo ('A cuarenta, el que dejó de pagar debe menos…').",
+    "Por qué no más de 4: gancho sin la segunda cifra en la 1.ª frase; solo dos tipos de gráfico (líneas y comparación); el texto queda cerca del piso de palabras (88 tokens), sin margen si se recorta; el título no usa el molde '¿Quién ganó?' (en tráileres no es obligatorio: los otros tráileres tampoco)."
+  ],
+  "cambios": [
+    "Opcional (no bloquea): rótulo del gancho 'PAGAR O NO PAGAR' es el mismo texto de la miniatura del largo; si se quiere separación total, → 'DEJÓ DE PAGAR'.",
+    "Opcional (no bloquea): escena 3, para alejarla más de la frase del largo ('en 2025 suben 1,5 % en el Perú y algo más de 5 % en Colombia') → 'Y hoy, el que dejó de pagar tiene los precios más quietos: 1,5 % al año, contra más de 5 % en Colombia.' (cifras '1,5 %' y 'más de 5 %' siguen literales).",
+    "No tocar el número de palabras a la baja: con 88 tokens escritos está cerca del mínimo de 85 del Short."
+  ]
+}

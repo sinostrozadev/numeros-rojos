@@ -1,0 +1,303 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-mexico-abrio-su-comercio-y-brasil-no",
+  "titulo": "México abrió su comercio y Brasil no. ¿Quién ganó?",
+  "descripcion": "México firmó libre comercio con Estados Unidos y Canadá; Brasil se quedó en el Mercosur. ¿Quién creció más desde 1994?\n\nEl Tratado de Libre Comercio de América del Norte (TLCAN) entró en vigor el 1 de enero de 1994. Brasil aplica desde 1995 el arancel externo común del Mercosur.\nEntre 1994 y 2025, las exportaciones de México pasaron de 13 % a 40 % de su economía; las de Brasil, de 10 % a 18 %. El PIB por persona (US$ de 2015) de México creció 19 % y el de Brasil 52 %. En 1994 un mexicano producía 34 % más que un brasileño; en 2025, 5 % más.\nMéxico cayó fuerte en 1995 (y otra vez en 2009 y 2020): los datos no prueban que el tratado sea la causa de su bajo crecimiento.\n\nFuentes:\n- Gobierno de México, ficha del TLCAN https://www.gob.mx/cms/uploads/attachment/file/435388/2.4.1_TLCAN.pdf\n- Banco Mundial, WDI: exportaciones (NE.EXP.GNFS.ZS), CC BY 4.0 https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=MX-BR\n- Banco Mundial, WDI: PIB por persona (NY.GDP.PCAP.KD), CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=MX-BR\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#mexico",
+    "#brasil",
+    "#tlcan"
+  ],
+  "props": {
+    "id": "pendiente-grafico-mexico-abrio-su-comercio-y-brasil-no",
+    "gancho": {
+      "texto": "México firmó libre comercio y creció 19 % por persona; Brasil, sin ese tratado, 52 %.",
+      "rotulo": "MÉXICO +19 · BRASIL +52",
+      "cifras": [
+        {
+          "texto": "creció 19 %",
+          "valor": 18.9,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.KD",
+              "paises": [
+                "MEX",
+                "BRA"
+              ],
+              "desde": 1994,
+              "hasta": 2025,
+              "etiqueta": "PIB por persona (US$ constantes de 2015)",
+              "unidad": "US$"
+            },
+            "operacion": "variacion",
+            "pais": "MEX",
+            "anio": 1994,
+            "anioB": 2025
+          }
+        },
+        {
+          "texto": "sin ese tratado, 52 %",
+          "valor": 51.7,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.KD",
+              "paises": [
+                "MEX",
+                "BRA"
+              ],
+              "desde": 1994,
+              "hasta": 2025,
+              "etiqueta": "PIB por persona (US$ constantes de 2015)",
+              "unidad": "US$"
+            },
+            "operacion": "variacion",
+            "pais": "BRA",
+            "anio": 1994,
+            "anioB": 2025
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Lo que produce cada persona (US$ de 2015)",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+          "MEX",
+          "BRA"
+        ],
+        "desde": 1994,
+        "hasta": 2025,
+        "etiqueta": "PIB por persona (US$ constantes de 2015)",
+        "unidad": "US$"
+      },
+      "destacar": {
+        "pais": "BRA"
+      },
+      "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "En dólares de 2015, según el Banco Mundial. El tratado con Estados Unidos y Canadá arrancó en 1994: un mexicano producía un tercio más.",
+        "usaGraficoPrincipal": true,
+        "fuenteEnVoz": true,
+        "cifras": [
+          {
+            "texto": "un tercio más",
+            "valor": 1.33,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "MEX",
+                  "BRA"
+                ],
+                "desde": 1994,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "MEX",
+              "paisB": "BRA",
+              "anio": 1994
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "1994: TRATADO",
+          "dice": "tratado"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "Y movió el comercio: las exportaciones de México saltaron de un 13 % a un 40 % de su economía. Brasil, a un 18 %.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Exportaciones como parte de la economía",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NE.EXP.GNFS.ZS",
+            "paises": [
+              "MEX",
+              "BRA"
+            ],
+            "desde": 1994,
+            "hasta": 2025,
+            "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+            "unidad": "%"
+          },
+          "destacar": {
+            "pais": "MEX"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 0
+          },
+          "dice": "exportaciones"
+        },
+        "cifras": [
+          {
+            "texto": "de un 13 %",
+            "valor": 12.75,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NE.EXP.GNFS.ZS",
+                "paises": [
+                  "MEX",
+                  "BRA"
+                ],
+                "desde": 1994,
+                "hasta": 2025,
+                "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "MEX",
+              "anio": 1994
+            }
+          },
+          {
+            "texto": "a un 40 %",
+            "valor": 39.6,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NE.EXP.GNFS.ZS",
+                "paises": [
+                  "MEX",
+                  "BRA"
+                ],
+                "desde": 1994,
+                "hasta": 2025,
+                "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "MEX",
+              "anio": 2025
+            }
+          },
+          {
+            "texto": "Brasil, a un 18 %",
+            "valor": 17.8,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NE.EXP.GNFS.ZS",
+                "paises": [
+                  "MEX",
+                  "BRA"
+                ],
+                "desde": 1994,
+                "hasta": 2025,
+                "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "BRA",
+              "anio": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "MÉXICO EXPORTA ×3",
+          "dice": "40"
+        }
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero exportar más no bastó: hoy un mexicano produce apenas un 5 % más. Ojo: México cayó fuerte en 1995.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "La distancia casi se cerró",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.KD",
+            "paises": [
+              "MEX",
+              "BRA"
+            ],
+            "desde": 1994,
+            "hasta": 2025,
+            "etiqueta": "PIB por persona (US$ constantes de 2015)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "MEX",
+            "anio": 2025
+          },
+          "anotaciones": [
+            {
+              "anio": 1995,
+              "texto": "1995: caída",
+              "dice": "1995."
+            }
+          ],
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          }
+        },
+        "cifras": [
+          {
+            "texto": "apenas un 5 % más",
+            "valor": 1.05,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "MEX",
+                  "BRA"
+                ],
+                "desde": 1994,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "MEX",
+              "paisB": "BRA",
+              "anio": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "CASI EMPATADOS",
+          "dice": "apenas"
+        },
+        "enfasis": {
+          "pais": "MEX"
+        }
+      }
+    ],
+    "remate": "México exportó más. Brasil creció más. ¿Quién ganó?",
+    "fuentes": [
+      {
+        "texto": "Gobierno de México: entrada en vigor del TLCAN, 1 de enero de 1994",
+        "url": "https://www.gob.mx/cms/uploads/attachment/file/435388/2.4.1_TLCAN.pdf"
+      },
+      {
+        "texto": "Banco Mundial, WDI: exportaciones de bienes y servicios (NE.EXP.GNFS.ZS), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=MX-BR"
+      },
+      {
+        "texto": "Banco Mundial, WDI: PIB por persona, US$ constantes de 2015 (NY.GDP.PCAP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=MX-BR"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+== ronda 3 (17-12-2026), tras cambios 1, 2, 4 y 5 de la ronda 2
+== verificar-cifras
+VERIFICAR CIFRAS · pendiente-grafico-bolivia-paraguay-dolar (grafico) · contenido/guiones/2026-12-17-grafico-bolivia-paraguay-dolar.json
+Schema zod: ✓
+Datos: 6 referencia(s), 0 sin resolver
+  ✓ wdi:FP.CPI.TOTL.ZG:BOL,PRY:2011-2025
+  ✓ wdi:PA.NUS.FCRF:PRY:2011-2025
+  ✓ manual:tc-venta-bcb:BOL:-
+  ✓ wdi:FP.CPI.TOTL.ZG:BOL,PRY:2012-2023
+  ✓ manual:precios-acumulados-2011-2025:BOL,PRY:-
+  ✓ wdi:FP.CPI.TOTL:BOL,PRY:2011-2025
+Cifras: 8 declarada(s), 0 fuera de tolerancia
+  dónde                      texto                          operación         dicho     esperado   desvío
+✓ gancho.cifras[0]           subieron 20 %                  valor            19,500       19,517   -0,1 %
+    Bolivia 2025 = 19,5 · dicho 19,5 · desvío -0,1 % (tol. 5 %)
+✓ gancho.cifras[1]           y 4 %                          valor             4,000        4,038   -0,9 %
+    Paraguay 2025 = 4,038 · dicho 4,000 · desvío -0,9 % (tol. 5 %)
+✓ esc1(dato).cifras[0]       6,96 bolivianos                valor             6,960        6,960    0,0 %
+    Bolivia 2025 = 6,960 · dicho 6,960 · desvío 0,0 % (tol. 5 %)
+✓ esc1(dato).cifras[1]       y subió 80 %                   variacion        80,000       79,919    0,1 %
+    Paraguay 2011 4.194 → 2025 7.545: 79,9 % [en %] · dicho 80,0 · desvío 0,1 % (tol. 5 %)
+✓ esc2(giro).cifras[0]       3 % al año                     promedio          3,000        3,053   -1,7 %
+    promedio Bolivia 2012–2023 (12 años) = 3,053 · dicho 3,000 · desvío -1,7 % (tol. 5 %)
+✓ esc2(giro).cifras[1]       contra 4 %.                    promedio          4,200        4,158    1,0 %
+    promedio Paraguay 2012–2023 (12 años) = 4,158 · dicho 4,200 · desvío 1,0 % (tol. 5 %)
+✓ esc3(dato).cifras[0]       los precios subieron 80 %      variacion        80,000       79,934    0,1 %
+    Bolivia 2011 109,9 → 2025 197,7: 79,9 % [en %] · dicho 80,0 · desvío 0,1 % (tol. 5 %)
+✓ esc3(dato).cifras[1]       en Paraguay, 76 %              variacion        76,000       75,779    0,3 %
+    Paraguay 2011 108,3 → 2025 190,3: 75,8 % [en %] · dicho 76,0 · desvío 0,3 % (tol. 5 %)
+
+✓ TODAS LAS CIFRAS CUADRAN
+exit 0
+== generar-guiones --revisar
+✓ pendiente-grafico-bolivia-paraguay-dolar: sin problemas
+exit 0
+== palabras habladas
+contenido/guiones/2026-12-17-grafico-bolivia-paraguay-dolar.json 118
+== npx tsc --noEmit
+(sin salida)
+exit 0

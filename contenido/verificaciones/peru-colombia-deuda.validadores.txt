@@ -1,0 +1,166 @@
+=== contenido/guiones/2026-12-17-tesis-peru-colombia-deuda.json
+VERIFICAR CIFRAS · pendiente-tesis-peru-colombia-deuda (tesis) · contenido/guiones/2026-12-17-tesis-peru-colombia-deuda.json
+Schema zod: ✓
+Datos: 26 referencia(s), 0 sin resolver
+  ✓ wdi:DT.DOD.DECT.GN.ZS:PER,COL:1975-1985
+  ✓ wdi:NY.GDP.PCAP.KD.ZG:PER,COL:1980-1987
+  ✓ wdi:NY.GDP.PCAP.KD.ZG:COL:1986-1987
+  ✓ wdi:FI.RES.TOTL.MO:PER,COL:1980-1990
+  ✓ wdi:FP.CPI.TOTL.ZG:PER:1980-1995
+  ✓ wdi:NY.GDP.PCAP.KD:PER,COL:1980-1990
+  ✓ wdi:NY.GDP.PCAP.KD:PER:1960-1990
+  ✓ wdi:FP.CPI.TOTL.ZG:PER,COL:1990-1990
+  ✓ wdi:FP.CPI.TOTL.ZG:PER,COL:1980-1990
+  ✓ wdi:NY.GDP.PCAP.KD.ZG:COL:1980-1990
+  ✓ wdi:DT.DOD.DECT.GN.ZS:PER,COL:1975-1990
+  ✓ wdi:FP.CPI.TOTL.ZG:PER,COL:1992-2010
+  ✓ wdi:FP.CPI.TOTL.ZG:PER:1997-2025
+  ✓ wdi:DT.DOD.DECT.GN.ZS:PER:1985-2010
+  ✓ wdi:NY.GDP.PCAP.KD:PER,COL:1990-2014
+  ✓ wdi:NY.GDP.PCAP.KD.ZG:PER,COL:1985-2002
+  ✓ wdi:NY.GDP.PCAP.KD.ZG:COL:1961-1999
+  ✓ wdi:NY.GDP.PCAP.KD.ZG:PER,COL:2020-2020
+  ✓ wdi:FP.CPI.TOTL.ZG:PER,COL:2025-2025
+  ✓ wdi:FI.RES.TOTL.MO:PER,COL:1980-2025
+  ✓ wdi:NY.GDP.PCAP.KD:COL,PER:2025-2025
+  ✓ wdi:NY.GDP.PCAP.PP.KD:COL,PER:1990-2025
+  ✓ wdi:SI.POV.UMIC:PER,COL:2000-2024
+  ✓ wdi:NY.GDP.PCAP.KD:PER,COL:1985-2025
+  ✓ wdi:DT.DOD.DECT.GN.ZS:COL,PER:2024-2024
+  ✓ wdi:DT.DOD.DECT.GN.ZS:PER,COL:1970-2024
+Cifras: 50 declarada(s), 0 fuera de tolerancia
+  dónde                      texto                          operación         dicho     esperado   desvío
+✓ cap1.esc3(dato).cifras[0]  más de 90 %                    valor            91,500       91,505   -0,0 %
+    Perú 1985 = 91,5 · dicho 91,5 · desvío -0,0 % (tol. 5 %)
+✓ cap1.esc3(dato).cifras[1]  unos 44 %                      valor            43,600       43,573    0,1 %
+    Colombia 1985 = 43,6 · dicho 43,6 · desvío 0,1 % (tol. 5 %)
+✓ cap1.esc7(giro).cifras[0]  casi 7 %                       valor             6,900        6,875    0,4 %
+    Perú 1986 = 6,875 · dicho 6,900 · desvío 0,4 % (tol. 5 %)
+✓ cap1.esc7(giro).cifras[1]  más de 7 %                     valor             7,250        7,246    0,1 %
+    Perú 1987 = 7,246 · dicho 7,250 · desvío 0,1 % (tol. 5 %)
+✓ cap1.esc7(giro).cifras[2]  menos de 4 % por año           maximo            3,660        3,661   -0,0 %
+    maximo Colombia 1986–1987 = 3,661 (en 1986) · dicho 3,660 · desvío -0,0 % (tol. 5 %)
+✓ cap2.esc2(dato).cifras[0]  unos siete meses y medio       valor             7,500        7,520   -0,3 %
+    Perú 1985 = 7,520 · dicho 7,500 · desvío -0,3 % (tol. 5 %)
+✓ cap2.esc2(dato).cifras[1]  dos meses y medio              valor             2,570        2,569    0,0 %
+    Perú 1988 = 2,569 · dicho 2,570 · desvío 0,0 % (tol. 5 %)
+✓ cap2.esc2(dato).cifras[2]  más de cinco                   valor             5,420        5,422   -0,0 %
+    Colombia 1988 = 5,422 · dicho 5,420 · desvío -0,0 % (tol. 5 %)
+✓ cap2.esc3(dato).cifras[0]  más de 600 %                   valor               667          667   -0,0 %
+    Perú 1988 = 667,0 · dicho 667,0 · desvío -0,0 % (tol. 5 %)
+✓ cap2.esc3(dato).cifras[1]  casi tres mil cuatrocientos po valor             3.399        3.399    0,0 %
+    Perú 1989 = 3.399 · dicho 3.399 · desvío 0,0 % (tol. 5 %)
+✓ cap2.esc3(dato).cifras[2]  más de siete mil cuatrocientos valor             7.482        7.482    0,0 %
+    Perú 1990 = 7.482 · dicho 7.482 · desvío 0,0 % (tol. 5 %)
+✓ cap2.esc4(dato).cifras[0]  baja casi 30 %                 variacion       -29,500      -29,457   -0,1 %
+    Perú 1987 3.837 → 1990 2.707: -29,5 % [en %] · dicho -29,5 · desvío -0,1 % (tol. 5 %)
+✓ cap2.esc4(dato).cifras[1]  producía más que el colombiano razon             1,150        1,151   -0,0 %
+    Perú 3.797 / Colombia 3.301 (1980) = 1,151× · dicho 1,150 · desvío -0,0 % (tol. 5 %)
+✓ cap2.esc4(dato).cifras[2]  más de un tercio               razon             1,370        1,372   -0,2 %
+    Colombia 3.714 / Perú 2.707 (1990) = 1,372× · dicho 1,370 · desvío -0,2 % (tol. 5 %)
+✓ cap2.esc4(dato).cifras[3]  prácticamente lo mismo que en  variacion         0,095        0,094    0,6 %
+    Perú 1960 2.704 → 1990 2.707: 0,1 % [en %] · dicho 0,095 · desvío 0,6 % (tol. 5 %)
+✓ cap2.esc5(dato).cifras[0]  nunca pasó de 30 %             maximo           29,150       29,152   -0,0 %
+    maximo Colombia 1980–1990 = 29,2 (en 1990) · dicho 29,1 · desvío -0,0 % (tol. 5 %)
+✓ cap2.esc5(dato).cifras[1]  un 29 %                        valor            29,150       29,152   -0,0 %
+    Colombia 1990 = 29,2 · dicho 29,1 · desvío -0,0 % (tol. 5 %)
+✓ cap2.esc6(dato).cifras[0]  algo más de 12 %               variacion        12,500       12,534   -0,3 %
+    Colombia 1980 3.301 → 1990 3.714: 12,5 % [en %] · dicho 12,5 · desvío -0,3 % (tol. 5 %)
+✓ cap2.esc6(dato).cifras[1]  solo tres años de caída        cuenta            3,000        3,000    0,0 %
+    Colombia: 3 de 11 años (1980–1990) con valor < 0 · dicho 3
+✓ cap2.esc6(dato).cifras[2]  ninguno pasa de 1,5 %          minimo           -1,360       -1,360   -0,0 %
+    minimo Colombia 1980–1990 = -1,360 (en 1982) · dicho -1,360 · desvío -0,0 % (tol. 5 %)
+✓ cap2.esc7(giro).cifras[0]  más de 130 %                   valor               131          131   -0,0 %
+    Perú 1988 = 131,3 · dicho 131,3 · desvío -0,0 % (tol. 5 %)
+✓ cap2.esc7(giro).cifras[1]  unos 46 %                      valor            45,900       45,945   -0,1 %
+    Colombia 1988 = 45,9 · dicho 45,9 · desvío -0,1 % (tol. 5 %)
+✓ cap3.esc4(dato).cifras[0]  no vuelve a pasar de 10 %      maximo            8,560        8,562   -0,0 %
+    maximo Perú 1997–2025 = 8,562 (en 1997) · dicho 8,560 · desvío -0,0 % (tol. 5 %)
+✓ cap3.esc4(dato).cifras[1]  superaba el 18 %               valor            18,470       18,470   -0,0 %
+    Colombia 1997 = 18,5 · dicho 18,5 · desvío -0,0 % (tol. 5 %)
+✓ cap3.esc5(dato).cifras[0]  más de 80 %                    valor            81,850       81,847    0,0 %
+    Perú 1990 = 81,8 · dicho 81,8 · desvío 0,0 % (tol. 5 %)
+✓ cap3.esc5(dato).cifras[1]  unos 34 %                      valor            34,200       34,196    0,0 %
+    Perú 2007 = 34,2 · dicho 34,2 · desvío 0,0 % (tol. 5 %)
+✓ cap3.esc6(dato).cifras[0]  sube casi 80 %                 variacion        79,600       79,593    0,0 %
+    Perú 2002 3.399 → 2014 6.104: 79,6 % [en %] · dicho 79,6 · desvío 0,0 % (tol. 5 %)
+✓ cap3.esc6(dato).cifras[1]  un 51 %                        variacion        50,900       50,848    0,1 %
+    Colombia 2002 4.058 → 2014 6.122: 50,8 % [en %] · dicho 50,9 · desvío 0,1 % (tol. 5 %)
+✓ cap3.esc6(dato).cifras[2]  prácticamente empatados        razon             1,000        0,997    0,3 %
+    Perú 6.104 / Colombia 6.122 (2014) = 0,997× · dicho 1,000 · desvío 0,3 % (tol. 5 %)
+✓ cap3.esc7(giro).cifras[0]  su peor año desde 1960         minimo           -5,860       -5,855   -0,1 %
+    minimo Colombia 1961–1999 = -5,855 (en 1999) · dicho -5,860 · desvío -0,1 % (tol. 5 %)
+✓ cap3.esc7(giro).cifras[1]  cae casi 6 %                   valor            -5,860       -5,855   -0,1 %
+    Colombia 1999 = -5,855 · dicho -5,860 · desvío -0,1 % (tol. 5 %)
+✓ cap4.esc1(planteamiento).c cae 12 %                       valor           -12,000      -11,989   -0,1 %
+    Perú 2020 = -12,0 · dicho -12,0 · desvío -0,1 % (tol. 5 %)
+✓ cap4.esc1(planteamiento).c algo más de 8 %                valor            -8,510       -8,509   -0,0 %
+    Colombia 2020 = -8,509 · dicho -8,510 · desvío -0,0 % (tol. 5 %)
+✓ cap4.esc2(dato).cifras[0]  1,5 %                          valor             1,530        1,531   -0,1 %
+    Perú 2025 = 1,531 · dicho 1,530 · desvío -0,1 % (tol. 5 %)
+✓ cap4.esc2(dato).cifras[1]  algo más de 5 %                valor             5,140        5,142   -0,0 %
+    Colombia 2025 = 5,142 · dicho 5,140 · desvío -0,0 % (tol. 5 %)
+✓ cap4.esc3(dato).cifras[0]  más de diez meses              valor            10,420       10,423   -0,0 %
+    Perú 2025 = 10,4 · dicho 10,4 · desvío -0,0 % (tol. 5 %)
+✓ cap4.esc3(dato).cifras[1]  algo más de siete              valor             7,270        7,268    0,0 %
+    Colombia 2025 = 7,268 · dicho 7,270 · desvío 0,0 % (tol. 5 %)
+✓ cap4.esc3(dato).cifras[2]  dos meses y medio              valor             2,570        2,569    0,0 %
+    Perú 1988 = 2,569 · dicho 2,570 · desvío 0,0 % (tol. 5 %)
+✓ cap4.esc4(giro).cifras[0]  unos seis mil novecientos oche valor             6.976        6.976    0,0 %
+    Colombia 2025 = 6.976 · dicho 6.976 · desvío 0,0 % (tol. 5 %)
+✓ cap4.esc4(giro).cifras[1]  unos seis mil ochocientos nove valor             6.891        6.891    0,0 %
+    Perú 2025 = 6.891 · dicho 6.891 · desvío 0,0 % (tol. 5 %)
+✓ cap4.esc4(giro).cifras[2]  por poco                       razon             1,010        1,012   -0,2 %
+    Colombia 6.976 / Perú 6.891 (2025) = 1,012× · dicho 1,010 · desvío -0,2 % (tol. 5 %)
+✓ cap4.esc5(dato).cifras[0]  casi 17 % más                  razon             1,168        1,168    0,0 %
+    Colombia 18.779 / Perú 16.079 (2025) = 1,168× · dicho 1,168 · desvío 0,0 % (tol. 5 %)
+✓ cap4.esc6(dato).cifras[0]  casi dos de cada tres          valor            64,300       64,300    0,0 %
+    Perú 2004 = 64,3 · dicho 64,3 · desvío 0,0 % (tol. 5 %)
+✓ cap4.esc6(dato).cifras[1]  algo más de 6 de cada 10       valor            62,400       62,400    0,0 %
+    Colombia 2004 = 62,4 · dicho 62,4 · desvío 0,0 % (tol. 5 %)
+✓ cap4.esc6(dato).cifras[2]  el 36 %                        valor            36,200       36,200    0,0 %
+    Perú 2024 = 36,2 · dicho 36,2 · desvío 0,0 % (tol. 5 %)
+✓ cap4.esc6(dato).cifras[3]  el 37 %                        valor            37,000       37,000    0,0 %
+    Colombia 2024 = 37,0 · dicho 37,0 · desvío 0,0 % (tol. 5 %)
+✓ cap4.esc7(significado).cif casi una quinta parte menos    variacion       -19,100      -19,144    0,2 %
+    Perú 1985 3.348 → 1990 2.707: -19,1 % [en %] · dicho -19,1 · desvío 0,2 % (tol. 5 %)
+✓ numeroQueNadieMira.cifras[ se cruzan en 2015              razon             1,060        1,058    0,2 %
+    Colombia 39,2 / Perú 37,0 (2015) = 1,058× · dicho 1,060 · desvío 0,2 % (tol. 5 %)
+✓ numeroQueNadieMira.cifras[ casi la mitad                  valor            49,200       49,204   -0,0 %
+    Colombia 2024 = 49,2 · dicho 49,2 · desvío -0,0 % (tol. 5 %)
+✓ numeroQueNadieMira.cifras[ algo más de un tercio          valor            34,200       34,228   -0,1 %
+    Perú 2024 = 34,2 · dicho 34,2 · desvío -0,1 % (tol. 5 %)
+
+✓ TODAS LAS CIFRAS CUADRAN
+exit 0
+✓ pendiente-tesis-peru-colombia-deuda: sin problemas
+exit 0
+=== contenido/guiones/2026-12-17-grafico-peru-colombia-trailer.json
+VERIFICAR CIFRAS · pendiente-grafico-peru-colombia-trailer (grafico) · contenido/guiones/2026-12-17-grafico-peru-colombia-trailer.json
+Schema zod: ✓
+Datos: 3 referencia(s), 0 sin resolver
+  ✓ wdi:NY.GDP.PCAP.KD:PER,COL:1980-2025
+  ✓ wdi:NY.GDP.PCAP.KD:PER,COL:2002-2014
+  ✓ wdi:FP.CPI.TOTL.ZG:PER,COL:2025-2025
+Cifras: 7 declarada(s), 0 fuera de tolerancia
+  dónde                      texto                          operación         dicho     esperado   desvío
+✓ gancho.cifras[0]           casi empatan                   razon             1,010        1,012   -0,2 %
+    Colombia 6.976 / Perú 6.891 (2025) = 1,012× · dicho 1,010 · desvío -0,2 % (tol. 5 %)
+✓ esc1(dato).cifras[0]       el Perú iba adelante           razon             1,150        1,151   -0,0 %
+    Perú 3.797 / Colombia 3.301 (1980) = 1,151× · dicho 1,150 · desvío -0,0 % (tol. 5 %)
+✓ esc1(dato).cifras[1]       un 37 % más                    razon             1,370        1,372   -0,2 %
+    Colombia 3.714 / Perú 2.707 (1990) = 1,372× · dicho 1,370 · desvío -0,2 % (tol. 5 %)
+✓ esc2(giro).cifras[0]       casi 80 % más                  variacion        79,600       79,593    0,0 %
+    Perú 2002 3.399 → 2014 6.104: 79,6 % [en %] · dicho 79,6 · desvío 0,0 % (tol. 5 %)
+✓ esc2(giro).cifras[1]       51 % en Colombia               variacion        50,900       50,848    0,1 %
+    Colombia 2002 4.058 → 2014 6.122: 50,8 % [en %] · dicho 50,9 · desvío 0,1 % (tol. 5 %)
+✓ esc3(dato).cifras[0]       1,5 %                          valor             1,530        1,531   -0,1 %
+    Perú 2025 = 1,531 · dicho 1,530 · desvío -0,1 % (tol. 5 %)
+✓ esc3(dato).cifras[1]       más de 5 %                     valor             5,140        5,142   -0,0 %
+    Colombia 2025 = 5,142 · dicho 5,140 · desvío -0,0 % (tol. 5 %)
+
+✓ TODAS LAS CIFRAS CUADRAN
+exit 0
+✓ pendiente-grafico-peru-colombia-trailer: sin problemas
+exit 0
+tsc exit 0

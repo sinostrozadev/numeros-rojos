@@ -1,0 +1,33 @@
+== ronda 2 (17-12-2026), tras cambios del revisor
+== verificar-cifras
+VERIFICAR CIFRAS · pendiente-grafico-mexico-peru-crecimiento (grafico) · contenido/guiones/2026-12-17-grafico-mexico-peru-crecimiento.json
+Schema zod: ✓
+Datos: 3 referencia(s), 0 sin resolver
+  ✓ wdi:NY.GDP.PCAP.KD:PER,MEX:1994-2025
+  ✓ manual:exportaciones-a-eeuu-2024:MEX,PER:-
+  ✓ manual:exportaciones-peru-destino-2024:CHN,USA:-
+Cifras: 6 declarada(s), 0 fuera de tolerancia
+  dónde                      texto                          operación         dicho     esperado   desvío
+✓ gancho.cifras[0]           creció 130 %                   variacion           130          130    0,1 %
+    Perú 1994 2.999 → 2025 6.891: 129,8 % [en %] · dicho 130,0 · desvío 0,1 % (tol. 5 %)
+✓ gancho.cifras[1]           un mexicano, 19 %              variacion        19,000       18,939    0,3 %
+    México 1994 8.623 → 2025 10.257: 18,9 % [en %] · dicho 19,0 · desvío 0,3 % (tol. 5 %)
+✓ esc1(dato).cifras[0]       más de 80 de cada 100 dólares  valor            80,000       80,100   -0,1 %
+    México 2024 = 80,1 · dicho 80,0 · desvío -0,1 % (tol. 5 %)
+✓ esc2(dato).cifras[0]       China: un tercio               valor            34,000       34,000    0,0 %
+    China 2024 = 34,0 · dicho 34,0 · desvío 0,0 % (tol. 5 %)
+✓ esc3(giro).cifras[0]       casi el triple                 razon             2,900        2,876    0,8 %
+    México 8.623 / Perú 2.999 (1994) = 2,876× · dicho 2,900 · desvío 0,8 % (tol. 5 %)
+✓ esc3(giro).cifras[1]       una vez y media                razon             1,500        1,488    0,8 %
+    México 10.257 / Perú 6.891 (2025) = 1,488× · dicho 1,500 · desvío 0,8 % (tol. 5 %)
+
+✓ TODAS LAS CIFRAS CUADRAN
+exit 0
+== generar-guiones --revisar
+✓ pendiente-grafico-mexico-peru-crecimiento: sin problemas
+exit 0
+== palabras habladas
+contenido/guiones/2026-12-17-grafico-mexico-peru-crecimiento.json 107
+== npx tsc --noEmit
+(sin salida)
+exit 0

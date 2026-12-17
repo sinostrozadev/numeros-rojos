@@ -1,0 +1,2181 @@
+{
+ "plantilla": "tesis",
+ "id": "pendiente-tesis-peru-colombia-deuda",
+ "titulo": "Perú dejó de pagar su deuda y Colombia no. ¿Quién ganó?",
+ "descripcion": "¿A quién le fue mejor: al Perú, que en 1985 le puso tope a los pagos de su deuda externa, o a Colombia, que renegoció plazos pero nunca dejó de pagar?\n\nDel discurso de Alan García el 28 de julio de 1985 al ajuste de agosto de 1990, el Plan Brady de 1997 y cuarenta años de datos del Banco Mundial con la misma vara para los dos. En 1990 un colombiano producía más de un tercio más que un peruano; en 2014 estaban prácticamente empatados; en 2025 Colombia va adelante por poco.\nEl dato que más sorprende: en 2024, la deuda externa de Colombia equivale a casi la mitad de su ingreso nacional, y la del Perú, a algo más de un tercio.\n\nFuentes:\n- Banco Mundial, WDI (CC BY 4.0): NY.GDP.PCAP.KD, NY.GDP.PCAP.PP.KD, NY.GDP.PCAP.KD.ZG, DT.DOD.DECT.GN.ZS, FI.RES.TOTL.MO, FP.CPI.TOTL.ZG, SI.POV.UMIC https://data.worldbank.org\n- Congreso del Perú, mensaje presidencial del 28-07-1985 https://www.congreso.gob.pe/Docs/participacion/museo/congreso/files/mensajes/1981-2000/files/mensaje-1985-ag.pdf\n- Nueva Sociedad, «Perú y el 10 %» https://www.nuso.org/articulo/peru-y-el-10-la-politica-de-deuda-bajo-presion/\n- BCRP, Memoria 1997 (Plan Brady) https://www.bcrp.gob.pe/docs/Publicaciones/Memoria/1997/Memoria-BCRP-1997-0.pdf\n- Caselli, Faralli, Manasse y Panizza (2026), «On the Benefits of Repaying», Journal of the European Economic Association 24(2): 517–566 https://econpapers.repec.org/RePEc:oup:jeurec:v:24:y:2026:i:2:p:517-566 (resumen en VoxEU: https://cepr.org/voxeu/columns/benefits-repaying)\n- CIA, «Peru: Status of Debt Repayments» (octubre de 1985, desclasificado) https://www.cia.gov/readingroom/node/1931296\n- BCRP, Historia del Banco Central (1985–1990) https://www.bcrp.gob.pe/docs/Publicaciones/libros/2022/historia-del-banco-central/historia-bcrp-v1-08.pdf\n\nVoz sintetizada. Guion, gráficos y montaje propios a partir de datos abiertos; fotos de Wikimedia Commons con su crédito abajo.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+ "hashtags": [
+  "#peru",
+  "#colombia",
+  "#deuda",
+  "#economia",
+  "#datos"
+ ],
+ "props": {
+  "id": "pendiente-tesis-peru-colombia-deuda",
+  "cabecera": "PERÚ Y COLOMBIA · 1985–2025",
+  "gancho": {
+   "texto": "Lima, 28 de julio de 1985. En el Congreso, Alan García jura como presidente a los treinta y seis años y anuncia que el Perú no pagará en deuda más de una décima parte de lo que exporta. Al norte, en Bogotá, Colombia sigue pagando. Cuarenta años después, ¿quién ganó?",
+   "rotulo": "LIMA, 28 DE JULIO DE 1985",
+   "visuales": [
+    {
+     "tipo": "foto",
+     "busqueda": "Palacio Legislativo Lima Peru",
+     "alternativas": [
+      "Congreso del Peru Lima building",
+      "Plaza Bolivar Lima congress"
+     ],
+     "pie": "Palacio Legislativo, Lima",
+     "sangrado": true
+    },
+    {
+     "tipo": "mapa",
+     "destacar": [
+      "PER",
+      "COL"
+     ],
+     "etiquetas": [
+      {
+       "texto": "Lima",
+       "en": [
+        -77.03,
+        -12.05
+       ]
+      },
+      {
+       "texto": "Bogotá",
+       "en": [
+        -74.07,
+        4.71
+       ]
+      }
+     ],
+     "dice": "Bogotá,"
+    }
+   ]
+  },
+  "promesa": "La respuesta depende de cuántos años mires. A cinco años, el marcador lo lleva uno. A treinta, el otro remonta. Y hoy el desempate se decide en algo que casi no sale en las noticias: cuánto suben los precios y cuánto se debe afuera.",
+  "promesaVisual": {
+   "tipo": "foto",
+   "busqueda": "Lima Peru skyline Miraflores",
+   "alternativas": [
+    "Miraflores Lima coast",
+    "Lima Costa Verde"
+   ],
+   "pie": "Lima, Perú",
+   "sangrado": true
+  },
+  "indice": [
+   "1985: el tope",
+   "1988: la cuenta",
+   "1990: la remontada",
+   "Desde 2014"
+  ],
+  "estructura": "linea-de-tiempo",
+  "capitulos": [
+   {
+    "titulo": "1985: el tope a los pagos de la deuda",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "El anuncio tenía nombre: el tope del 10 %. Durante un año, lo que el Perú pagara a bancos, a gobiernos y a organismos internacionales no pasaría de una décima parte de lo que exportaba. García lo presentó como un punto medio entre no pagar nada y pagar a costa del hambre.",
+      "visual": {
+       "tipo": "iconos",
+       "titulo": "Tope: 10 % de lo exportado",
+       "items": [
+        {
+         "icono": "🏦",
+         "texto": "Bancos",
+         "dice": "bancos,"
+        },
+        {
+         "icono": "🏛️",
+         "texto": "Gobiernos",
+         "dice": "gobiernos"
+        },
+        {
+         "icono": "🌐",
+         "texto": "Organismos internacionales",
+         "dice": "organismos"
+        }
+       ]
+      },
+      "disposicion": "completo",
+      "rotulo": {
+       "texto": "TOPE: 10 %",
+       "dice": "décima"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "En la práctica, el tope no se cumplió. Un análisis de la revista Nueva Sociedad, publicado en 1988, calcula que el Perú terminó pagando bastante más que esa décima parte de lo que exportaba.",
+      "visual": {
+       "tipo": "iconos",
+       "titulo": "Lo anunciado y lo pagado",
+       "items": [
+        {
+         "icono": "📄",
+         "texto": "Anunciado: 1 de cada 10",
+         "dice": "tope"
+        },
+        {
+         "icono": "💸",
+         "texto": "Pagado: bastante más",
+         "dice": "bastante"
+        }
+       ]
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "¿Cuánto debía? Según el Banco Mundial, en 1985 la deuda externa del Perú equivalía a más de 90 % de su ingreso nacional. La de Colombia, a menos de la mitad: unos 44 %.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Deuda externa (% del ingreso nacional)",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "DT.DOD.DECT.GN.ZS",
+        "paises": [
+         "PER",
+         "COL"
+        ],
+        "desde": 1975,
+        "hasta": 1985,
+        "etiqueta": "Deuda externa total (% del ingreso nacional bruto)",
+        "unidad": "%"
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 1985,
+        "texto": "1985: el tope"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "deuda"
+      },
+      "cifras": [
+       {
+        "texto": "más de 90 %",
+        "valor": 91.5,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "DT.DOD.DECT.GN.ZS",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1975,
+          "hasta": 1985,
+          "etiqueta": "Deuda externa total (% del ingreso nacional bruto)",
+          "unidad": "%"
+         },
+         "pais": "PER",
+         "anio": 1985
+        }
+       },
+       {
+        "texto": "unos 44 %",
+        "valor": 43.6,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "DT.DOD.DECT.GN.ZS",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1975,
+          "hasta": 1985,
+          "etiqueta": "Deuda externa total (% del ingreso nacional bruto)",
+          "unidad": "%"
+         },
+         "pais": "COL",
+         "anio": 1985
+        }
+       }
+      ],
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Alan Garcia 1985",
+       "alternativas": [
+        "Alan Garcia Perez president Peru",
+        "Alan Garcia 1986 Lima"
+       ],
+       "pie": "Alan García, presidente del Perú entre 1985 y 1990"
+      },
+      "disposicion": "dividido"
+     },
+     {
+      "tipo": "relato",
+      "texto": "En realidad, el Perú ya pagaba poco. Desde 1983, con el gobierno anterior, se atrasaba con los bancos sin anunciarlo. Un informe de la CIA de octubre de 1985, hoy desclasificado, dice que en 1984 les pagó solo una pequeña parte de lo que vencía. García lo dijo en voz alta y le puso un número.",
+      "visual": {
+       "tipo": "iconos",
+       "titulo": "Antes y después del anuncio",
+       "items": [
+        {
+         "icono": "🤫",
+         "texto": "1983: atrasos sin anuncio",
+         "dice": "1983,"
+        },
+        {
+         "icono": "📢",
+         "texto": "1985: el tope en voz alta",
+         "dice": "alta"
+        }
+       ]
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Eso tuvo un precio. En agosto de 1986, el Fondo Monetario Internacional declara al Perú inelegible para nuevos préstamos. El país pierde el acceso al crédito del Fondo.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "International Monetary Fund headquarters Washington",
+       "alternativas": [
+        "IMF HQ1 building Washington",
+        "IMF headquarters 19th Street"
+       ],
+       "pie": "Sede del Fondo Monetario Internacional, Washington",
+       "sangrado": true
+      },
+      "rotulo": {
+       "texto": "AGOSTO DE 1986",
+       "dice": "inelegible"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Colombia eligió el camino contrario. Desde 1984 negoció con sus bancos para estirar los plazos, con apoyo de Estados Unidos y sin un programa del Fondo Monetario. Renegoció cuatro veces, pero nunca suspendió los pagos. Quería conservar su fama de buen pagador. Y en 1986 le llegó un respiro: una bonanza del café y nuevos hallazgos de petróleo.",
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "COL",
+        "PER"
+       ],
+       "etiquetas": [
+        {
+         "texto": "Bogotá",
+         "en": [
+          -74.07,
+          4.71
+         ]
+        },
+        {
+         "texto": "Lima",
+         "en": [
+          -77.03,
+          -12.05
+         ]
+        }
+       ],
+       "viaje": {
+        "desde": "PER",
+        "hasta": "COL",
+        "dice": "Colombia"
+       }
+      },
+      "rotulo": {
+       "texto": "EL BUEN PAGADOR",
+       "dice": "pagador."
+      }
+     },
+     {
+      "tipo": "giro",
+      "texto": "Aun así, al principio el tope pareció funcionar. Lo que produce cada peruano, medido en dólares de 2015 para que la inflación no engañe, sube casi 7 % en 1986 y más de 7 % en 1987. El colombiano, menos de 4 % por año.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Crecimiento por persona (% anual)",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD.ZG",
+        "paises": [
+         "PER",
+         "COL"
+        ],
+        "desde": 1980,
+        "hasta": 1987,
+        "etiqueta": "Crecimiento de la producción por persona (% anual)",
+        "unidad": "%"
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 1987,
+        "texto": "1986–1987: Perú acelera"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "funcionar."
+      },
+      "cifras": [
+       {
+        "texto": "casi 7 %",
+        "valor": 6.9,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD.ZG",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 1987,
+          "etiqueta": "Crecimiento de la producción por persona (% anual)",
+          "unidad": "%"
+         },
+         "pais": "PER",
+         "anio": 1986
+        }
+       },
+       {
+        "texto": "más de 7 %",
+        "valor": 7.25,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD.ZG",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 1987,
+          "etiqueta": "Crecimiento de la producción por persona (% anual)",
+          "unidad": "%"
+         },
+         "pais": "PER",
+         "anio": 1987
+        }
+       },
+       {
+        "texto": "menos de 4 % por año",
+        "valor": 3.66,
+        "calculo": {
+         "operacion": "maximo",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD.ZG",
+          "paises": [
+           "COL"
+          ],
+          "desde": 1986,
+          "hasta": 1987,
+          "etiqueta": "Crecimiento de la producción por persona (% anual)",
+          "unidad": "%"
+         },
+         "pais": "COL"
+        }
+       }
+      ],
+      "mascota": {
+       "pose": "sorpresa",
+       "bocadillo": "¿Y funcionó?",
+       "dice": "funcionar."
+      }
+     }
+    ]
+   },
+   {
+    "titulo": "1988 a 1990: la cuenta que llegó",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Crecer sin crédito de afuera tiene un límite. Los dólares para comprar en el exterior salen de lo que el país guarda en su banco central. Y esa caja se puede vaciar rápido.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Banco Central de Reserva del Peru Lima",
+       "alternativas": [
+        "Banco Central de Reserva del Peru building",
+        "Jiron Lampa Lima"
+       ],
+       "pie": "Banco Central de Reserva del Perú, Lima",
+       "sangrado": true
+      },
+      "disposicion": "completo"
+     },
+     {
+      "tipo": "dato",
+      "texto": "Las reservas del Perú, según el Banco Mundial, alcanzaban en 1985 para unos siete meses y medio de importaciones. En 1988, para dos meses y medio. Colombia, ese año, tenía para más de cinco.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Reservas: ¿para cuántos meses de compras?",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FI.RES.TOTL.MO",
+        "paises": [
+         "PER",
+         "COL"
+        ],
+        "desde": 1980,
+        "hasta": 1990,
+        "etiqueta": "Reservas internacionales (meses de importaciones)",
+        "unidad": "meses"
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 1988,
+        "texto": "1988: 2,6 meses"
+       },
+       "formato": {
+        "decimales": 1,
+        "sufijo": " meses"
+       },
+       "dice": "reservas"
+      },
+      "cifras": [
+       {
+        "texto": "unos siete meses y medio",
+        "valor": 7.5,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FI.RES.TOTL.MO",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 1990,
+          "etiqueta": "Reservas internacionales (meses de importaciones)",
+          "unidad": "meses"
+         },
+         "pais": "PER",
+         "anio": 1985
+        }
+       },
+       {
+        "texto": "dos meses y medio",
+        "valor": 2.57,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FI.RES.TOTL.MO",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 1990,
+          "etiqueta": "Reservas internacionales (meses de importaciones)",
+          "unidad": "meses"
+         },
+         "pais": "PER",
+         "anio": 1988
+        }
+       },
+       {
+        "texto": "más de cinco",
+        "valor": 5.42,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FI.RES.TOTL.MO",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 1990,
+          "etiqueta": "Reservas internacionales (meses de importaciones)",
+          "unidad": "meses"
+         },
+         "pais": "COL",
+         "anio": 1988
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Después llegan los precios. En 1988 suben más de 600 % en el año. En 1989, casi tres mil cuatrocientos por ciento. Y en 1990, más de siete mil cuatrocientos por ciento. Es la hiperinflación. La deuda no fue la única causa: el gobierno también congelaba precios y cubría su déficit con dinero del banco central.",
+      "grafico": {
+       "tipo": "area",
+       "titulo": "Perú: cuánto suben los precios en un año",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "PER"
+        ],
+        "desde": 1980,
+        "hasta": 1995,
+        "etiqueta": "Inflación, precios al consumidor (% anual)",
+        "unidad": "%"
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 1990,
+        "texto": "1990: 7.482 %"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0,
+        "escala": "log"
+       },
+       "dice": "precios."
+      },
+      "cifras": [
+       {
+        "texto": "más de 600 %",
+        "valor": 667,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER"
+          ],
+          "desde": 1980,
+          "hasta": 1995,
+          "etiqueta": "Inflación, precios al consumidor (% anual)",
+          "unidad": "%"
+         },
+         "pais": "PER",
+         "anio": 1988
+        }
+       },
+       {
+        "texto": "casi tres mil cuatrocientos por ciento",
+        "valor": 3399,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER"
+          ],
+          "desde": 1980,
+          "hasta": 1995,
+          "etiqueta": "Inflación, precios al consumidor (% anual)",
+          "unidad": "%"
+         },
+         "pais": "PER",
+         "anio": 1989
+        }
+       },
+       {
+        "texto": "más de siete mil cuatrocientos por ciento",
+        "valor": 7482,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER"
+          ],
+          "desde": 1980,
+          "hasta": 1995,
+          "etiqueta": "Inflación, precios al consumidor (% anual)",
+          "unidad": "%"
+         },
+         "pais": "PER",
+         "anio": 1990
+        }
+       }
+      ],
+      "sellos": [
+       {
+        "texto": "7.482 %",
+        "pais": "PER",
+        "animo": "triste",
+        "dice": "hiperinflación."
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Con eso, la producción cae. Entre 1987 y 1990, lo que produce cada peruano baja casi 30 %. En 1980, el peruano producía más que el colombiano. En 1990, el colombiano ya le sacaba más de un tercio. Y cada peruano producía prácticamente lo mismo que en 1960.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Producción por persona, 1980–1990",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "PER",
+         "COL"
+        ],
+        "desde": 1980,
+        "hasta": 1990,
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$"
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 1990,
+        "texto": "1990: Colombia adelante"
+       },
+       "anotaciones": [
+        {
+         "anio": 1987,
+         "texto": "1987: el techo"
+        }
+       ],
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "producción"
+      },
+      "cifras": [
+       {
+        "texto": "baja casi 30 %",
+        "valor": -29.5,
+        "calculo": {
+         "operacion": "variacion",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 1990,
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$"
+         },
+         "pais": "PER",
+         "anio": 1987,
+         "anioB": 1990
+        }
+       },
+       {
+        "texto": "producía más que el colombiano",
+        "valor": 1.15,
+        "calculo": {
+         "operacion": "razon",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 1990,
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$"
+         },
+         "pais": "PER",
+         "paisB": "COL",
+         "anio": 1980
+        }
+       },
+       {
+        "texto": "más de un tercio",
+        "valor": 1.37,
+        "calculo": {
+         "operacion": "razon",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 1990,
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$"
+         },
+         "pais": "COL",
+         "paisB": "PER",
+         "anio": 1990
+        }
+       },
+       {
+        "texto": "prácticamente lo mismo que en 1960",
+        "valor": 0.095,
+        "calculo": {
+         "operacion": "variacion",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "PER"
+          ],
+          "desde": 1960,
+          "hasta": 1990,
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$"
+         },
+         "pais": "PER",
+         "anio": 1960,
+         "anioB": 1990
+        }
+       }
+      ],
+      "rotulo": {
+       "texto": "−30 % EN TRES AÑOS",
+       "dice": "30"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Colombia también tenía inflación alta, pero de otra escala. Entre 1980 y 1990 nunca pasó de 30 % al año. En 1990, sus precios subieron un 29 %.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "1990: precios en un año",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "PER",
+         "COL"
+        ],
+        "desde": 1990,
+        "hasta": 1990,
+        "etiqueta": "Inflación, precios al consumidor (% anual)",
+        "unidad": "%"
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "Colombia"
+      },
+      "cifras": [
+       {
+        "texto": "nunca pasó de 30 %",
+        "valor": 29.15,
+        "calculo": {
+         "operacion": "maximo",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 1990,
+          "etiqueta": "Inflación, precios al consumidor (% anual)",
+          "unidad": "%"
+         },
+         "pais": "COL"
+        }
+       },
+       {
+        "texto": "un 29 %",
+        "valor": 29.15,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 1990,
+          "etiqueta": "Inflación, precios al consumidor (% anual)",
+          "unidad": "%"
+         },
+         "pais": "COL",
+         "anio": 1990
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Y su producción avanza sin sobresaltos. Entre 1980 y 1990, lo que produce cada colombiano sube algo más de 12 %. En toda la década tiene solo tres años de caída, y ninguno pasa de 1,5 %.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Colombia: crecimiento por persona (% anual)",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD.ZG",
+        "paises": [
+         "COL"
+        ],
+        "desde": 1980,
+        "hasta": 1990,
+        "etiqueta": "Crecimiento de la producción por persona (% anual)",
+        "unidad": "%"
+       },
+       "destacar": {
+        "pais": "COL",
+        "anio": 1982,
+        "texto": "1982: la peor, −1,4 %"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "sobresaltos."
+      },
+      "cifras": [
+       {
+        "texto": "algo más de 12 %",
+        "valor": 12.5,
+        "calculo": {
+         "operacion": "variacion",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 1990,
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$"
+         },
+         "pais": "COL",
+         "anio": 1980,
+         "anioB": 1990
+        }
+       },
+       {
+        "texto": "solo tres años de caída",
+        "valor": 3,
+        "calculo": {
+         "operacion": "cuenta",
+         "umbral": 0,
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD.ZG",
+          "paises": [
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 1990,
+          "etiqueta": "Crecimiento de la producción por persona (% anual)",
+          "unidad": "%"
+         },
+         "pais": "COL",
+         "anio": 1980,
+         "anioB": 1990
+        }
+       },
+       {
+        "texto": "ninguno pasa de 1,5 %",
+        "valor": -1.36,
+        "calculo": {
+         "operacion": "minimo",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD.ZG",
+          "paises": [
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 1990,
+          "etiqueta": "Crecimiento de la producción por persona (% anual)",
+          "unidad": "%"
+         },
+         "pais": "COL"
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "giro",
+      "texto": "Lo que no se paga tampoco desaparece. En 1988, la deuda externa del Perú llegó a pesar más de 130 % de su ingreso nacional: la deuda seguía ahí y el ingreso se encogía. La de Colombia, unos 46 %.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Deuda externa (% del ingreso nacional)",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "DT.DOD.DECT.GN.ZS",
+        "paises": [
+         "PER",
+         "COL"
+        ],
+        "desde": 1975,
+        "hasta": 1990,
+        "etiqueta": "Deuda externa total (% del ingreso nacional bruto)",
+        "unidad": "%"
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 1988,
+        "texto": "1988: más de 130 %"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "desaparece."
+      },
+      "cifras": [
+       {
+        "texto": "más de 130 %",
+        "valor": 131.3,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "DT.DOD.DECT.GN.ZS",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1975,
+          "hasta": 1990,
+          "etiqueta": "Deuda externa total (% del ingreso nacional bruto)",
+          "unidad": "%"
+         },
+         "pais": "PER",
+         "anio": 1988
+        }
+       },
+       {
+        "texto": "unos 46 %",
+        "valor": 45.9,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "DT.DOD.DECT.GN.ZS",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1975,
+          "hasta": 1990,
+          "etiqueta": "Deuda externa total (% del ingreso nacional bruto)",
+          "unidad": "%"
+         },
+         "pais": "COL",
+         "anio": 1988
+        }
+       }
+      ],
+      "mascota": {
+       "pose": "piensa",
+       "bocadillo": "¿No pagar no la achicó?",
+       "dice": "130"
+      }
+     },
+     {
+      "tipo": "reenganche",
+      "texto": "En 1990, el Perú no tiene crédito, ni reservas, ni precios estables. En agosto de ese año, un anuncio por televisión cambia el rumbo, y no de la forma más suave.",
+      "visual": {
+       "tipo": "iconos",
+       "titulo": "Perú, 1990",
+       "items": [
+        {
+         "icono": "💳",
+         "texto": "Crédito",
+         "marca": "no",
+         "dice": "crédito,"
+        },
+        {
+         "icono": "🏦",
+         "texto": "Reservas",
+         "marca": "no",
+         "dice": "reservas,"
+        },
+        {
+         "icono": "🏷️",
+         "texto": "Precios estables",
+         "marca": "no",
+         "dice": "estables."
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "titulo": "1990 a 2014: la remontada del Perú",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Lima, 8 de agosto de 1990. Once días después de que asume Alberto Fujimori, su ministro de Economía anuncia por televisión un ajuste de golpe: los precios básicos se multiplican de un día para otro.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Plaza de Armas Lima Palacio de Gobierno",
+       "alternativas": [
+        "Palacio de Gobierno del Peru",
+        "Plaza Mayor Lima"
+       ],
+       "pie": "Plaza Mayor y Palacio de Gobierno, Lima",
+       "sangrado": true
+      },
+      "disposicion": "completo",
+      "rotulo": {
+       "texto": "LIMA, AGOSTO DE 1990",
+       "dice": "golpe:"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Siguen años de reformas y de regreso a los acreedores. En marzo de 1997, el Perú cierra con sus bancos un acuerdo del Plan Brady: cambia la deuda vieja y atrasada por bonos nuevos, con descuento.",
+      "visual": {
+       "tipo": "iconos",
+       "titulo": "Plan Brady, marzo de 1997",
+       "items": [
+        {
+         "icono": "📜",
+         "texto": "Deuda vieja y atrasada",
+         "marca": "no",
+         "dice": "atrasada"
+        },
+        {
+         "icono": "💵",
+         "texto": "Bonos nuevos",
+         "marca": "si",
+         "dice": "bonos"
+        },
+        {
+         "icono": "✂️",
+         "texto": "Con descuento",
+         "dice": "descuento."
+        }
+       ]
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "En esos años, los dos países atan las manos de sus bancos centrales. La Constitución colombiana de 1991 le da autonomía al Banco de la República. La peruana de 1993 le prohíbe a su Banco Central prestarle al gobierno.",
+      "visual": {
+       "tipo": "versus",
+       "titulo": "Bancos centrales con reglas nuevas",
+       "lados": [
+        {
+         "pais": "COL",
+         "items": [
+          {
+           "icono": "📜",
+           "texto": "1991: banco autónomo",
+           "marca": "si",
+           "dice": "colombiana"
+          }
+         ]
+        },
+        {
+         "pais": "PER",
+         "items": [
+          {
+           "icono": "📜",
+           "texto": "1993: no presta al gobierno",
+           "marca": "si",
+           "dice": "peruana"
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Los precios se calman. Son datos del Banco Mundial: desde 1997, la inflación del Perú no vuelve a pasar de 10 % en ningún año. Ese mismo 1997, la de Colombia todavía superaba el 18 %.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Cuánto suben los precios en un año",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "PER",
+         "COL"
+        ],
+        "desde": 1992,
+        "hasta": 2010,
+        "etiqueta": "Inflación, precios al consumidor (% anual)",
+        "unidad": "%"
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 1997,
+        "texto": "1997: Perú bajo 10 %"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "calman."
+      },
+      "cifras": [
+       {
+        "texto": "no vuelve a pasar de 10 %",
+        "valor": 8.56,
+        "calculo": {
+         "operacion": "maximo",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER"
+          ],
+          "desde": 1997,
+          "hasta": 2025,
+          "etiqueta": "Inflación, precios al consumidor (% anual)",
+          "unidad": "%"
+         },
+         "pais": "PER"
+        }
+       },
+       {
+        "texto": "superaba el 18 %",
+        "valor": 18.47,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1992,
+          "hasta": 2010,
+          "etiqueta": "Inflación, precios al consumidor (% anual)",
+          "unidad": "%"
+         },
+         "pais": "COL",
+         "anio": 1997
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "La deuda también pierde peso. Entre 1990 y 2007, la deuda externa peruana pasa de más de 80 % del ingreso nacional a unos 34 %. El Plan Brady apenas mueve la línea: la bajada fuerte llega después, con el crecimiento de los dos mil.",
+      "grafico": {
+       "tipo": "area",
+       "titulo": "Perú: deuda externa (% del ingreso nacional)",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "DT.DOD.DECT.GN.ZS",
+        "paises": [
+         "PER"
+        ],
+        "desde": 1985,
+        "hasta": 2010,
+        "etiqueta": "Deuda externa total (% del ingreso nacional bruto)",
+        "unidad": "%"
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 2007,
+        "texto": "2007: unos 34 %"
+       },
+       "anotaciones": [
+        {
+         "anio": 1997,
+         "texto": "1997: Plan Brady"
+        }
+       ],
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "peso."
+      },
+      "cifras": [
+       {
+        "texto": "más de 80 %",
+        "valor": 81.85,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "DT.DOD.DECT.GN.ZS",
+          "paises": [
+           "PER"
+          ],
+          "desde": 1985,
+          "hasta": 2010,
+          "etiqueta": "Deuda externa total (% del ingreso nacional bruto)",
+          "unidad": "%"
+         },
+         "pais": "PER",
+         "anio": 1990
+        }
+       },
+       {
+        "texto": "unos 34 %",
+        "valor": 34.2,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "DT.DOD.DECT.GN.ZS",
+          "paises": [
+           "PER"
+          ],
+          "desde": 1985,
+          "hasta": 2010,
+          "etiqueta": "Deuda externa total (% del ingreso nacional bruto)",
+          "unidad": "%"
+         },
+         "pais": "PER",
+         "anio": 2007
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Y llega la remontada. Entre 2002 y 2014, lo que produce cada peruano sube casi 80 %. Cada colombiano, un 51 %. En 2014, los dos quedan prácticamente empatados.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Producción por persona, 1990–2014",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "PER",
+         "COL"
+        ],
+        "desde": 1990,
+        "hasta": 2014,
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$"
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 2014,
+        "texto": "2014: empate"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "remontada."
+      },
+      "cifras": [
+       {
+        "texto": "sube casi 80 %",
+        "valor": 79.6,
+        "calculo": {
+         "operacion": "variacion",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1990,
+          "hasta": 2014,
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$"
+         },
+         "pais": "PER",
+         "anio": 2002,
+         "anioB": 2014
+        }
+       },
+       {
+        "texto": "un 51 %",
+        "valor": 50.9,
+        "calculo": {
+         "operacion": "variacion",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1990,
+          "hasta": 2014,
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$"
+         },
+         "pais": "COL",
+         "anio": 2002,
+         "anioB": 2014
+        }
+       },
+       {
+        "texto": "prácticamente empatados",
+        "valor": 1.0,
+        "calculo": {
+         "operacion": "razon",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1990,
+          "hasta": 2014,
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$"
+         },
+         "pais": "PER",
+         "paisB": "COL",
+         "anio": 2014
+        }
+       }
+      ],
+      "sellos": [
+       {
+        "texto": "+80 %",
+        "pais": "PER",
+        "animo": "feliz",
+        "dice": "80"
+       }
+      ]
+     },
+     {
+      "tipo": "giro",
+      "texto": "Ahora, el buen pagador también tropieza. En 1999, sin haber dejado de pagar, Colombia vive su peor año desde 1960: lo que produce cada colombiano cae casi 6 %. Un estudio de cuatro economistas, publicado en 2026 en la revista de la Asociación Económica Europea, lo resume así: pagar le sirvió a Colombia en los ochenta, pero no le dio un trato especial en los mercados a fines de los noventa.",
+      "grafico": {
+       "tipo": "anios",
+       "titulo": "Años de caída (en rojo)",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD.ZG",
+        "paises": [
+         "PER",
+         "COL"
+        ],
+        "desde": 1985,
+        "hasta": 2002,
+        "etiqueta": "Crecimiento de la producción por persona (% anual)",
+        "unidad": "%"
+       },
+       "destacar": {
+        "pais": "COL",
+        "anio": 1999,
+        "texto": "1999: Colombia cae"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "tropieza."
+      },
+      "cifras": [
+       {
+        "texto": "su peor año desde 1960",
+        "valor": -5.86,
+        "calculo": {
+         "operacion": "minimo",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD.ZG",
+          "paises": [
+           "COL"
+          ],
+          "desde": 1961,
+          "hasta": 1999,
+          "etiqueta": "Crecimiento de la producción por persona (% anual)",
+          "unidad": "%"
+         },
+         "pais": "COL"
+        }
+       },
+       {
+        "texto": "cae casi 6 %",
+        "valor": -5.86,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD.ZG",
+          "paises": [
+           "COL"
+          ],
+          "desde": 1961,
+          "hasta": 1999,
+          "etiqueta": "Crecimiento de la producción por persona (% anual)",
+          "unidad": "%"
+         },
+         "pais": "COL",
+         "anio": 1999
+        }
+       }
+      ],
+      "mascota": {
+       "pose": "piensa",
+       "bocadillo": "¿Y la fama de buen pagador?",
+       "dice": "estudio"
+      }
+     },
+     {
+      "tipo": "reenganche",
+      "texto": "En 2014, el marcador está empatado. El desempate se juega en otra cancha: la de los precios, las reservas y la deuda nueva.",
+      "visual": {
+       "tipo": "iconos",
+       "titulo": "El desempate",
+       "items": [
+        {
+         "icono": "🏷️",
+         "texto": "Precios",
+         "dice": "precios,"
+        },
+        {
+         "icono": "🏦",
+         "texto": "Reservas",
+         "dice": "reservas"
+        },
+        {
+         "icono": "📜",
+         "texto": "Deuda nueva",
+         "dice": "nueva."
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "titulo": "Desde 2014: quién gana el desempate",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Desde 2014, a los dos les cuesta crecer. En 2020, la pandemia les pega fuerte: lo que produce cada peruano cae 12 % y cada colombiano, algo más de 8 %. ¿Quién sale mejor parado de estos once años?",
+      "grafico": {
+       "tipo": "barras",
+       "titulo": "2020: cuánto cayó cada uno",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD.ZG",
+        "paises": [
+         "PER",
+         "COL"
+        ],
+        "desde": 2020,
+        "hasta": 2020,
+        "etiqueta": "Crecimiento de la producción por persona (% anual)",
+        "unidad": "%"
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "pandemia"
+      },
+      "cifras": [
+       {
+        "texto": "cae 12 %",
+        "valor": -12.0,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD.ZG",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 2020,
+          "hasta": 2020,
+          "etiqueta": "Crecimiento de la producción por persona (% anual)",
+          "unidad": "%"
+         },
+         "pais": "PER",
+         "anio": 2020
+        }
+       },
+       {
+        "texto": "algo más de 8 %",
+        "valor": -8.51,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD.ZG",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 2020,
+          "hasta": 2020,
+          "etiqueta": "Crecimiento de la producción por persona (% anual)",
+          "unidad": "%"
+         },
+         "pais": "COL",
+         "anio": 2020
+        }
+       }
+      ],
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Bogota skyline",
+       "alternativas": [
+        "Bogota Colombia panorama",
+        "Bogota Centro Internacional"
+       ],
+       "pie": "Bogotá, Colombia",
+       "sangrado": true
+      },
+      "disposicion": "dividido"
+     },
+     {
+      "tipo": "dato",
+      "texto": "Empieza por los precios. Según el Banco Mundial, en 2025 suben 1,5 % en el Perú y algo más de 5 % en Colombia. El país de la hiperinflación es hoy el de los precios más quietos de los dos.",
+      "fuenteEnVoz": true,
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "2025: cuánto suben los precios",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+         "PER",
+         "COL"
+        ],
+        "desde": 2025,
+        "hasta": 2025,
+        "etiqueta": "Inflación, precios al consumidor (% anual)",
+        "unidad": "%"
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 1
+       },
+       "dice": "precios."
+      },
+      "cifras": [
+       {
+        "texto": "1,5 %",
+        "valor": 1.53,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 2025,
+          "hasta": 2025,
+          "etiqueta": "Inflación, precios al consumidor (% anual)",
+          "unidad": "%"
+         },
+         "pais": "PER",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "algo más de 5 %",
+        "valor": 5.14,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FP.CPI.TOTL.ZG",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 2025,
+          "hasta": 2025,
+          "etiqueta": "Inflación, precios al consumidor (% anual)",
+          "unidad": "%"
+         },
+         "pais": "COL",
+         "anio": 2025
+        }
+       }
+      ],
+      "sellos": [
+       {
+        "texto": "1,5 %",
+        "pais": "PER",
+        "animo": "feliz",
+        "dice": "quietos"
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Y tiene más colchón. En 2025, las reservas del Perú alcanzan para más de diez meses de importaciones. Las de Colombia, para algo más de siete. Mira el comienzo de la línea: en 1988, el Perú tenía para dos meses y medio.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Reservas: ¿para cuántos meses de compras?",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "FI.RES.TOTL.MO",
+        "paises": [
+         "PER",
+         "COL"
+        ],
+        "desde": 1980,
+        "hasta": 2025,
+        "etiqueta": "Reservas internacionales (meses de importaciones)",
+        "unidad": "meses"
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 2025,
+        "texto": "2025: más de 10 meses"
+       },
+       "formato": {
+        "decimales": 1,
+        "sufijo": " meses"
+       },
+       "dice": "colchón."
+      },
+      "cifras": [
+       {
+        "texto": "más de diez meses",
+        "valor": 10.42,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FI.RES.TOTL.MO",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 2025,
+          "etiqueta": "Reservas internacionales (meses de importaciones)",
+          "unidad": "meses"
+         },
+         "pais": "PER",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "algo más de siete",
+        "valor": 7.27,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FI.RES.TOTL.MO",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 2025,
+          "etiqueta": "Reservas internacionales (meses de importaciones)",
+          "unidad": "meses"
+         },
+         "pais": "COL",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "dos meses y medio",
+        "valor": 2.57,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "FI.RES.TOTL.MO",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1980,
+          "hasta": 2025,
+          "etiqueta": "Reservas internacionales (meses de importaciones)",
+          "unidad": "meses"
+         },
+         "pais": "PER",
+         "anio": 1988
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "giro",
+      "texto": "Pero en producción, el marcador lo lleva Colombia, por poco. En 2025, un colombiano produce unos seis mil novecientos ochenta dólares de 2015 al año. Un peruano, unos seis mil ochocientos noventa.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "2025: producción por persona",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+         "COL",
+         "PER"
+        ],
+        "desde": 2025,
+        "hasta": 2025,
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$"
+       },
+       "destacar": {
+        "pais": "COL"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "producción,"
+      },
+      "cifras": [
+       {
+        "texto": "unos seis mil novecientos ochenta dólares",
+        "valor": 6976,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "COL",
+           "PER"
+          ],
+          "desde": 2025,
+          "hasta": 2025,
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$"
+         },
+         "pais": "COL",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "unos seis mil ochocientos noventa",
+        "valor": 6891,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "COL",
+           "PER"
+          ],
+          "desde": 2025,
+          "hasta": 2025,
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$"
+         },
+         "pais": "PER",
+         "anio": 2025
+        }
+       },
+       {
+        "texto": "por poco",
+        "valor": 1.01,
+        "calculo": {
+         "operacion": "razon",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "COL",
+           "PER"
+          ],
+          "desde": 2025,
+          "hasta": 2025,
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$"
+         },
+         "pais": "COL",
+         "paisB": "PER",
+         "anio": 2025
+        }
+       }
+      ],
+      "mascota": {
+       "pose": "sorpresa",
+       "bocadillo": "¿Colombia adelante?",
+       "dice": "Colombia,"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Si se corrige por lo que cuestan las cosas en cada país, la distancia crece: el colombiano produce casi 17 % más. Es la vara que más se acerca a lo que cada uno alcanza a comprar en su país. Con esa vara, Colombia va adelante en toda la serie, que empieza en 1990.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Producción por persona, a precios comparables",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.PP.KD",
+        "paises": [
+         "COL",
+         "PER"
+        ],
+        "desde": 1990,
+        "hasta": 2025,
+        "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+        "unidad": "US$"
+       },
+       "destacar": {
+        "pais": "COL",
+        "anio": 2025,
+        "texto": "2025: +17 %"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "corrige"
+      },
+      "cifras": [
+       {
+        "texto": "casi 17 % más",
+        "valor": 1.168,
+        "calculo": {
+         "operacion": "razon",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.PP.KD",
+          "paises": [
+           "COL",
+           "PER"
+          ],
+          "desde": 1990,
+          "hasta": 2025,
+          "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+          "unidad": "US$"
+         },
+         "pais": "COL",
+         "paisB": "PER",
+         "anio": 2025
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "¿Y la gente? El Banco Mundial mide la pobreza con la misma vara para los dos: la línea de los países de ingreso medio alto. En 2004 eran pobres casi dos de cada tres peruanos y algo más de 6 de cada 10 colombianos. En 2024, el 36 % de los peruanos y el 37 % de los colombianos. Un empate técnico.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Pobreza con la misma vara (% de la población)",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.UMIC",
+        "paises": [
+         "PER",
+         "COL"
+        ],
+        "desde": 2000,
+        "hasta": 2024,
+        "etiqueta": "Pobreza (US$ 8,30 al día, PPA 2021)",
+        "unidad": "% de la población"
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 2024,
+        "texto": "2024: 36 % y 37 %"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "pobreza"
+      },
+      "cifras": [
+       {
+        "texto": "casi dos de cada tres",
+        "valor": 64.3,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 2000,
+          "hasta": 2024,
+          "etiqueta": "Pobreza (US$ 8,30 al día, PPA 2021)",
+          "unidad": "% de la población"
+         },
+         "pais": "PER",
+         "anio": 2004
+        }
+       },
+       {
+        "texto": "algo más de 6 de cada 10",
+        "valor": 62.4,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 2000,
+          "hasta": 2024,
+          "etiqueta": "Pobreza (US$ 8,30 al día, PPA 2021)",
+          "unidad": "% de la población"
+         },
+         "pais": "COL",
+         "anio": 2004
+        }
+       },
+       {
+        "texto": "el 36 %",
+        "valor": 36.2,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 2000,
+          "hasta": 2024,
+          "etiqueta": "Pobreza (US$ 8,30 al día, PPA 2021)",
+          "unidad": "% de la población"
+         },
+         "pais": "PER",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "el 37 %",
+        "valor": 37.0,
+        "calculo": {
+         "operacion": "valor",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 2000,
+          "hasta": 2024,
+          "etiqueta": "Pobreza (US$ 8,30 al día, PPA 2021)",
+          "unidad": "% de la población"
+         },
+         "pais": "COL",
+         "anio": 2024
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "significado",
+      "texto": "Qué significa esto para alguien que vive en Lima o en Bogotá. A cinco años, dejar de pagar le salió caro al Perú: en 1990 cada peruano producía casi una quinta parte menos que en 1985. A treinta años, el que se ordenó tarde alcanzó al que nunca dejó de pagar. En medio pasaron cosas que la deuda no explica: violencia política, café, petróleo, minas. Los datos no prueban que pagar o no pagar decida el destino de un país. Muestran que el costo llegó rápido y la remontada tardó una generación.",
+      "cifras": [
+       {
+        "texto": "casi una quinta parte menos",
+        "valor": -19.1,
+        "calculo": {
+         "operacion": "variacion",
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.KD",
+          "paises": [
+           "PER",
+           "COL"
+          ],
+          "desde": 1985,
+          "hasta": 2025,
+          "etiqueta": "Producción por persona (US$ constantes de 2015)",
+          "unidad": "US$"
+         },
+         "pais": "PER",
+         "anio": 1985,
+         "anioB": 1990
+        }
+       }
+      ],
+      "visual": {
+       "tipo": "iconos",
+       "titulo": "Lo que la deuda no explica",
+       "items": [
+        {
+         "icono": "guerra",
+         "texto": "Violencia política",
+         "dice": "violencia"
+        },
+        {
+         "icono": "☕",
+         "texto": "Café",
+         "dice": "café,"
+        },
+        {
+         "icono": "🛢️",
+         "texto": "Petróleo",
+         "dice": "petróleo,"
+        },
+        {
+         "icono": "⛏️",
+         "texto": "Minas",
+         "dice": "minas."
+        }
+       ]
+      },
+      "rotulo": {
+       "texto": "NO ES UNA RECETA",
+       "dice": "prueban"
+      }
+     },
+     {
+      "tipo": "reenganche",
+      "texto": "Falta un número, y no es de crecimiento."
+     }
+    ]
+   }
+  ],
+  "numeroQueNadieMira": {
+   "texto": "El número que nadie mira es casi la mitad. En 2024, la deuda externa de Colombia, pública y privada, equivale a casi la mitad de su ingreso nacional. La del Perú, el país que en 1985 le puso tope a sus pagos, a algo más de un tercio. Las dos líneas se cruzan en 2015. Cuarenta años después, el que más debe afuera, en proporción, es el buen pagador.",
+   "grafico": {
+    "tipo": "comparacion",
+    "titulo": "2024: deuda externa (% del ingreso nacional)",
+    "datos": {
+     "fuente": "wdi",
+     "indicador": "DT.DOD.DECT.GN.ZS",
+     "paises": [
+      "COL",
+      "PER"
+     ],
+     "desde": 2024,
+     "hasta": 2024,
+     "etiqueta": "Deuda externa total (% del ingreso nacional bruto)",
+     "unidad": "%"
+    },
+    "destacar": {
+     "pais": "COL"
+    },
+    "formato": {
+     "sufijo": " %",
+     "decimales": 1
+    },
+    "dice": "número"
+   },
+   "cifras": [
+    {
+     "texto": "se cruzan en 2015",
+     "valor": 1.06,
+     "calculo": {
+      "operacion": "razon",
+      "datos": {
+       "fuente": "wdi",
+       "indicador": "DT.DOD.DECT.GN.ZS",
+       "paises": [
+        "PER",
+        "COL"
+       ],
+       "desde": 1970,
+       "hasta": 2024,
+       "etiqueta": "Deuda externa total (% del ingreso nacional bruto)",
+       "unidad": "%"
+      },
+      "pais": "COL",
+      "paisB": "PER",
+      "anio": 2015
+     }
+    },
+    {
+     "texto": "casi la mitad",
+     "valor": 49.2,
+     "calculo": {
+      "operacion": "valor",
+      "datos": {
+       "fuente": "wdi",
+       "indicador": "DT.DOD.DECT.GN.ZS",
+       "paises": [
+        "PER",
+        "COL"
+       ],
+       "desde": 1970,
+       "hasta": 2024,
+       "etiqueta": "Deuda externa total (% del ingreso nacional bruto)",
+       "unidad": "%"
+      },
+      "pais": "COL",
+      "anio": 2024
+     }
+    },
+    {
+     "texto": "algo más de un tercio",
+     "valor": 34.2,
+     "calculo": {
+      "operacion": "valor",
+      "datos": {
+       "fuente": "wdi",
+       "indicador": "DT.DOD.DECT.GN.ZS",
+       "paises": [
+        "PER",
+        "COL"
+       ],
+       "desde": 1970,
+       "hasta": 2024,
+       "etiqueta": "Deuda externa total (% del ingreso nacional bruto)",
+       "unidad": "%"
+      },
+      "pais": "PER",
+      "anio": 2024
+     }
+    }
+   ]
+  },
+  "remate": "A cinco años, el que pagó ganó por mucho. A cuarenta, produce algo más, pero debe más y sus precios suben más.",
+  "siguiente": "En agosto de 1990, el Perú soltó los precios de golpe. En 2003, Venezuela los fijó por decreto. ¿A quién le fue mejor?",
+  "miniatura": {
+   "texto": "PAGAR O NO PAGAR"
+  },
+  "fuentes": [
+   {
+    "texto": "Banco Mundial, WDI: PIB por persona en US$ constantes de 2015 (NY.GDP.PCAP.KD), en PPA (NY.GDP.PCAP.PP.KD) y su crecimiento (NY.GDP.PCAP.KD.ZG), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=PE-CO"
+   },
+   {
+    "texto": "Banco Mundial, WDI: deuda externa total (% del INB, DT.DOD.DECT.GN.ZS), reservas en meses de importaciones (FI.RES.TOTL.MO), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/DT.DOD.DECT.GN.ZS?locations=PE-CO"
+   },
+   {
+    "texto": "Banco Mundial, WDI: inflación, precios al consumidor (FP.CPI.TOTL.ZG) y pobreza con US$ 8,30 al día (SI.POV.UMIC), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PE-CO"
+   },
+   {
+    "texto": "Congreso del Perú: mensaje presidencial de Alan García, 28 de julio de 1985",
+    "url": "https://www.congreso.gob.pe/Docs/participacion/museo/congreso/files/mensajes/1981-2000/files/mensaje-1985-ag.pdf"
+   },
+   {
+    "texto": "Nueva Sociedad: «Perú y el 10 %: la política de deuda bajo presión»",
+    "url": "https://www.nuso.org/articulo/peru-y-el-10-la-politica-de-deuda-bajo-presion/"
+   },
+   {
+    "texto": "BCRP: Memoria 1997 (acuerdo del Plan Brady, marzo de 1997)",
+    "url": "https://www.bcrp.gob.pe/docs/Publicaciones/Memoria/1997/Memoria-BCRP-1997-0.pdf"
+   },
+   {
+    "texto": "Caselli, Faralli, Manasse y Panizza (2026), «On the Benefits of Repaying», Journal of the European Economic Association 24(2): 517–566",
+    "url": "https://econpapers.repec.org/RePEc:oup:jeurec:v:24:y:2026:i:2:p:517-566"
+   },
+   {
+    "texto": "Caselli, Faralli, Manasse y Panizza, resumen en VoxEU (CEPR)",
+    "url": "https://cepr.org/voxeu/columns/benefits-repaying"
+   },
+   {
+    "texto": "CIA, «Peru: Status of Debt Repayments» (octubre de 1985, desclasificado)",
+    "url": "https://www.cia.gov/readingroom/node/1931296"
+   },
+   {
+    "texto": "BCRP: Historia del Banco Central (control de precios y financiamiento del déficit, 1985–1990)",
+    "url": "https://www.bcrp.gob.pe/docs/Publicaciones/libros/2022/historia-del-banco-central/historia-bcrp-v1-08.pdf"
+   }
+  ]
+ }
+}

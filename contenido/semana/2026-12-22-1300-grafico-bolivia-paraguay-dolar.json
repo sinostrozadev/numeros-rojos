@@ -1,0 +1,390 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-bolivia-paraguay-dolar",
+  "titulo": "Bolivia fijó el dólar y Paraguay no. ¿Quién ganó?",
+  "descripcion": "¿Sirve congelar el dólar para cuidar los precios? Bolivia lo hizo durante casi quince años; Paraguay lo dejó moverse.\n\nDesde el 2 de noviembre de 2011, el Banco Central de Bolivia vendió el dólar a 6,96 bolivianos (nota de prensa 42/2011). El 29 de junio de 2026 dejó ese régimen y pasó a un tipo de cambio oficial flexible. En los últimos años del régimen, conseguir dólares a 6,96 en los bancos se volvió difícil y creció un mercado paralelo: en abril de 2025 el dólar paralelo superó los 15 bolivianos (Correo del Sur, 30-04-2025). El Banco Central del Paraguay trabaja con metas de inflación desde mayo de 2011 y con tipo de cambio flotante: entre 2011 y 2025 el dólar pasó de unos 4.200 a unos 7.500 guaraníes en promedio anual.\nEntre 2012 y 2023, la inflación de Bolivia promedió 3 % al año y la de Paraguay, 4 %. En 2025, Bolivia llegó a 19,5 % y Paraguay quedó en 4 %. Sumando de 2011 a 2025, el índice de precios subió 80 % en Bolivia y 76 % en Paraguay; el salto del dólar oficial de 2026 no está en esos datos. Entre enero y noviembre de 2026, los precios en Bolivia subieron 7,2 % (INE, citado por Correo del Sur, 03-12-2026).\nLos datos muestran cómo le fue a cada uno; no prueban que el tipo de cambio sea la única causa.\nOtra comparación del canal: «Ecuador adoptó el dólar y Perú no. ¿Quién ganó?».\n\nFuentes:\n- Banco Mundial, WDI: inflación (FP.CPI.TOTL.ZG) e índice de precios al consumidor (FP.CPI.TOTL), CC BY 4.0 https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BO-PY\n- Banco Mundial, WDI: tipo de cambio oficial (PA.NUS.FCRF), CC BY 4.0 https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=PY\n- Banco Central de Bolivia, nota de prensa 42/2011 https://www.bcb.gob.bo/webdocs/10_notas_prensa/np42-%20Tipo%20de%20Cambio-1-nov-11_1.pdf\n- Banco Central de Bolivia, conferencia de prensa del 30 de julio de 2026 https://www.bcb.gob.bo/webdocs/conf-prensa/archivos/PP%20CONFERENCIA%2030%20JULIO.pdf\n- Correo del Sur, «Bolivia registró una inflación de 1,10% en noviembre y la acumulada alcanzó el 7,20%» (03-12-2026), con datos del INE https://correodelsur.com/economia/20261203/bolivia-registro-una-inflacion-de-1-10-en-noviembre-y-el-acumulado-alcanzo-el-7-20.html\n- Banco Central del Paraguay, política monetaria https://www.bcp.gov.py/en/politica-monetaria-en-paraguay\n- Correo del Sur, «El dólar paralelo superó la barrera de los Bs 15» (30-04-2025) https://correodelsur.com/economia/20250430/el-dolar-paralelo-supero-la-barrera-de-los-bs-15.html\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#bolivia",
+    "#paraguay",
+    "#inflacion",
+    "#dolar"
+  ],
+  "props": {
+    "id": "pendiente-grafico-bolivia-paraguay-dolar",
+    "gancho": {
+      "texto": "Bolivia fijó el dólar, Paraguay no: en 2025 sus precios subieron 20 % y 4 %.",
+      "rotulo": "PRECIOS: 20 % VS 4 %",
+      "cifras": [
+        {
+          "texto": "subieron 20 %",
+          "valor": 19.5,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "FP.CPI.TOTL.ZG",
+              "paises": [
+                "BOL",
+                "PRY"
+              ],
+              "desde": 2011,
+              "hasta": 2025,
+              "etiqueta": "Inflación (precios al consumidor, % anual)",
+              "unidad": "%"
+            },
+            "operacion": "valor",
+            "pais": "BOL",
+            "anio": 2025
+          }
+        },
+        {
+          "texto": "y 4 %",
+          "valor": 4.0,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "FP.CPI.TOTL.ZG",
+              "paises": [
+                "BOL",
+                "PRY"
+              ],
+              "desde": 2011,
+              "hasta": 2025,
+              "etiqueta": "Inflación (precios al consumidor, % anual)",
+              "unidad": "%"
+            },
+            "operacion": "valor",
+            "pais": "PRY",
+            "anio": 2025
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Cuánto suben los precios cada año",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+          "BOL",
+          "PRY"
+        ],
+        "desde": 2011,
+        "hasta": 2025,
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%"
+      },
+      "destacar": {
+        "pais": "BOL",
+        "anio": 2025
+      },
+      "anotaciones": [
+        {
+          "anio": 2011,
+          "texto": "Bs 6,96 fijo"
+        }
+      ],
+      "formato": {
+        "sufijo": " %",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "El Banco Central de Bolivia fijó el dólar oficial en 6,96 bolivianos. En Paraguay flotó y subió 80 %.",
+        "fuenteEnVoz": true,
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Guaraníes por dólar (Paraguay)",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "PA.NUS.FCRF",
+            "paises": [
+              "PRY"
+            ],
+            "desde": 2011,
+            "hasta": 2025,
+            "etiqueta": "Guaraníes por dólar (promedio anual, oficial)",
+            "unidad": "₲ por US$"
+          },
+          "destacar": {
+            "pais": "PRY",
+            "anio": 2025
+          },
+          "formato": {
+            "prefijo": "₲ ",
+            "decimales": 0
+          },
+          "dice": "Paraguay"
+        },
+        "cifras": [
+          {
+            "texto": "6,96 bolivianos",
+            "valor": 6.96,
+            "calculo": {
+              "datos": {
+                "fuente": "manual",
+                "indicador": "tc-venta-bcb",
+                "paises": [
+                  "BOL"
+                ],
+                "etiqueta": "Tipo de cambio oficial de venta (Bs por US$)",
+                "unidad": "Bs por US$",
+                "valores": {
+                  "BOL": [
+                    [
+                      2011,
+                      6.96
+                    ],
+                    [
+                      2025,
+                      6.96
+                    ]
+                  ]
+                },
+                "fuenteTexto": "Banco Central de Bolivia: nota de prensa 42/2011 (1-XI-2011) y tabla histórica de tipos de cambio 2025",
+                "fuenteUrl": "https://www.bcb.gob.bo/webdocs/10_notas_prensa/np42-%20Tipo%20de%20Cambio-1-nov-11_1.pdf"
+              },
+              "operacion": "valor",
+              "pais": "BOL",
+              "anio": 2025
+            }
+          },
+          {
+            "texto": "y subió 80 %",
+            "valor": 80,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "PA.NUS.FCRF",
+                "paises": [
+                  "PRY"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Guaraníes por dólar (promedio anual, oficial)",
+                "unidad": "₲ por US$"
+              },
+              "operacion": "variacion",
+              "pais": "PRY",
+              "anio": 2011,
+              "anioB": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "BS 6,96 FIJO",
+          "dice": "bolivianos."
+        },
+        "sellos": [
+          {
+            "texto": "+80 %",
+            "pais": "PRY",
+            "animo": "triste",
+            "dice": "80"
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Por doce años, Bolivia tuvo menos inflación: 3 % al año, contra 4 %.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "2012–2023: promedio, Bolivia 3 % y Paraguay 4 %",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "FP.CPI.TOTL.ZG",
+            "paises": [
+              "BOL",
+              "PRY"
+            ],
+            "desde": 2012,
+            "hasta": 2023,
+            "etiqueta": "Inflación (precios al consumidor, % anual)",
+            "unidad": "%"
+          },
+          "destacar": {
+            "pais": "BOL",
+            "anio": 2020
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 0
+          },
+          "dice": "inflación:"
+        },
+        "cifras": [
+          {
+            "texto": "3 % al año",
+            "valor": 3.0,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "BOL",
+                  "PRY"
+                ],
+                "desde": 2012,
+                "hasta": 2023,
+                "etiqueta": "Inflación (precios al consumidor, % anual)",
+                "unidad": "%"
+              },
+              "operacion": "promedio",
+              "pais": "BOL"
+            }
+          },
+          {
+            "texto": "contra 4 %.",
+            "valor": 4.2,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "BOL",
+                  "PRY"
+                ],
+                "desde": 2012,
+                "hasta": 2023,
+                "etiqueta": "Inflación (precios al consumidor, % anual)",
+                "unidad": "%"
+              },
+              "operacion": "promedio",
+              "pais": "PRY"
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "BOLIVIA 3 % · PARAGUAY 4 %",
+          "dice": "4"
+        },
+        "enfasis": {
+          "pais": "BOL"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "En 2025 la calma se rompió. Hasta ese año, dice el Banco Mundial, en Bolivia los precios subieron 80 %; en Paraguay, 76 %.",
+        "fuenteEnVoz": true,
+        "grafico": {
+          "tipo": "barras",
+          "titulo": "Cuánto subieron los precios, 2011–2025",
+          "datos": {
+            "fuente": "manual",
+            "indicador": "precios-acumulados-2011-2025",
+            "paises": [
+              "BOL",
+              "PRY"
+            ],
+            "etiqueta": "Cuánto subieron los precios de 2011 a 2025 (%)",
+            "unidad": "%",
+            "valores": {
+              "BOL": [
+                [
+                  2025,
+                  79.9
+                ]
+              ],
+              "PRY": [
+                [
+                  2025,
+                  75.8
+                ]
+              ]
+            },
+            "fuenteTexto": "Cálculo propio con Banco Mundial, WDI (FP.CPI.TOTL), CC BY 4.0",
+            "fuenteUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=BO-PY"
+          },
+          "destacar": {
+            "pais": "BOL"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 0
+          },
+          "dice": "año,"
+        },
+        "cifras": [
+          {
+            "texto": "los precios subieron 80 %",
+            "valor": 80,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL",
+                "paises": [
+                  "BOL",
+                  "PRY"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Índice de precios al consumidor (2010 = 100)",
+                "unidad": "índice"
+              },
+              "operacion": "variacion",
+              "pais": "BOL",
+              "anio": 2011,
+              "anioB": 2025
+            }
+          },
+          {
+            "texto": "en Paraguay, 76 %",
+            "valor": 76,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL",
+                "paises": [
+                  "BOL",
+                  "PRY"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Índice de precios al consumidor (2010 = 100)",
+                "unidad": "índice"
+              },
+              "operacion": "variacion",
+              "pais": "PRY",
+              "anio": 2011,
+              "anioB": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "80 % CONTRA 76 %",
+          "dice": "76"
+        },
+        "sellos": [
+          {
+            "texto": "≈",
+            "pais": "BOL",
+            "dice": "76"
+          }
+        ]
+      }
+    ],
+    "remate": "Dólar oficial quieto o libre: los precios subieron casi lo mismo. ¿En tu país el dólar se mueve?",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, WDI: inflación (FP.CPI.TOTL.ZG) e índice de precios al consumidor (FP.CPI.TOTL), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BO-PY"
+      },
+      {
+        "texto": "Banco Mundial, WDI: tipo de cambio oficial (PA.NUS.FCRF), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=PY"
+      },
+      {
+        "texto": "Banco Central de Bolivia, nota de prensa 42/2011 (1-XI-2011): venta a Bs 6,96 por dólar",
+        "url": "https://www.bcb.gob.bo/webdocs/10_notas_prensa/np42-%20Tipo%20de%20Cambio-1-nov-11_1.pdf"
+      },
+      {
+        "texto": "Banco Central del Paraguay: política monetaria (metas de inflación, tipo de cambio flotante)",
+        "url": "https://www.bcp.gov.py/en/politica-monetaria-en-paraguay"
+      }
+    ]
+  }
+}

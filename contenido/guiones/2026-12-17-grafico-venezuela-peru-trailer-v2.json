@@ -1,0 +1,300 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-venezuela-peru-trailer-v2",
+  "titulo": "Perú pasó a Venezuela en 2017. ¿Fueron los precios?",
+  "descripcion": "Video completo: hoy en el canal, a las 17:00 de Perú (18:00 en Venezuela, 19:00 en Chile).\n\n¿Cómo pasó Perú a Venezuela en producción por persona, si en 1980 estaba muy por debajo?\n\nLas líneas del Proyecto Maddison se cruzan en 2017. Venezuela fijó el dólar y los precios básicos en 2003; Perú los había fijado antes y los liberó en agosto de 1990, en plena hiperinflación.\nNinguna de las dos salidas fue gratis, y en Venezuela pesaron también el barril barato y, desde 2017, las sanciones. Los datos no separan cuánto pesó cada causa: el video largo lo recorre con más series.\n\nFuentes:\n- Proyecto Maddison 2023 vía Our World in Data (CC BY 4.0) https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database\n- BCRP, Documento de Trabajo 08-1998 (pobreza, ENNIV) y Memoria 1990 https://www.bcrp.gob.pe\n- Venezuela, Convenio Cambiario N.º 1 y Decreto 2.304 (2003) https://venezuela.justia.com/federales/decretos/decreto-n-2-304/gdoc/\n- OFAC, Tesoro de EE. UU. https://ofac.treasury.gov/recent-actions/20190128\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#peru",
+    "#venezuela",
+    "#datos"
+  ],
+  "props": {
+    "id": "pendiente-grafico-venezuela-peru-trailer-v2",
+    "gancho": {
+      "texto": "En 2022, un peruano producía más del doble que un venezolano. En 1980, al revés.",
+      "rotulo": "PERÚ PASÓ ADELANTE",
+      "cifras": [
+        {
+          "texto": "más del doble",
+          "valor": 2.42,
+          "calculo": {
+            "datos": {
+              "fuente": "owid",
+              "indicador": "gdp-per-capita-maddison-project-database",
+              "paises": [
+                "VEN",
+                "PER"
+              ],
+              "etiqueta": "Producción por persona (PPA, US$ internacionales de 2011)",
+              "unidad": "US$",
+              "desde": 1980,
+              "hasta": 2022
+            },
+            "operacion": "razon",
+            "pais": "PER",
+            "paisB": "VEN",
+            "anio": 2022
+          }
+        },
+        {
+          "texto": "al revés",
+          "valor": 2.39,
+          "calculo": {
+            "datos": {
+              "fuente": "owid",
+              "indicador": "gdp-per-capita-maddison-project-database",
+              "paises": [
+                "VEN",
+                "PER"
+              ],
+              "etiqueta": "Producción por persona (PPA, US$ internacionales de 2011)",
+              "unidad": "US$",
+              "desde": 1980,
+              "hasta": 2022
+            },
+            "operacion": "razon",
+            "pais": "VEN",
+            "paisB": "PER",
+            "anio": 1980
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Producción por persona, Perú y Venezuela",
+      "datos": {
+        "fuente": "owid",
+        "indicador": "gdp-per-capita-maddison-project-database",
+        "paises": [
+          "VEN",
+          "PER"
+        ],
+        "etiqueta": "Producción por persona (PPA, US$ internacionales de 2011)",
+        "unidad": "US$",
+        "desde": 1980,
+        "hasta": 2022
+      },
+      "destacar": {
+        "pais": "PER",
+        "anio": 2017,
+        "texto": "2017: Perú pasa adelante"
+      },
+      "anotaciones": [
+        {
+          "anio": 1990,
+          "texto": "1990: Perú libera precios"
+        },
+        {
+          "anio": 2003,
+          "texto": "2003: Venezuela los fija"
+        },
+        {
+          "anio": 2020,
+          "texto": "2020: pandemia"
+        }
+      ],
+      "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Lo mide el Proyecto Maddison, corregido por costo de vida. Se cruzan en 2017.",
+        "usaGraficoPrincipal": true,
+        "fuenteEnVoz": true,
+        "cifras": [
+          {
+            "texto": "Se cruzan en 2017",
+            "valor": 1.09,
+            "calculo": {
+              "datos": {
+                "fuente": "owid",
+                "indicador": "gdp-per-capita-maddison-project-database",
+                "paises": [
+                  "VEN",
+                  "PER"
+                ],
+                "etiqueta": "Producción por persona (PPA, US$ internacionales de 2011)",
+                "unidad": "US$",
+                "desde": 1980,
+                "hasta": 2022
+              },
+              "operacion": "razon",
+              "pais": "PER",
+              "paisB": "VEN",
+              "anio": 2017
+            }
+          }
+        ]
+      },
+      {
+        "tipo": "dato",
+        "texto": "Venezuela fijó el dólar y los precios en 2003. Entre 2013 y 2019, con barril barato y luego sanciones, su producción por persona cayó más de tres quintos.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Venezuela, 2010–2019",
+          "datos": {
+            "fuente": "owid",
+            "indicador": "gdp-per-capita-maddison-project-database",
+            "paises": [
+              "VEN"
+            ],
+            "etiqueta": "Producción por persona (PPA, US$ internacionales de 2011)",
+            "unidad": "US$",
+            "desde": 2010,
+            "hasta": 2019
+          },
+          "destacar": {
+            "pais": "VEN",
+            "anio": 2019
+          },
+          "anotaciones": [
+            {
+              "anio": 2017,
+              "texto": "2017: sanciones",
+              "dice": "sanciones,"
+            }
+          ],
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "Venezuela"
+        },
+        "cifras": [
+          {
+            "texto": "más de tres quintos",
+            "valor": -61.8,
+            "calculo": {
+              "datos": {
+                "fuente": "owid",
+                "indicador": "gdp-per-capita-maddison-project-database",
+                "paises": [
+                  "VEN"
+                ],
+                "etiqueta": "Producción por persona (PPA, US$ internacionales de 2011)",
+                "unidad": "US$",
+                "desde": 2010,
+                "hasta": 2019
+              },
+              "operacion": "variacion",
+              "pais": "VEN",
+              "anio": 2013,
+              "anioB": 2019
+            }
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero Perú también fijó precios, hasta la hiperinflación. En agosto de 1990 los liberó, y en 1991 un 55 % era pobre, según su banco central.",
+        "grafico": {
+          "tipo": "barras",
+          "titulo": "Perú: pobreza, 1985-86 y 1991",
+          "datos": {
+            "fuente": "manual",
+            "indicador": "pobreza-peru-enniv-bcrp",
+            "paises": [
+              "PER"
+            ],
+            "etiqueta": "Pobreza en Perú, % de la población (ENNIV; 1986 = 1985-86)",
+            "unidad": "%",
+            "valores": {
+              "PER": [
+                [
+                  1986,
+                  37.9
+                ],
+                [
+                  1991,
+                  55.3
+                ]
+              ]
+            },
+            "fuenteTexto": "BCRP, Documento de Trabajo 08-1998, cuadro 1 (ENNIV, Instituto Cuánto)",
+            "fuenteUrl": "https://www.bcrp.gob.pe/docs/Publicaciones/Documentos-de-Trabajo/1998/Documento-Trabajo-08-1998.pdf"
+          },
+          "destacar": {
+            "pais": "PER",
+            "anio": 1991
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 0
+          },
+          "dice": "Perú"
+        },
+        "cifras": [
+          {
+            "texto": "un 55 %",
+            "valor": 55.3,
+            "calculo": {
+              "datos": {
+                "fuente": "manual",
+                "indicador": "pobreza-peru-enniv-bcrp",
+                "paises": [
+                  "PER"
+                ],
+                "etiqueta": "Pobreza en Perú, % de la población (ENNIV; 1986 = 1985-86)",
+                "unidad": "%",
+                "valores": {
+                  "PER": [
+                    [
+                      1986,
+                      37.9
+                    ],
+                    [
+                      1991,
+                      55.3
+                    ]
+                  ]
+                },
+                "fuenteTexto": "BCRP, Documento de Trabajo 08-1998, cuadro 1 (ENNIV, Instituto Cuánto)",
+                "fuenteUrl": "https://www.bcrp.gob.pe/docs/Publicaciones/Documentos-de-Trabajo/1998/Documento-Trabajo-08-1998.pdf"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 1991
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "PERÚ TAMBIÉN LOS FIJÓ",
+          "dice": "también"
+        },
+        "enfasis": {
+          "pais": "PER"
+        }
+      }
+    ],
+    "remate": "¿Pesó más el control, el barril o las sanciones? La cuenta completa, en el largo de hoy.",
+    "fuentes": [
+      {
+        "texto": "Proyecto Maddison 2023 (Bolt y van Zanden), vía Our World in Data: PIB por persona, CC BY 4.0",
+        "url": "https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database"
+      },
+      {
+        "texto": "BCRP, Documento de Trabajo 08-1998: pobreza 1985-86 y 1991 (ENNIV, Instituto Cuánto)",
+        "url": "https://www.bcrp.gob.pe/docs/Publicaciones/Documentos-de-Trabajo/1998/Documento-Trabajo-08-1998.pdf"
+      },
+      {
+        "texto": "BCRP, Memoria 1990: controles de precios y tipos de cambio múltiples",
+        "url": "https://www.bcrp.gob.pe/docs/Publicaciones/Memoria/Memoria-BCRP-1990.pdf"
+      },
+      {
+        "texto": "Venezuela, Convenio Cambiario N.º 1 y Decreto 2.304 (febrero de 2003)",
+        "url": "https://venezuela.justia.com/federales/decretos/decreto-n-2-304/gdoc/"
+      },
+      {
+        "texto": "OFAC, Tesoro de EE. UU.: EO 13808 (24-VIII-2017) y designación de PdVSA (28-I-2019)",
+        "url": "https://ofac.treasury.gov/recent-actions/20190128"
+      }
+    ],
+    "enlaceLargo": "pendiente-tesis-venezuela-peru-precios"
+  }
+}

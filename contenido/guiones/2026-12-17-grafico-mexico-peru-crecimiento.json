@@ -1,0 +1,381 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-mexico-peru-crecimiento",
+  "titulo": "México se ató a EE. UU. y Perú no. ¿Quién ganó?",
+  "descripcion": "¿Qué le fue mejor desde 1994: vender casi todo a un solo cliente o repartir las ventas por el mundo?\n\nMéxico estrenó el TLCAN el 1 de enero de 1994 y en 2024 mandó a Estados Unidos más de 80 de cada 100 dólares que exportó, según el INEGI: solo las ventas no petroleras a ese país (unos 84 de cada 100 dólares de las no petroleras) ya suman más del 80 % de todo lo exportado, sin contar el petróleo. Perú firmó su tratado con Estados Unidos (vigente desde febrero de 2009) y con China (desde marzo de 2010); en 2024 su mayor cliente fue China, con un 34 %, y Estados Unidos recibió un 13 %, según MINCETUR.\nEntre 1994 y 2025, el PIB por persona de Perú, en dólares de 2015, creció 130 %; el de México, 19 %. Ojo con el punto de partida: 1994 terminó con la devaluación del peso, y la crisis hundió a México en 1995. Un mexicano todavía produce una vez y media lo de un peruano.\nLos datos muestran cómo le fue a cada uno, no prueban que los tratados sean la causa: en el camino pesaron también los metales, la política y las crisis de cada país.\nOtra comparación del canal con Perú: «Ecuador adoptó el dólar y Perú no. ¿Quién ganó?».\n\nFuentes:\n- Banco Mundial, WDI: PIB por persona en US$ de 2015 (NY.GDP.PCAP.KD), CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=MX-PE\n- INEGI, boletín 29/25, balanza comercial de mercancías de México, enero a diciembre de 2024 https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/comext_o/balcom_o2025_01.pdf\n- MINCETUR, exportaciones peruanas 2024 https://www.gob.pe/institucion/mincetur/noticias/1104209-ministra-desilu-leon-exportaciones-peruanas-alcanzan-nuevo-record-en-2024-consolidando-crecimiento-del-sector-exportador\n- Gobierno de México, ficha del TLCAN https://www.gob.mx/cms/uploads/attachment/file/318126/2.4.1_TLCAN.pdf\n- Acuerdos comerciales del Perú (MINCETUR) https://acuerdoscomerciales.gob.pe\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#mexico",
+    "#peru",
+    "#comercio"
+  ],
+  "props": {
+    "id": "pendiente-grafico-mexico-peru-crecimiento",
+    "gancho": {
+      "texto": "Desde 1994, lo que produce un peruano creció 130 %; un mexicano, 19 %.",
+      "rotulo": "PERÚ +130 % · MÉXICO +19 %",
+      "cifras": [
+        {
+          "texto": "creció 130 %",
+          "valor": 130,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.KD",
+              "paises": [
+                "PER",
+                "MEX"
+              ],
+              "desde": 1994,
+              "hasta": 2025,
+              "etiqueta": "PIB por persona (US$ de 2015)",
+              "unidad": "US$ de 2015"
+            },
+            "operacion": "variacion",
+            "pais": "PER",
+            "anio": 1994,
+            "anioB": 2025
+          }
+        },
+        {
+          "texto": "un mexicano, 19 %",
+          "valor": 19,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.KD",
+              "paises": [
+                "PER",
+                "MEX"
+              ],
+              "desde": 1994,
+              "hasta": 2025,
+              "etiqueta": "PIB por persona (US$ de 2015)",
+              "unidad": "US$ de 2015"
+            },
+            "operacion": "variacion",
+            "pais": "MEX",
+            "anio": 1994,
+            "anioB": 2025
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Lo que produce cada persona, 1994–2025",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+          "PER",
+          "MEX"
+        ],
+        "desde": 1994,
+        "hasta": 2025,
+        "etiqueta": "PIB por persona (US$ de 2015)",
+        "unidad": "US$ de 2015"
+      },
+      "destacar": {
+        "pais": "PER",
+        "anio": 2025
+      },
+      "anotaciones": [
+        {
+          "anio": 1994,
+          "texto": "TLCAN"
+        },
+        {
+          "anio": 2009,
+          "texto": "TLC Perú–EE. UU."
+        }
+      ],
+      "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Ese año México estrenó el TLCAN. Hoy, según el INEGI, más de 80 de cada 100 dólares que exporta van a Estados Unidos.",
+        "fuenteEnVoz": true,
+        "grafico": {
+          "tipo": "barras",
+          "titulo": "Parte de todo lo exportado que va a EE. UU. (2024)",
+          "datos": {
+            "fuente": "manual",
+            "indicador": "exportaciones-a-eeuu-2024",
+            "paises": [
+              "MEX",
+              "PER"
+            ],
+            "etiqueta": "Exportado a EE. UU., % del total 2024 (México: piso sin petróleo)",
+            "unidad": "%",
+            "valores": {
+              "MEX": [
+                [
+                  2024,
+                  80.1
+                ]
+              ],
+              "PER": [
+                [
+                  2024,
+                  13
+                ]
+              ]
+            },
+            "fuenteTexto": "INEGI 29/25: no petroleras a EE. UU. (84 %) sobre total exportado 2024 = 80,1 %; MINCETUR 2024 (Perú)",
+            "fuenteUrl": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/comext_o/balcom_o2025_01.pdf"
+          },
+          "destacar": {
+            "pais": "MEX"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 0
+          },
+          "dice": "TLCAN."
+        },
+        "cifras": [
+          {
+            "texto": "más de 80 de cada 100 dólares",
+            "valor": 80,
+            "calculo": {
+              "datos": {
+                "fuente": "manual",
+                "indicador": "exportaciones-a-eeuu-2024",
+                "paises": [
+                  "MEX",
+                  "PER"
+                ],
+                "etiqueta": "Exportado a EE. UU., % del total 2024 (México: piso sin petróleo)",
+                "unidad": "%",
+                "valores": {
+                  "MEX": [
+                    [
+                      2024,
+                      80.1
+                    ]
+                  ],
+                  "PER": [
+                    [
+                      2024,
+                      13
+                    ]
+                  ]
+                },
+                "fuenteTexto": "INEGI 29/25: no petroleras a EE. UU. (84 %) sobre total exportado 2024 = 80,1 %; MINCETUR 2024 (Perú)",
+                "fuenteUrl": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/comext_o/balcom_o2025_01.pdf"
+              },
+              "operacion": "valor",
+              "pais": "MEX",
+              "anio": 2024
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "MÁS DE 80 DE 100",
+          "dice": "80"
+        },
+        "sellos": [
+          {
+            "texto": "> 80 %",
+            "pais": "MEX",
+            "dice": "80"
+          }
+        ]
+      },
+      {
+        "tipo": "dato",
+        "texto": "Perú firmó tratados con Estados Unidos y con China. Hoy su mayor cliente es China: un tercio.",
+        "grafico": {
+          "tipo": "barras",
+          "titulo": "Destino de lo que exporta Perú (2024)",
+          "datos": {
+            "fuente": "manual",
+            "indicador": "exportaciones-peru-destino-2024",
+            "paises": [
+              "CHN",
+              "USA"
+            ],
+            "etiqueta": "Destino de las exportaciones de Perú, 2024 (% del total)",
+            "unidad": "%",
+            "valores": {
+              "CHN": [
+                [
+                  2024,
+                  34
+                ]
+              ],
+              "USA": [
+                [
+                  2024,
+                  13
+                ]
+              ]
+            },
+            "fuenteTexto": "MINCETUR: exportaciones peruanas 2024 por destino",
+            "fuenteUrl": "https://www.gob.pe/institucion/mincetur/noticias/1104209-ministra-desilu-leon-exportaciones-peruanas-alcanzan-nuevo-record-en-2024-consolidando-crecimiento-del-sector-exportador"
+          },
+          "destacar": {
+            "pais": "CHN"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 0
+          },
+          "dice": "Perú"
+        },
+        "cifras": [
+          {
+            "texto": "China: un tercio",
+            "valor": 34,
+            "calculo": {
+              "datos": {
+                "fuente": "manual",
+                "indicador": "exportaciones-peru-destino-2024",
+                "paises": [
+                  "CHN",
+                  "USA"
+                ],
+                "etiqueta": "Destino de las exportaciones de Perú, 2024 (% del total)",
+                "unidad": "%",
+                "valores": {
+                  "CHN": [
+                    [
+                      2024,
+                      34
+                    ]
+                  ],
+                  "USA": [
+                    [
+                      2024,
+                      13
+                    ]
+                  ]
+                },
+                "fuenteTexto": "MINCETUR: exportaciones peruanas 2024 por destino",
+                "fuenteUrl": "https://www.gob.pe/institucion/mincetur/noticias/1104209-ministra-desilu-leon-exportaciones-peruanas-alcanzan-nuevo-record-en-2024-consolidando-crecimiento-del-sector-exportador"
+              },
+              "operacion": "valor",
+              "pais": "CHN",
+              "anio": 2024
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "CHINA, UN TERCIO",
+          "dice": "tercio."
+        }
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero México sigue más rico. En 1994, un mexicano producía casi el triple que un peruano. Hoy, una vez y media.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "La distancia se achica, pero sigue",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.KD",
+            "paises": [
+              "PER",
+              "MEX"
+            ],
+            "desde": 1994,
+            "hasta": 2025,
+            "etiqueta": "PIB por persona (US$ de 2015)",
+            "unidad": "US$ de 2015"
+          },
+          "destacar": {
+            "pais": "MEX",
+            "anio": 2025
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "México"
+        },
+        "cifras": [
+          {
+            "texto": "casi el triple",
+            "valor": 2.9,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "MEX"
+                ],
+                "desde": 1994,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ de 2015)",
+                "unidad": "US$ de 2015"
+              },
+              "operacion": "razon",
+              "pais": "MEX",
+              "paisB": "PER",
+              "anio": 1994
+            }
+          },
+          {
+            "texto": "una vez y media",
+            "valor": 1.5,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "MEX"
+                ],
+                "desde": 1994,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ de 2015)",
+                "unidad": "US$ de 2015"
+              },
+              "operacion": "razon",
+              "pais": "MEX",
+              "paisB": "PER",
+              "anio": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "DE 3 A 1,5",
+          "dice": "media."
+        },
+        "sellos": [
+          {
+            "texto": "3 → 1,5",
+            "pais": "MEX",
+            "animo": "triste",
+            "dice": "media."
+          }
+        ],
+        "enfasis": {
+          "pais": "MEX"
+        }
+      }
+    ],
+    "remate": "Los datos no prueban que los tratados sean la causa. ¿Qué conviene más: un gran cliente o muchos?",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, WDI: PIB por persona en US$ de 2015 (NY.GDP.PCAP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=MX-PE"
+      },
+      {
+        "texto": "INEGI, boletín 29/25, balanza comercial de mercancías de México, enero a diciembre de 2024: exportaciones totales (617.099,6 millones de US$) y no petroleras por destino (EE. UU.: unos 84 % de las no petroleras)",
+        "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/comext_o/balcom_o2025_01.pdf"
+      },
+      {
+        "texto": "MINCETUR, exportaciones peruanas 2024 por destino",
+        "url": "https://www.gob.pe/institucion/mincetur/noticias/1104209-ministra-desilu-leon-exportaciones-peruanas-alcanzan-nuevo-record-en-2024-consolidando-crecimiento-del-sector-exportador"
+      }
+    ]
+  }
+}

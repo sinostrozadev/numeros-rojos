@@ -1,0 +1,53 @@
+{
+ "id": "pendiente-grafico-bolivia-paraguay-dolar",
+ "canal": "numeros-rojos",
+ "titulo": "Bolivia fijó el dólar y Paraguay no. ¿Quién ganó?",
+ "ranura": "2026-12-22 13:00",
+ "ronda": 3,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "verificar-cifras": "exit 0 · 8/8 cifras dentro de tolerancia (desvío máx. -1,7 %: promedio Bolivia 2012-2023 3,05, dicho 3)",
+  "revisar": "exit 0 · sin problemas",
+  "palabras_habladas": 118,
+  "duracion_estimada_s": 47,
+  "cambios_ronda_2": "Aplicados: remate 'Dólar oficial quieto o libre: los precios subieron casi lo mismo' (ya no cruza 2026); escena 3 con sujeto explícito ('en Bolivia los precios subieron 80 %; en Paraguay, 76 %'); título del gráfico del giro dice solo el promedio; descripción con +7,2 % ene-nov 2026 (INE vía Correo del Sur 03-12-2026).",
+  "verificacion_propia": "WebSearch 17-12-2026: 6,96 venta desde el 2-11-2011, última apreciación (BCB NP 42/2011, Los Tiempos, Correo del Sur 2019, Prensa Latina) ✓; fin del fijo y régimen oficial flexible desde el lunes 29-06-2026 a Bs 9,73 (BCB conferencia 30-07-2026, Correo del Sur 28-06-2026, Bloomberg Línea, El Observador) ✓; INE: 1,10 % en noviembre y 7,20 % acumulado ene-nov 2026 (Correo del Sur 03-12-2026) ✓; Correo del Sur 30-04-2025 'El dólar paralelo superó la barrera de los Bs 15' (en plataformas, martes 29-04) ✓; BCP: 'en mayo 2011 el BCP anunciaba de manera oficial… Metas de Inflación' (página Política Monetaria) ✓. WDI en caché (FP.CPI.TOTL.ZG, consultado 07-11-2026): Bolivia sobre Paraguay en 2012-2015 y debajo en 2016-2023; acumulado 2012-2023 Bolivia +43 % contra Paraguay +63 %, así que 'por doce años, menos inflación' es cierto como total y como promedio."
+ },
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "verdad": 5,
+  "ritmo_visual": 4,
+  "giro": 4,
+  "cierre": 4,
+  "parecido_ecomonos": 4
+ },
+ "promedio": 4.14,
+ "motivos": [
+  "Aprueba: los 7 bloqueantes pasan, Verdad = 5, promedio 4,14 (≥ 4,0 del Short), ningún criterio < 3.",
+  "Verdad 5: las 8 cifras cuadran recalculadas por mí; los hechos no recalculables (6,96 desde el 02-11-2011, fin del fijo el 29-06-2026, paralelo sobre Bs 15 en abril de 2025, INE 7,2 % ene-nov 2026, metas de inflación del BCP desde mayo de 2011) están confirmados en fuentes. El remate ya no cruza 2026: la escena 3 ancla el período ('hasta ese año') y la descripción declara que el salto de 2026 no está en la serie y da el 7,2 % de 2026. Causalidad con matiz en la descripción. Sin fuentes prohibidas.",
+  "Gancho 4: paradoja con los dos países y las dos cifras en la 1.ª frase, rótulo legible 'PRECIOS: 20 % VS 4 %', coincide con el gráfico terminado del frame 0 (Bolivia 2025 destacado). No llega a 5 porque 'sus precios subieron 20 % y 4 %' es un 'respectivamente' implícito que al oído pide un segundo de trabajo.",
+  "Claridad 4: 'Hasta ese año… subieron 80 %' no dice desde cuándo (solo lo dicen el título del gráfico y la anotación 2011); '3 % al año' es un promedio y en 2012-2015 Bolivia estuvo sobre Paraguay, aunque el total de los doce años sí es menor.",
+  "Ritmo 4: 4 gráficos (líneas y barras, 2 tipos), sellos y rótulos en cada escena, --revisar limpio. ~47 s: sobre el objetivo de 30-45 s de §4c pero dentro del tope de 55 s.",
+  "Giro 4: el dato que cambia la lectura (antes de 2025 Bolivia tuvo menos inflación) con cifra; el acumulado 80 contra 76 cierra la paradoja del gancho.",
+  "Cierre 4: remate espejo de la pregunta del título y pregunta contestable en comentarios; la pregunta '¿En tu país el dólar se mueve?' se aleja algo de la tesis (precios).",
+  "Patrón del canal ✓: molde 'X hizo… y Y no. ¿Quién ganó?', los datos mandan (empate, sin ganador forzado), sin bando político, sin orgullo ni burla, fuente en voz (Banco Central de Bolivia, Banco Mundial), descripción con fuentes enlazadas, 'Voz sintetizada' y 'No es asesoría financiera'. B7 no aplica (Short de dato).",
+  "Rotación (no bloqueante, para quien arma el plan): hay otros Shorts de Bolivia cerca del 22-12; conviene que no queden en días seguidos."
+ ],
+ "cambios": [
+  "Opcional (sube Claridad, no cambia el veredicto): escenas[2].texto 'En 2025 la calma se rompió. Hasta ese año, dice el Banco Mundial, …' → 'En 2025 la calma se rompió. Desde el dólar fijo hasta ese año, dice el Banco Mundial, …' (+4 habladas = 122: excede 120; solo aplicar si se recorta 'En 2025 la calma se rompió.' a 'En 2025 se rompió.' (-2) y el remate a 'Dólar oficial quieto o libre: los precios subieron casi igual. ¿Tu dólar se mueve?' (-4)). Si se aplica, re-correr verificar-cifras, --revisar y contar habladas; si no, el guion queda aprobado tal cual.",
+  "Opcional: remate, pregunta más pegada a la tesis: '¿En tu país conviene fijar el dólar?' en lugar de '¿En tu país el dólar se mueve?' (misma cantidad de palabras habladas aproximada; evitar que suene a consejo).",
+  "Ninguno obligatorio: el guion está aprobado en ronda 3 y debe moverse a contenido/semana/ con el nombre de su ranura (2026-12-22 13:00) según CLAUDE.md."
+ ],
+ "revisor": "opus",
+ "fecha": "2026-12-17"
+}

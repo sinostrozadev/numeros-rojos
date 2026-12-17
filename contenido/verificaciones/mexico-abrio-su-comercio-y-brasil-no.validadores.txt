@@ -1,0 +1,31 @@
+# Validadores contenido/guiones/2026-12-17-grafico-mexico-abrio-su-comercio-y-brasil-no.json (17-12-2026)
+## verificar-cifras
+VERIFICAR CIFRAS · pendiente-grafico-mexico-abrio-su-comercio-y-brasil-no (grafico) · contenido/guiones/2026-12-17-grafico-mexico-abrio-su-comercio-y-brasil-no.json
+Schema zod: ✓
+Datos: 2 referencia(s), 0 sin resolver
+  ✓ wdi:NY.GDP.PCAP.KD:MEX,BRA:1994-2025
+  ✓ wdi:NE.EXP.GNFS.ZS:MEX,BRA:1994-2025
+Cifras: 7 declarada(s), 0 fuera de tolerancia
+  dónde                      texto                          operación         dicho     esperado   desvío
+✓ gancho.cifras[0]           creció 19 %                    variacion        18,900       18,939   -0,2 %
+    México 1994 8.623 → 2025 10.257: 18,9 % [en %] · dicho 18,9 · desvío -0,2 % (tol. 5 %)
+✓ gancho.cifras[1]           sin ese tratado, 52 %          variacion        51,700       51,669    0,1 %
+    Brasil 1994 6.427 → 2025 9.748: 51,7 % [en %] · dicho 51,7 · desvío 0,1 % (tol. 5 %)
+✓ esc1(dato).cifras[0]       un tercio más                  razon             1,330        1,342   -0,9 %
+    México 8.623 / Brasil 6.427 (1994) = 1,342× · dicho 1,330 · desvío -0,9 % (tol. 5 %)
+✓ esc2(dato).cifras[0]       de un 13 %                     valor            12,750       12,755   -0,0 %
+    México 1994 = 12,8 · dicho 12,8 · desvío -0,0 % (tol. 5 %)
+✓ esc2(dato).cifras[1]       a un 40 %                      valor            39,600       39,645   -0,1 %
+    México 2025 = 39,6 · dicho 39,6 · desvío -0,1 % (tol. 5 %)
+✓ esc2(dato).cifras[2]       Brasil, a un 18 %              valor            17,800       17,821   -0,1 %
+    Brasil 2025 = 17,8 · dicho 17,8 · desvío -0,1 % (tol. 5 %)
+✓ esc3(giro).cifras[0]       apenas un 5 % más              razon             1,050        1,052   -0,2 %
+    México 10.257 / Brasil 9.748 (2025) = 1,052× · dicho 1,050 · desvío -0,2 % (tol. 5 %)
+
+✓ TODAS LAS CIFRAS CUADRAN
+exit 0
+## generar-guiones --revisar
+✓ pendiente-grafico-mexico-abrio-su-comercio-y-brasil-no: sin problemas
+exit 0
+## tsc --noEmit
+exit 0 (sin salida)

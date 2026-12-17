@@ -11,6 +11,24 @@
 > con guion, o termina, se hace el ritual de cierre y se arma la que viene. **Manda el bloque JSON del final** (lo leen
 > `estado.mts` y el panel de Santiago); la tabla es su vista legible.
 
+## 🔒 Semana 2026-12-21 (lun) → 2026-12-27 (dom) · ritual en la nube jue 2026-12-17
+
+> Escrita, verificada (WebSearch; WDI/Maddison en caché) y revisada por revisores independientes Opus (un subagente nuevo por ronda; veredictos en `salida/revisiones/guiones/`). Lo aprobado está en `contenido/semana/` y lo sube la nube.
+> Patrón: eje andino con Perú protagonista, molde "X hizo… y Y no. ¿Quién ganó?", pares rotados (Colombia, Venezuela, México, Bolivia–Paraguay). Se respetó el tope de 3 piezas por tema.
+> **Plan B:** no hay pieza de reserva aprobada esta semana (las 4 en `contenido/reserva/` no pasaron o no se revisaron). Las ranuras vacías quedan vacías (ranura vacía antes que guion malo). Si un largo falla en la nube, su tráiler debe desprogramarse (`"desprogramar"` en su registro de `salida/subidas/`).
+
+| Día | Hora | Formato | Pieza | Revisor | Estado |
+|---|---|---|---|---|---|
+| lun 21-12 | 13:00 | Short DATO | México se ató a EE. UU. y Perú no. ¿Quién ganó? | r2 4,29 | en contenido/semana, sube la nube · `contenido/semana/2026-12-21-1300-grafico-mexico-peru-crecimiento.json` |
+| mar 22-12 | 13:00 | Short DATO | Bolivia fijó el dólar y Paraguay no. ¿Quién ganó? | r3 4,14 | en contenido/semana, sube la nube · `contenido/semana/2026-12-22-1300-grafico-bolivia-paraguay-dolar.json` |
+| mié 23-12 | 13:00 | Short DATO | **vacía**: Perú–Brasil (aranceles) no aprobó en 3 rondas (r3 3,86: "Brasil no" es falso, Brasil también bajó aranceles) → `contenido/reserva/` | r3 3,86 ✗ | vacía |
+| jue 24-12 | 13:00 | Short TRÁILER | Perú dejó de pagar y Colombia no. Hoy casi empatan | r2 4,14 | en contenido/semana, sube la nube · `contenido/semana/2026-12-24-1300-grafico-peru-colombia-trailer.json` |
+| jue 24-12 | 19:00 | largo | **Perú dejó de pagar su deuda y Colombia no. ¿Quién ganó?** (carátula GPT PEDIDA a Entender Chile, no llegó durante el ritual: semana.yml espera hasta que se commitee) | r2 4,43 | en contenido/semana, sube la nube · `contenido/semana/2026-12-24-1900-tesis-peru-colombia-deuda.json` |
+| vie 25-12 | 13:00 | Short DATO | **vacía** (Navidad): Ecuador–Colombia (dólar) repetía el tema dólar de Ecuador, que ya tiene 4 piezas → `contenido/reserva/` sin revisar | — | vacía |
+| sáb 26-12 | 13:00 | Short DATO | **vacía**: México–Brasil (TLCAN) repetía el gancho del lun 21 y no aprobó (r1 3,71, "Brasil no abrió" es falso) → `contenido/reserva/` | r1 3,71 ✗ | vacía |
+| dom 27-12 | 13:00 | Short TRÁILER | Perú pasó a Venezuela en 2017. ¿Fueron los precios? | r1 4,29 | en contenido/semana, sube la nube · `contenido/semana/2026-12-27-1300-grafico-venezuela-peru-trailer-v2.json` |
+| dom 27-12 | 19:00 | largo | **Venezuela controló precios y Perú los liberó. ¿Quién ganó?** (carátula GPT `contenido/caratulas/2026-12-27-1900-tesis-venezuela-peru-precios.png`) | r2 4,57 | en contenido/semana, sube la nube · `contenido/semana/2026-12-27-1900-tesis-venezuela-peru-precios.json` |
+
 ## 🔒 Semana 2026-12-14 (lun) → 2026-12-20 (dom) · producida dom 13 → lun 14 tras el viral de Ecuador–Perú
 
 > **Pausa anulada:** `hRv0THGMPk4` (Ecuador–Perú) llegó a 43 K vistas en 3 días (Perú 77 %, Browse 84,6 %). Detalle en `docs/DECISIONES.md` 2026-12-13.
@@ -154,12 +172,11 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
 
 ## Plan (JSON)
 
-```json
-{
+```json{
   "version": 1,
   "canal": "numeros-rojos",
   "zona": "America/Santiago",
-  "actualizado": "2026-12-14T07:30:00Z",
+  "actualizado": "2026-12-17T21:30:00Z",
   "semanas": [
     {
       "inicio": "2026-12-14",
@@ -1111,6 +1128,150 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "videoId": "HjK40z0q9Us",
       "referente": "hRv0THGMPk4 (viral propio)",
       "porQue": "eje andino tras el viral",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-21",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "México se ató a EE. UU. y Perú no. ¿Quién ganó?",
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": null,
+      "estado": "en contenido/semana (sube la nube)",
+      "guion": "contenido/semana/2026-12-21-1300-grafico-mexico-peru-crecimiento.json",
+      "videoId": null,
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "porQue": "eje andino tras el viral; ritual nube 17-12",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-22",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "Bolivia fijó el dólar y Paraguay no. ¿Quién ganó?",
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": null,
+      "estado": "en contenido/semana (sube la nube)",
+      "guion": "contenido/semana/2026-12-22-1300-grafico-bolivia-paraguay-dolar.json",
+      "videoId": null,
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "porQue": "eje andino tras el viral; ritual nube 17-12",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "(vacía: Perú–Brasil aranceles no aprobó en 3 rondas)",
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": null,
+      "estado": "vacia",
+      "guion": null,
+      "videoId": null,
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "porQue": "eje andino tras el viral; ritual nube 17-12",
+      "bloqueo": "revisor r3 3,86"
+    },
+    {
+      "fecha": "2026-12-24",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "Perú dejó de pagar y Colombia no. Hoy casi empatan (tráiler)",
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": null,
+      "estado": "en contenido/semana (sube la nube)",
+      "guion": "contenido/semana/2026-12-24-1300-grafico-peru-colombia-trailer.json",
+      "videoId": null,
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "porQue": "eje andino tras el viral; ritual nube 17-12",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-24",
+      "hora": "19:00",
+      "formato": "largo",
+      "plantilla": "tesis",
+      "tema": "Perú dejó de pagar su deuda y Colombia no. ¿Quién ganó?",
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": null,
+      "estado": "en contenido/semana (sube la nube)",
+      "guion": "contenido/semana/2026-12-24-1900-tesis-peru-colombia-deuda.json",
+      "videoId": null,
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "porQue": "eje andino tras el viral; ritual nube 17-12",
+      "bloqueo": "carátula GPT pedida, sin llegar"
+    },
+    {
+      "fecha": "2026-12-25",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "(vacía: Navidad; Ecuador–Colombia repetía tema dólar)",
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": null,
+      "estado": "vacia",
+      "guion": null,
+      "videoId": null,
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "porQue": "eje andino tras el viral; ritual nube 17-12",
+      "bloqueo": "tema gastado"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "(vacía: México–Brasil no aprobó)",
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": null,
+      "estado": "vacia",
+      "guion": null,
+      "videoId": null,
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "porQue": "eje andino tras el viral; ritual nube 17-12",
+      "bloqueo": "revisor r1 3,71"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "Perú pasó a Venezuela en 2017. ¿Fueron los precios? (tráiler)",
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": null,
+      "estado": "en contenido/semana (sube la nube)",
+      "guion": "contenido/semana/2026-12-27-1300-grafico-venezuela-peru-trailer-v2.json",
+      "videoId": null,
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "porQue": "eje andino tras el viral; ritual nube 17-12",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "19:00",
+      "formato": "largo",
+      "plantilla": "tesis",
+      "tema": "Venezuela controló precios y Perú los liberó. ¿Quién ganó?",
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": null,
+      "estado": "en contenido/semana (sube la nube)",
+      "guion": "contenido/semana/2026-12-27-1900-tesis-venezuela-peru-precios.json",
+      "videoId": null,
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "porQue": "eje andino tras el viral; ritual nube 17-12",
       "bloqueo": null
     }
   ]

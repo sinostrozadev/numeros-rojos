@@ -1,0 +1,57 @@
+{
+  "id": "pendiente-grafico-venezuela-peru-trailer-v2",
+  "canal": "numeros-rojos",
+  "titulo": "Perú pasó a Venezuela en 2017. ¿Fueron los precios?",
+  "ranura": "2026-12-27 13:00 (dom), tráiler del largo pendiente-tesis-venezuela-peru-precios (2026-12-27 19:00)",
+  "ronda": 1,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "verificar_cifras": "Schema zod ✓; 3 DatoRef resueltos; 5 cifras, 0 fuera de tolerancia: 2,42 (PER/VEN 2022 = 2,423), 2,39 (VEN/PER 1980 = 2,394), 1,09 (PER/VEN 2017 = 1,090), -61,8 (VEN 2013-2019 = -61,796 %), 55,3 (pobreza PER 1991).",
+    "revisar": "sin problemas",
+    "palabras_habladas": 119,
+    "detalle_palabras": "gancho 19, esc1 16, esc2 34, esc3 33, remate 17 (contarPalabrasHabladas); frase 1 = 13 palabras; unos 48 s",
+    "titulo_caracteres": 51,
+    "cifra_del_titulo": "Cruce comprobado año por año en Maddison 2023 (caché OWID): razón PER/VEN 2016 = 0,903, 2017 = 1,090, y sigue > 1 hasta 2022 (1,34; 1,80; 2,25; 2,56; 2,42). 'Perú pasó a Venezuela en 2017' cuadra y no hay recruce.",
+    "enlaceLargo": "pendiente-tesis-venezuela-peru-precios (coincide con contenido/semana/2026-12-27-1900-tesis-venezuela-peru-precios.json)",
+    "solapamiento_con_largo": "4-gramas compartidos con la voz y los textos del largo: 'en 2022 un peruano', 'se cruzan en 2017', 'el dólar y los precios'. Ninguna oración repetida.",
+    "solapamiento_con_traler_viejo": "Comparte frases con contenido/reserva/grafico-venezuela-peru-trailer.json ('luego sanciones su producción por persona cayó', 'según su banco central', 'el largo de hoy'). No importa mientras el viejo (r2 no aprobado) no salga nunca: son dos versiones de la misma pieza.",
+    "hechos_web": "Rehechos con WebSearch el 17-12-2026: BCRP DT 08-1998 cuadro 1 (37,9 en 1985-86 y 55,3 en 1991, ENNIV de Instituto Cuánto; nota: la ENNIV 1991 no cubrió costa rural ni selva y los otros años se calculan sin esas zonas; otras estimaciones nacionales de 1991: 53 % Figueroa, 59,0 % BID); programa del 08-08-1990: eliminó controles de precios y unificó el tipo de cambio con flotación (BCRP, Moneda 192 y Memoria 1990); Convenio Cambiario N.º 1 del 05-02-2003 (BCV y Finanzas) y Decreto 2.304 (G. O. 37.626 del 06-02-2003, bienes de primera necesidad con precio máximo) en Justia; EO 13808 del 24-08-2017 (deuda nueva del gobierno y PdVSA; Federal Register 29-08-2017)."
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 5,
+    "ritmo_visual": 4,
+    "giro": 5,
+    "cierre": 4,
+    "parecido_ecomonos": 4
+  },
+  "promedio": 4.29,
+  "motivos": [
+    "B2 pasa, también en el título: el cruce de 2017 es real en Maddison (2016: 0,90; 2017: 1,09) y Perú no vuelve a quedar atrás hasta 2022. El título ya no promete 'el doble'.",
+    "B5 pasa: la caída venezolana se corta en 2019 (-61,8 %, 'más de tres quintos', sin la pandemia) y el gráfico principal anota '2020: pandemia'. 'Con barril barato y luego sanciones' dice coincidencia, no causa única; el remate deja abiertas las tres causas y la descripción dice 'Los datos no separan cuánto pesó cada causa'. En Perú, la hiperinflación va antes de la liberación y de la pobreza de 1991, así que la voz no le carga los 55 puntos al ajuste. El título es una pregunta, no una tesis. Sin bando político, sin burla ni orgullo, sin consejo.",
+    "B7 pasa: la apertura, el orden y las frases son distintos del largo (solo coinciden pedazos de 4 palabras de los hechos) y enlaceLargo es correcto. La descripción remite al largo con la hora bien convertida para el 27-12-2026 (19:00 de Chile = 17:00 de Perú = 18:00 de Venezuela).",
+    "Verdad = 5: las 5 cifras cuadran y todos los hechos sin número están confirmados con fuente oficial. Ojo (no bloquea): el 55 % de 1991 es de la ENNIV, que no cubrió costa rural ni selva. La serie del BCRP es comparable consigo misma (1985-86 también va sin esas zonas) y las estimaciones nacionales dan entre 53 y 59 %, así que la voz no exagera. Aun así, la etiqueta del gráfico puede decirlo (cambio 2).",
+    "Gancho 4: la frase 1 (13 palabras) ya trae los dos países y una cifra, pero la vuelta queda en la frase 2 ('En 1980, al revés'). Funciona en ~6 s.",
+    "Claridad 4: unidad dicha en voz ('corregido por costo de vida', que corresponde a PPA de 2011). 'En 1991 era pobre un 55 %' suena forzado al oído. 'Según su banco central' es un poco amplio: el dato es de la ENNIV del Instituto Cuánto, publicado en un documento de trabajo del BCRP.",
+    "Cierre 4: pregunta con las tres causas + remisión al largo en la misma frase (§4c-A.3). Giro 5: 'Perú también fijó precios' cambia la lectura del título y trae su cifra (55 %).",
+    "Ritmo y visual 4: 3 gráficos de 2 tipos (líneas, líneas en zoom, barras), anotaciones, rótulo y énfasis. --revisar sin problemas.",
+    "Patrón del canal: fuente nombrada en voz (Maddison, banco central), fuentes permitidas (Maddison/OWID, BCRP, Justia/G. O., OFAC; nada del FMI, OCDE, Numbeo ni BCCh), descripción con fuentes enlazadas, 'Voz sintetizada' y aviso de no asesoría. Hashtags: 5, empiezan con #shorts."
+  ],
+  "cambios": [
+    "Recomendado (claridad, mismas 33 palabras), escena 3: \"Pero Perú también fijó precios, hasta la hiperinflación. En agosto de 1990 los liberó, y en 1991 un 55 % era pobre, según su banco central.\" Hay que mantener la cifra con texto \"un 55 %\".",
+    "Recomendado (verdad fina, solo pantalla): en la etiqueta del DatoRef manual 'pobreza-peru-enniv-bcrp' (en grafico.datos y en cifras[0].calculo.datos de la escena 3), cambiar a \"Pobreza en Perú, % de la población (ENNIV; 1986 = 1985-86; sin costa rural ni selva)\". Después, volver a correr verificar-cifras.",
+    "Opcional, descripción: cambiar la línea de BCRP que apunta a la raíz por los PDF exactos que ya están en props.fuentes: https://www.bcrp.gob.pe/docs/Publicaciones/Documentos-de-Trabajo/1998/Documento-Trabajo-08-1998.pdf y https://www.bcrp.gob.pe/docs/Publicaciones/Memoria/Memoria-BCRP-1990.pdf.",
+    "Opcional, anotación de la escena 2: \"2017: sanciones financieras\" (es lo que dice el largo, porque en 2015 ya hubo sanciones a personas, EO 13692). Si se cambia, ajustar 'dice' para que siga siendo literal con la voz o quitarlo.",
+    "Al programar: el tráiler viejo (contenido/reserva/grafico-venezuela-peru-trailer.json, r2 no aprobado) no debe quedar como plan B de esta ranura porque repite frases con el v2."
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-peru-colombia-trailer",
+  "titulo": "Perú dejó de pagar y Colombia no. Hoy casi empatan",
+  "descripcion": "Video completo: hoy en el canal, a las 17:00 de Lima y Bogotá (19:00 en Chile).\n\n¿Le fue mejor al país que dejó de pagar su deuda o al que siguió pagando?\n\nEn 1985 el Perú le puso tope a los pagos de su deuda externa; Colombia renegoció plazos, pero nunca suspendió los pagos. En 1990 Colombia producía por persona un 37 % más. Entre 2002 y 2014 el Perú creció casi 80 % por persona y la alcanzó.\nEste Short deja la pregunta abierta. El marcador completo, con deuda, reservas, precios y pobreza, está en el video largo.\n\nFuentes:\n- Banco Mundial, WDI (CC BY 4.0): NY.GDP.PCAP.KD, FP.CPI.TOTL.ZG https://data.worldbank.org\n- Nueva Sociedad, «Perú y el 10 %» https://www.nuso.org/articulo/peru-y-el-10-la-politica-de-deuda-bajo-presion/\n- Caselli, Faralli, Manasse y Panizza (2026), «On the Benefits of Repaying», Journal of the European Economic Association 24(2): 517–566 https://econpapers.repec.org/RePEc:oup:jeurec:v:24:y:2026:i:2:p:517-566\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#peru",
+    "#colombia",
+    "#economia",
+    "#datos"
+  ],
+  "props": {
+    "id": "pendiente-grafico-peru-colombia-trailer",
+    "gancho": {
+      "texto": "El Perú dejó de pagar su deuda; Colombia nunca. Cuarenta años después, casi empatan.",
+      "rotulo": "PAGAR O NO PAGAR",
+      "cifras": [
+        {
+          "texto": "casi empatan",
+          "valor": 1.01,
+          "calculo": {
+            "operacion": "razon",
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.KD",
+              "paises": [
+                "PER",
+                "COL"
+              ],
+              "desde": 1980,
+              "hasta": 2025,
+              "etiqueta": "Producción por persona (US$ constantes de 2015)",
+              "unidad": "US$"
+            },
+            "pais": "COL",
+            "paisB": "PER",
+            "anio": 2025
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Perú y Colombia: producción por persona",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+          "PER",
+          "COL"
+        ],
+        "desde": 1980,
+        "hasta": 2025,
+        "etiqueta": "Producción por persona (US$ constantes de 2015)",
+        "unidad": "US$"
+      },
+      "destacar": {
+        "pais": "PER",
+        "anio": 1990,
+        "texto": "1990: Perú, muy atrás"
+      },
+      "anotaciones": [
+        {
+          "anio": 1985,
+          "texto": "1985: Perú pone tope a la deuda"
+        },
+        {
+          "anio": 2014,
+          "texto": "2014: empate"
+        }
+      ],
+      "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "En 1980, el Perú iba adelante. En 1990, cada colombiano producía un 37 % más que un peruano, según el Banco Mundial.",
+        "fuenteEnVoz": true,
+        "usaGraficoPrincipal": true,
+        "cifras": [
+          {
+            "texto": "el Perú iba adelante",
+            "valor": 1.15,
+            "calculo": {
+              "operacion": "razon",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "COL"
+                ],
+                "desde": 1980,
+                "hasta": 2025,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "pais": "PER",
+              "paisB": "COL",
+              "anio": 1980
+            }
+          },
+          {
+            "texto": "un 37 % más",
+            "valor": 1.37,
+            "calculo": {
+              "operacion": "razon",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "COL"
+                ],
+                "desde": 1980,
+                "hasta": 2025,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "pais": "COL",
+              "paisB": "PER",
+              "anio": 1990
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "COLOMBIA +37 %",
+          "dice": "37"
+        }
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero de 2002 a 2014 el Perú aceleró: casi 80 % más por persona, contra 51 % en Colombia.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "La remontada, 2002–2014",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.KD",
+            "paises": [
+              "PER",
+              "COL"
+            ],
+            "desde": 2002,
+            "hasta": 2014,
+            "etiqueta": "Producción por persona (US$ constantes de 2015)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "PER",
+            "anio": 2014,
+            "texto": "2014: empate"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "2002"
+        },
+        "cifras": [
+          {
+            "texto": "casi 80 % más",
+            "valor": 79.6,
+            "calculo": {
+              "operacion": "variacion",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "COL"
+                ],
+                "desde": 1980,
+                "hasta": 2025,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "pais": "PER",
+              "anio": 2002,
+              "anioB": 2014
+            }
+          },
+          {
+            "texto": "51 % en Colombia",
+            "valor": 50.9,
+            "calculo": {
+              "operacion": "variacion",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "COL"
+                ],
+                "desde": 1980,
+                "hasta": 2025,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "pais": "COL",
+              "anio": 2002,
+              "anioB": 2014
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "PERÚ +80 %",
+          "dice": "80"
+        },
+        "enfasis": {
+          "pais": "PER"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "Y hoy los precios suben 1,5 % al año en el Perú; en Colombia, más de 5 %.",
+        "grafico": {
+          "tipo": "comparacion",
+          "titulo": "Precios en 2025: Perú y Colombia",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "FP.CPI.TOTL.ZG",
+            "paises": [
+              "PER",
+              "COL"
+            ],
+            "desde": 2025,
+            "hasta": 2025,
+            "etiqueta": "Inflación, precios al consumidor (% anual)",
+            "unidad": "%"
+          },
+          "destacar": {
+            "pais": "PER"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 1
+          },
+          "dice": "precios"
+        },
+        "cifras": [
+          {
+            "texto": "1,5 %",
+            "valor": 1.53,
+            "calculo": {
+              "operacion": "valor",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "PER",
+                  "COL"
+                ],
+                "desde": 2025,
+                "hasta": 2025,
+                "etiqueta": "Inflación, precios al consumidor (% anual)",
+                "unidad": "%"
+              },
+              "pais": "PER",
+              "anio": 2025
+            }
+          },
+          {
+            "texto": "más de 5 %",
+            "valor": 5.14,
+            "calculo": {
+              "operacion": "valor",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "PER",
+                  "COL"
+                ],
+                "desde": 2025,
+                "hasta": 2025,
+                "etiqueta": "Inflación, precios al consumidor (% anual)",
+                "unidad": "%"
+              },
+              "pais": "COL",
+              "anio": 2025
+            }
+          }
+        ]
+      }
+    ],
+    "remate": "¿Quién ganó? Lo muestro hoy en el video largo: 17:00 en Lima, 19:00 en Chile.",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, WDI: PIB por persona en US$ constantes de 2015 (NY.GDP.PCAP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=PE-CO"
+      },
+      {
+        "texto": "Banco Mundial, WDI: inflación, precios al consumidor (FP.CPI.TOTL.ZG), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PE-CO"
+      },
+      {
+        "texto": "Nueva Sociedad: «Perú y el 10 %: la política de deuda bajo presión»",
+        "url": "https://www.nuso.org/articulo/peru-y-el-10-la-politica-de-deuda-bajo-presion/"
+      },
+      {
+        "texto": "Caselli, Faralli, Manasse y Panizza (2026), «On the Benefits of Repaying», Journal of the European Economic Association 24(2): 517–566",
+        "url": "https://econpapers.repec.org/RePEc:oup:jeurec:v:24:y:2026:i:2:p:517-566"
+      }
+    ],
+    "enlaceLargo": "pendiente-tesis-peru-colombia-deuda"
+  }
+}

@@ -1,0 +1,33 @@
+# Validadores contenido/guiones/2026-12-17-grafico-ecuador-adopto-el-dolar-y-colombia-no.json (17-12-2026)
+## verificar-cifras
+VERIFICAR CIFRAS · pendiente-grafico-ecuador-adopto-el-dolar-y-colombia-no (grafico) · contenido/guiones/2026-12-17-grafico-ecuador-adopto-el-dolar-y-colombia-no.json
+Schema zod: ✓
+Datos: 4 referencia(s), 0 sin resolver
+  ✓ wdi:FP.CPI.TOTL.ZG:ECU,COL:2003-2025
+  ✓ wdi:FP.CPI.TOTL.ZG:ECU,COL:2000-2025
+  ✓ wdi:NY.GDP.PCAP.KD:COL,ECU:2000-2025
+  ✓ wdi:NY.GDP.PCAP.KD:COL,ECU:2025-2025
+Cifras: 7 declarada(s), 0 fuera de tolerancia
+  dónde                      texto                          operación         dicho     esperado   desvío
+✓ gancho.cifras[0]           suben 3 % al año               promedio          3,000        2,839    5,7 %
+    promedio Ecuador 2003–2025 (23 años) = 2,839 · dicho 3,000 · desvío 5,7 % (tol. 10 %)
+✓ gancho.cifras[1]           en Colombia, 5 %               promedio          5,000        5,051   -1,0 %
+    promedio Colombia 2003–2025 (23 años) = 5,051 · dicho 5,000 · desvío -1,0 % (tol. 5 %)
+✓ esc1(dato).cifras[0]       subieron 96 %                  valor            96,100       96,096    0,0 %
+    Ecuador 2000 = 96,1 · dicho 96,1 · desvío 0,0 % (tol. 5 %)
+✓ esc2(giro).cifras[0]       casi lo mismo                  razon             1,000        1,016   -1,6 %
+    Colombia 4.017 / Ecuador 3.953 (2000) = 1,016× · dicho 1,000 · desvío -1,6 % (tol. 5 %)
+✓ esc2(giro).cifras[1]       Colombia creció 74 %           variacion        73,700       73,659    0,1 %
+    Colombia 2000 4.017 → 2025 6.976: 73,7 % [en %] · dicho 73,7 · desvío 0,1 % (tol. 5 %)
+✓ esc2(giro).cifras[2]       Ecuador, 56 %                  variacion        55,900       55,931   -0,1 %
+    Ecuador 2000 3.953 → 2025 6.165: 55,9 % [en %] · dicho 55,9 · desvío -0,1 % (tol. 5 %)
+✓ esc3(dato).cifras[0]       produce 13 % más               razon             1,130        1,132   -0,1 %
+    Colombia 6.976 / Ecuador 6.165 (2025) = 1,132× · dicho 1,130 · desvío -0,1 % (tol. 5 %)
+
+✓ TODAS LAS CIFRAS CUADRAN
+exit 0
+## generar-guiones --revisar
+✓ pendiente-grafico-ecuador-adopto-el-dolar-y-colombia-no: sin problemas
+exit 0
+## tsc --noEmit
+exit 0 (sin salida)

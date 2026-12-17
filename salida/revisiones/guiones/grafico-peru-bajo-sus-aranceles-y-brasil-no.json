@@ -1,0 +1,48 @@
+{
+  "id": "pendiente-grafico-peru-bajo-sus-aranceles-y-brasil-no",
+  "canal": "numeros-rojos",
+  "titulo": "Perú bajó sus aranceles y Brasil no. ¿Quién ganó?",
+  "ranura": "2026-12-23 13:00 (mié, Short de DATO)",
+  "ronda": 3,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "verificar_cifras": "exit 0 (corrido por el revisor el 17-12-2026): 9 cifras, 0 fuera de tolerancia. Gancho 'Perú cobraba 1 %' contra 1,10 (desvío -9,1 %, tol. 0,15); 'Brasil, 13 %' contra 13,29 (-2,2 %); exportaciones 16,8→30,0 (PER) y 10,2→17,8 (BRA); PIB por persona PER +109,7 %, BRA +43,0 %; razón 2025 BRA/PER 1,415.",
+    "revisar": "exit 0 (corrido por el revisor): sin problemas",
+    "palabras_habladas": "120 con contarPalabrasHabladas (gancho 23, escenas 19+29+20+22, remate 7): justo en el tope de 85-120, ≈ 48 s; sobre el objetivo 30-45 s de §4c B.2",
+    "fuentes_web": "WITS Perú 2022: 1,10 %; WITS Brasil 2022: 13,29 % (confirmados). MEF, política arancelaria: arancel promedio nominal 2,2 % en 2024-2025 (confirmado, mef.gob.pe/es/economia-internacional/politica-arancelaria). MEF 30-12-2010: de 5 % a 3,4 % (confirmado en rondas anteriores e informe). AEC del Mercosur desde el 01-01-1995 (confirmado). NUEVO: WITS Brasil 2000 (wits.worldbank.org/CountryProfile/en/Country/BRA/Year/2000/Summary): promedio simple 16,70 %; USITC 2013: el promedio simple aplicado de Brasil bajó de 15 % a 14 % entre 2001 y 2011; Gecex (gov.br/mdic, Agência Brasil 11-2021 y 08-2022): Brasil rebajó 10 % la TEC en noviembre de 2021 (hecha definitiva en 2022) y aplicó otra rebaja de 10 % en mayo de 2022 sobre 6.195 códigos NCM."
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 3,
+    "ritmo_visual": 4,
+    "giro": 4,
+    "cierre": 4,
+    "parecido_ecomonos": 4
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "VERDAD (rechaza): el título afirma 'Perú bajó sus aranceles y Brasil no'. Brasil sí los bajó: su arancel aplicado promedio simple pasó de 16,70 % en 2000 (WITS) a 13,29 % en 2022 (misma fuente que usa el video), y el gobierno de Brasil recortó 10 % el arancel externo común en noviembre de 2021 (definitivo en 2022) y otro 10 % en mayo de 2022 (Gecex/Camex; Agência Brasil). Lo verdadero es que Perú los bajó muchísimo más (a ~1 %) y Brasil los mantiene altos (~13 %). Es el mismo error que este mismo día se le marcó al Short 'México abrió su comercio y Brasil no' (Brasil abrió en 1990-1994): un comentario brasileño con el dato de 2021-2022 tumba el título. Verdad tiene que ser 5; no lo es.",
+    "Todo lo demás de la ronda 2 quedó resuelto y lo comprobé por mi cuenta: año 2022 para las dos barras, una sola serie; la descripción ya no dice 'último año con dato' y aclara que es el arancel aplicado con tratados y que el general de Perú es 2,2 % (MEF, confirmado); pantalla = voz (decimales 0, rótulo 'PERÚ 1 % · BRASIL 13 %'); escena 1 dice 'sobre todo por su cuenta' y 'Brasil sigue el del Mercosur' (ambas defendibles).",
+    "Cifras de voz: todas cuadran; '40 % más' por 1,415 redondea en contra de la tesis (aceptable); la descripción dice '41 %' (truncado de 41,5; aceptable, mejor '41 %' o '42 %' consistente: no bloquea).",
+    "Causalidad con matiz: 'Y Perú tuvo auge minero: no es solo el arancel' y la línea de la descripción cumplen §9. Sin bando, sin orgullo ni burla, fuente (Banco Mundial) en la voz en la escena 1, descripción con fuentes enlazadas, 'Voz sintetizada' y aviso de no asesoría. Sin FMI/OCDE/Numbeo/BCCh (ojo: el informe de verificación cita el BCRP del Perú, que es otra institución y está permitido).",
+    "Gancho: la 1.ª frase trae los dos lados con cifra en ≤ 14 palabras escritas; es contraste más que paradoja, 4. Ritmo: 120 habladas, en el tope; 4. Cierre '¿Y tu país?' es pregunta contestable pero vaga; 4.",
+    "Promedio 3,86 con verdad 3. Con el cambio 1 (y 2) verdad pasa a 5 y el promedio a ≈ 4,14: aprobaría."
+  ],
+  "cambios": [
+    "1 (obligatorio, verdad): cambiar el título a 'Perú casi eliminó sus aranceles y Brasil no. ¿Quién ganó?' (57 caracteres, dentro de los 60 de §10; mantiene el molde y es verdadero: Perú 1,10 % con 84 % de líneas libres; Brasil 13,29 %). Alternativa más corta: 'Perú casi no cobra aranceles y Brasil sí. ¿Quién ganó?' (54). Si se renombra el slug, ajustar id/archivo; si no, basta el campo titulo.",
+    "2 (obligatorio, verdad): en la descripción, tras 'Brasil aplica el arancel externo común del Mercosur desde 1995.' añadir: 'Brasil también lo bajó (de 16,7 % en 2000 y con dos recortes de 10 % en 2021 y 2022), pero sigue cerca de 13 %.' y agregar en Fuentes: '- Banco Mundial, WITS: Brasil 2000 https://wits.worldbank.org/CountryProfile/en/Country/BRA/Year/2000/Summary'. Si se prefiere no citar 2000, como mínimo: 'Brasil también recortó su arancel en 2021 y 2022, pero sigue cerca de 13 %.' (con la fuente del Gobierno de Brasil, gov.br/mdic, Camex).",
+    "3 (obligatorio, informe): agregar al informe de verificación una fila con el arancel de Brasil 2000 (WITS 16,70 %) y los recortes de la TEC de 2021-2022, para dejar por escrito por qué el título viejo era falso.",
+    "4 (opcional): descripción 'en 2025 un brasileño produce un 41 % más' → 'un 41 % más' está bien; si se quiere exactitud, 'un 42 % más' (1,415). No bloquea.",
+    "No tocar la voz: con el título y la descripción corregidos, el guion pasa; la voz ya cuadra (120 habladas, sin margen para agregar palabras)."
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-ecuador-adopto-el-dolar-y-colombia-no",
+  "titulo": "Ecuador adoptó el dólar y Colombia no. ¿Quién ganó?",
+  "descripcion": "Ecuador cambió el sucre por el dólar en 2000 y Colombia se quedó con su peso. ¿A quién le fue mejor en precios y en crecimiento?\n\nEl presidente Jamil Mahuad anunció la dolarización el 9 de enero de 2000; la Ley de Transformación Económica la formalizó en marzo de 2000. Ese año la inflación de Ecuador fue de 96 %.\nPromedio anual de inflación 2003–2025: Ecuador 2,8 %, Colombia 5,1 %. PIB por persona (US$ de 2015): en 2000 eran casi iguales; hasta 2025 Colombia creció 74 % y Ecuador 56 %, y hoy un colombiano produce 13 % más.\nLos dos dependen en parte del petróleo: los datos no prueban que la moneda sea la causa de la diferencia.\n\nFuentes:\n- Banco Mundial, WDI: inflación (FP.CPI.TOTL.ZG), CC BY 4.0 https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=EC-CO\n- Banco Mundial, WDI: PIB por persona (NY.GDP.PCAP.KD), CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=EC-CO\n- Los promedios son cálculo propio: media simple de las tasas anuales.\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#ecuador",
+    "#colombia",
+    "#dolarizacion"
+  ],
+  "props": {
+    "id": "pendiente-grafico-ecuador-adopto-el-dolar-y-colombia-no",
+    "gancho": {
+      "texto": "Con el dólar, los precios en Ecuador suben 3 % al año; en Colombia, 5 %.",
+      "rotulo": "ECUADOR 3 % · COLOMBIA 5 %",
+      "cifras": [
+        {
+          "texto": "suben 3 % al año",
+          "valor": 3.0,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "FP.CPI.TOTL.ZG",
+              "paises": [
+                "ECU",
+                "COL"
+              ],
+              "desde": 2003,
+              "hasta": 2025,
+              "etiqueta": "Inflación (precios al consumidor, % anual)",
+              "unidad": "%"
+            },
+            "operacion": "promedio",
+            "pais": "ECU"
+          },
+          "tolerancia": 0.1
+        },
+        {
+          "texto": "en Colombia, 5 %",
+          "valor": 5.0,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "FP.CPI.TOTL.ZG",
+              "paises": [
+                "ECU",
+                "COL"
+              ],
+              "desde": 2003,
+              "hasta": 2025,
+              "etiqueta": "Inflación (precios al consumidor, % anual)",
+              "unidad": "%"
+            },
+            "operacion": "promedio",
+            "pais": "COL"
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Cuánto suben los precios cada año",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "FP.CPI.TOTL.ZG",
+        "paises": [
+          "ECU",
+          "COL"
+        ],
+        "desde": 2003,
+        "hasta": 2025,
+        "etiqueta": "Inflación (precios al consumidor, % anual)",
+        "unidad": "%"
+      },
+      "destacar": {
+        "pais": "ECU"
+      },
+      "formato": {
+        "sufijo": " %",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Es el promedio desde 2003, según el Banco Mundial. Ecuador dejó el sucre en 2000, en plena crisis: ese año los precios subieron 96 %.",
+        "fuenteEnVoz": true,
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "2000: el año del cambio",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "FP.CPI.TOTL.ZG",
+            "paises": [
+              "ECU",
+              "COL"
+            ],
+            "desde": 2000,
+            "hasta": 2025,
+            "etiqueta": "Inflación (precios al consumidor, % anual)",
+            "unidad": "%"
+          },
+          "destacar": {
+            "pais": "ECU",
+            "anio": 2000
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 0
+          },
+          "dice": "sucre"
+        },
+        "cifras": [
+          {
+            "texto": "subieron 96 %",
+            "valor": 96.1,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "ECU",
+                  "COL"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "Inflación (precios al consumidor, % anual)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "ECU",
+              "anio": 2000
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "ADIÓS AL SUCRE",
+          "dice": "sucre"
+        }
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero en 2000 producían casi lo mismo por persona. Desde ahí, Colombia creció 74 %; Ecuador, 56 %.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Lo que produce cada persona (US$ de 2015)",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.KD",
+            "paises": [
+              "COL",
+              "ECU"
+            ],
+            "desde": 2000,
+            "hasta": 2025,
+            "etiqueta": "PIB por persona (US$ constantes de 2015)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "COL"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "producían"
+        },
+        "cifras": [
+          {
+            "texto": "casi lo mismo",
+            "valor": 1.0,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "COL",
+                  "ECU"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "COL",
+              "paisB": "ECU",
+              "anio": 2000
+            }
+          },
+          {
+            "texto": "Colombia creció 74 %",
+            "valor": 73.7,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "COL",
+                  "ECU"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "variacion",
+              "pais": "COL",
+              "anio": 2000,
+              "anioB": 2025
+            }
+          },
+          {
+            "texto": "Ecuador, 56 %",
+            "valor": 55.9,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "COL",
+                  "ECU"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "variacion",
+              "pais": "ECU",
+              "anio": 2000,
+              "anioB": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "COLOMBIA CRECE MÁS",
+          "dice": "74"
+        },
+        "enfasis": {
+          "pais": "COL"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "Hoy un colombiano produce 13 % más. Los dos viven en parte del petróleo: la moneda no lo explica todo.",
+        "grafico": {
+          "tipo": "comparacion",
+          "titulo": "Lo que produce cada persona en 2025",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.KD",
+            "paises": [
+              "COL",
+              "ECU"
+            ],
+            "desde": 2025,
+            "hasta": 2025,
+            "etiqueta": "PIB por persona (US$ constantes de 2015)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "COL"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "colombiano"
+        },
+        "cifras": [
+          {
+            "texto": "produce 13 % más",
+            "valor": 1.13,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "COL",
+                  "ECU"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "COL",
+              "paisB": "ECU",
+              "anio": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "COLOMBIA +13 %",
+          "dice": "13"
+        }
+      }
+    ],
+    "remate": "Ecuador ganó en precios. Colombia, en crecimiento. ¿Tú cuál elegirías?",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, WDI: inflación, precios al consumidor (FP.CPI.TOTL.ZG), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=EC-CO"
+      },
+      {
+        "texto": "Banco Mundial, WDI: PIB por persona, US$ constantes de 2015 (NY.GDP.PCAP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=EC-CO"
+      }
+    ]
+  }
+}

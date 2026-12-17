@@ -1,0 +1,58 @@
+{
+ "id": "pendiente-grafico-mexico-peru-crecimiento",
+ "canal": "numeros-rojos",
+ "titulo": "México se ató a EE. UU. y Perú no. ¿Quién ganó?",
+ "ranura": "2026-12-21 13:00",
+ "ronda": 2,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "verificar-cifras": "6/6 cifras dentro de tolerancia, 3 referencias resueltas, exit 0 (corrido por el revisor). Perú 2.999 → 6.891 (+129,8 %); México 8.623 → 10.257 (+18,9 %); razón 2,88 → 1,49; MEX a EE. UU. 80,1 (piso).",
+  "revisar": "sin problemas, exit 0 (corrido por el revisor)",
+  "palabras_habladas": "107 según validadores (B6 85-120 pasa; algo sobre el objetivo 75-100 de §4b.4)",
+  "verificacion_independiente": "WebSearch: Banxico (información revisada de comercio exterior) da la parte de EE. UU. en las exportaciones NO petroleras: 83,35 % en 2023 y 84,03 % ene-nov 2024 (84,06 ene-oct). El piso del guion (0,84 × 588.673,5 / 617.099,6 = 80,1 % del total) se sostiene con cualquier valor ≥ 83,9 %, y además el petróleo vendido a EE. UU. lo sube; contrastes independientes dan ≈ 82-83 % del total (Monitor T-MEC: 505.851 / 617.099,6 ≈ 82 %; El CEO: 83,1 %). 'Más de 80 de cada 100' es verdad. Total exportado 2024 617.099,6 millones de US$ ✓. MINCETUR 2024 China 34 %, EE. UU. 13 % ✓ (ronda 1, SUNAT 33,6/12,8). TLCAN 01-01-1994 ✓; TLC Perú-EE. UU. vigente 01-02-2009 ✓; Perú-China 01-03-2010 ✓."
+ },
+ "cambios_ronda_1_aplicados": {
+  "voz 84 → 'más de 80 de cada 100'": true,
+  "etiqueta, fuenteTexto y valor del dataset manual (piso sin petróleo, 80,1)": true,
+  "rótulo 'MÁS DE 80 DE 100' y sello con dice literal": true,
+  "descripción con la versión 'sin contar el petróleo'": true,
+  "props.fuentes[1] con período y cobertura": true,
+  "informe de verificación corregido": true,
+  "matiz del año base 1994 en la descripción": true,
+  "escenas[1] recortada": true
+ },
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "verdad": 5,
+  "ritmo_visual": 4,
+  "giro": 5,
+  "cierre": 4,
+  "parecido_ecomonos": 4
+ },
+ "promedio": 4.29,
+ "motivos": [
+  "Verdad 5: se corrigió el bloqueante de la ronda 1. 'Más de 80 de cada 100 dólares' del total es cierto con holgura: el piso sin petróleo ya da 80,1 % y el total real ronda el 82-83 %. El dataset ahora dice qué es ('piso sin petróleo') y de qué cuadro sale. El resto de las afirmaciones no recalculables (fechas de los TLC, 34/13 de MINCETUR) está verificado.",
+  "Gancho 4: la 1.ª frase trae las dos cifras (130 % y 19 %), pero no nombra el 'atarse a EE. UU.' del título, y en el primer cuadro el gráfico de niveles muestra a México muy arriba hasta que llega el giro.",
+  "Giro 5: 'México sigue más rico: de casi el triple a una vez y media' cambia la lectura con cifra exacta (2,88 → 1,49), y el canal deja que Perú no gane del todo.",
+  "B5 pasa: en la voz y en la descripción hay matiz causal ('no prueban que los tratados sean la causa'), no hay bando ni burla, y la descripción agrega la advertencia del año base 1994.",
+  "Cierre 4: la pregunta se contesta en comentarios, pero falta el 'número que nadie mira'.",
+  "Detalles menores que no bloquean: el sello '+80 %' se puede leer como 'creció 80 %'. 'El año previo a la crisis del peso' es discutible, porque la devaluación fue en diciembre de 1994; lo que es exacto es 'que hundió a México en 1995'."
+ ],
+ "cambios": [
+  "escenas[0].sellos[0].texto: '+80 %' → '> 80 %' (o '80 de 100'), para que no se lea como crecimiento. 'dice' sigue siendo '80'.",
+  "descripcion: 'Ojo con el punto de partida: 1994 fue el año previo a la crisis del peso, que hundió a México en 1995.' → 'Ojo con el punto de partida: 1994 terminó con la devaluación del peso, y la crisis hundió a México en 1995.'",
+  "Opcional (cierre): antes de la pregunta del remate, un dato que nadie mira, si cabe en el presupuesto de palabras. Si no cabe, dejarlo así."
+ ],
+ "revisor": "opus",
+ "fecha": "2026-12-17"
+}

@@ -1,0 +1,426 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-peru-bajo-sus-aranceles-y-brasil-no",
+  "titulo": "Perú bajó sus aranceles y Brasil no. ¿Quién ganó?",
+  "descripcion": "¿Qué pasó con Perú, que bajó sus aranceles por su cuenta, frente a Brasil, que protege su mercado dentro del Mercosur?\n\nArancel aplicado, promedio simple de todos los productos, en 2022, según el Banco Mundial (WITS): Perú 1,10 %, Brasil 13,29 %. Es el arancel efectivamente aplicado: incluye las rebajas de los tratados comerciales de cada país. El arancel general de Perú, sin tratados, es de 2,2 % (Ministerio de Economía, 2025). Perú lo bajó por su cuenta: con la rebaja general de diciembre de 2010 pasó de 5 % a 3,4 %, sin negociarla con otros países, según su Ministerio de Economía. Brasil aplica el arancel externo común del Mercosur desde 1995.\nDesde 2000, las exportaciones de Perú pasaron de 17 % a 30 % de su economía; las de Brasil, de 10 % a 18 %. El PIB por persona de Perú creció 110 % y el de Brasil 43 % (US$ de 2015). Aun así, en 2025 un brasileño produce un 41 % más que un peruano.\nPerú también vivió el auge de los precios de los metales: los datos no prueban que el arancel sea la única causa.\n\nFuentes:\n- Banco Mundial, WDI: arancel aplicado, promedio simple (TM.TAX.MRCH.SM.AR.ZS), CC BY 4.0 https://data.worldbank.org/indicator/TM.TAX.MRCH.SM.AR.ZS?locations=PE-BR\n- Banco Mundial, WITS: Perú 2022 https://wits.worldbank.org/CountryProfile/en/Country/PER/Year/2022/Summary\n- Banco Mundial, WITS: Brasil 2022 https://wits.worldbank.org/CountryProfile/en/Country/BRA/Year/2022/Summary\n- Ministerio de Economía y Finanzas del Perú, comunicado del 30-12-2010 sobre la rebaja arancelaria https://www.mef.gob.pe/es/notas-de-prensa-y-comunicados/2373-notas-de-prensa-y-comunicados-del-ano-2010\n- Banco Mundial, WDI: exportaciones (NE.EXP.GNFS.ZS), CC BY 4.0 https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=PE-BR\n- Banco Mundial, WDI: PIB por persona (NY.GDP.PCAP.KD), CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=PE-BR\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#peru",
+    "#brasil",
+    "#aranceles"
+  ],
+  "props": {
+    "id": "pendiente-grafico-peru-bajo-sus-aranceles-y-brasil-no",
+    "gancho": {
+      "texto": "En 2022, Perú cobraba 1 % por lo que importaba; Brasil, 13 %. ¿Quién ganó?",
+      "rotulo": "PERÚ 1 % · BRASIL 13 %",
+      "cifras": [
+        {
+          "texto": "Perú cobraba 1 %",
+          "valor": 1,
+          "calculo": {
+            "datos": {
+              "fuente": "manual",
+              "indicador": "arancel-aplicado-promedio-simple",
+              "paises": [
+                "PER",
+                "BRA"
+              ],
+              "etiqueta": "Arancel aplicado, promedio simple, todos los productos (%)",
+              "unidad": "%",
+              "valores": {
+                "PER": [
+                  [
+                    2022,
+                    1.1
+                  ]
+                ],
+                "BRA": [
+                  [
+                    2022,
+                    13.29
+                  ]
+                ]
+              },
+              "fuenteTexto": "Banco Mundial, WITS/WDI (TM.TAX.MRCH.SM.AR.ZS), 2022, CC BY 4.0",
+              "fuenteUrl": "https://data.worldbank.org/indicator/TM.TAX.MRCH.SM.AR.ZS?locations=PE-BR"
+            },
+            "operacion": "valor",
+            "pais": "PER",
+            "anio": 2022
+          },
+          "tolerancia": 0.15
+        },
+        {
+          "texto": "Brasil, 13 %",
+          "valor": 13,
+          "calculo": {
+            "datos": {
+              "fuente": "manual",
+              "indicador": "arancel-aplicado-promedio-simple",
+              "paises": [
+                "PER",
+                "BRA"
+              ],
+              "etiqueta": "Arancel aplicado, promedio simple, todos los productos (%)",
+              "unidad": "%",
+              "valores": {
+                "PER": [
+                  [
+                    2022,
+                    1.1
+                  ]
+                ],
+                "BRA": [
+                  [
+                    2022,
+                    13.29
+                  ]
+                ]
+              },
+              "fuenteTexto": "Banco Mundial, WITS/WDI (TM.TAX.MRCH.SM.AR.ZS), 2022, CC BY 4.0",
+              "fuenteUrl": "https://data.worldbank.org/indicator/TM.TAX.MRCH.SM.AR.ZS?locations=PE-BR"
+            },
+            "operacion": "valor",
+            "pais": "BRA",
+            "anio": 2022
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "comparacion",
+      "titulo": "Arancel promedio a lo que se importa (2022)",
+      "datos": {
+        "fuente": "manual",
+        "indicador": "arancel-aplicado-promedio-simple",
+        "paises": [
+          "PER",
+          "BRA"
+        ],
+        "etiqueta": "Arancel aplicado, promedio simple, todos los productos (%)",
+        "unidad": "%",
+        "valores": {
+          "PER": [
+            [
+              2022,
+              1.1
+            ]
+          ],
+          "BRA": [
+            [
+              2022,
+              13.29
+            ]
+          ]
+        },
+        "fuenteTexto": "Banco Mundial, WITS/WDI (TM.TAX.MRCH.SM.AR.ZS), 2022, CC BY 4.0",
+        "fuenteUrl": "https://data.worldbank.org/indicator/TM.TAX.MRCH.SM.AR.ZS?locations=PE-BR"
+      },
+      "destacar": {
+        "pais": "PER"
+      },
+      "formato": {
+        "sufijo": " %",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Arancel promedio, según el Banco Mundial. Perú lo bajó sobre todo por su cuenta; Brasil sigue el del Mercosur.",
+        "usaGraficoPrincipal": true,
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "POR SU CUENTA",
+          "dice": "cuenta;"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "Desde 2000, Perú pasó de exportar un sexto a un 30 % de su economía. Brasil, de un décimo a menos de un quinto.",
+        "fuenteEnVoz": false,
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Exportaciones como parte de la economía",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NE.EXP.GNFS.ZS",
+            "paises": [
+              "PER",
+              "BRA"
+            ],
+            "desde": 2000,
+            "hasta": 2025,
+            "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+            "unidad": "%"
+          },
+          "destacar": {
+            "pais": "PER"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 0
+          },
+          "dice": "exportar"
+        },
+        "cifras": [
+          {
+            "texto": "exportar un sexto",
+            "valor": 16.7,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NE.EXP.GNFS.ZS",
+                "paises": [
+                  "PER",
+                  "BRA"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 2000
+            }
+          },
+          {
+            "texto": "a un 30 %",
+            "valor": 30,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NE.EXP.GNFS.ZS",
+                "paises": [
+                  "PER",
+                  "BRA"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 2025
+            }
+          },
+          {
+            "texto": "de un décimo",
+            "valor": 10.2,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NE.EXP.GNFS.ZS",
+                "paises": [
+                  "PER",
+                  "BRA"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "BRA",
+              "anio": 2000
+            }
+          },
+          {
+            "texto": "a menos de un quinto",
+            "valor": 17.8,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NE.EXP.GNFS.ZS",
+                "paises": [
+                  "PER",
+                  "BRA"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "BRA",
+              "anio": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "PERÚ EXPORTA MÁS",
+          "dice": "30"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "Cada peruano produce más del doble que en 2000. Cada brasileño, un 43 % más.",
+        "fuenteEnVoz": false,
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Lo que produce cada persona (US$ de 2015)",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.KD",
+            "paises": [
+              "PER",
+              "BRA"
+            ],
+            "desde": 2000,
+            "hasta": 2025,
+            "etiqueta": "PIB por persona (US$ constantes de 2015)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "PER"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "produce"
+        },
+        "cifras": [
+          {
+            "texto": "más del doble",
+            "valor": 109.7,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "BRA"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "variacion",
+              "pais": "PER",
+              "anio": 2000,
+              "anioB": 2025
+            }
+          },
+          {
+            "texto": "Cada brasileño, un 43 % más",
+            "valor": 43.0,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "BRA"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "variacion",
+              "pais": "BRA",
+              "anio": 2000,
+              "anioB": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "+110 % CONTRA +43 %",
+          "dice": "doble"
+        }
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero un brasileño aún produce un 40 % más. Y Perú tuvo auge minero: no es solo el arancel.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Brasil sigue arriba",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.KD",
+            "paises": [
+              "PER",
+              "BRA"
+            ],
+            "desde": 2000,
+            "hasta": 2025,
+            "etiqueta": "PIB por persona (US$ constantes de 2015)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "BRA",
+            "anio": 2025
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          }
+        },
+        "cifras": [
+          {
+            "texto": "un 40 % más",
+            "valor": 1.41,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "BRA"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "BRA",
+              "paisB": "PER",
+              "anio": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "BRASIL, AÚN ARRIBA",
+          "dice": "aún"
+        },
+        "enfasis": {
+          "pais": "BRA"
+        }
+      }
+    ],
+    "remate": "Perú abrió. Brasil protegió. ¿Y tu país?",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, WDI/WITS: arancel aplicado, promedio simple, todos los productos (TM.TAX.MRCH.SM.AR.ZS), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/TM.TAX.MRCH.SM.AR.ZS?locations=PE-BR"
+      },
+      {
+        "texto": "Banco Mundial, WITS: perfil comercial de Perú, 2022",
+        "url": "https://wits.worldbank.org/CountryProfile/en/Country/PER/Year/2022/Summary"
+      },
+      {
+        "texto": "Banco Mundial, WITS: perfil comercial de Brasil, 2022",
+        "url": "https://wits.worldbank.org/CountryProfile/en/Country/BRA/Year/2022/Summary"
+      },
+      {
+        "texto": "Ministerio de Economía y Finanzas del Perú, rebaja arancelaria de diciembre de 2010",
+        "url": "https://www.mef.gob.pe/es/notas-de-prensa-y-comunicados/2373-notas-de-prensa-y-comunicados-del-ano-2010"
+      },
+      {
+        "texto": "Banco Mundial, WDI: exportaciones de bienes y servicios (NE.EXP.GNFS.ZS), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=PE-BR"
+      },
+      {
+        "texto": "Banco Mundial, WDI: PIB por persona, US$ constantes de 2015 (NY.GDP.PCAP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=PE-BR"
+      }
+    ]
+  }
+}

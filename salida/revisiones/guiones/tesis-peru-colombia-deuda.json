@@ -1,0 +1,32 @@
+{
+ "id": "tesis-peru-colombia-deuda",
+ "canal": "numeros-rojos",
+ "titulo": "Perú dejó de pagar su deuda y Colombia no. ¿Quién ganó?",
+ "ranura": "2026-12-24T19:00",
+ "ronda": 2,
+ "aprobado": true,
+ "bloqueantes": {"B1": true, "B2": true, "B3": true, "B4": true, "B5": true, "B6": true, "B7": true},
+ "maquina": {
+  "verificar-cifras": "exit 0: 50 cifras declaradas, 0 fuera de tolerancia, 18 referencias de datos resueltas (corrido por el revisor de ronda 2)",
+  "revisar": "exit 0: sin problemas (corrido por el revisor de ronda 2)",
+  "palabras": 1483,
+  "cambios_ronda_1": "Los 5 OBLIGATORIOS aplicados: 'El Plan Brady apenas mueve la línea' (cuadra con WDI: Perú 1996 54,1 / 1997 52,5 / 1999 59,5); siguiente apunta al largo de Venezuela del 27-12; remate alineado con la promesa; estudio nombrado en voz (cuatro economistas, 2026, revista de la Asociación Económica Europea); fuentes y descripción citan JEEA 24(2): 517–566 y el informe de la CIA. Los 3 RECOMENDADOS también: matiz de causalidad en cap. 2 (congelación de precios y emisión, con fuente PUCP/BCRP en la verificación), gráfico de deuda del cap. 1 cortado en 1985, escena del 08-08-1990 acortada sin 'Que Dios nos ayude' (queda para el largo del 27-12).",
+  "verificacion_propia": "Datos WDI en caché: la deuda externa del Perú supera a la de Colombia en todos los años 1970–2014 y Colombia la supera desde 2015 (37,0 vs 39,2), así que 'se cruzan en 2015' es el único cruce; Perú 1985→1990 -19,1 % por persona y Colombia +12,9 % ('a cinco años, el que pagó ganó por mucho' ✓); inflación del Perú 1997–2025 máx. 8,6 % ✓; PPA 2025 Colombia 18.779 vs Perú 16.079 (+16,8 %) ✓. WebSearch: JEEA vol. 24 n.º 2 (2026) pp. 517–566 de Caselli, Faralli, Manasse y Panizza ✓ (Colombia, único gran latinoamericano sin default en los 80; ganancia a corto y mediano plazo, sin ganancia a largo plazo) ✓; CIA, 'Peru: Status of Debt Repayments' (10-10-1985): García 'formalizó' la política de Belaúnde, Lima dejó de pagar intereses a los bancos en julio de 1984 y los bancos recibieron una pequeña parte (16 %) de lo programado ✓; Nueva Sociedad n.º 98 (nov-dic de 1988), Ugarteche: el Perú pagó 31,3 % de sus exportaciones y no el 10 % ✓; BCRP Memoria 1997: acuerdo Brady cerrado en marzo de 1997 ✓ (anunciado en oct-1995; el guion dice 'cierra', correcto); Venezuela: decreto 2.304 de control de precios, febrero de 2003 ✓ (para siguiente). Tráiler (B7): texto distinto del largo y enlaceLargo = pendiente-tesis-peru-colombia-deuda ✓."
+ },
+ "puntajes": {"gancho": 5, "claridad": 4, "verdad": 5, "ritmo_visual": 4, "giro_por_capitulo": 5, "cierre": 4, "parecido_ecomonos": 4},
+ "promedio": 4.43,
+ "motivos": [
+  "Verdad 5: las 50 cifras cuadran y las afirmaciones no recalculables (García 36 años y tope del 10 % el 28-07-1985, atrasos desde 1983, CIA, Nueva Sociedad 1988, FMI agosto de 1986, Colombia con cuatro renegociaciones sin suspender pagos y sin programa del FMI, bonanza 1986, 08-08-1990, Brady marzo de 1997, constituciones de 1991 y 1993, estudio JEEA 2026) tienen fuente verificada. La falla de ronda 1 (Plan Brady) está corregida y ahora coincide con el dataset.",
+  "Giros 5: cada capítulo tiene un dato que cambia la lectura con cifra (el tope que pareció funcionar, la deuda que no desaparece al 131 %, el buen pagador que cae casi 6 % en 1999, Colombia adelante por poco).",
+  "Causalidad y neutralidad (B5): el cap. 2 ya dice que la deuda no fue la única causa y el significado cierra con 'Los datos no prueban…'. García, Belaúnde y Fujimori aparecen sin adjetivos. Sin orgullo ni burla.",
+  "Cierre 4, no 5: el remate ('A cuarenta, el que dejó de pagar debe menos y sus precios suben menos') es espejo y cuadra con la promesa, pero calla que en producción por persona Colombia va adelante, y en PPA por casi 17 %, la vara que el propio guion llama 'la que más se acerca a lo que cada uno alcanza a comprar'. Así la respuesta a '¿Quién ganó?' se inclina hacia el Perú sin decir lo que pierde. No es falso ni bloquea, pero el patrón del canal es que los datos manden aunque el Perú pierda: conviene un remate que diga las dos cosas.",
+  "Claridad 4: el gráfico del giro del cap. 2 (deuda 1975–1990) sigue mostrando el valle de 1987 (Perú 50,8 % contra Colombia 50,1 %) antes del salto a 131 %; la voz explica el salto ('el ingreso se encogía') pero no el valle. 'El tope se quedó corto' se puede leer al revés (como que el tope era insuficiente).",
+  "Ritmo y visual 4: --revisar sin problemas, mezcla de líneas, área, comparación, barras, años, iconos, versus, mapa con viaje y fotos; varias escenas relato seguidas en cap. 1 con iconos de dos ítems.",
+  "Solapamiento con el largo del 27-12 resuelto: aquí queda solo la fecha y el ajuste, y el 'siguiente' usa esa escena como puente."
+ ],
+ "cambios": [
+  "RECOMENDADO (cierre, patrón 'los datos mandan'), `remate`: reemplazar por 'A cinco años, el que pagó ganó por mucho. A cuarenta, produce algo más, pero debe más y sus precios suben más.' (sin cifras nuevas: todo está en el cap. 4 y en el número que nadie mira; ≤ 130 caracteres).",
+  "RECOMENDADO (claridad), cap. 2, escena giro 'Lo que no se paga tampoco desaparece…': en el gráfico (DT.DOD.DECT.GN.ZS 1975–1990) cambiar `destacar` a {\"pais\":\"PER\",\"anio\":1988,\"texto\":\"1988: el inti se desploma\"} para que el valle de 1987 y el salto se lean como efecto del ingreso en dólares.",
+  "RECOMENDADO (claridad), cap. 1, escena relato 'En la práctica…': reemplazar 'En la práctica, el tope se quedó corto.' por 'En la práctica, el tope no se cumplió.'"
+ ]
+}

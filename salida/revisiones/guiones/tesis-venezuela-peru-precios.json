@@ -1,0 +1,50 @@
+{
+ "id": "pendiente-tesis-venezuela-peru-precios",
+ "canal": "numeros-rojos",
+ "titulo": "Venezuela controló precios y Perú los liberó. ¿Quién ganó?",
+ "ranura": "2026-12-27T19:00",
+ "ronda": 2,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "verificar-cifras": "exit 0, schema zod ✓, 22 referencias (0 sin resolver), 47 cifras declaradas, 0 fuera de tolerancia (corrido por el revisor de ronda 2 el 2026-12-17)",
+  "revisar": "exit 0, sin problemas",
+  "palabras_habladas": "1.628 con la promesa (1.590 sin ella), dentro de 1.350–1.950 y en el rango ideal",
+  "verificacion_propia": "Caché Maddison: PER supera a VEN por primera vez en 2017 (12.390 contra 11.364; 2016: 12.132 contra 13.429) ✓; 2013→2016 VEN −27,4 % ✓; 2016→2019 −47,4 % ✓. Web: Decreto 2.304 firmado el 05-02-2003 y publicado en G. O. 37.626 del 06-02-2003, declara bienes de primera necesidad y remite precios a resoluciones ministeriales ✓ (venezuela.justia.com); ese mismo decreto deroga el Decreto 243 de 1994: Venezuela ya había controlado precios y dólar en 1994–1996 con Caldera (fin con la Agenda Venezuela de 1996), y antes con RECADI 1983–1989. Lo no recalculable de la ronda 1 (Hurtado Miller, Fujimori 28-07-1990, nuevo sol 07-1991 y sol 2015, CADIVI, Precios Justos, EO 13808, PdVSA 28-01-2019, BCV 28-05-2019 tras datos de 2015, R4V Colombia 1.º y Perú 2.º) sigue siendo cierto. El largo de deuda (semana/2026-12-24-1900) ya no usa a Hurtado Miller: abre con García en 1985, así que no hay escena repetida."
+ },
+ "cambios_ronda_1": "Los nueve obligatorios se aplicaron: paro petrolero antes de CADIVI; base 2001 frente a 2003 con 'un cuarto' y 'casi la mitad'; bonanza minera peruana 2003–2007; década perdida 1981–1990 (−31 %); matiz de la pobreza y título 'Perú: pobreza, 1985-86 y 1991'; significado con 'una década ya perdida' y 'los metales caros'; corte en 2019 'antes de la pandemia'; el BCV ya no 'reconoce' la hiperinflación; fuentes firmes (G. O. 1.769, FAOLEX ven151805, Corte IDH, Stokes, CEPAL, BCV). También los recomendados: petróleo de la guerra del Golfo tras el +7 % de 1991, esperanza de vida 'venía subiendo desde mucho antes', escena de Hurtado Miller solo en este largo y `siguiente` hacia el largo de deuda del 24-12, que existe y está en contenido/semana.",
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "verdad": 5,
+  "ritmo_visual": 5,
+  "giro_por_capitulo": 5,
+  "cierre": 5,
+  "parecido_ecomonos": 4
+ },
+ "promedio": 4.57,
+ "motivos": [
+  "Apruebo. Las cifras cuadran en la máquina y en mi recálculo, y todos los hechos sin número que comprobé son ciertos. Los cuatro sesgos de la ronda 1 (año base 2003, década perdida cargada al ajuste, bonanza solo para Venezuela y la pandemia dentro de 2016–2020) quedaron corregidos con cifra y fuente.",
+  "Justicia con el ajuste peruano: ahora es equilibrada. 'Una parte del costo se pagó en las casas', 'no se puede separar cuánto puso cada uno', 'buena parte del hoyo venía de antes' y el rótulo 'SALIR TEMPRANO TAMBIÉN COSTÓ' reconocen el costo sin cargarle todo al fujishock ni tampoco absolverlo.",
+  "Neutralidad: no hay adjetivos para García, Pérez, Chávez ni Fujimori. Controles, petróleo y sanciones aparecen como causas que coinciden en los mismos años, con 'los datos no permiten separar cuánto pesó cada uno' dicho dos veces. Y 'Las sanciones financieras todavía no llegaban' es una distinción precisa: las sanciones de 2015 eran individuales. El remate espejo ('pagó al principio / pagó al final') es justo con los dos.",
+  "Giros con cifra en los cuatro capítulos: la trampa del título (Perú controlaba y tenía más de 7.000 % de inflación), el +7 % de 1991 con la renta de la guerra del Golfo, la caída de 2013–2016 antes de las sanciones y 'Perú no gana en todo' con el empleo vulnerable. Cierre de nivel 5: las remesas son el número que nadie mira (6,5 % contra casi cero, con matiz sobre el achique del PIB), el remate es espejo y `siguiente` apunta a un largo real que se publica tres días antes.",
+  "Lo que queda bajo 5. Gancho 4: la escena §3b funciona, pero la contradicción medible (2,4 veces y al revés) llega en el cap. 1 y no en la primera frase. Claridad 4: 'La OIT estima, con datos del Banco Mundial' invierte quién produce el dato (son estimaciones modeladas de la OIT que publica el Banco Mundial). Parecido 4: iguala el enganche de la serie y gana en fuentes, pero el título de 58 caracteres pasa el tope de 50 de §10b (el molde '¿Quién ganó?' del canal ya está en 55 con el de deuda).",
+  "Omisión menor, que no es falsedad: 'Venezuela no sostuvo ese ajuste. En 2003 tomó el camino contrario' salta el control de cambios y de precios de 1994–1996. El propio Decreto 2.304 de 2003 deroga un decreto de precios de 1994. A Perú se le muestra su pasado de controles ('la trampa del título') y a Venezuela no. Lo dejo como cambio recomendado porque ninguna frase dicha es falsa."
+ ],
+ "cambios": [
+  "RECOMENDADO cap. 2, escena 8 (reenganche): 'Venezuela no sostuvo ese ajuste. En 2003 tomó el camino contrario.' → 'Venezuela no sostuvo ese ajuste: en 1994 volvió a controlar el dólar y los precios, y los soltó dos años después. En 2003 tomó el camino contrario, esta vez para quedarse.' (fuente: Decreto 2.304, que deroga el Decreto 243 de 1994, en venezuela.justia.com; Agenda Venezuela de 1996). Así ambos países muestran su historia de controles.",
+  "RECOMENDADO cap. 4, escena 6 (empleo vulnerable): 'La Organización Internacional del Trabajo estima, con datos del Banco Mundial, que…' → 'Según estimaciones de la Organización Internacional del Trabajo que publica el Banco Mundial, …'.",
+  "OPCIONAL título (§10b, ≤ 50 caracteres): el actual tiene 58. Si el orquestador quiere cumplir el tope: 'Perú soltó los precios y Venezuela no. ¿Quién ganó?' (51) o 'Venezuela fijó precios y Perú los soltó. ¿Quién ganó?'. Si el molde '¿Quién ganó?' ya se aceptó sobre 50 (el de deuda tiene 55), dejarlo.",
+  "Si se aplica algún cambio: volver a correr verificar-cifras y --revisar (el del cap. 2 suma unas 20 palabras a una escena de 21, sin cifras nuevas que declarar)."
+ ],
+ "revisor": "opus",
+ "fecha": "2026-12-17T00:00:00Z"
+}

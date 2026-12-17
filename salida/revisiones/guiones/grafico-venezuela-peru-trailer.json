@@ -1,0 +1,53 @@
+{
+  "id": "pendiente-grafico-venezuela-peru-trailer",
+  "canal": "numeros-rojos",
+  "titulo": "Venezuela producía el doble que Perú. En 2022, al revés",
+  "ranura": "2026-12-27 13:00 (dom), tráiler del largo pendiente-tesis-venezuela-peru-precios (19:00)",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": false,
+    "B3": true,
+    "B4": true,
+    "B5": false,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "verificar_cifras": "4 cifras, 0 fuera de tolerancia (2,39 / 2,42 / 55,3 / -73,2), 3 DatoRef resueltos. El título no lo revisa la máquina.",
+    "revisar": "sin problemas",
+    "palabras_habladas": 120,
+    "detalle_palabras": "gancho 19, esc1 22, esc2 33, esc3 30, remate 16 (contarPalabrasHabladas); en el tope de 120, unos 48 s",
+    "primera_frase_palabras": 11,
+    "enlaceLargo": "pendiente-tesis-venezuela-peru-precios (coincide con el id del largo)",
+    "solapamiento_con_largo": "4-gramas compartidos en la voz: 'en 1980 un venezolano producía' / 'que un peruano' (el largo dice en voz 'En 1980, un venezolano producía unos 16.300 dólares') y 'casi dos veces y media' (expresión de la cifra). Ninguna oración repetida; el resto son títulos de gráfico y textos de fuentes.",
+    "maddison_venezuela": "2013: 18.484; 2019: 7.062; 2020: 4.953. 2013-2019 = -61,8 %; solo 2019-2020 = -29,9 % (Perú 2019-2020 = -12,2 %).",
+    "hechos_web": "Rehechos con WebSearch el 17-12-2026: BCRP DT 08-1998 cuadro 1 (37,9 en 1985-86 y 55,3 en 1991; ENNIV 1991 sin costa rural ni selva; no comparable con INEI); hiperinflación desde setiembre de 1988 bajo García y shock del 08-08-1990 de Hurtado Miller (BCRP historia v1-08, Moneda 192); Decreto 2.304 del 05-02-2003, G. O. 37.626 del 06-02-2003, bienes y servicios de primera necesidad con precios congelados (Justia); OFAC 28-01-2019, PdVSA a la SDN bajo EO 13850."
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 4,
+    "ritmo_visual": 4,
+    "giro": 4,
+    "cierre": 5,
+    "parecido_ecomonos": 4
+  },
+  "promedio": 4.14,
+  "motivos": [
+    "B5 (causalidad con matiz) sigue sin pasar, pero ahora por la escena 3, no por la 2. 'Entre 2013 y 2020, con petróleo barato y luego sanciones, su producción por persona cayó casi tres cuartas partes' carga la caída al petróleo y a las sanciones e incluye 2020, el año de la pandemia: según el mismo Maddison, Venezuela cae un 30 % solo entre 2019 y 2020 (de 7.062 a 4.953) y Perú también cae un 12 % ese año. Sin 2020 la caída es de un 62 %, no de un 73 %. El largo corta a propósito 'antes de la pandemia' (2016-2019); el tráiler debe tener el mismo cuidado.",
+    "B5, escena 2: el arreglo de la ronda 1 funciona. 'Perú también controlaba precios, hasta caer en hiperinflación. Los soltó en 1990, y en 1991 la pobreza llegaba a un 55 %' pone la hiperinflación antes de la liberación, y el título del gráfico ya no dice 'antes y después del ajuste'. Pasa.",
+    "B2 (cifra del título) no pasa: el título dice 'Venezuela producía el doble que Perú' y el dato es 2,39 veces (16 % sobre 'el doble'; la tolerancia es 5 %). El gancho ya dice bien 'más del doble'; el título debe decir lo mismo. Arreglo de una palabra (queda en 60 caracteres, el tope de §10).",
+    "B7 pasa: mismos hechos que el largo con frases nuevas; solo se comparte el arranque 'En 1980, un venezolano producía' y la expresión 'casi dos veces y media'. enlaceLargo correcto y la descripción remite al largo con horario correcto para el 27-12-2026 (Perú UTC-5, Venezuela UTC-4, Chile UTC-3).",
+    "Verdad = 4 por los dos puntos de arriba; todo lo demás está verificado (BCRP DT 08-1998, shock del 08-08-1990, Decreto 2.304, OFAC 28-01-2019) y las cuatro cifras cuadran.",
+    "Claridad: el 'también' de 'Perú también controlaba precios' no tiene antecedente en la voz (los controles de Venezuela se dicen recién en la escena 3; solo están en las anotaciones del gráfico principal). No bloquea, pero cuesta en un Short.",
+    "Neutralidad correcta: sin burla ni orgullo, sin adjetivos sobre gobiernos, remate abierto a las tres causas. Fuentes permitidas (Maddison/OWID, BCRP, OFAC), fuente nombrada en voz, descripción con fuentes, 'Voz sintetizada' y aviso de no asesoría."
+  ],
+  "cambios": [
+    "Título: \"Venezuela producía más del doble que Perú. En 2022, al revés\" (60 caracteres).",
+    "Escena 3, texto: \"Venezuela los fijó desde 2003. Entre 2013 y 2019, con petróleo barato y luego sanciones, su producción por persona cayó más de tres quintos.\" (30 palabras habladas, igual que ahora; el total sigue en 120). Su cifra: texto \"más de tres quintos\", valor -61.8, calculo con anio 2013 y anioB 2019 (mismo DatoRef). grafico.destacar.anio: 2019. Si se prefiere mantener 2020, la voz debe nombrar la pandemia y hay que recortar palabras en otra escena.",
+    "Opcional (claridad), escena 2: \"Perú también controló precios, hasta caer en hiperinflación.\" se entiende mejor si antes se oyó lo de Venezuela; sin pasar de 120 palabras, una vía es quitar 'más del doble:' de la escena 1 (ahorra 3 palabras: \"Según el Proyecto Maddison, en 2022 el peruano produce casi dos veces y media lo del venezolano.\") y usar en la escena 2 \"Pero Perú también controló precios antes, hasta caer en hiperinflación.\"",
+    "Tras los cambios: correr verificar-cifras y --revisar, recontar con contarPalabrasHabladas (≤ 120) y ronda 3 del revisor (el tope de 2 rondas es solo para el largo)."
+  ]
+}

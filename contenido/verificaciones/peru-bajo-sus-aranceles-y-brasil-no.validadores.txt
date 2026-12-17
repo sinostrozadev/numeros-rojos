@@ -1,0 +1,36 @@
+# Validadores contenido/guiones/2026-12-17-grafico-peru-bajo-sus-aranceles-y-brasil-no.json (17-12-2026, ronda 3: arancel WITS 2022)
+## verificar-cifras
+VERIFICAR CIFRAS · pendiente-grafico-peru-bajo-sus-aranceles-y-brasil-no (grafico) · contenido/guiones/2026-12-17-grafico-peru-bajo-sus-aranceles-y-brasil-no.json
+Schema zod: ✓
+Datos: 3 referencia(s), 0 sin resolver
+  ✓ manual:arancel-aplicado-promedio-simple:PER,BRA:-
+  ✓ wdi:NE.EXP.GNFS.ZS:PER,BRA:2000-2025
+  ✓ wdi:NY.GDP.PCAP.KD:PER,BRA:2000-2025
+Cifras: 9 declarada(s), 0 fuera de tolerancia
+  dónde                      texto                          operación         dicho     esperado   desvío
+✓ gancho.cifras[0]           Perú cobraba 1 %               valor             1,000        1,100   -9,1 %
+    Perú 2022 = 1,100 · dicho 1,000 · desvío -9,1 % (tol. 15 %)
+✓ gancho.cifras[1]           Brasil, 13 %                   valor            13,000       13,290   -2,2 %
+    Brasil 2022 = 13,3 · dicho 13,0 · desvío -2,2 % (tol. 5 %)
+✓ esc2(dato).cifras[0]       exportar un sexto              valor            16,700       16,768   -0,4 %
+    Perú 2000 = 16,8 · dicho 16,7 · desvío -0,4 % (tol. 5 %)
+✓ esc2(dato).cifras[1]       a un 30 %                      valor            30,000       29,970    0,1 %
+    Perú 2025 = 30,0 · dicho 30,0 · desvío 0,1 % (tol. 5 %)
+✓ esc2(dato).cifras[2]       de un décimo                   valor            10,200       10,188    0,1 %
+    Brasil 2000 = 10,2 · dicho 10,2 · desvío 0,1 % (tol. 5 %)
+✓ esc2(dato).cifras[3]       a menos de un quinto           valor            17,800       17,821   -0,1 %
+    Brasil 2025 = 17,8 · dicho 17,8 · desvío -0,1 % (tol. 5 %)
+✓ esc3(dato).cifras[0]       más del doble                  variacion           110          110    0,0 %
+    Perú 2000 3.286 → 2025 6.891: 109,7 % [en %] · dicho 109,7 · desvío 0,0 % (tol. 5 %)
+✓ esc3(dato).cifras[1]       Cada brasileño, un 43 % más    variacion        43,000       42,979    0,0 %
+    Brasil 2000 6.818 → 2025 9.748: 43,0 % [en %] · dicho 43,0 · desvío 0,0 % (tol. 5 %)
+✓ esc4(giro).cifras[0]       un 40 % más                    razon             1,410        1,415   -0,3 %
+    Brasil 9.748 / Perú 6.891 (2025) = 1,415× · dicho 1,410 · desvío -0,3 % (tol. 5 %)
+
+✓ TODAS LAS CIFRAS CUADRAN
+exit 0
+## generar-guiones --revisar
+✓ pendiente-grafico-peru-bajo-sus-aranceles-y-brasil-no: sin problemas
+exit 0
+## tsc --noEmit
+exit 0
