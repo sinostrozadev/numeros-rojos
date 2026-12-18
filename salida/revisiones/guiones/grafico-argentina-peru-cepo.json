@@ -1,0 +1,54 @@
+{
+ "id": "pendiente-grafico-argentina-peru-cepo",
+ "canal": "numeros-rojos",
+ "titulo": "Argentina le puso cepo al dólar y Perú no. ¿Quién ganó?",
+ "ranura": "propuesta jue 2026-12-24 13:00 (ocupada por el tráiler Perú–Colombia; la libre es vie 25-12 13:00)",
+ "ronda": 1,
+ "aprobado": true,
+ "promedio": 4.29,
+ "puntajes": {
+  "gancho": 5,
+  "claridad": 4,
+  "verdad": 5,
+  "ritmo_visual": 3,
+  "giro": 5,
+  "cierre": 4,
+  "parecido_ecomonos": 4
+ },
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "verificar-cifras": "7/7 dentro de tolerancia, exit 0 (corrido por el revisor). ARG 14.041 → 13.287 (−5,4 %); PER 5.453 → 6.891 (+26,4 %); ARS/USD 4,11 → 1.241; PEN 2,754 → 3,567; razón ARG/PER 2025 = 1,93.",
+  "revisar": "sin problemas (corrido por el revisor)",
+  "palabras_habladas": "≈ 94 (B6 85–120 pasa)"
+ },
+ "verificacion_independiente": "Título cierto al pie de la letra: Argentina restringió la compra de dólares (AFIP RG 3210, oct-2011; pausa dic-2015 → Decreto 609/2019 del 01-09-2019) y Perú no tuvo restricciones a la compra de dólares en 2011–2025 (Const. 1993 art. 64; el BCRP solo interviene comprando/vendiendo en el mercado, no prohíbe). BCRA Com. «A» 8226 abierta en el Boletín Oficial: del 11-04-2025, rige desde el 14-04-2025, personas humanas compran sin conformidad previa (con requisitos: débito en cuenta o ≤ USD 100 en efectivo, registro, ingresos compatibles) → 'sin tope' en la descripción es aceptable, aunque 'sin conformidad previa' es más exacto. Tema: el cepo argentino no tiene piezas previas; la serie 'dólar' tiene Ecuador–Perú (4 piezas, dolarización) y Bolivia–Paraguay (tipo fijo, mar 22): variable distinta, no repite tema, pero son dos Shorts de 'X hizo algo con el dólar' en 2–3 días.",
+ "motivos": [
+  "Gancho 5: paradoja medible en la 1.ª frase con las dos cifras (−5 % / +26 %) y rótulo legible.",
+  "Verdad 5: todas las cifras recalculan; fechas y normas verificadas con fuente primaria; el tipo de cambio se aclara como oficial.",
+  "B5 pasa con lo justo: el gancho yuxtapone cepo y caída del PIB (sugiere causa), pero el remate y la descripción dicen que los datos no prueban la causa y nombran inflación, deuda, metales y pandemia.",
+  "Giro 5: 'un argentino todavía produce casi el doble' cambia la lectura con cifra (1,93×).",
+  "Ritmo 3: sin errores de máquina, pero los 4 gráficos son todos de líneas y hay un solo sello; dos escenas seguidas de 'precio del dólar' de un solo país.",
+  "Claridad 4: 'lo que produce un argentino' está bien nombrado; falta escala humana del −5 %.",
+  "Cierre 4: pregunta contestable, sin número que nadie mira; la primera frase del remate (descargo) le resta fuerza."
+ ],
+ "cambios": [
+  "gancho.texto: 'Desde que Argentina cerró el dólar' → 'Desde que Argentina le puso cepo al dólar en 2011' (el cepo no fue continuo: pausa 2016–2019 y se liberó para personas en abril de 2025; la frase actual sugiere 14 años seguidos).",
+  "grafico.anotaciones: agregar {anio: 2025, texto: 'Se libera'} para que el gráfico no oculte el final del cepo a personas (Com. «A» 8226).",
+  "descripcion: 'pueden comprar dólares sin tope' → 'pueden comprar dólares sin autorización previa del BCRA'; y la fuente de la RG 3210 apunta a la RG 3212: enlazar el texto de la RG 3210 en InfoLEG o rotularla 'RG 3212, que complementa la RG 3210'.",
+  "Ritmo (opcional, sube a 4): convertir la escena de Perú en barras o 'versus' (2,75 → 3,57 S/ contra 4 → 1.241 $, o variación % de ambos) en vez de una tercera línea.",
+  "Ranura: el 24-12 13:00 ya lo ocupa el tráiler Perú–Colombia; usar vie 25-12 13:00 (vacía) y no dejarlo pegado al Bolivia–Paraguay del mar 22 si se puede elegir."
+ ],
+ "revisor": "opus",
+ "fecha": "2026-12-18",
+ "cambios_aplicados": [
+  "2026-12-18, verificado por el revisor: el gancho ahora dice 'le puso cepo al dólar en 2011' (en dos frases), el gráfico tiene la anotación 2025 'Se libera', la escena de Perú va como 'contador', la descripción dice 'sin autorización previa del BCRA' y la RG 3210 enlaza a norma-188904 (verificada: AFIP RG 3210/2011, BO 31-10-2011). Son 118 palabras habladas; verificar-cifras 7/7 y --revisar sin problemas. La aprobación se mantiene; el ritmo sube a ≈4, pero los puntajes no se cambiaron."
+ ]
+}

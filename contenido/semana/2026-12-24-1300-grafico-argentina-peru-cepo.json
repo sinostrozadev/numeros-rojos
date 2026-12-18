@@ -1,0 +1,355 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-argentina-peru-cepo",
+  "titulo": "Argentina le puso cepo al dólar y Perú no. ¿Quién ganó?",
+  "descripcion": "¿Sirve cerrar el dólar para cuidar la economía? Argentina lo hizo; Perú dejó que se comprara y vendiera libremente.\n\nEn octubre de 2011 la AFIP empezó a controlar cada compra de dólares (Resolución General 3210). Esas restricciones se levantaron en diciembre de 2015 y volvieron el 1 de septiembre de 2019 (Decreto 609/2019); desde el 14 de abril de 2025 las personas pueden comprar dólares sin autorización previa del BCRA (BCRA, Comunicación «A» 8226). Perú no restringió la compra de dólares: su Constitución de 1993 garantiza en el artículo 64 la libre tenencia y disposición de moneda extranjera.\nEntre 2011 y 2025, según el Banco Mundial, el dólar oficial pasó de unos 4 a más de 1.200 pesos en promedio anual, y de unos 2,75 a unos 3,57 soles. En el mismo lapso, el PIB por persona en dólares de 2015 bajó 5 % en Argentina y subió 26 % en Perú. Aun así, un argentino todavía produce casi el doble que un peruano.\nLos datos muestran cómo le fue a cada uno; no prueban que el cepo sea la única causa: en esos años pesaron también la inflación, la deuda, los precios de los metales y la pandemia.\nOtra comparación del canal con Perú: «Ecuador adoptó el dólar y Perú no. ¿Quién ganó?».\n\nFuentes:\n- Banco Mundial, WDI: PIB por persona en US$ de 2015 (NY.GDP.PCAP.KD), CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=AR-PE\n- Banco Mundial, WDI: tipo de cambio oficial (PA.NUS.FCRF), CC BY 4.0 https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=AR-PE\n- AFIP, Resolución General 3210/2011 (Boletín Oficial, 31-10-2011) https://www.argentina.gob.ar/normativa/nacional/norma-188904\n- Decreto 609/2019, Boletín Oficial de la República Argentina https://www.argentina.gob.ar/normativa/nacional/decreto-609-2019-327566/texto\n- BCRA, Comunicación «A» 8226 (11-04-2025), Boletín Oficial https://www.boletinoficial.gob.ar/detalleAviso/primera/324125/20250416\n- Constitución Política del Perú, artículo 64 (Congreso de la República) https://www.congreso.gob.pe/Docs/files/constitucion1993.pdf\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#argentina",
+    "#peru",
+    "#dolar",
+    "#cepo"
+  ],
+  "props": {
+    "id": "pendiente-grafico-argentina-peru-cepo",
+    "gancho": {
+      "texto": "Argentina le puso cepo al dólar en 2011. Desde entonces, lo que produce un argentino bajó 5 %. Un peruano, subió 26 %.",
+      "rotulo": "PERÚ +26 % · ARGENTINA −5 %",
+      "cifras": [
+        {
+          "texto": "bajó 5 %",
+          "valor": -5.4,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.KD",
+              "paises": [
+                "PER",
+                "ARG"
+              ],
+              "desde": 2011,
+              "hasta": 2025,
+              "etiqueta": "PIB por persona (US$ de 2015)",
+              "unidad": "US$ de 2015"
+            },
+            "operacion": "variacion",
+            "pais": "ARG",
+            "anio": 2011,
+            "anioB": 2025
+          },
+          "tolerancia": 0.1
+        },
+        {
+          "texto": "subió 26 %",
+          "valor": 26.4,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.KD",
+              "paises": [
+                "PER",
+                "ARG"
+              ],
+              "desde": 2011,
+              "hasta": 2025,
+              "etiqueta": "PIB por persona (US$ de 2015)",
+              "unidad": "US$ de 2015"
+            },
+            "operacion": "variacion",
+            "pais": "PER",
+            "anio": 2011,
+            "anioB": 2025
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Lo que produce cada persona, 2011–2025",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+          "PER",
+          "ARG"
+        ],
+        "desde": 2011,
+        "hasta": 2025,
+        "etiqueta": "PIB por persona (US$ de 2015)",
+        "unidad": "US$ de 2015"
+      },
+      "destacar": {
+        "pais": "PER",
+        "anio": 2025
+      },
+      "anotaciones": [
+        {
+          "anio": 2011,
+          "texto": "Cepo"
+        },
+        {
+          "anio": 2015,
+          "texto": "Se levanta"
+        },
+        {
+          "anio": 2019,
+          "texto": "Vuelve"
+        },
+        {
+          "anio": 2025,
+          "texto": "Se libera"
+        }
+      ],
+      "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "En 2011 Argentina limitó la compra de dólares. Un dólar oficial costaba 4 pesos. En 2025, más de mil doscientos, dice el Banco Mundial.",
+        "fuenteEnVoz": true,
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Pesos por dólar (oficial)",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "PA.NUS.FCRF",
+            "paises": [
+              "ARG"
+            ],
+            "desde": 2011,
+            "hasta": 2025,
+            "etiqueta": "Pesos argentinos por dólar (oficial, promedio anual)",
+            "unidad": "$ por US$"
+          },
+          "destacar": {
+            "pais": "ARG",
+            "anio": 2025
+          },
+          "anotaciones": [
+            {
+              "anio": 2019,
+              "texto": "Cepo otra vez"
+            }
+          ],
+          "formato": {
+            "prefijo": "$ ",
+            "decimales": 0
+          },
+          "dice": "dólar"
+        },
+        "cifras": [
+          {
+            "texto": "costaba 4 pesos",
+            "valor": 4.11,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "PA.NUS.FCRF",
+                "paises": [
+                  "ARG"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Pesos argentinos por dólar (oficial, promedio anual)",
+                "unidad": "$ por US$"
+              },
+              "operacion": "valor",
+              "pais": "ARG",
+              "anio": 2011
+            }
+          },
+          {
+            "texto": "más de mil doscientos",
+            "valor": 1241,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "PA.NUS.FCRF",
+                "paises": [
+                  "ARG"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Pesos argentinos por dólar (oficial, promedio anual)",
+                "unidad": "$ por US$"
+              },
+              "operacion": "valor",
+              "pais": "ARG",
+              "anio": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "DE 4 A 1.241 PESOS",
+          "dice": "doscientos,"
+        },
+        "sellos": [
+          {
+            "texto": "×300",
+            "pais": "ARG",
+            "animo": "triste",
+            "dice": "doscientos,"
+          }
+        ]
+      },
+      {
+        "tipo": "dato",
+        "texto": "Perú dejó el dólar libre: su Constitución lo garantiza. Ahí pasó de dos soles setenta y cinco a tres cincuenta y siete.",
+        "grafico": {
+          "tipo": "contador",
+          "titulo": "Soles por dólar en 2025",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "PA.NUS.FCRF",
+            "paises": [
+              "PER"
+            ],
+            "desde": 2011,
+            "hasta": 2025,
+            "etiqueta": "Soles por dólar (promedio anual)",
+            "unidad": "S/ por US$"
+          },
+          "destacar": {
+            "pais": "PER",
+            "anio": 2025,
+            "texto": "Soles por dólar · 2025"
+          },
+          "formato": {
+            "prefijo": "S/ ",
+            "decimales": 2
+          },
+          "dice": "Perú"
+        },
+        "cifras": [
+          {
+            "texto": "dos soles setenta y cinco",
+            "valor": 2.75,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "PA.NUS.FCRF",
+                "paises": [
+                  "PER"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Soles por dólar (promedio anual)",
+                "unidad": "S/ por US$"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 2011
+            }
+          },
+          {
+            "texto": "tres cincuenta y siete",
+            "valor": 3.57,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "PA.NUS.FCRF",
+                "paises": [
+                  "PER"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Soles por dólar (promedio anual)",
+                "unidad": "S/ por US$"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "S/ 2,75 → S/ 3,57",
+          "dice": "siete."
+        }
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero la ventaja sigue del otro lado: un argentino todavía produce casi el doble que un peruano.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "La distancia se achica, pero sigue",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.KD",
+            "paises": [
+              "PER",
+              "ARG"
+            ],
+            "desde": 2011,
+            "hasta": 2025,
+            "etiqueta": "PIB por persona (US$ de 2015)",
+            "unidad": "US$ de 2015"
+          },
+          "destacar": {
+            "pais": "ARG",
+            "anio": 2025
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "argentino"
+        },
+        "cifras": [
+          {
+            "texto": "casi el doble",
+            "valor": 1.93,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "ARG"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ de 2015)",
+                "unidad": "US$ de 2015"
+              },
+              "operacion": "razon",
+              "pais": "ARG",
+              "paisB": "PER",
+              "anio": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "ARGENTINA ×1,9",
+          "dice": "doble"
+        },
+        "enfasis": {
+          "pais": "ARG"
+        }
+      }
+    ],
+    "remate": "Los datos no prueban que el cepo sea la causa. ¿En tu país puedes comprar dólares sin límite?",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, WDI: PIB por persona en US$ de 2015 (NY.GDP.PCAP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=AR-PE"
+      },
+      {
+        "texto": "Banco Mundial, WDI: tipo de cambio oficial (PA.NUS.FCRF), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=AR-PE"
+      },
+      {
+        "texto": "BCRA, Comunicación «A» 8226 (11-04-2025): compra de dólares de personas humanas sin conformidad previa",
+        "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/324125/20250416"
+      },
+      {
+        "texto": "Constitución Política del Perú, artículo 64: libre tenencia y disposición de moneda extranjera",
+        "url": "https://www.congreso.gob.pe/Docs/files/constitucion1993.pdf"
+      }
+    ]
+  }
+}
