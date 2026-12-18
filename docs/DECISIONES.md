@@ -232,3 +232,17 @@
   - Camisea opera con licencia privada (DS 021-2000-EM), produce desde agosto de 2004 (DS 107-2004-EF), y el Estado cobra regalías y parte vuelve a Cusco como canon.
   - Lo incómodo: el Gasoducto Sur, firmado en 2014, perdió la concesión en 2017, y en 2025 el Estado seguía pagando la custodia (DU 007-2025).
   - El revisor lo aprobó en ronda 2 (4,43, V5). El nuevo video es `3zvq8JBgSpM` (19:00, verificado); `3AvxhLm01zQ` quedó privado sin fecha "(versión anterior)", sin borrar.
+- **Lectura 18-12 00:20 (Studio):**
+  - **Bolivia gas `3zvq8JBgSpM`, a 53 h:**
+    - Alcance: 8,8 K vistas, 26,8 K impresiones, CTR 7,1 %.
+    - Retención: duración media 5:30 (47 %); 74,5 % sigue a los 30 s.
+    - Fuentes: 89 % Explorar (Browse); sugeridos 8 %, de ellos 13,8 % desde el viral.
+    - Público y resultado: 78 % Perú, +12 subs.
+    - El salto de ~700 a 8 K (16–17-12) lo hizo Explorar: el CTR le gana al viral y la retención lo iguala.
+  - **Viral `hRv0THGMPk4`:**
+    - Alcance: 310 K impresiones, CTR 5,2 %, 72 K vistas.
+    - Retención: duración media 5:53 (49 %); 76,5 % a los 30 s.
+    - Fuentes: 82 % Explorar.
+    - A las 48 h ya llevaba ~31 K. Bolivia rinde menos por volumen de impresiones, no por paquete ni retención. Explorar lo empujó más tarde y menos; el tema "dólar" es más amplio que "gas"; Bolivia pesa poco en la audiencia, que es peruana en un 78 %.
+  - **Perú–Chile `OeKE1atx34Y`, a 5 h:** 16 impresiones y 12 vistas, todavía sin prueba de Explorar. No se toca el título. Se le puso la carátula GPT, que ya estaba lista. Se vuelve a leer a 48 h.
+  - **Implicancia:** se mantiene el molde "X hizo… y Y no. ¿Quién ganó?" con Perú de protagonista. Explorar tarda 1–2 días en probar cada largo.
