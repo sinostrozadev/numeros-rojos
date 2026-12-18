@@ -1,0 +1,204 @@
+{
+ "id": "tesis-mexico-peru-minimo",
+ "canal": "numeros-rojos",
+ "titulo": "México duplicó su sueldo mínimo y Perú no. ¿Quién ganó?",
+ "ronda": 3,
+ "revisor": "opus (contexto limpio)",
+ "fecha": "2026-12-18",
+ "promedio": 4.43,
+ "puntajes": {
+  "gancho": 5,
+  "claridad": 4,
+  "verdad": 5,
+  "ritmo_visual": 4,
+  "giro": 4,
+  "cierre": 5,
+  "parecido_ecomonos": 4
+ },
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true,
+  "nota": "verificar-cifras: TODAS LAS CIFRAS CUADRAN en los dos guiones; --revisar sin problemas (quedan los 2 avisos de enumeración sin iconos en c1e2/c1e3, no bloqueantes). Ningún bloqueante."
+ },
+ "aprobado": true,
+ "revision_de_cambios_ronda2": {
+  "1_c0e1_2018": "Aplicado ✓: datos.desde=hasta=2018 → dibuja PER 283 / MEX 139,6 bajo '2018', con la voz '280 contra 140, la mitad'.",
+  "2_gini": "Aplicado ✓: 'México bajó unos tres puntos y medio. Perú bajó algo más de dos' (WDI: 46,0→42,6 = −3,4; 42,4→40,1 = −2,3).",
+  "3_numero_final": "Aplicado ✓: 'El de Perú rindió menos que en 2018' (índice 93,5).",
+  "4_sueldo": "Aplicado ✓: c3e5 'más gente con sueldo'.",
+  "5_opcional": "Parcial: c0e4 y c0e5 ahora `area` de un país (fijados hasta 2026 y 2025 con lo que dice la voz) ✓; c2e2 'el otro subió un punto' ✓ (35,2→36,2); 'se quedaría cuatro años' se mantiene y es exacto desde abril de 2018."
+ },
+ "recorrido_graficos": [
+  "c0e1 comparacion 2018 ✓ · c0e4 area pesos/día hasta 2026 (88,36→315,04) ✓ · c0e5 area soles hasta 2025, destacar 1.130 ✓ · c0e6 lineas índice real: MEX 225,1 (×2,25 recalculado con FP.CPI.TOTL.ZG: 225,08) y PER 93,5 ('casi 7 % menos') ✓.",
+  "c1e3 lineas inflación 2019–2025: promedio MEX 4,96 ('casi 5') y PER 3,84 ('3,8') ✓ · c1e4 comparacion SL.EMP.VULN 2025: MEX 25,3 ('uno de cada cuatro'), PER 47,5 ('casi la mitad') ✓.",
+  "c2e1 comparacion 2018 SI.POV.UMIC: 35,3 vs 35,2 ✓ · c2e2 lineas 2014–2024: 21,4 / 36,2; −13,9 'catorce' y +1,0 'un punto' ✓ · c2e4 remesas 2,91 % (2018) / 4,19 % (2022) ✓ · c2e5 NAHC Perú 20,2 → 30,1 → 25,7 ✓.",
+  "c3e1 lineas US$: cruce 2023 (355,1 > 273,8), 2025 440,6 vs 316,8 ✓; desempleo 3,3→2,7 y 3,5→5,1 ✓ · c3e2 lineas pobreza 2018–2024 con 'México −14 · Perú +1' ✓ · c3e4 consumo índice 2018=100: PER 106,3 / MEX 105,4 ('6 % contra 5 %') y vulnerable PER 52,9→47,5 ✓ · c3e5 marcador 3–2 coherente ✓.",
+  "c0e0 población 131,9 M / 34,6 M = 3,82 ('casi cuatro veces') ✓ · c0e2 alzas 2019 16,2 %, 2020 20,0, 2022 22,0, 2023 20,0, 2024 20,0 ✓ · numeroQueNadieMira MEX −0,4 %, PER +4,5 % (verificador) ✓."
+ ],
+ "cambios": [
+  "1 (opcional, no bloquea). numeroQueNadieMira: la anotación 'Perú: +4,5 %' está en 2024 y 'México: mínimo ×2,25' en 2022, pero ambas cifras son 2018→2025; mover 'Perú: +4,5 %' a 2025 (o 2025 con desfase) si el anticolisión lo permite.",
+  "2 (opcional). c1e2/c1e3 siguen enumerando sin `iconos` (aviso de --revisar)."
+ ],
+ "trailer": {
+  "archivo": "contenido/guiones/2026-12-18-grafico-mexico-peru-minimo-trailer.json",
+  "maquina": "verificar-cifras: TODAS LAS CIFRAS CUADRAN; --revisar sin problemas",
+  "puntajes": {
+   "gancho": 5,
+   "claridad": 4,
+   "verdad": 5,
+   "ritmo_visual": 4,
+   "giro": 4,
+   "cierre": 4
+  },
+  "promedio": 4.33,
+  "aprobado": true,
+  "cambios": [
+   "Aplicado ✓: 'El peruano, un poco menos que en 2018.' (índice 93,5) y la descripción lo dice igual. Giro: 35 % empate 2018 (35,3/35,2), 2024 MEX 21 % / PER 36 % ✓; gráfico de pobreza 2014–2024 destacando 2024 ✓. Sin cambios pendientes."
+  ]
+ },
+ "ronda2": {
+  "id": "tesis-mexico-peru-minimo",
+  "canal": "numeros-rojos",
+  "titulo": "México duplicó su sueldo mínimo y Perú no. ¿Quién ganó?",
+  "ronda": 2,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-18",
+  "promedio": 4.14,
+  "puntajes": {
+   "gancho": 5,
+   "claridad": 4,
+   "verdad": 3,
+   "ritmo_visual": 4,
+   "giro": 4,
+   "cierre": 5,
+   "parecido_ecomonos": 4
+  },
+  "bloqueantes": {
+   "B1": true,
+   "B2": true,
+   "B3": true,
+   "B4": true,
+   "B5": true,
+   "B6": true,
+   "B7": true,
+   "nota": "Las máquinas pasan: verificar-cifras exit 0 en los dos guiones; --revisar sin problemas (quedan los 2 avisos de enumeración sin iconos en c1e2 y c1e3). Bloquea Verdad = 3: el primer gráfico del video muestra 2025 bajo un título que dice 2018, y hay una comparación falsa en voz (Gini 'casi el doble'). Son arreglos mecánicos (cambios 1–3); con B1–B7 en verde y promedio 4,14 ≥ 3,86, la ronda 3 es admisible según el ritual §4."
+  },
+  "aprobado": false,
+  "verificacion_web": [
+   "El Peruano, DS 004-2018-TR: RMV de S/ 850 a S/ 930 'a partir del 1 de abril de 2018' ✓.",
+   "gob.pe/MTPE (nota del 6-IV-2022): DS 003-2022-TR, RMV a S/ 1.025 desde el 1 de mayo; 'permaneció congelada durante cuatro años' ✓ → sostiene 'Perú lo dejó cuatro años quieto' (tráiler) y 'ahí se quedaría cuatro años' (largo).",
+   "El Peruano 260831 (27-XII-2024): RMV a S/ 1.130 desde el 1 de enero de 2025 ✓.",
+   "CONASAMI 2027 y DOF 2026, DS 015-2026-TR: verificados en la ronda 1, sin cambios en el guion. WebSearch/WebFetch quedaron sin cupo en esta ronda; las tres páginas de Perú se leyeron con curl.",
+   "Horas del tráiler: 19:00 de Chile en diciembre (UTC−3) = 17:00 de Lima (UTC−5) = 16:00 de Ciudad de México (UTC−6) ✓."
+  ],
+  "revision_de_cambios_ronda1": {
+   "1_promesa": "Aplicado ✓ ('que lo subió menos que sus precios': ×1,215 en soles contra IPC ×1,299).",
+   "2_gancho": "Aplicado ✓ ('un poco menos que en 2018, aunque lo subieron dos veces'); la descripción también ✓.",
+   "3_alzas_peruanas_temprano": "Aplicado ✓ con el cambio 2.",
+   "4_marcador_en_pantalla": "Aplicado ✓: c3e2 es lineas 2018–2024 con la anotación 'México −14 · Perú +1'; c3e4 usa lineas con índice 2018 = 100 (Perú 106,3 · México 105,4), que coincide con 'PUNTOS PARA PERÚ'.",
+   "5_empleo": "Aplicado ✓ (c3e1: 'México gana también el empleo'; c3e5: 'México se lleva tres casillas y Perú dos'; conteo cuadra: sueldo, empleo y pobreza contra precios y consumo).",
+   "6_iconos": "No aplicado (opcional)."
+  },
+  "cambios": [
+   "1 (Verdad, en pantalla, bloquea). c0e1: el `comparacion` titulado '2018: el sueldo mínimo en dólares' no tiene `desde`/`hasta` ni `destacar.anio`, así que anioReferencia() (serie.ts) toma el último año común, 2025. En pantalla saldrá Perú US$ 317 contra México US$ 441, la caja '1,4× menos' y el rótulo de año '2025', mientras la voz dice 280 contra 140, 'La mitad'. Ponle `\"desde\": 2018, \"hasta\": 2018` en `datos` (o `destacar: {pais: 'PER', anio: 2018}`) en mexico-peru-minimo.py y regenera. Revisa que ningún otro `comparacion`/`barras` de varios países dependa del año por defecto (c1e4 y c2e1 están bien).",
+   "2 (Verdad, en voz). c2e3: 'México recorrió casi el doble de camino' es falso. El Gini de México va de 46,0 a 42,6 (−3,4) y el de Perú de 42,4 a 40,1 (−2,3): son 1,5 veces, no casi 2. Pon 'México recorrió una vez y media ese camino' o 'México recorrió más camino'.",
+   "3 (Verdad/Claridad). numeroQueNadieMira: 'El de Perú casi no se movió' (el mínimo real) choca con c0e6 ('casi un 7 % menos', índice 93,5) y repite el problema de la ronda 1 de sugerir que Perú no hizo nada. Pon 'El de Perú perdió casi un 7 %'.",
+   "4 (Claridad, no bloquea). c3e5: 'México tenía a más gente con contrato' y el rótulo 'SUELDO CON CONTRATO': el dato que se mostró (SL.EMP.VULN.ZS) separa asalariados de cuenta propia y familiares, no a quién tiene contrato (muchos asalariados en México y Perú no lo tienen). Pon 'más gente con sueldo' / 'SUELDO CON JEFE', o 'asalariada'.",
+   "5 (opcional). 'ahí se quedaría cuatro años' cuenta desde abril de 2018, no desde la escena de diciembre: 'y ahí seguiría hasta 2022' es exacto. 'Antes de darle todo el mérito al mínimo' → 'Antes de darle el mérito al mínimo'. c1e2/c1e3 siguen enumerando sin `iconos`."
+  ],
+  "trailer": {
+   "archivo": "contenido/guiones/2026-12-18-grafico-mexico-peru-minimo-trailer.json",
+   "maquina": "verificar-cifras exit 0; --revisar sin problemas",
+   "puntajes": {
+    "gancho": 5,
+    "claridad": 3,
+    "verdad": 4,
+    "ritmo_visual": 4,
+    "giro": 4,
+    "cierre": 4
+   },
+   "promedio": 4.0,
+   "aprobado": false,
+   "cambios": [
+    "Título 'México duplicó su sueldo mínimo. ¿Y Perú? ¿Quién ganó?' es cierto (×2,25 real) ✓; gancho 'Perú lo dejó cuatro años quieto' verificado con los DS del MTPE (930 desde 1-IV-2018 hasta 1-V-2022; el propio MTPE escribe 'congelada durante cuatro años') ✓; horas de la descripción ✓.",
+    "1 (Verdad/Claridad, bloquea). No se aplicó el cambio 2 de la ronda 1: la escena 1 dice 'el mínimo mexicano de 2025 rinde dos veces y cuarto lo de 2018. El peruano, un poco menos.' y se oye 'un poco menos de dos veces y cuarto'. Pon 'El peruano, un poco menos que en 2018.' (o 'El peruano, menos que en 2018.'). Con ese cambio sube a Verdad 5 y Claridad 4 (promedio ≈ 4,33).",
+    "2. Si el largo no se aprueba, el tráiler no se publica solo (remata con 'el video largo de hoy')."
+   ]
+  }
+ },
+ "ronda1": {
+  "id": "tesis-mexico-peru-minimo",
+  "canal": "numeros-rojos",
+  "titulo": "México duplicó su sueldo mínimo y Perú no. ¿Quién ganó?",
+  "ronda": 1,
+  "revisor": "opus",
+  "fecha": "2026-12-18",
+  "promedio": 4.0,
+  "puntajes": {
+   "gancho": 4,
+   "claridad": 3,
+   "verdad": 4,
+   "ritmo_visual": 4,
+   "giro": 4,
+   "cierre": 5,
+   "parecido_ecomonos": 4
+  },
+  "bloqueantes": {
+   "B1": true,
+   "B2": true,
+   "B3": true,
+   "B4": true,
+   "B5": true,
+   "B6": true,
+   "B7": true,
+   "nota": "Las máquinas pasan: verificar-cifras exit 0 (todas cuadran), --revisar sin problemas (2 avisos de enumeración sin iconos en c1e2 y c1e3), unas 1.363 palabras. Lo que bloquea es Verdad = 4: dos gráficos dicen en pantalla otra cosa que su título, y hay dos frases que se entienden mal (ver cambios 1–4)."
+  },
+  "aprobado": false,
+  "verificacion_web": [
+   "CONASAMI, comunicado 09/2026 del 7-XII-2026: 2026 = 315,04 → 2027 = 348,12 pesos al día (+10,5 %); 10.588,65 al mes ✓.",
+   "DOF 5775534: desde el 1-I-2026, 315,04 en el resto del país (+13 %) y 440,87 en la frontera ✓.",
+   "El Peruano 305663: DS 015-2026-TR, de S/ 1.130 a S/ 1.230 desde el 1-X-2026; el segundo tramo de S/ 70 hasta S/ 1.300 se fija por otro DS en el primer semestre de 2027 ✓ (el guion no da fecha: correcto). gob.pe respondió 418 y no se pudo abrir; 930, 1.025 y 1.130 están en el informe del escritor y coinciden con lo que se sabía.",
+   "WDI SI.POV.UMIC 2018→2024: México 35,3 → 21,4 (−13,9 puntos), Perú 35,2 → 36,2. Es la mayor baja en puntos entre 15 países de la región (Brasil −8,1; República Dominicana −6,9; Paraguay −4,8), así que 'la mayor baja de pobreza de la región' se sostiene. La CEPAL (Panorama Social 2025) dice que México explica el 60 % de la baja regional.",
+   "WDI BX.TRF.PWKR.DT.GD.ZS de México: 2,91 % (2018) → 4,19 % (2022) ✓. La pensión de adultos mayores entró al art. 4 de la Constitución con el DOF del 8-V-2020 ✓."
+  ],
+  "revision_pedida": {
+   "a_titulo": "'México duplicó… y Perú no' es cierto al pie de la letra: México subió ×3,16 en pesos y ×2,25 descontada la inflación. Perú subió ×1,215 en soles, que son ×0,935 descontada la inflación. El riesgo es que se lea 'Perú no lo subió', y hoy el guion lo alimenta: la promesa dice 'Perú, que casi no lo movió' (falso: +21,5 % en soles) y el gancho cierra con 'El peruano, un poco menos', que se oye como 'un poco menos del doble'. Las alzas de Perú recién aparecen en c0e5, unas 300 palabras después (~2 min). Ver cambios 1–3.",
+   "b_causalidad": "Bien. Dice 'coincidió con', 'los datos no separan cuánto puso cada cosa' y nombra las remesas y la pensión. Sugerencia que no bloquea: 'Antes de darle todo el mérito al mínimo' supone que tiene parte del mérito; queda más neutro 'Antes de darle el mérito al mínimo'.",
+   "c_marcador": "Es honesto y sin burla ('Perú se defiende', 'puntos para Perú', el remate espejo reparte). Falla lo que se ve en pantalla en dos casillas (cambio 4). La casilla 'empleo' se anuncia en el marcador pero nunca se adjudica en voz (cambio 5).",
+   "d_trailer": "Dice 'el video largo de hoy' ✓ y sus cifras son las del largo (225,1 / 93,5 / 35 / 21,4 / 36,2) ✓. Pero su título y su rótulo son falsos (ver trailer.cambios)."
+  },
+  "cambios": [
+   "1 (Verdad). Promesa: 'Y Perú, que casi no lo movió' es falso, porque subió de 930 a 1.130 soles (+21,5 %). Cámbiala por 'Y Perú, que lo subió menos que sus precios', u otra frase que diga lo mismo.",
+   "2 (Verdad/Claridad). Gancho: 'En 2025, el mínimo mexicano rendía más del doble que en 2018. El peruano, un poco menos.' Por la elipsis se entiende 'un poco menos del doble'. Pon 'El peruano, un poco menos que en 2018, aunque lo subieron dos veces.', o algo equivalente que deje claro que Perú subió en soles y perdió con la inflación. Corrige igual la descripción del largo ('y el peruano un poco menos').",
+   "3 (Claridad/título). Que el gancho o la promesa digan en las primeras ~30 s que Perú también subió su mínimo (930 → 1.130), para que '…y Perú no' se entienda como 'no lo duplicó' y no como 'no lo subió'. El cambio 2 puede bastar.",
+   "4 (Verdad, en pantalla). Las `barras` dibujan los NIVELES del último año común, no la variación (Barras.tsx: 'comparación entre países en UN año'). (a) c3e2 'Pobreza, cambio 2018–2024 (puntos)' mostrará 21 % y 36 % con sufijo %, no −14 y +1. Cambia el título a 'Pobreza en 2024 (US$ 8,30/día)' o usa una serie manual de diferencia en puntos. (b) c3e4 'Consumo por persona: cuánto creció, 2018–2025' con 'PUNTOS PARA PERÚ' mostrará México US$ 7.471 contra Perú US$ 4.566: la barra mexicana sale más grande justo cuando la voz le da el punto a Perú. Usa una serie manual de variación % 2018→2025 (PER 6,3 / MEX 5,4), o `lineas` con índice 2018 = 100.",
+   "5 (Giro/marcador). El marcador anuncia cinco casillas, pero 'empleo' nunca se adjudica en voz en el capítulo 4. Agrega una línea ('El empleo también va para México: su desempleo bajó y el de Perú subió') o saca el ícono. Opcional: cerrar con el conteo ('México se lleva tres casillas, Perú dos') para que el '¿Quién ganó?' quede respondido sin orgullo.",
+   "6 (opcional, ritmo). c1e2 y c1e3 enumeran sin `iconos` ni `versus` (aviso de --revisar)."
+  ],
+  "trailer": {
+   "archivo": "contenido/guiones/2026-12-18-grafico-mexico-peru-minimo-trailer.json",
+   "maquina": "verificar-cifras exit 0 (5/5); --revisar sin problemas",
+   "puntajes": {
+    "gancho": 4,
+    "claridad": 3,
+    "verdad": 3,
+    "ritmo_visual": 4,
+    "giro": 4,
+    "cierre": 4
+   },
+   "promedio": 3.67,
+   "aprobado": false,
+   "cambios": [
+    "1 (Verdad, bloqueante). El título 'México subió su sueldo mínimo y Perú no. ¿Quién ganó?' y el rótulo 'MÉXICO SUBIÓ, PERÚ NO' son falsos: Perú lo subió en 2022 y en 2025. Usa el mismo verbo del largo ('México duplicó su sueldo mínimo y Perú no. ¿Quién ganó?'), o 'México duplicó su mínimo y Perú lo dejó quieto 4 años', con un rótulo cierto ('MÉXICO ×2,25 · PERÚ −6 %').",
+    "2 (Claridad). 'El peruano, un poco menos.' tiene la misma ambigüedad que el largo. Pon 'El peruano, un poco menos que en 2018.' y corrige también la descripción.",
+    "3 (Verdad, descripción). '17:00 de Lima y Ciudad de México (19:00 en Chile)' está mal: en diciembre las 19:00 de Chile (UTC−3) son las 17:00 de Lima, pero las 16:00 de Ciudad de México (UTC−6, sin horario de verano desde 2022). Pon '17:00 de Lima, 16:00 de Ciudad de México'.",
+    "Lo que ya está bien: dice 'el video largo de hoy' ✓, sus cifras son las mismas del largo ✓ y el remate '¿Fue el sueldo, o fue otra cosa?' no atribuye la causa ✓."
+   ]
+  }
+ }
+}

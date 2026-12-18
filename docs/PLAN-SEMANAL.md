@@ -22,8 +22,8 @@
 | lun 21-12 | 13:00 | Short DATO | México se ató a EE. UU. y Perú no. ¿Quién ganó? | r2 4,29 | en contenido/semana, sube la nube · `contenido/semana/2026-12-21-1300-grafico-mexico-peru-crecimiento.json` |
 | mar 22-12 | 13:00 | Short DATO | Bolivia fijó el dólar y Paraguay no. ¿Quién ganó? | r3 4,14 | en contenido/semana, sube la nube · `contenido/semana/2026-12-22-1300-grafico-bolivia-paraguay-dolar.json` |
 | mié 23-12 | 13:00 | Short DATO | Desde 2000, Perú creció casi el doble que Ecuador (movido del dom 20) | r2 4,14 | ✓ nube | `BYvpBTIjuCQ` · publishAt 2026-12-23T16:00:00Z verificado por API |
-| jue 24-12 | 13:00 | Short DATO | Argentina le puso cepo al dólar y Perú no. ¿Quién ganó? | r1 4,29 | en contenido/semana, sube la nube · `contenido/semana/2026-12-24-1300-grafico-argentina-peru-cepo.json` |
-| jue 24-12 | 19:00 | largo | **vacía**: Perú–Colombia se adelantó al dom 20 | — | — | vacía |
+| jue 24-12 | 13:00 | Short TRÁILER | México duplicó su sueldo mínimo. ¿Y Perú? ¿Quién ganó? (tráiler; el cepo KopmjK97L9I pasó al lun 28 13:00) | r3 4,33 | en contenido/semana, sube la nube · `contenido/semana/2026-12-24-1300-grafico-mexico-peru-minimo-trailer.json` |
+| jue 24-12 | 19:00 | largo | **México duplicó su sueldo mínimo y Perú no. ¿Quién ganó?** (carátula GPT v2 pedida; sube con la provisional y se cambia) | r3 4,43 (V5) | nube · `contenido/semana/2026-12-24-1900-tesis-mexico-peru-minimo.json` |
 | vie 25-12 | 13:00 | Short DATO | Paraguay cobra 10 % a empresas; Perú, 29,5 %. ¿Quién ganó? | r2 4,14 | en contenido/semana, sube la nube · `contenido/semana/2026-12-25-1300-grafico-paraguay-peru-impuestos.json` |
 | sáb 26-12 | 13:00 | Short DATO | Costa Rica abolió su ejército y Perú no. ¿Quién ganó? | r2 4,0 | en contenido/semana, sube la nube · `contenido/semana/2026-12-26-1300-grafico-costa-rica-peru-ejercito.json` |
 | dom 27-12 | 13:00 | Short TRÁILER | Perú pasó a Venezuela en 2017. ¿Fueron los precios? | r1 4,29 | en contenido/semana, sube la nube · `contenido/semana/2026-12-27-1300-grafico-venezuela-peru-trailer-v2.json` |
@@ -1168,12 +1168,12 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "hora": "13:00",
       "formato": "short",
       "plantilla": "grafico",
-      "tema": "Argentina le puso cepo al dólar y Perú no. ¿Quién ganó?",
+      "tema": "México duplicó su sueldo mínimo. ¿Y Perú? ¿Quién ganó? (tráiler)",
       "tipo": "evergreen",
       "serie": "Vecinos: ¿quién ganó?",
       "contingencia": null,
       "estado": "en contenido/semana (sube la nube)",
-      "guion": "contenido/semana/2026-12-24-1300-grafico-argentina-peru-cepo.json",
+      "guion": "contenido/semana/2026-12-24-1300-grafico-mexico-peru-minimo-trailer.json",
       "videoId": null,
       "referente": "hRv0THGMPk4 (viral propio)",
       "porQue": "eje andino tras el viral; ritual nube 17-12",
@@ -1273,6 +1273,38 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "videoId": null,
       "referente": "hRv0THGMPk4 (viral propio)",
       "porQue": "eje andino tras el viral; ritual nube 17-12",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-24",
+      "hora": "19:00",
+      "formato": "largo",
+      "plantilla": "tesis",
+      "tema": "México duplicó su sueldo mínimo y Perú no. ¿Quién ganó?",
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": "alza del mínimo de Perú (1-X-2026) y de México 2027",
+      "estado": "en contenido/semana (sube la nube)",
+      "guion": "contenido/semana/2026-12-24-1900-tesis-mexico-peru-minimo.json",
+      "videoId": null,
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "porQue": "tema de bolsillo, país grande para la audiencia peruana",
+      "bloqueo": "carátula GPT v2 pedida"
+    },
+    {
+      "fecha": "2026-12-28",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "Argentina le puso cepo al dólar y Perú no. ¿Quién ganó?",
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": null,
+      "estado": "programado",
+      "guion": "contenido/semana/2026-12-24-1300-grafico-argentina-peru-cepo.json",
+      "videoId": "KopmjK97L9I",
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "porQue": "movido del jue 24",
       "bloqueo": null
     }
   ]

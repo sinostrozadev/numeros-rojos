@@ -1,0 +1,434 @@
+{
+ "plantilla": "grafico",
+ "id": "pendiente-grafico-mexico-peru-minimo-trailer",
+ "titulo": "México duplicó su sueldo mínimo. ¿Y Perú? ¿Quién ganó?",
+ "descripcion": "Video completo: hoy en el canal, a las 17:00 de Lima, 16:00 de Ciudad de México (19:00 en Chile).\n\n¿Le fue mejor a México, que desde 2019 subió su sueldo mínimo cada año, o a Perú, que lo dejó en 930 soles de 2018 a 2022?\nDescontada la inflación, el mínimo mexicano de 2025 rinde dos veces y cuarto lo de 2018; el peruano, que subió dos veces en soles, rinde un poco menos que en 2018. En pobreza partían empatados. Este Short deja la pregunta abierta: el marcador completo, con empleo, precios y consumo, está en el video largo.\n\nFuentes:\n- CONASAMI (gob.mx): salario mínimo general. MTPE (gob.pe): remuneración mínima vital.\n- Banco Mundial, WDI (CC BY 4.0): FP.CPI.TOTL, SI.POV.UMIC https://data.worldbank.org\n- Poder de compra: cálculo propio con esos datos.\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+ "hashtags": [
+  "#shorts",
+  "#peru",
+  "#mexico",
+  "#sueldominimo",
+  "#economia"
+ ],
+ "props": {
+  "id": "pendiente-grafico-mexico-peru-minimo-trailer",
+  "gancho": {
+   "texto": "Desde 2018, México duplicó su sueldo mínimo. Perú lo dejó cuatro años quieto.",
+   "rotulo": "MÉXICO LO DUPLICÓ"
+  },
+  "grafico": {
+   "tipo": "lineas",
+   "titulo": "¿Cuánto rinde el sueldo mínimo? (2018 = 100)",
+   "datos": {
+    "fuente": "manual",
+    "indicador": "salario-minimo-real",
+    "paises": [
+     "MEX",
+     "PER"
+    ],
+    "etiqueta": "Poder de compra del sueldo mínimo (2018 = 100)",
+    "unidad": "índice",
+    "valores": {
+     "MEX": [
+      [
+       2018,
+       100.0
+      ],
+      [
+       2019,
+       112.1
+      ],
+      [
+       2020,
+       130.1
+      ],
+      [
+       2021,
+       141.6
+      ],
+      [
+       2022,
+       160.1
+      ],
+      [
+       2023,
+       182.1
+      ],
+      [
+       2024,
+       208.6
+      ],
+      [
+       2025,
+       225.1
+      ]
+     ],
+     "PER": [
+      [
+       2018,
+       100.0
+      ],
+      [
+       2019,
+       97.8
+      ],
+      [
+       2020,
+       95.9
+      ],
+      [
+       2021,
+       91.9
+      ],
+      [
+       2022,
+       93.5
+      ],
+      [
+       2023,
+       87.9
+      ],
+      [
+       2024,
+       86.1
+      ],
+      [
+       2025,
+       93.5
+      ]
+     ]
+    },
+    "fuenteTexto": "Cálculo propio: montos de CONASAMI y MTPE deflactados con Banco Mundial (FP.CPI.TOTL)",
+    "fuenteUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL"
+   },
+   "destacar": {
+    "pais": "MEX",
+    "anio": 2025
+   },
+   "anotaciones": [
+    {
+     "anio": 2025,
+     "texto": "México ×2,25"
+    },
+    {
+     "anio": 2024,
+     "texto": "Perú, bajo 2018"
+    }
+   ],
+   "formato": {
+    "decimales": 0
+   },
+   "dice": "Desde"
+  },
+  "escenas": [
+   {
+    "tipo": "dato",
+    "texto": "Con la inflación descontada, y datos del Banco Mundial, el mínimo mexicano de 2025 rinde dos veces y cuarto lo de 2018. El peruano, un poco menos que en 2018.",
+    "fuenteEnVoz": true,
+    "usaGraficoPrincipal": true,
+    "cifras": [
+     {
+      "texto": "dos veces y cuarto",
+      "valor": 225.1,
+      "calculo": {
+       "datos": {
+        "fuente": "manual",
+        "indicador": "salario-minimo-real",
+        "paises": [
+         "MEX",
+         "PER"
+        ],
+        "etiqueta": "Poder de compra del sueldo mínimo (2018 = 100)",
+        "unidad": "índice",
+        "valores": {
+         "MEX": [
+          [
+           2018,
+           100.0
+          ],
+          [
+           2019,
+           112.1
+          ],
+          [
+           2020,
+           130.1
+          ],
+          [
+           2021,
+           141.6
+          ],
+          [
+           2022,
+           160.1
+          ],
+          [
+           2023,
+           182.1
+          ],
+          [
+           2024,
+           208.6
+          ],
+          [
+           2025,
+           225.1
+          ]
+         ],
+         "PER": [
+          [
+           2018,
+           100.0
+          ],
+          [
+           2019,
+           97.8
+          ],
+          [
+           2020,
+           95.9
+          ],
+          [
+           2021,
+           91.9
+          ],
+          [
+           2022,
+           93.5
+          ],
+          [
+           2023,
+           87.9
+          ],
+          [
+           2024,
+           86.1
+          ],
+          [
+           2025,
+           93.5
+          ]
+         ]
+        },
+        "fuenteTexto": "Cálculo propio: montos de CONASAMI y MTPE deflactados con Banco Mundial (FP.CPI.TOTL)",
+        "fuenteUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL"
+       },
+       "operacion": "valor",
+       "pais": "MEX",
+       "anio": 2025
+      }
+     },
+     {
+      "texto": "un poco menos",
+      "valor": 93.5,
+      "calculo": {
+       "datos": {
+        "fuente": "manual",
+        "indicador": "salario-minimo-real",
+        "paises": [
+         "MEX",
+         "PER"
+        ],
+        "etiqueta": "Poder de compra del sueldo mínimo (2018 = 100)",
+        "unidad": "índice",
+        "valores": {
+         "MEX": [
+          [
+           2018,
+           100.0
+          ],
+          [
+           2019,
+           112.1
+          ],
+          [
+           2020,
+           130.1
+          ],
+          [
+           2021,
+           141.6
+          ],
+          [
+           2022,
+           160.1
+          ],
+          [
+           2023,
+           182.1
+          ],
+          [
+           2024,
+           208.6
+          ],
+          [
+           2025,
+           225.1
+          ]
+         ],
+         "PER": [
+          [
+           2018,
+           100.0
+          ],
+          [
+           2019,
+           97.8
+          ],
+          [
+           2020,
+           95.9
+          ],
+          [
+           2021,
+           91.9
+          ],
+          [
+           2022,
+           93.5
+          ],
+          [
+           2023,
+           87.9
+          ],
+          [
+           2024,
+           86.1
+          ],
+          [
+           2025,
+           93.5
+          ]
+         ]
+        },
+        "fuenteTexto": "Cálculo propio: montos de CONASAMI y MTPE deflactados con Banco Mundial (FP.CPI.TOTL)",
+        "fuenteUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL"
+       },
+       "operacion": "valor",
+       "pais": "PER",
+       "anio": 2025
+      }
+     }
+    ],
+    "rotulo": {
+     "texto": "MÉXICO ×2,25",
+     "dice": "cuarto"
+    }
+   },
+   {
+    "tipo": "giro",
+    "texto": "Y la pobreza: en 2018 empataban en 35 %. En 2024, México 21 % y Perú 36 %.",
+    "grafico": {
+     "tipo": "lineas",
+     "titulo": "Pobreza con 8,30 dólares al día",
+     "datos": {
+      "fuente": "wdi",
+      "indicador": "SI.POV.UMIC",
+      "paises": [
+       "MEX",
+       "PER"
+      ],
+      "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+      "unidad": "% de la población",
+      "desde": 2014,
+      "hasta": 2024
+     },
+     "destacar": {
+      "pais": "MEX",
+      "anio": 2024
+     },
+     "formato": {
+      "sufijo": " %",
+      "decimales": 0
+     },
+     "dice": "pobreza:"
+    },
+    "cifras": [
+     {
+      "texto": "empataban en 35 %",
+      "valor": 35.3,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.UMIC",
+        "paises": [
+         "MEX",
+         "PER"
+        ],
+        "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+        "unidad": "% de la población",
+        "desde": 2014,
+        "hasta": 2024
+       },
+       "operacion": "valor",
+       "pais": "MEX",
+       "anio": 2018
+      }
+     },
+     {
+      "texto": "México 21 %",
+      "valor": 21.4,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.UMIC",
+        "paises": [
+         "MEX",
+         "PER"
+        ],
+        "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+        "unidad": "% de la población",
+        "desde": 2014,
+        "hasta": 2024
+       },
+       "operacion": "valor",
+       "pais": "MEX",
+       "anio": 2024
+      }
+     },
+     {
+      "texto": "Perú 36 %",
+      "valor": 36.2,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.UMIC",
+        "paises": [
+         "MEX",
+         "PER"
+        ],
+        "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+        "unidad": "% de la población",
+        "desde": 2014,
+        "hasta": 2024
+       },
+       "operacion": "valor",
+       "pais": "PER",
+       "anio": 2024
+      }
+     }
+    ],
+    "rotulo": {
+     "texto": "21 % CONTRA 36 %",
+     "dice": "36"
+    }
+   }
+  ],
+  "remate": "¿Fue el sueldo, o fue otra cosa? Lo explico en el video largo de hoy.",
+  "fuentes": [
+   {
+    "texto": "CONASAMI: salario mínimo general 2018–2027",
+    "url": "https://www.gob.mx/conasami/prensa/salario-minimo-aumenta-10-5-en-2027-y-alcanza-10-588-pesos-mensuales-avanza-la-recuperacion-del-poder-adquisitivo-442558"
+   },
+   {
+    "texto": "MTPE: remuneración mínima vital (DS 015-2026-TR)",
+    "url": "https://www.gob.pe/institucion/mtpe/normas-legales/8691054-015-2026-tr"
+   },
+   {
+    "texto": "Banco Mundial, WDI: IPC (FP.CPI.TOTL) y pobreza (SI.POV.UMIC), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/SI.POV.UMIC"
+   }
+  ],
+  "enlaceLargo": "pendiente-tesis-mexico-peru-minimo"
+ }
+}
