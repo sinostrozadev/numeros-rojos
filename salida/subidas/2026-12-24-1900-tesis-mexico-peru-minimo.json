@@ -1,0 +1,24 @@
+{
+  "clave": "2026-12-24-1900-tesis-mexico-peru-minimo",
+  "videoId": "RB32M2r7yzs",
+  "titulo": "México duplicó su sueldo mínimo y Perú no. ¿Quién ganó?",
+  "publishAt": "2026-12-24T22:00:00.000Z",
+  "canal": "UC8uOwislkGbnnfoqsJ_FgAw",
+  "subidoEn": "2026-12-18T08:09:25.136Z",
+  "run": "https://github.com/sinostrozadev/numeros-rojos/actions/runs/50251980707",
+  "subidoAqui": true,
+  "comentario": "México duplicó su sueldo mínimo y Perú no. ¿Quién ganó? 👇",
+  "hoja": "salida/revisiones/hojas/2026-12-18-tesis-mexico-peru-minimo-2.jpg",
+  "verificado": {
+    "videoId": "RB32M2r7yzs",
+    "titulo": "México duplicó su sueldo mínimo y Perú no. ¿Quién ganó?",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-24T22:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT10M20S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-18T08:09:25.135Z"
+  }
+}
