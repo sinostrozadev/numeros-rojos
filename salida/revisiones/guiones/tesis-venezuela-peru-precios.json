@@ -46,5 +46,31 @@
   "Si se aplica algún cambio: volver a correr verificar-cifras y --revisar (el del cap. 2 suma unas 20 palabras a una escena de 21, sin cifras nuevas que declarar)."
  ],
  "revisor": "opus",
- "fecha": "2026-12-17T00:00:00Z"
+ "fecha": "2026-12-17T00:00:00Z",
+ "revision_visual_2026-12-18": {
+  "commit": "5af180f",
+  "escenas": {
+   "c0e1": {
+    "ok": true,
+    "motivo": "Commons 'Estaciones de perforacion de petroleo.jpg': descripción 'Lago de Maracaibo', Dennysalberto7, CC BY-SA 3.0 (own work), atribución en imagenes.json correcta. Muestra un taladro de perforación sobre el lago con pozos al fondo: coincide con el pie y con el tema (petróleo estatal). Sin personas. Reparo menor: la foto es de 2014 y el rótulo dice 'VENEZUELA, 1976'; un taladro lacustre se ve igual en ambas épocas, así que no engaña sobre el hecho, pero conviene fecharla en el pie."
+   },
+   "c2e0": {
+    "ok": true,
+    "motivo": "Commons 'Plaza Venezuela, Caracas. Venezuela.jpg': George Miquilena, CC BY-SA 3.0 (own work), 2012; atribución correcta. Muestra Plaza Venezuela (fuente, torres, Ávila al fondo) = pie. Vista urbana genérica de Caracas para abrir 'Caracas, 5 de febrero de 2003': no afirma mostrar ese día ni un edificio concreto; transeúntes lejanos, no identificables. Valla publicitaria de relojes visible, pequeña y sin texto legible de marca: aceptable."
+   },
+   "c0e3": {
+    "ok": false,
+    "motivo": "Commons 'Lake Maracaibo (MODIS 2021-10-08).jpg': NASA GSFC, dominio público, atribución correcta. Pero es una vista satelital de 2021 de todo el lago con floración de algas verdes; no se ve ningún pozo. El pie 'Pozos petroleros en el lago de Maracaibo' describe algo que no está en la imagen y el verde puede leerse como otra cosa. Es engañoso: hay que corregir el pie (la foto sirve)."
+   }
+  },
+  "aprobado": false,
+  "cambios": [
+   "c0e3 (bloqueante, solo pie): cambiar a \"Lago de Maracaibo visto desde satélite (NASA, 2021)\"; la foto se mantiene.",
+   "c0e1 (recomendado, no bloqueante): pie \"Taladro petrolero en el lago de Maracaibo (2014)\" para que el rótulo 'VENEZUELA, 1976' no se lea como fecha de la foto.",
+   "c2e0 (opcional): pie \"Plaza Venezuela, Caracas (2012)\"."
+  ],
+  "nota": "Con el pie de c0e3 corregido, el guion queda aprobado sin nueva ronda (texto y cifras sin cambios; la aprobación 4,57 de la ronda 2 sigue vigente).",
+  "revisor": "Claude Opus 5.5 (revisor independiente, visual)",
+  "fecha": "2026-12-18"
+ }
 }

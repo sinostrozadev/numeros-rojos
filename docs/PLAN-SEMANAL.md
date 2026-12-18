@@ -27,7 +27,7 @@
 | vie 25-12 | 13:00 | Short DATO | **vacía** (Navidad): Ecuador–Colombia (dólar) repetía el tema dólar de Ecuador, que ya tiene 4 piezas → `contenido/reserva/` sin revisar | — | vacía |
 | sáb 26-12 | 13:00 | Short DATO | **vacía**: México–Brasil (TLCAN) repetía el gancho del lun 21 y no aprobó (r1 3,71, "Brasil no abrió" es falso) → `contenido/reserva/` | r1 3,71 ✗ | vacía |
 | dom 27-12 | 13:00 | Short TRÁILER | Perú pasó a Venezuela en 2017. ¿Fueron los precios? | r1 4,29 | en contenido/semana, sube la nube · `contenido/semana/2026-12-27-1300-grafico-venezuela-peru-trailer-v2.json` |
-| dom 27-12 | 19:00 | largo | **Venezuela controló precios y Perú los liberó. ¿Quién ganó?** (carátula GPT `contenido/caratulas/2026-12-27-1900-tesis-venezuela-peru-precios.png`) | r2 4,57 | en contenido/semana, sube la nube · `contenido/semana/2026-12-27-1900-tesis-venezuela-peru-precios.json` |
+| dom 27-12 | 19:00 | largo | **Venezuela controló precios y Perú los liberó. ¿Quién ganó?** (carátula GPT `contenido/caratulas/2026-12-27-1900-tesis-venezuela-peru-precios-v2.png`) | r2 4,57 | en contenido/semana, sube la nube · `contenido/semana/2026-12-27-1900-tesis-venezuela-peru-precios-v2.json` |
 
 ## 🔒 Semana 2026-12-14 (lun) → 2026-12-20 (dom) · producida dom 13 → lun 14 tras el viral de Ecuador–Perú
 
@@ -1268,7 +1268,7 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "serie": "Vecinos: ¿quién ganó?",
       "contingencia": null,
       "estado": "en contenido/semana (sube la nube)",
-      "guion": "contenido/semana/2026-12-27-1900-tesis-venezuela-peru-precios.json",
+      "guion": "contenido/semana/2026-12-27-1900-tesis-venezuela-peru-precios-v2.json",
       "videoId": null,
       "referente": "hRv0THGMPk4 (viral propio)",
       "porQue": "eje andino tras el viral; ritual nube 17-12",
