@@ -61,6 +61,12 @@ y datos nuevos de la semana (publicaciones del INE/BCRP/BCB/WDI de los últimos 
 - **Validar:** `npm ci` una vez; `npx tsx scripts/verificar-cifras.mts <guion>` (schema + cada cifra contra su dataset,
   tolerancia 5 %) hasta exit 0; `npx tsc --noEmit`. Si el entorno no alcanza a bajar los datasets (red restringida),
   dilo en el resumen y no apruebes cifras sin recalcular.
+- **Largos: prueba el ritmo ANTES de aprobar** con `npx tsx scripts/preparar-tesis.mts <guion>` (sintetiza la voz y corre
+  `problemasDeRitmo`; es lo mismo que corre la nube antes de renderizar). Si sale `✗ ritmo` (p. ej. "frase grande sin
+  gráfico más de 12 s"), corrige el guion y repite hasta exit 0. Un largo que no pasa aquí falla en Actions y su ranura
+  queda vacía (pasó el 17-12 con Venezuela–Perú). Si la voz no se puede sintetizar en tu entorno, dilo en el resumen.
+- **Largos: la carátula es requisito para que la nube lo despache** (`contenido/caratulas/<clave>.png`). Sin ella, el
+  largo espera y la ranura se pierde: pídela en el mismo ritual y no cierres sin verificar que el PNG llegó.
 
 ## 4. Revisor independiente (obligatorio; no te apruebes a ti mismo)
 Por cada guion lanza un subagente NUEVO (contexto limpio, modelo Opus) con: la ruta del guion, `docs/CRITERIOS-GUION.md`,
