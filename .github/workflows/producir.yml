@@ -177,7 +177,11 @@ jobs:
           clave=$(basename "$GUION" .json)
           a=(subir --meta "salida/bandeja/$id.json" --mp4 "${mp4s[0]}" --clave "$clave" --tipo "$TIPO" --hoja "salida/revisiones/hojas/$id.jpg")
           if [ -n "$PUBLICAR_EN" ]; then a+=(--publicar-en "$PUBLICAR_EN"); else a+=(--ranura-de "$GUION"); fi
-          [ -n "$MINIATURA" ] && a+=(--miniatura "$MINIATURA")
+          if [ -n "$MINIATURA" ]; then a+=(--miniatura "$MINIATURA")
+          elif [ "$TIPO" = largo ] && [ ! -f "contenido/caratulas/$clave.png" ] && [ ! -f "contenido/caratulas/$clave.jpg" ] && [ -f "salida/bandeja/$id-mini.png" ]; then
+            echo "::warning::$clave sin carátula GPT en el repo: va la miniatura del render como PROVISIONAL (reemplazarla después)"
+            a+=(--miniatura "salida/bandeja/$id-mini.png")
+          fi
           npx tsx scripts/subir-nube.mts "${a[@]}"
 
       - name: Commit del registro de subida
