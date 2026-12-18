@@ -25,7 +25,8 @@
       "Lima Plaza Mayor Palacio de Gobierno"
      ],
      "pie": "Plaza San Martín, Lima",
-     "sangrado": true
+     "sangrado": true,
+     "archivo": "File:Plaza San Martín, Lima Peru.jpg"
     },
     {
      "tipo": "mapa",
@@ -67,7 +68,8 @@
     "Caracas skyline El Avila"
    ],
    "pie": "Caracas y el cerro El Ávila",
-   "sangrado": true
+   "sangrado": true,
+   "archivo": "File:Panoramic View of Caracas.jpg"
   },
   "indice": [
    "El punto de partida",
@@ -119,16 +121,17 @@
       "texto": "El 1 de enero de 1976, por una ley aprobada el año anterior, el petróleo venezolano pasa a manos del Estado, con la estatal PDVSA al frente. Desde ese día, sacar, refinar y vender el crudo queda reservado al Estado.",
       "visual": {
        "tipo": "foto",
-       "busqueda": "PDVSA La Campina Caracas",
+       "busqueda": "Lago de Maracaibo pozos petroleo",
        "alternativas": [
         "Petroleos de Venezuela headquarters Caracas",
         "PDVSA building Caracas"
        ],
-       "pie": "Sede de PDVSA, Caracas",
-       "sangrado": true
+       "pie": "Pozos de petróleo en el lago de Maracaibo",
+       "sangrado": true,
+       "archivo": "File:Estaciones de perforacion de petroleo.jpg"
       },
       "rotulo": {
-       "texto": "CARACAS, 1976",
+       "texto": "VENEZUELA, 1976",
        "dice": "PDVSA"
       }
      },
@@ -234,7 +237,8 @@
         "Caracas Avenida Bolivar"
        ],
        "pie": "Torres de Parque Central, Caracas",
-       "dice": "venezolano"
+       "dice": "venezolano",
+       "archivo": "File:Caracas Central Park 3.jpg"
       },
       "disposicion": "dividido",
       "sellos": [
@@ -328,7 +332,8 @@
         "Maracaibo oil platform"
        ],
        "pie": "Pozos petroleros en el lago de Maracaibo, Venezuela",
-       "dice": "suelo."
+       "dice": "suelo.",
+       "archivo": "File:Lake Maracaibo (MODIS 2021-10-08).jpg"
       },
       "disposicion": "dividido",
       "rotulo": {
@@ -508,7 +513,8 @@
         "Government Palace Lima Peru"
        ],
        "pie": "Palacio de Gobierno, Lima",
-       "sangrado": true
+       "sangrado": true,
+       "archivo": "File:Escolta presidencial, Plaza de Armas, Lima, Perú, 2015-07-28, DD 40.JPG"
       },
       "rotulo": {
        "texto": "ONCE DÍAS EN EL CARGO",
@@ -1076,8 +1082,9 @@
         "Banco Central de Venezuela building",
         "Caracas Avenida Urdaneta"
        ],
-       "pie": "Banco Central de Venezuela, Caracas",
-       "sangrado": true
+       "pie": "Plaza Venezuela, Caracas",
+       "sangrado": true,
+       "archivo": "File:Plaza Venezuela, Caracas. Venezuela.jpg"
       },
       "disposicion": "completo",
       "rotulo": {
@@ -1843,7 +1850,8 @@
         "Miraflores Lima coast"
        ],
        "pie": "Miraflores, Lima",
-       "dice": "peruano"
+       "dice": "peruano",
+       "archivo": "File:Miraflores foggy Skyline (Lima Peru).jpg"
       },
       "disposicion": "dividido",
       "sellos": [
