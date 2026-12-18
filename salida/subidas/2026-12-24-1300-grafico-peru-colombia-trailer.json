@@ -2,7 +2,7 @@
   "clave": "2026-12-24-1300-grafico-peru-colombia-trailer",
   "videoId": "NnBAOtzbA6g",
   "titulo": "Perú dejó de pagar y Colombia no. Hoy casi empatan",
-  "publishAt": "2026-12-24T16:00:00.000Z",
+  "publishAt": "2026-12-20T16:00:00.000Z",
   "canal": "UC8uOwislkGbnnfoqsJ_FgAw",
   "subidoEn": "2026-12-17T22:17:11.495Z",
   "run": "https://github.com/sinostrozadev/numeros-rojos/actions/runs/50170511608",
@@ -20,5 +20,6 @@
     "duracion": "PT42S",
     "regionRestriction": null,
     "verificadoEn": "2026-12-17T22:17:11.495Z"
-  }
+  },
+  "nota": "movido a dom 20 13:00 el 18-12 (largo Perú–Colombia adelantado)"
 }

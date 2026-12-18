@@ -21,9 +21,9 @@
 |---|---|---|---|---|---|
 | lun 21-12 | 13:00 | Short DATO | México se ató a EE. UU. y Perú no. ¿Quién ganó? | r2 4,29 | en contenido/semana, sube la nube · `contenido/semana/2026-12-21-1300-grafico-mexico-peru-crecimiento.json` |
 | mar 22-12 | 13:00 | Short DATO | Bolivia fijó el dólar y Paraguay no. ¿Quién ganó? | r3 4,14 | en contenido/semana, sube la nube · `contenido/semana/2026-12-22-1300-grafico-bolivia-paraguay-dolar.json` |
-| mié 23-12 | 13:00 | Short DATO | **vacía**: Perú–Brasil (aranceles) no aprobó en 3 rondas (r3 3,86: "Brasil no" es falso, Brasil también bajó aranceles) → `contenido/reserva/` | r3 3,86 ✗ | vacía |
-| jue 24-12 | 13:00 | Short TRÁILER | Perú dejó de pagar y Colombia no. Hoy casi empatan | r2 4,14 | en contenido/semana, sube la nube · `contenido/semana/2026-12-24-1300-grafico-peru-colombia-trailer.json` |
-| jue 24-12 | 19:00 | largo | **Perú dejó de pagar su deuda y Colombia no. ¿Quién ganó?** (carátula GPT PEDIDA a Entender Chile, no llegó durante el ritual: semana.yml espera hasta que se commitee) | r2 4,43 | en contenido/semana, sube la nube · `contenido/semana/2026-12-24-1900-tesis-peru-colombia-deuda.json` |
+| mié 23-12 | 13:00 | Short DATO | Desde 2000, Perú creció casi el doble que Ecuador (movido del dom 20) | r2 4,14 | ✓ nube | `BYvpBTIjuCQ` · publishAt 2026-12-23T16:00:00Z verificado por API |
+| jue 24-12 | 13:00 | Short TRÁILER | **vacía**: Perú–Colombia se adelantó al dom 20 | — | — | vacía |
+| jue 24-12 | 19:00 | largo | **vacía**: Perú–Colombia se adelantó al dom 20 | — | — | vacía |
 | vie 25-12 | 13:00 | Short DATO | **vacía** (Navidad): Ecuador–Colombia (dólar) repetía el tema dólar de Ecuador, que ya tiene 4 piezas → `contenido/reserva/` sin revisar | — | vacía |
 | sáb 26-12 | 13:00 | Short DATO | **vacía**: México–Brasil (TLCAN) repetía el gancho del lun 21 y no aprobó (r1 3,71, "Brasil no abrió" es falso) → `contenido/reserva/` | r1 3,71 ✗ | vacía |
 | dom 27-12 | 13:00 | Short TRÁILER | Perú pasó a Venezuela en 2017. ¿Fueron los precios? | r1 4,29 | en contenido/semana, sube la nube · `contenido/semana/2026-12-27-1300-grafico-venezuela-peru-trailer-v2.json` |
@@ -41,12 +41,12 @@
 | mar 15-12 | 13:00 | Short TRÁILER (adelantado el 15-12) | Perú y Bolivia partieron iguales. Luego, rumbos opuestos | r2 4,14 | ✓ nube | `GHKEowWs0_A` · publishAt 2026-12-15T16:00:00Z verificado por API (dice "video largo de hoy": cuadra) |
 | mar 15-12 | 19:00 | largo (adelantado el 15-12, orden de Santiago) | **Bolivia nacionalizó el gas y Perú no. ¿Quién ganó?** (con Camisea en el cap. 2; carátula GPT `salida/caratulas/bolivia-gas.png`) | r2 4,43 (V5) | ✓ nube | `3zvq8JBgSpM` · publishAt 2026-12-15T22:00:00Z, processed, 11:36, verificado por API (la versión sin Camisea `3AvxhLm01zQ` quedó privada sin fecha "(versión anterior)") |
 | mié 16-12 | 13:00 | Short DATO (pedido del público) | Perú tiene banco central autónomo. ¿Se nota en los precios? | r2 4,14 | ✓ nube | `l-0E0wkMBd0` · publishAt 2026-12-16T16:00:00Z verificado por API; related→hRv0THGMPk4 |
-| jue 17-12 | 13:00 | Short DATO (corrido del mar 15) | Desde 2000, Perú creció casi el doble que Ecuador | r2 4,14 | ✓ nube | `BYvpBTIjuCQ` · publishAt 2026-12-17T16:00:00Z verificado por API |
-| jue 17-12 | 19:00 | largo | Perú–Chile rehecho sobre el guion de Codelco (apertura y marcador nuevos) — EN CURSO | — | — | ranura libre hasta verificar |
+| jue 17-12 | 13:00 | Short DATO | (sin pieza: x3uu8pvszYU no alcanzó a moverse antes de la caída de WSL) | — | — | BYvpBTIjuCQ → mié 23-12 13:00 |
+| jue 17-12 | 19:00 | largo | **Perú casi alcanza a Chile en tamaño. ¿Quién vive mejor?** (carátula GPT `salida/caratulas/peru-chile-alcanza.png`, puesta el 18-12) | r3 4,43 (V5) | ✓ nube (run 49537545271) | `OeKE1atx34Y` · publicado 2026-12-17T22:00Z |
 | vie 18-12 | 13:00 | Short DATO | Las reservas de Bolivia cayeron 87 %. Las de Perú subieron | r2 4,29 | ✓ nube | `-YjLB2KgTIY` · publishAt 2026-12-18T16:00:00Z verificado (reemplazo; el viejo wQ82W0qI01w quedó privado sin fecha "(versión anterior)") |
 | sáb 19-12 | 13:00 | Short DATO | Perú produce más. Bolivia tenía menos pobreza en 2024 | r2 4,29 | ✓ nube | `XMkdjtQvwyw` · publishAt 2026-12-19T16:00:00Z verificado por API |
-| dom 20-12 | 13:00 | Short TRÁILER | En 1994 Perú vendió sus teléfonos… (tráiler Perú–Chile) | r2 4,14 | ✓ nube | `x3uu8pvszYU` · publishAt 2026-12-20T16:00:00Z verificado por API |
-| dom 20-12 | 19:00 | largo | **Chile guardó Codelco y Perú vendió. ¿Quién ganó?** (carátula GPT `salida/caratulas/peru-chile.png`) | r2 4,43 (V5) | ✓ nube | `HjK40z0q9Us` · publishAt 2026-12-20T22:00:00Z verificado por API, carátula GPT |
+| dom 20-12 | 13:00 | Short TRÁILER | Perú dejó de pagar y Colombia no. Hoy casi empatan (tráiler Perú–Colombia, movido del jue 24) | r2 | ✓ nube | `NnBAOtzbA6g` · publishAt 2026-12-20T16:00:00Z verificado por API (x3uu8pvszYU quedó privado sin fecha: su voz dice "de hoy") |
+| dom 20-12 | 19:00 | largo | **Perú dejó de pagar su deuda y Colombia no. ¿Quién ganó?** (adelantado del jue 24; carátula provisional del render hasta que llegue la GPT) | r2 4,43 | render+subida en la nube | `contenido/semana/2026-12-20-1900-tesis-peru-colombia-deuda.json` · HjK40z0q9Us retirado (privado "(versión anterior)": lo reemplazó OeKE1atx34Y el jue 17) |
 
 ## 🔒 Semana 2026-12-07 (lun) → 2026-12-13 (dom) · producida el lun 07-12 de madrugada (el ritual del jue 03 no corrió)
 
