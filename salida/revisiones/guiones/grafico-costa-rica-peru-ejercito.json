@@ -1,0 +1,95 @@
+{
+ "id": "pendiente-grafico-costa-rica-peru-ejercito",
+ "canal": "numeros-rojos",
+ "titulo": "Costa Rica abolió su ejército y Perú no. ¿Quién ganó?",
+ "ranura": "2026-12-26 13:00",
+ "ronda": 2,
+ "promedio": 4.0,
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "verdad": 5,
+  "ritmo_visual": 4,
+  "giro": 4,
+  "cierre": 3,
+  "parecido_ecomonos": 4
+ },
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true,
+  "verdad_5": true
+ },
+ "aprobado": true,
+ "maquina": {
+  "verificar-cifras": "6/6 dentro de tolerancia (máx. 1,5 % en 'solo 3', tol. 10 %), 2 referencias resueltas, exit 0 (lo corrió el revisor de la ronda 2)",
+  "revisar": "sin problemas, exit 0",
+  "palabras": "≈105 habladas con los años expandidos (rango 85–120)",
+  "fuentes": "WDI CC BY 4.0. El gasto militar (MS.MIL.XPND.GD.ZS) se omitió con razón: GUION.md §8 prohíbe el SIPRI por licencia"
+ },
+ "motivos": [
+  "Verdad 5: ya no quedan frases que digan la esperanza de vida de una persona. Esc. 2 dice 'la de Costa Rica era 13 años más alta' y esc. 3 'la esperanza de vida subió … en Perú', ambas sobre el indicador. La descripción dice 'la distancia se achicó: 13 años … 3 años'. Las 6 cifras están recalculadas.",
+  "Causalidad (B5) pasa: el gancho pone la abolición junto al ×2,3, pero a los ~5 s la esc. 1 dice 'ya partía adelante' (+33 % en 1960). El remate niega la causa ('no prueban que fuera por el ejército') y la descripción lo repite con otros factores. El título 'X hizo y Y no. ¿Quién ganó?' es el molde y no responde.",
+  "Claridad 4: 'en dólares' nombra la unidad (en PPA sería ×1,8 y el guion no lo afirma) y el indicador de vida se nombra.",
+  "Ritmo 4: la esc. 3 ya usa líneas 1960–2024 que muestran lo que se dice, con anotación 50,6/63,5. Los tres gráficos son de líneas, sin otro tipo.",
+  "Cierre 3: niega la causa y pregunta, pero sigue sin un número que nadie mira (el gasto militar no puede entrar por licencia)."
+ ],
+ "cambios": [
+  "Opcional, no bloquea: la 1.ª línea de la descripción, '¿Qué pasa con un país que se queda sin ejército?', plantea la causa. Mejor: '¿A quién le fue mejor desde 1960: a Costa Rica, sin ejército, o a Perú?'",
+  "Opcional: confirmar que «Costa Rica era más pobre que México. ¿Qué pasó?» está publicado antes del 26-12. Si no, quitar esa línea de la descripción."
+ ],
+ "revisor": "opus",
+ "fecha": "2026-12-18",
+ "ronda1": {
+  "id": "pendiente-grafico-costa-rica-peru-ejercito",
+  "canal": "numeros-rojos",
+  "titulo": "Costa Rica abolió su ejército y Perú no. ¿Quién ganó?",
+  "ranura": "2026-12-26 13:00",
+  "aprobado": false,
+  "bloqueantes": {
+   "B1": true,
+   "B2": true,
+   "B3": true,
+   "B4": true,
+   "B5": true,
+   "B6": true,
+   "B7": true,
+   "verdad_5": false
+  },
+  "maquina": {
+   "verificar-cifras": "6/6 dentro de tolerancia, 2 referencias resueltas, exit 0 (lo corrió el revisor). PIB por persona en US$ de 2015: CRI/PER 1960 = 1,337; 2025 = 2,274. Esperanza de vida: diferencia de 12,9 años en 1960 y de 3,06 en 2024; Perú subió 27,3 años y Costa Rica 17,5.",
+   "revisar": "sin problemas, exit 0 (lo corrió el revisor)",
+   "palabras": "81 tokens sin expandir; pasa B6 una vez que los años se expanden",
+   "verificacion_propia": "Abolición: Figueres y la Junta Fundadora, 1-12-1948. Art. 12 de la Constitución de 1949 ✓. Perú mantiene sus FF. AA. (arts. 165–169) ✓. Contraste: en PPA (NY.GDP.PCAP.PP.KD, caché) la razón de 2025 es 28.443/16.079 = 1,77, así que 'más del doble' vale solo en dólares a tipo de cambio. Es el mismo indicador que se aceptó en México–Perú, pero la voz no lo nombra."
+  },
+  "puntajes": {
+   "gancho": 4,
+   "claridad": 3,
+   "verdad": 4,
+   "ritmo_visual": 4,
+   "giro": 4,
+   "cierre": 3,
+   "parecido_ecomonos": 4
+  },
+  "promedio": 3.71,
+  "motivos": [
+   "Verdad 4 (cualquier duda bloquea): 'En 1960 un costarricense vivía 13 años más' y 'Un peruano ganó veintisiete años de vida' presentan la esperanza de vida al nacer (un indicador de período) como años que vivió una persona. El revisor ya marcó este mismo error en el Short Costa Rica–México del 07-12.",
+   "B5 pasa, pero justo: el gancho pone seguidas 'eliminó su ejército… Perú no… hoy produce más del doble', lo que insinúa una causa. La corrige a los ~5 s ('ya partía adelante') y el remate la niega. El título y la pregunta son honestos: en ingreso la distancia se amplió y en esperanza de vida casi se cerró. No hay orgullo ni burla.",
+   "Claridad 3: la voz no nombra la unidad del PIB (en dólares; en PPA sería ×1,8) ni el indicador de vida.",
+   "Ritmo/visual 4: la última escena muestra barras con los niveles de 2024 (77,9 contra 81,0) mientras la voz habla de lo que se ganó desde 1960 (27 contra 17). El gráfico no muestra lo que se dice.",
+   "Cierre 3: niega la causa y pregunta, pero no trae un número que nadie mira ni un remate espejo."
+  ],
+  "cambios": [
+   "escenas[1].texto → 'Pero en esperanza de vida, Perú casi lo alcanza. En 1960 la de Costa Rica era 13 años más alta. En 2024, solo 3.' Actualizar cifras[0].texto a '13 años más alta' y el rótulo y el sello si cambia el 'dice'.",
+   "escenas[2].texto → 'Desde 1960, la esperanza de vida subió veintisiete años en Perú y diecisiete en Costa Rica.' Cambiar el gráfico a 'lineas' 1960–2024 con destacar PER 2024, o titular las barras 'Años ganados desde 1960' si la plantilla permite graficar diferencias.",
+   "gancho.texto: nombrar la unidad → 'Hoy un costarricense produce más del doble, en dólares.' Opcional: agregar 'Peruano y tico' o algo equivalente para que la unidad sea una persona y no el país.",
+   "Recomendado para el cierre y para la causalidad: antes del remate, el gasto militar de Perú en % del PIB (WDI MS.MIL.XPND.GD.ZS, fuente permitida, del orden del 1 %) como 'número que nadie mira': muestra que el ejército solo no explica una brecha del doble. Si no cabe en 120 palabras, dejar el remate como está."
+  ],
+  "revisor": "opus",
+  "fecha": "2026-12-18"
+ }
+}

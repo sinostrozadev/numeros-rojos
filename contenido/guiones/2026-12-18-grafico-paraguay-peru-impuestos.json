@@ -1,0 +1,401 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-paraguay-peru-impuestos",
+  "titulo": "Paraguay cobra 10 % a empresas; Perú, 29,5 %. ¿Quién ganó?",
+  "descripcion": "¿Un impuesto bajo a las empresas hace crecer más a un país? Paraguay lo tiene en 10 %; Perú, en 29,5 %.\n\nDesde 2006 la tasa general del impuesto a la renta de las empresas en Paraguay es de 10 % (Ley 2421/04; el IRACIS fue reemplazado por el IRE, también de 10 %, con la Ley 6380/19). En Perú la tasa general era de 30 % hasta 2014, de 28 % en 2015 y 2016, y es de 29,5 % desde 2017 (Decreto Legislativo 1261). Perú tiene además un régimen para pequeñas empresas que cobra 10 % sobre las primeras 15 UIT de renta.\nEntre 2006 y 2025, según el Banco Mundial, la inversión extranjera directa que llegó a Perú fue en promedio 3,8 % de su economía al año; a Paraguay, 1,8 %. En el mismo lapso, el PIB por persona en dólares de 2015 subió 68 % en Perú y 62 % en Paraguay: en 2006 un paraguayo producía 6 % más que un peruano (4.349 contra 4.091 US$ de 2015) y hoy los dos producen casi lo mismo por persona.\nLos datos muestran cómo le fue a cada uno; no prueban que los impuestos sean la causa: en Perú pesó mucho la minería, y en Paraguay, la soja, la carne y la electricidad de sus represas.\nOtra comparación del canal con Perú: «México se ató a EE. UU. y Perú no. ¿Quién ganó?».\n\nFuentes:\n- Banco Mundial, WDI: inversión extranjera directa, entradas netas (% del PIB) (BX.KLT.DINV.WD.GD.ZS), CC BY 4.0 https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS?locations=PE-PY\n- Banco Mundial, WDI: PIB por persona en US$ de 2015 (NY.GDP.PCAP.KD), CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=PE-PY\n- DNIT Paraguay, Ley 6380/19 (IRE, 10 %) https://www.dnit.gov.py/web/portal-institucional/w/d-ley-n-6380-19\n- DNIT Paraguay, Ley 2421/04 https://www.dnit.gov.py/web/portal-institucional/w/k-ley-n-2-421-04\n- SUNAT, tasas del impuesto a la renta de empresas https://renta.sunat.gob.pe/empresas/tasas-de-impuesto\n- El Peruano, Decreto Legislativo 1261 (29,5 % desde 2017) https://elperuano.pe/noticia/49191-aumentaran-ir-de-28-a-295-para-gran-empresa\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#paraguay",
+    "#peru",
+    "#impuestos"
+  ],
+  "props": {
+    "id": "pendiente-grafico-paraguay-peru-impuestos",
+    "gancho": {
+      "texto": "Paraguay cobra a sus empresas un impuesto de 10 %. Perú, casi el triple.",
+      "rotulo": "10 % VS 29,5 %",
+      "cifras": [
+        {
+          "texto": "un impuesto de 10 %",
+          "valor": 10,
+          "calculo": {
+            "datos": {
+              "fuente": "manual",
+              "indicador": "tasa-impuesto-empresas-2025",
+              "paises": [
+                "PER",
+                "PRY"
+              ],
+              "etiqueta": "Impuesto a la renta de las empresas, tasa general 2025 (%)",
+              "unidad": "%",
+              "valores": {
+                "PER": [
+                  [
+                    2025,
+                    29.5
+                  ]
+                ],
+                "PRY": [
+                  [
+                    2025,
+                    10
+                  ]
+                ]
+              },
+              "fuenteTexto": "SUNAT (D. Leg. 1261: 29,5 %) y DNIT Paraguay (Ley 6380/19, IRE: 10 %)",
+              "fuenteUrl": "https://www.dnit.gov.py/web/portal-institucional/w/d-ley-n-6380-19"
+            },
+            "operacion": "valor",
+            "pais": "PRY",
+            "anio": 2025
+          }
+        },
+        {
+          "texto": "casi el triple",
+          "valor": 2.95,
+          "calculo": {
+            "datos": {
+              "fuente": "manual",
+              "indicador": "tasa-impuesto-empresas-2025",
+              "paises": [
+                "PER",
+                "PRY"
+              ],
+              "etiqueta": "Impuesto a la renta de las empresas, tasa general 2025 (%)",
+              "unidad": "%",
+              "valores": {
+                "PER": [
+                  [
+                    2025,
+                    29.5
+                  ]
+                ],
+                "PRY": [
+                  [
+                    2025,
+                    10
+                  ]
+                ]
+              },
+              "fuenteTexto": "SUNAT (D. Leg. 1261: 29,5 %) y DNIT Paraguay (Ley 6380/19, IRE: 10 %)",
+              "fuenteUrl": "https://www.dnit.gov.py/web/portal-institucional/w/d-ley-n-6380-19"
+            },
+            "operacion": "razon",
+            "pais": "PER",
+            "paisB": "PRY",
+            "anio": 2025
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "barras",
+      "titulo": "Impuesto a las empresas, tasa general",
+      "datos": {
+        "fuente": "manual",
+        "indicador": "tasa-impuesto-empresas-2025",
+        "paises": [
+          "PER",
+          "PRY"
+        ],
+        "etiqueta": "Impuesto a la renta de las empresas, tasa general 2025 (%)",
+        "unidad": "%",
+        "valores": {
+          "PER": [
+            [
+              2025,
+              29.5
+            ]
+          ],
+          "PRY": [
+            [
+              2025,
+              10
+            ]
+          ]
+        },
+        "fuenteTexto": "SUNAT (D. Leg. 1261: 29,5 %) y DNIT Paraguay (Ley 6380/19, IRE: 10 %)",
+        "fuenteUrl": "https://www.dnit.gov.py/web/portal-institucional/w/d-ley-n-6380-19"
+      },
+      "destacar": {
+        "pais": "PRY"
+      },
+      "formato": {
+        "sufijo": " %",
+        "decimales": 1
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Con impuestos bajos se espera más inversión de afuera. Pero desde 2006, según el Banco Mundial, a Perú llegó más: casi 4 % de su economía al año, mucha para la minería. A Paraguay, menos de 2 %.",
+        "fuenteEnVoz": true,
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Inversión que llega de afuera (% de la economía)",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "BX.KLT.DINV.WD.GD.ZS",
+            "paises": [
+              "PER",
+              "PRY"
+            ],
+            "desde": 2006,
+            "hasta": 2025,
+            "etiqueta": "Inversión extranjera directa (% del PIB)",
+            "unidad": "% del PIB"
+          },
+          "destacar": {
+            "pais": "PER"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 1
+          },
+          "dice": "Pero"
+        },
+        "cifras": [
+          {
+            "texto": "casi 4 %",
+            "valor": 3.8,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "BX.KLT.DINV.WD.GD.ZS",
+                "paises": [
+                  "PER",
+                  "PRY"
+                ],
+                "desde": 2006,
+                "hasta": 2025,
+                "etiqueta": "Inversión extranjera directa (% del PIB)",
+                "unidad": "% del PIB"
+              },
+              "operacion": "promedio",
+              "pais": "PER"
+            }
+          },
+          {
+            "texto": "menos de 2 %",
+            "valor": 1.8,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "BX.KLT.DINV.WD.GD.ZS",
+                "paises": [
+                  "PER",
+                  "PRY"
+                ],
+                "desde": 2006,
+                "hasta": 2025,
+                "etiqueta": "Inversión extranjera directa (% del PIB)",
+                "unidad": "% del PIB"
+              },
+              "operacion": "promedio",
+              "pais": "PRY"
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "PERÚ 3,8 % · PARAGUAY 1,8 %",
+          "dice": "Paraguay,"
+        },
+        "sellos": [
+          {
+            "texto": "×2",
+            "pais": "PER",
+            "dice": "Paraguay,"
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aun así, lo que produce cada persona creció parecido: 68 % en Perú, 62 % en Paraguay.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Lo que produce cada persona, 2006–2025",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.KD",
+            "paises": [
+              "PER",
+              "PRY"
+            ],
+            "desde": 2006,
+            "hasta": 2025,
+            "etiqueta": "PIB por persona (US$ de 2015)",
+            "unidad": "US$ de 2015"
+          },
+          "destacar": {
+            "pais": "PER",
+            "anio": 2025
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "produce"
+        },
+        "cifras": [
+          {
+            "texto": "68 % en Perú",
+            "valor": 68.4,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "PRY"
+                ],
+                "desde": 2006,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ de 2015)",
+                "unidad": "US$ de 2015"
+              },
+              "operacion": "variacion",
+              "pais": "PER",
+              "anio": 2006,
+              "anioB": 2025
+            }
+          },
+          {
+            "texto": "62 % en Paraguay",
+            "valor": 61.6,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "PRY"
+                ],
+                "desde": 2006,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ de 2015)",
+                "unidad": "US$ de 2015"
+              },
+              "operacion": "variacion",
+              "pais": "PRY",
+              "anio": 2006,
+              "anioB": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "+68 % · +62 %",
+          "dice": "Paraguay."
+        },
+        "sellos": [
+          {
+            "texto": "+68 / +62",
+            "pais": "PER",
+            "dice": "Paraguay."
+          }
+        ],
+        "enfasis": {
+          "pais": "PER"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "En 2006 un paraguayo producía algo más que un peruano. Hoy, prácticamente lo mismo.",
+        "grafico": {
+          "tipo": "comparacion",
+          "titulo": "Lo que producía cada persona, 2006",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.KD",
+            "paises": [
+              "PER",
+              "PRY"
+            ],
+            "desde": 2006,
+            "hasta": 2025,
+            "etiqueta": "PIB por persona (US$ de 2015)",
+            "unidad": "US$ de 2015"
+          },
+          "destacar": {
+            "pais": "PRY",
+            "anio": 2006
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "En"
+        },
+        "cifras": [
+          {
+            "texto": "algo más que un peruano",
+            "valor": 1.06,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "PRY"
+                ],
+                "desde": 2006,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ de 2015)",
+                "unidad": "US$ de 2015"
+              },
+              "operacion": "razon",
+              "pais": "PRY",
+              "paisB": "PER",
+              "anio": 2006
+            }
+          },
+          {
+            "texto": "prácticamente lo mismo",
+            "valor": 1.0,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "PRY"
+                ],
+                "desde": 2006,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ de 2015)",
+                "unidad": "US$ de 2015"
+              },
+              "operacion": "razon",
+              "pais": "PRY",
+              "paisB": "PER",
+              "anio": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "HOY, EMPATE",
+          "dice": "mismo."
+        }
+      }
+    ],
+    "remate": "Impuesto bajo o alto, hoy empatan. Dos países no prueban qué causa qué. ¿Qué pesa más?",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, WDI: inversión extranjera directa, entradas netas (% del PIB), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS?locations=PE-PY"
+      },
+      {
+        "texto": "Banco Mundial, WDI: PIB por persona en US$ de 2015 (NY.GDP.PCAP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=PE-PY"
+      },
+      {
+        "texto": "DNIT Paraguay, Ley 6380/19: impuesto a la renta empresarial (IRE), 10 %",
+        "url": "https://www.dnit.gov.py/web/portal-institucional/w/d-ley-n-6380-19"
+      },
+      {
+        "texto": "SUNAT, tasas del impuesto a la renta de tercera categoría (29,5 % desde 2017)",
+        "url": "https://renta.sunat.gob.pe/empresas/tasas-de-impuesto"
+      }
+    ]
+  }
+}

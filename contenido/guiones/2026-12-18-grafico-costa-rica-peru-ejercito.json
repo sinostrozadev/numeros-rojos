@@ -1,0 +1,319 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-costa-rica-peru-ejercito",
+  "titulo": "Costa Rica abolió su ejército y Perú no. ¿Quién ganó?",
+  "descripcion": "¿A quién le fue mejor desde 1960: a Costa Rica, sin ejército, o a Perú? Costa Rica lo abolió en 1948; Perú mantuvo sus Fuerzas Armadas.\n\nEl 1 de diciembre de 1948 la Junta Fundadora de la Segunda República abolió el ejército de Costa Rica, y el artículo 12 de la Constitución de 1949 lo proscribe como institución permanente (deja solo fuerzas de policía). Perú mantiene Ejército, Marina y Fuerza Aérea.\nSegún el Banco Mundial, en 1960 un costarricense producía un tercio más que un peruano (PIB por persona en dólares de 2015); en 2025, más del doble. En esperanza de vida, la distancia se achicó: 13 años en 1960, 3 años en 2024.\nLos datos muestran cómo le fue a cada uno; no prueban que el ejército sea la causa. Costa Rica ya iba adelante en 1960, y en el camino pesaron muchas otras cosas: guerras internas, crisis, minería, turismo, educación y salud pública.\nOtra comparación del canal: «Costa Rica era más pobre que México. ¿Qué pasó?».\n\nFuentes:\n- Banco Mundial, WDI: PIB por persona en US$ de 2015 (NY.GDP.PCAP.KD), CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=CR-PE\n- Banco Mundial, WDI: esperanza de vida al nacer (SP.DYN.LE00.IN), CC BY 4.0 https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CR-PE\n- UNESCO, Memoria del Mundo: abolición del ejército en Costa Rica https://en.unesco.org/memoryoftheworld/registry/209\n- Asamblea Legislativa de Costa Rica, expediente 24.297 (abolición del 1-12-1948 y artículo 12) https://salaconstitucional.poder-judicial.go.cr/images/Proyectos_de_Ley/Texto_Base_24297.pdf\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#costarica",
+    "#peru",
+    "#historia"
+  ],
+  "props": {
+    "id": "pendiente-grafico-costa-rica-peru-ejercito",
+    "gancho": {
+      "texto": "Costa Rica eliminó su ejército en 1948. Perú no. Hoy un costarricense produce más del doble, en dólares.",
+      "rotulo": "COSTA RICA ×2,3",
+      "cifras": [
+        {
+          "texto": "más del doble",
+          "valor": 2.27,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.KD",
+              "paises": [
+                "PER",
+                "CRI"
+              ],
+              "desde": 1960,
+              "hasta": 2025,
+              "etiqueta": "PIB por persona (US$ de 2015)",
+              "unidad": "US$ de 2015"
+            },
+            "operacion": "razon",
+            "pais": "CRI",
+            "paisB": "PER",
+            "anio": 2025
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Lo que produce cada persona, 1960–2025",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.KD",
+        "paises": [
+          "PER",
+          "CRI"
+        ],
+        "desde": 1960,
+        "hasta": 2025,
+        "etiqueta": "PIB por persona (US$ de 2015)",
+        "unidad": "US$ de 2015"
+      },
+      "destacar": {
+        "pais": "CRI",
+        "anio": 2025
+      },
+      "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Ojo: ya partía adelante. En 1960, dice el Banco Mundial, producía un tercio más que un peruano.",
+        "fuenteEnVoz": true,
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "En 1960 ya iba adelante",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.KD",
+            "paises": [
+              "PER",
+              "CRI"
+            ],
+            "desde": 1960,
+            "hasta": 2025,
+            "etiqueta": "PIB por persona (US$ de 2015)",
+            "unidad": "US$ de 2015"
+          },
+          "destacar": {
+            "pais": "CRI",
+            "anio": 1960
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "1960,"
+        },
+        "cifras": [
+          {
+            "texto": "un tercio más",
+            "valor": 1.33,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "CRI"
+                ],
+                "desde": 1960,
+                "hasta": 2025,
+                "etiqueta": "PIB por persona (US$ de 2015)",
+                "unidad": "US$ de 2015"
+              },
+              "operacion": "razon",
+              "pais": "CRI",
+              "paisB": "PER",
+              "anio": 1960
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "1960: +33 %",
+          "dice": "tercio"
+        }
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero en esperanza de vida, Perú casi lo alcanza. En 1960 la de Costa Rica era 13 años más alta. En 2024, solo 3.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Esperanza de vida al nacer",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "SP.DYN.LE00.IN",
+            "paises": [
+              "PER",
+              "CRI"
+            ],
+            "desde": 1960,
+            "hasta": 2024,
+            "etiqueta": "Esperanza de vida al nacer (años)",
+            "unidad": "años"
+          },
+          "destacar": {
+            "pais": "PER",
+            "anio": 2024
+          },
+          "formato": {
+            "sufijo": " años",
+            "decimales": 0
+          },
+          "dice": "esperanza"
+        },
+        "cifras": [
+          {
+            "texto": "13 años más alta",
+            "valor": 12.9,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SP.DYN.LE00.IN",
+                "paises": [
+                  "PER",
+                  "CRI"
+                ],
+                "desde": 1960,
+                "hasta": 2024,
+                "etiqueta": "Esperanza de vida al nacer (años)",
+                "unidad": "años"
+              },
+              "operacion": "diferencia",
+              "pais": "CRI",
+              "paisB": "PER",
+              "anio": 1960
+            }
+          },
+          {
+            "texto": "En 2024, solo 3",
+            "valor": 3.1,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SP.DYN.LE00.IN",
+                "paises": [
+                  "PER",
+                  "CRI"
+                ],
+                "desde": 1960,
+                "hasta": 2024,
+                "etiqueta": "Esperanza de vida al nacer (años)",
+                "unidad": "años"
+              },
+              "operacion": "diferencia",
+              "pais": "CRI",
+              "paisB": "PER",
+              "anio": 2024
+            },
+            "tolerancia": 0.1
+          }
+        ],
+        "rotulo": {
+          "texto": "DE 13 AÑOS A 3",
+          "dice": "3."
+        },
+        "sellos": [
+          {
+            "texto": "13 → 3",
+            "pais": "PER",
+            "dice": "3."
+          }
+        ],
+        "enfasis": {
+          "pais": "PER"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "Desde 1960, la esperanza de vida subió veintisiete años en Perú y diecisiete en Costa Rica.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Esperanza de vida, 1960–2024",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "SP.DYN.LE00.IN",
+            "paises": [
+              "PER",
+              "CRI"
+            ],
+            "desde": 1960,
+            "hasta": 2024,
+            "etiqueta": "Esperanza de vida al nacer (años)",
+            "unidad": "años"
+          },
+          "destacar": {
+            "pais": "PER",
+            "anio": 2024
+          },
+          "anotaciones": [
+            {
+              "anio": 1960,
+              "texto": "50,6 y 63,5",
+              "dice": "1960,"
+            }
+          ],
+          "formato": {
+            "sufijo": " años",
+            "decimales": 1
+          },
+          "dice": "subió"
+        },
+        "cifras": [
+          {
+            "texto": "veintisiete años en Perú",
+            "valor": 27.3,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SP.DYN.LE00.IN",
+                "paises": [
+                  "PER",
+                  "CRI"
+                ],
+                "desde": 1960,
+                "hasta": 2024,
+                "etiqueta": "Esperanza de vida al nacer (años)",
+                "unidad": "años"
+              },
+              "operacion": "diferencia",
+              "pais": "PER",
+              "anio": 1960,
+              "anioB": 2024
+            }
+          },
+          {
+            "texto": "diecisiete en Costa Rica",
+            "valor": 17.5,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SP.DYN.LE00.IN",
+                "paises": [
+                  "PER",
+                  "CRI"
+                ],
+                "desde": 1960,
+                "hasta": 2024,
+                "etiqueta": "Esperanza de vida al nacer (años)",
+                "unidad": "años"
+              },
+              "operacion": "diferencia",
+              "pais": "CRI",
+              "anio": 1960,
+              "anioB": 2024
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "+27 AÑOS · +17 AÑOS",
+          "dice": "Rica."
+        }
+      }
+    ],
+    "remate": "Los datos no prueban que fuera por el ejército. ¿Qué crees que hizo la diferencia?",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, WDI: PIB por persona en US$ de 2015 (NY.GDP.PCAP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=CR-PE"
+      },
+      {
+        "texto": "Banco Mundial, WDI: esperanza de vida al nacer (SP.DYN.LE00.IN), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CR-PE"
+      },
+      {
+        "texto": "UNESCO, Memoria del Mundo: abolición del ejército en Costa Rica",
+        "url": "https://en.unesco.org/memoryoftheworld/registry/209"
+      }
+    ]
+  }
+}

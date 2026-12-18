@@ -241,7 +241,7 @@ VIDA = wdi('SP.DYN.LE00.IN', ['PER', 'CRI'], 1960, 2024, 'Esperanza de vida al n
 guardar(
     'costa-rica-peru-ejercito',
     'Costa Rica abolió su ejército y Perú no. ¿Quién ganó?',
-    '¿Qué pasa con un país que se queda sin ejército? Costa Rica lo abolió en 1948; Perú mantuvo sus Fuerzas Armadas.\n\n'
+    '¿A quién le fue mejor desde 1960: a Costa Rica, sin ejército, o a Perú? Costa Rica lo abolió en 1948; Perú mantuvo sus Fuerzas Armadas.\n\n'
     'El 1 de diciembre de 1948 la Junta Fundadora de la Segunda República abolió el ejército de Costa Rica, y el artículo 12 '
     'de la Constitución de 1949 lo proscribe como institución permanente (deja solo fuerzas de policía). Perú mantiene Ejército, '
     'Marina y Fuerza Aérea.\n'

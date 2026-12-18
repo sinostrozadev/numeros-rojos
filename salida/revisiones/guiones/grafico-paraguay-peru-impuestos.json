@@ -1,0 +1,98 @@
+{
+ "id": "pendiente-grafico-paraguay-peru-impuestos",
+ "canal": "numeros-rojos",
+ "titulo": "Paraguay cobra 10 % a empresas; Perú, 29,5 %. ¿Quién ganó?",
+ "ranura": "2026-12-25 13:00",
+ "ronda": 2,
+ "aprobado": true,
+ "promedio": 4.14,
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "verdad": 5,
+  "ritmo_visual": 4,
+  "giro": 4,
+  "cierre": 4,
+  "parecido_ecomonos": 4
+ },
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "verificar-cifras": "8/8 dentro de tolerancia, exit 0 (corrido por el revisor ronda 2). Nuevas: razón PRY/PER 2006 = 1,063 ('algo más'), 2025 = 1,020 ('prácticamente lo mismo', -2,0 %).",
+  "revisar": "sin problemas, exit 0 (corrido por el revisor ronda 2)",
+  "palabras_habladas": "≈ 97 (B6 85-120 pasa)",
+  "verificacion_independiente": "Web: D. Leg. 1261 publicado 10-12-2016, 29,5 % desde 1-1-2017 (El Peruano, SUNAT) ✓. Ley 2421/04 + Decreto 8694/06 ('descenso de la tasa general del IRACIS a partir del año 2006') ✓; Ley 6380/19 IRE 10 % ✓. 'Mucha para la minería': la minería es el principal sector del stock de IED en Perú; formulación vaga pero no falsa.",
+  "plantilla": "Comparacion.tsx usa destacar.anio=2006 → muestra PRY 4.349 vs PER 4.091 y caja '1,1×'; el 'hoy' solo va en voz y rótulo 'HOY, EMPATE'. Sellos no se dibujan en `grafico` (no cuentan)."
+ },
+ "motivos": [
+  "B5 pasa: la voz ya no refuta ('Pero… a Perú llegó más… mucha para la minería') y el remate dice 'Dos países no prueban qué causa qué'. El matiz causal está en la voz, no solo en la descripción.",
+  "Verdad 5: todas las cifras recalculadas; leyes confirmadas con la web; 'tasa general' bien etiquetada (no RMT/MYPE).",
+  "Ritmo/visual 4: 3 tipos de gráfico visibles (barras, líneas, comparación); dos líneas seguidas y sin iconos (la plantilla no los dibuja), por eso no 5.",
+  "Cierre 4: ahora hay 'número que nadie mira' (en 2006 Paraguay producía más) + remate espejo del título ('¿Quién ganó?' → 'hoy empatan') + pregunta. '¿Qué pesa más?' queda corta: no dice entre qué; resta un punto.",
+  "Gancho 4 / Claridad 4 / Giro 4 / Parecido 4: sin cambios sustantivos respecto de ronda 1."
+ ],
+ "cambios": [
+  "Opcional (no bloquea): remate '¿Qué pesa más?' → '¿Qué pesa más, el impuesto o lo que vende cada país?' si cabe en ≤ 120 palabras (hoy ≈ 97).",
+  "Opcional: la caja de la comparación muestra '1,1×' (redondeo de 1,063); coherente con 'algo más', no requiere cambio."
+ ],
+ "revisor": "opus",
+ "fecha": "2026-12-18",
+ "ronda1": {
+  "id": "pendiente-grafico-paraguay-peru-impuestos",
+  "canal": "numeros-rojos",
+  "titulo": "Paraguay cobra 10 % a empresas; Perú, 29,5 %. ¿Quién ganó?",
+  "ranura": "2026-12-25 13:00",
+  "ronda": 1,
+  "aprobado": false,
+  "promedio": 3.86,
+  "puntajes": {
+   "gancho": 4,
+   "claridad": 4,
+   "verdad": 5,
+   "ritmo_visual": 3,
+   "giro": 4,
+   "cierre": 3,
+   "parecido_ecomonos": 4
+  },
+  "bloqueantes": {
+   "B1": true,
+   "B2": true,
+   "B3": true,
+   "B4": true,
+   "B5": false,
+   "B6": true,
+   "B7": true
+  },
+  "maquina": {
+   "verificar-cifras": "7/7 dentro de tolerancia, exit 0 (corrido por el revisor). IED promedio 2006-2025: PER 3,817, PRY 1,796; PIB pc US$2015: PER 4.091→6.891 (+68,4 %), PRY 4.349→7.029 (+61,6 %); razón 2025 PRY/PER 1,02.",
+   "revisar": "sin problemas, exit 0 (corrido por el revisor)",
+   "palabras_habladas": "≈ 88 (B6 85-120 pasa)",
+   "verificacion_independiente": "SUNAT (renta.sunat.gob.pe, vía buscador; la página da 403 al fetch): Régimen General 29,5 %; RMT escala 10 % hasta 15 UIT y 29,5 % sobre el exceso → 'tasa general' es correcta y el rótulo/etiqueta lo dicen. D. Leg. 1261: 29,5 % desde 2017 ✓. Paraguay: Ley 2421/04 bajó el IRACIS 30 % → 20 % (2005) → 10 % (2006) (USAID Revenue Brief 2014; Decreto 8694/06); Ley 6380/19 IRE 10 % ✓. Ambos países gravan además los dividendos (PRY IDU, PER 5 %), así que '10 % vs 29,5 %' es la tasa general sobre utilidades, no la carga total: aceptable porque el guion dice 'tasa general' en gráfico y descripción."
+  },
+  "motivos": [
+   "Verdad 5: todas las afirmaciones de hecho son ciertas al pie de la letra; la tasa usada es la general (no MYPE/RMT ni IDU) y así se etiqueta.",
+   "B5 falla (causalidad sin matiz en la voz): 'Con impuestos bajos se espera más inversión de afuera. Pasó lo contrario' convierte una comparación de dos países en una refutación, y el remate 'Impuesto bajo o alto, terminaron empatados' remacha que el impuesto no importó. La IED de Perú está muy ligada a la minería; el matiz existe solo en la descripción, que casi nadie lee. En el veredicto calibrador (México-Perú) el matiz estaba en la voz.",
+   "Título: apartarse del molde 'X hizo y Y no' funciona: las dos cifras en el título son concretas y '¿Quién ganó?' se contesta con 'empate', que es sorpresa legítima. 'Ganó' no dice en qué, pero el video lo define (lo que produce cada persona); aceptable.",
+   "Gancho 4: dos cifras en la 1.ª frase y rótulo legible; la contradicción llega en la 2.ª escena.",
+   "Ritmo/visual 3: solo 2 tipos de gráfico (barras, líneas, líneas, barras), un único sello, sin iconos ni mapa.",
+   "Giro 4: 68 % vs 62 % con cifra cambia la lectura tras el ×2 de inversión.",
+   "Cierre 3: remate espejo con pregunta, pero sin 'número que nadie mira'."
+  ],
+  "cambios": [
+   "escenas[0].texto: quitar 'Pasó lo contrario' como refutación. Propuesta: 'Con impuestos bajos se espera más inversión de afuera. Pero desde 2006, según el Banco Mundial, a Perú llegó más: casi 4 % de su economía al año, mucha para la minería. A Paraguay, menos de 2 %.' (ajustar `dice` de gráfico/rótulo/sello a palabras literales).",
+   "remate: que no concluya que el impuesto no importa. Propuesta: 'Impuesto bajo o alto, terminaron empatados. Dos países no prueban qué causa qué. ¿Qué pesa más: los impuestos o lo que un país vende?' (o recortar otra frase para seguir ≤ 120 palabras).",
+   "Ritmo/visual (para subir de 3): agregar un tercer tipo de visual (p. ej. 'versus'/iconos de mina y soja/represa en escenas[0] o en el remate) y un sello en escenas[1] ('+68 % / +62 %').",
+   "Cierre (opcional): un número que nadie mira antes de la pregunta, p. ej. que en 2006 Paraguay producía más por persona que Perú (4.349 vs 4.091 US$ de 2015), si cabe en el presupuesto de palabras.",
+   "Título: puede quedarse. Alternativa si se quiere más precisión: 'Paraguay cobra 10 % a empresas; Perú, 29,5 %. ¿A quién le fue mejor?'."
+  ],
+  "revisor": "opus",
+  "fecha": "2026-12-18"
+ }
+}
