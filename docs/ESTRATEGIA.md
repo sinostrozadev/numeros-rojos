@@ -2,6 +2,13 @@
 
 # En Números Rojos — Estrategia (Claude al mando; actualizado 2026-11-25, vuelve el Short diario + largos lun/jue)
 
+## 0000. Revisión 2026-12-22 — 3 Shorts por semana y pedido de suscripción con la voz (manda sobre §000 donde choque)
+
+- El cuello es el suscriptor: 128 de 1.000, a 1,2 por 1.000 vistas (pares 4,6–5,3). Detalle, umbrales y reversión: `docs/DECISIONES.md` 2026-12-22.
+- **Largos** jue y dom 19:00, con un pedido de suscripción hablado a mitad (`docs/GUION.md` §3c). Meta: ≥ 3 subs/1.000 vistas a 7 días.
+- **Shorts** lun, mié y vie 13:00 desde la semana del 28-12 (antes diario). Revisión 2027-01-12.
+- **No editar un video mientras YouTube lo está repartiendo.**
+
 ## 000. Revisión 2026-11-25 — VUELVE EL SHORT DIARIO (orden de Santiago; manda sobre §00 en la parte "solo largos")
 
 Santiago, textual (2026-11-25): *"en números no tiene shorts, por eso paró el crecimiento de suscriptores. Todos los canales deben

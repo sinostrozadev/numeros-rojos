@@ -31,19 +31,23 @@ Calcula la semana objetivo: el lunes siguiente a hoy (jueves + 4 días) hasta el
 3. Patrón vigente: las 3 entradas más recientes de `docs/DECISIONES.md`, `docs/ESTRATEGIA.md` §0 y la sección superior
    de `docs/PLAN-SEMANAL.md`. Al 14-12 manda: **eje andino con Perú protagonista** tras el viral Ecuador–Perú
    (`hRv0THGMPk4`, 43 K vistas en 3 días, Perú 77 % de la audiencia, Browse 84,6 %); título de largo
-   **"X hizo… y Y… ¿Quién ganó?"**; carátula molde **dos mapas** (`docs/PEDIDO-CARATULA-MOLDE.md`); los datos mandan aunque
+   **"X hizo… y Y…"** con la pregunta final rotada (tope arriba); carátula molde **dos mapas** (`docs/PEDIDO-CARATULA-MOLDE.md`); los datos mandan aunque
    Perú pierda; sin orgullo ni burla; Bolivia solo con BCB/INE fechado. NR hace **comparaciones entre países** (Chile
    solo es de Entender Chile). Datos permitidos: WDI, OWID/Maddison, oficiales a mano; **prohibidos FMI, OCDE, Numbeo y
    Banco Central de Chile** como fuente `manual`. Si las métricas de esta semana contradicen el patrón con evidencia
    (≥ 2 piezas), cambia y anótalo en `docs/DECISIONES.md` con el dato.
 
 ## 2. Ranuras de la semana (copia la grilla de la semana en curso de PLAN-SEMANAL salvo decisión nueva)
-- 1 Short `grafico` 9:16 por día a las 13:00 (lun→dom). **Molde también en Shorts: "X hizo esto y Y no. ¿Quién ganó?"**
-  (dos países, una decisión, el resultado en datos). **No repitas un tema que ya tenga 3 piezas publicadas o
+- **3 Shorts `grafico` 9:16 por semana: lunes, miércoles y viernes 13:00** (desde la semana del 28-12; `docs/DECISIONES.md`
+  2026-12-22; no es diario). Lunes: dato entre dos países. Miércoles: anticipo del largo del jueves. Viernes: anticipo del largo del
+  domingo. El anticipo dice el día y la hora del largo ("mañana", "el domingo"), nunca "hoy". Dos países, una decisión, el
+  resultado en datos. **"¿Quién ganó?" en no más de 1 de cada 3 piezas de la semana** (tabla en `docs/DECISIONES.md`): cambia la
+  pregunta, no el conflicto. **No repitas un tema que ya tenga 3 piezas publicadas o
   programadas** (revisa `api.json` → `videos[]` y `contenido/semana/`): al 17-12 la inflación Perú–Ecuador ya está
   gastada, así que no se hace un cuarto Short de eso. Rota el par de países y la variable.
 - 2 largos `tesis` 16:9 a las 19:00 (9–12 min). Los días los fija la sección superior de PLAN-SEMANAL (al 14-12: jueves y
-  domingo). El Short de las 13:00 de un día de largo es su **tráiler** (mismo tema).
+  domingo; sin cambio). Llevan **un pedido de suscripción con la voz a mitad del video** (`docs/GUION.md` §3c; lo exige el validador:
+  `npx tsx scripts/generar-guiones.mts --revisar <guion>`). `siguiente` anuncia el próximo largo real.
 - Una ranura sin pieza con calidad queda vacía (decisión vigente: no se rellena).
 Banco: `contenido/backlog/`, `contenido/reserva/` (casi aprobados: puedes reescribirlos), `docs/IDEAS-INICIALES.md`,
 y datos nuevos de la semana (publicaciones del INE/BCRP/BCB/WDI de los últimos 14 días: búscalas en la web).
@@ -114,7 +118,7 @@ contenido alterado solo si hubiera imagen realista generada de una escena real o
 ## Si algo falla
 - `npm ci` o un validador no corre: no subas guiones sin validar; déjalos en `contenido/reserva/` con la nota del error.
 - Sin web o una fuente caída: esa afirmación no entra.
-- No alcanzas las 9 ranuras: prioriza los 2 largos (con carátula) y sus tráileres, luego los demás Shorts.
+- No alcanzas las 5 ranuras: prioriza los 2 largos (con carátula), luego sus anticipos y al final el Short del lunes.
 - El push choca: `git pull --rebase` y reintenta; si hay conflicto en un archivo que no es tuyo, no lo pises: deja tus
   cambios en una rama `ritual-<fecha>` y anótalo.
 - Siempre termina con el resumen, aunque sea de un fracaso.

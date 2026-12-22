@@ -246,3 +246,34 @@
     - A las 48 h ya llevaba ~31 K. Bolivia rinde menos por volumen de impresiones, no por paquete ni retención. Explorar lo empujó más tarde y menos; el tema "dólar" es más amplio que "gas"; Bolivia pesa poco en la audiencia, que es peruana en un 78 %.
   - **Perú–Chile `OeKE1atx34Y`, a 5 h:** 16 impresiones y 12 vistas, todavía sin prueba de Explorar. No se toca el título. Se le puso la carátula GPT, que ya estaba lista. Se vuelve a leer a 48 h.
   - **Implicancia:** se mantiene el molde "X hizo… y Y no. ¿Quién ganó?" con Perú de protagonista. Explorar tarda 1–2 días en probar cada largo.
+
+## 2026-12-22 — Suscriptores primero: pedido con la voz, títulos rotados, 3 Shorts por semana (sesión principal; informe `yt/_propuestas/2026-12-22-nr.md`)
+**1. Pedido de suscripción con la voz en los largos** (`docs/GUION.md` §3c, `docs/CRITERIOS-GUION.md`, `scripts/generar-guiones.mts`).
+- **Motivo:** ninguno de los 26 largos lo pedía; el canal convierte 1,2–1,4 subs por 1.000 vistas y sus pares 4,6–5,3.
+- **Umbral:** ≥ 3 subs/1.000 vistas en los largos que lo lleven, leído a 7 días de cada uno. Con pocas vistas el dato no decide: sumar largos.
+- **Revertir:** `git apply -R` de `yt/_propuestas/2026-12-22-nr-suscripcion.patch` (GUION.md §1 y §10b tienen cambios posteriores: revisar a mano).
+
+**2. Títulos de piezas aún no publicadas:** "¿Quién ganó?" en no más de 1 de cada 3 piezas de la semana.
+- **Motivo:** iba en 7 de 9. En nuestros datos el molde no está agotado (72.146, 16.416 y 42 vistas), pero repetirlo así parece plantilla.
+- **Umbral:** comparar a 7 días la mediana de vistas de estos Shorts con la de los 14 días previos; si cae > 25 %, vuelve el molde.
+- **Revertir:** por API con `salida/metricas/2026-12-22/titulos-antes.json`. Los textos que se ven dentro del video no cambiaron.
+
+| Video | Ranura | Antes | Después |
+|---|---|---|---|
+| `jO8QeGZA2tw` | mar 22 13:00 | Bolivia fijó el dólar y Paraguay no. ¿Quién ganó? | Bolivia fijó el dólar y Paraguay no. ¿Y los precios? |
+| `DmrGCoZK9M4` | jue 24 13:00 | México duplicó su sueldo mínimo. ¿Y Perú? ¿Quién ganó? | México duplicó su sueldo mínimo. ¿Y Perú? |
+| `HsLFgqCSMVY` | vie 25 13:00 | Paraguay cobra 10 % a empresas; Perú, 29,5 %. ¿Quién ganó? | Paraguay cobra 10 % a las empresas. Perú, casi el triple |
+| `xMnLjQcJo30` | sáb 26 13:00 | Costa Rica abolió su ejército y Perú no. ¿Quién ganó? | Costa Rica no tiene ejército. ¿Vive mejor que Perú? |
+| `KopmjK97L9I` | lun 28 13:00 | Argentina le puso cepo al dólar y Perú no. ¿Quién ganó? | Argentina le puso cepo al dólar. ¿Le fue mejor que a Perú? |
+
+Se conservan: México–Perú (jue 24 19:00) y, mientras siga en su ranura, `mO2HLdppeXU` (dom 27 19:00). Con el del lun 21, ya público, son 3 de 9.
+
+**3. No editar un video mientras YouTube lo está repartiendo** (título, miniatura, descripción, comentario fijado, pantalla final).
+- **Motivo:** Ecuador–Perú pasó de 2.589 vistas el 17-12 a 53 el 18, tras ediciones del 17/18-12. Es coincidencia en el tiempo, **no hay prueba de causa**:
+  ya bajaba desde el 14-12. Todo eso se deja listo antes de publicar. Excepción: un error de hecho o un problema de derechos.
+
+**4. Shorts: 3 por semana (lun, mié, vie 13:00) desde el 28-12**, en vez de diario. El cupo va a los largos. Lo ya programado no se toca.
+- **Motivo:** 13 subs en 13.702 vistas de Shorts (0,95 por 1.000); el enlace Short → largo dio 1 vista en 28 días.
+- **Cambia la orden de Santiago del 25-11** (Short diario); la sesión principal se lo cuenta por correo. El canal sigue teniendo Shorts.
+- **Revisión el 2027-01-12:** si los subs por semana caen > 25 % respecto de las dos semanas previas, sin otra causa, vuelve el diario.
+- **Revertir:** `contenido/calendario.json` (`dias` [0..6]) y `prompts/ritual-jueves.md` §2.

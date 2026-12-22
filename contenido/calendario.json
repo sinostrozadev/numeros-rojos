@@ -1,16 +1,12 @@
 {
   "zonaHoraria": "America/Santiago",
-  "comentario": "En Números Rojos. Ranuras (dias: 0=domingo … 6=sábado). DESDE EL JUE 2026-11-26 VUELVE EL SHORT DIARIO (orden de Santiago 2026-11-25: 'todos los canales deben tener shorts para los suscriptores y largos para las horas'; revierte el 'solo largos' del 2026-11-18): Short `grafico` 1/día a las 13:00 (tope 1/día). Los días de largo (lun y jue 19:00) el Short es el TRÁILER del largo (`enlaceLargo`); el resto, un Short de comparación entre países (GUION.md §4b/§4c). Largo `tesis` lunes y jueves 19:00 (2/semana). `shortsActivos: false` vuelve a apagar los Shorts del diario.",
+  "comentario": "En Números Rojos. Ranuras (dias: 0=domingo … 6=sábado). DESDE LA SEMANA DEL LUN 2026-12-28: 3 Shorts por semana (lun, mié, vie 13:00) en vez de diario; 2 largos por semana, jueves y domingo 19:00 (docs/DECISIONES.md 2026-12-22; reemplaza el Short diario del 2026-11-25; revisión el 2027-01-12). Los Shorts ya programados del 22 al 27-12 no se tocan. Para revertir: dias [0..6]. `shortsActivos: false` apaga los Shorts del diario.",
   "ranuras": [
     {
       "dias": [
-        0,
         1,
-        2,
         3,
-        4,
-        5,
-        6
+        5
       ],
       "hora": "13:00"
     }
@@ -19,7 +15,7 @@
   "ranurasLargo": [
     {
       "dias": [
-        1,
+        0,
         4
       ],
       "hora": "19:00"

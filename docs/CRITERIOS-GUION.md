@@ -20,6 +20,7 @@
 | Verdad | — | — | 5 obligatorio (cualquier duda = bloqueante) |
 | Ritmo / visual | foto fija, esperas | sin errores, pocas fotos | gráficos de ≥ 4 tipos, sellos, iconos en cada enumeración |
 | Giro por capítulo | ausente | dato flojo | el dato que cambia la lectura, con cifra |
+| Pedido de suscripción (largo) | no está, o es genérico | está, pero serviría en cualquier video | uno, a mitad, nace del dato y promete algo concreto de la serie |
 | Cierre | pide algo | remate sin espejo | número que nadie mira + remate espejo + `siguiente` con gancho |
 | Parecido a Los Ecomonos | lejos | similar | iguala su enganche y gana en fuentes |
 

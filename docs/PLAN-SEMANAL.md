@@ -11,6 +11,20 @@
 > con guion, o termina, se hace el ritual de cierre y se arma la que viene. **Manda el bloque JSON del final** (lo leen
 > `estado.mts` y el panel de Santiago); la tabla es su vista legible.
 
+## Semana 2026-12-28 (lun) → 2027-01-03 (dom) · la llena el ritual del jue 24-12
+
+> **Cadencia nueva (`docs/DECISIONES.md` 2026-12-22): 3 Shorts (lun, mié, vie 13:00) + 2 largos (jue, dom 19:00).** No es Short diario.
+> Los largos llevan el pedido de suscripción con la voz (`docs/GUION.md` §3c). "¿Quién ganó?" en no más de 1 de cada 3 piezas.
+> Mié y vie son anticipos: decir "mañana" y "el domingo", no "hoy".
+
+| Día | Hora | Formato | Pieza | Estado |
+|---|---|---|---|---|
+| lun 28-12 | 13:00 | Short DATO | Argentina le puso cepo al dólar. ¿Le fue mejor que a Perú? | programado `KopmjK97L9I` |
+| mié 30-12 | 13:00 | Short ANTICIPO | (del largo del jue 31) | por escribir en el ritual |
+| jue 31-12 | 19:00 | largo | — | por escribir en el ritual |
+| vie 01-01 | 13:00 | Short ANTICIPO | (del largo del dom 03) | por escribir en el ritual |
+| dom 03-01 | 19:00 | largo | — | por escribir en el ritual |
+
 ## 🔒 Semana 2026-12-21 (lun) → 2026-12-27 (dom) · ritual en la nube jue 2026-12-17
 
 > Escrita, verificada (WebSearch; WDI/Maddison en caché) y revisada por revisores independientes Opus (un subagente nuevo por ronda; veredictos en `salida/revisiones/guiones/`). Lo aprobado está en `contenido/semana/` y lo sube la nube.
@@ -20,12 +34,12 @@
 | Día | Hora | Formato | Pieza | Revisor | Estado |
 |---|---|---|---|---|---|
 | lun 21-12 | 13:00 | Short DATO | México se ató a EE. UU. y Perú no. ¿Quién ganó? | r2 4,29 | en contenido/semana, sube la nube · `contenido/semana/2026-12-21-1300-grafico-mexico-peru-crecimiento.json` |
-| mar 22-12 | 13:00 | Short DATO | Bolivia fijó el dólar y Paraguay no. ¿Quién ganó? | r3 4,14 | en contenido/semana, sube la nube · `contenido/semana/2026-12-22-1300-grafico-bolivia-paraguay-dolar.json` |
+| mar 22-12 | 13:00 | Short DATO | Bolivia fijó el dólar y Paraguay no. ¿Y los precios? | r3 4,14 | en contenido/semana, sube la nube · `contenido/semana/2026-12-22-1300-grafico-bolivia-paraguay-dolar.json` |
 | mié 23-12 | 13:00 | Short DATO | Desde 2000, Perú creció casi el doble que Ecuador (movido del dom 20) | r2 4,14 | ✓ nube | `BYvpBTIjuCQ` · publishAt 2026-12-23T16:00:00Z verificado por API |
-| jue 24-12 | 13:00 | Short TRÁILER | México duplicó su sueldo mínimo. ¿Y Perú? ¿Quién ganó? (tráiler `DmrGCoZK9M4`; el cepo KopmjK97L9I pasó al lun 28 13:00) | r3 4,33 | programado y verificado · `contenido/semana/2026-12-24-1300-grafico-mexico-peru-minimo-trailer.json` |
+| jue 24-12 | 13:00 | Short TRÁILER | México duplicó su sueldo mínimo. ¿Y Perú? (tráiler `DmrGCoZK9M4`; el cepo KopmjK97L9I pasó al lun 28 13:00) | r3 4,33 | programado y verificado · `contenido/semana/2026-12-24-1300-grafico-mexico-peru-minimo-trailer.json` |
 | jue 24-12 | 19:00 | largo | **México duplicó su sueldo mínimo y Perú no. ¿Quién ganó?** `RB32M2r7yzs` (carátula GPT v2 pedida; va con la provisional hasta que llegue) | r3 4,43 (V5) | programado y verificado · `contenido/semana/2026-12-24-1900-tesis-mexico-peru-minimo.json` |
-| vie 25-12 | 13:00 | Short DATO | Paraguay cobra 10 % a empresas; Perú, 29,5 %. ¿Quién ganó? | r2 4,14 | en contenido/semana, sube la nube · `contenido/semana/2026-12-25-1300-grafico-paraguay-peru-impuestos.json` |
-| sáb 26-12 | 13:00 | Short DATO | Costa Rica abolió su ejército y Perú no. ¿Quién ganó? | r2 4,0 | en contenido/semana, sube la nube · `contenido/semana/2026-12-26-1300-grafico-costa-rica-peru-ejercito.json` |
+| vie 25-12 | 13:00 | Short DATO | Paraguay cobra 10 % a las empresas. Perú, casi el triple | r2 4,14 | en contenido/semana, sube la nube · `contenido/semana/2026-12-25-1300-grafico-paraguay-peru-impuestos.json` |
+| sáb 26-12 | 13:00 | Short DATO | Costa Rica no tiene ejército. ¿Vive mejor que Perú? | r2 4,0 | en contenido/semana, sube la nube · `contenido/semana/2026-12-26-1300-grafico-costa-rica-peru-ejercito.json` |
 | dom 27-12 | 13:00 | Short TRÁILER | Perú pasó a Venezuela en 2017. ¿Fueron los precios? | r1 4,29 | en contenido/semana, sube la nube · `contenido/semana/2026-12-27-1300-grafico-venezuela-peru-trailer-v2.json` |
 | dom 27-12 | 19:00 | largo | **Venezuela controló precios y Perú los liberó. ¿Quién ganó?** (carátula GPT `contenido/caratulas/2026-12-27-1900-tesis-venezuela-peru-precios-v2.png`) | r2 4,57 | en contenido/semana, sube la nube · `contenido/semana/2026-12-27-1900-tesis-venezuela-peru-precios-v2.json` |
 
@@ -177,7 +191,7 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
   "version": 1,
   "canal": "numeros-rojos",
   "zona": "America/Santiago",
-  "actualizado": "2026-12-17T21:30:00Z",
+  "actualizado": "2026-12-22T04:45:00Z",
   "semanas": [
     {
       "inicio": "2026-12-14",
@@ -1152,13 +1166,13 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "hora": "13:00",
       "formato": "short",
       "plantilla": "grafico",
-      "tema": "Bolivia fijó el dólar y Paraguay no. ¿Quién ganó?",
+      "tema": "Bolivia fijó el dólar y Paraguay no. ¿Y los precios?",
       "tipo": "evergreen",
       "serie": "Vecinos: ¿quién ganó?",
       "contingencia": null,
-      "estado": "en contenido/semana (sube la nube)",
+      "estado": "programado",
       "guion": "contenido/semana/2026-12-22-1300-grafico-bolivia-paraguay-dolar.json",
-      "videoId": null,
+      "videoId": "jO8QeGZA2tw",
       "referente": "hRv0THGMPk4 (viral propio)",
       "porQue": "eje andino tras el viral; ritual nube 17-12",
       "bloqueo": null
@@ -1168,7 +1182,7 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "hora": "13:00",
       "formato": "short",
       "plantilla": "grafico",
-      "tema": "México duplicó su sueldo mínimo. ¿Y Perú? ¿Quién ganó? (tráiler)",
+      "tema": "México duplicó su sueldo mínimo. ¿Y Perú? (tráiler)",
       "tipo": "evergreen",
       "serie": "Vecinos: ¿quién ganó?",
       "contingencia": null,
@@ -1216,13 +1230,13 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "hora": "13:00",
       "formato": "short",
       "plantilla": "grafico",
-      "tema": "Paraguay cobra 10 % a empresas; Perú, 29,5 %. ¿Quién ganó?",
+      "tema": "Paraguay cobra 10 % a las empresas. Perú, casi el triple",
       "tipo": "evergreen",
       "serie": "Vecinos: ¿quién ganó?",
       "contingencia": null,
-      "estado": "en contenido/semana (sube la nube)",
+      "estado": "programado",
       "guion": "contenido/semana/2026-12-25-1300-grafico-paraguay-peru-impuestos.json",
-      "videoId": null,
+      "videoId": "HsLFgqCSMVY",
       "referente": "hRv0THGMPk4 (viral propio)",
       "porQue": "eje andino tras el viral; ritual nube 17-12",
       "bloqueo": null
@@ -1232,13 +1246,13 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "hora": "13:00",
       "formato": "short",
       "plantilla": "grafico",
-      "tema": "Costa Rica abolió su ejército y Perú no. ¿Quién ganó?",
+      "tema": "Costa Rica no tiene ejército. ¿Vive mejor que Perú?",
       "tipo": "evergreen",
       "serie": "Vecinos: ¿quién ganó?",
       "contingencia": null,
-      "estado": "en contenido/semana (sube la nube)",
+      "estado": "programado",
       "guion": "contenido/semana/2026-12-26-1300-grafico-costa-rica-peru-ejercito.json",
-      "videoId": null,
+      "videoId": "xMnLjQcJo30",
       "referente": "hRv0THGMPk4 (viral propio)",
       "porQue": "eje andino tras el viral; ritual nube 17-12",
       "bloqueo": null
@@ -1296,7 +1310,7 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "hora": "13:00",
       "formato": "short",
       "plantilla": "grafico",
-      "tema": "Argentina le puso cepo al dólar y Perú no. ¿Quién ganó?",
+      "tema": "Argentina le puso cepo al dólar. ¿Le fue mejor que a Perú?",
       "tipo": "evergreen",
       "serie": "Vecinos: ¿quién ganó?",
       "contingencia": null,

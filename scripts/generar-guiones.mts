@@ -166,6 +166,10 @@ const REGLAS = `REGLAS DURAS (si no se cumplen, el guion se descarta):
   concreta con el país nombrado, ≤ 50 caracteres, sin cifras técnicas. Tema: comparación entre países (LatAm vs LatAm o
   LatAm vs mundo); nunca un tema exclusivamente chileno (eso es de Entender Chile).
 - Título ≤ ${MAX_TITULO} caracteres, sin palabras prohibidas, sin "Los 10…", no repetido ni parafraseado de la lista de usados.
+- LARGO, SUSCRIPCIÓN (GUION.md §3c, lo valida chequeosPedidoSuscripcion): UN pedido con la voz ("suscríbete"), al final de una escena
+  "dato" o "giro" del capítulo 2 o 3 (25–60 % de las palabras), 12–35 palabras, atado al dato que acaba de sonar y a qué país o
+  decisión sigue en la serie. Nunca en gancho, promesa, reenganche, número final, remate ni siguiente. Sin "no olvides", "dale like",
+  "campanita", "si te gustó", "apóyanos". Redáctalo de nuevo cada vez: no copies el ejemplo de §3c.
 - Sin consejo financiero, sin catastrofismo, sin opinión política, sin "experto", sin la lista negra de GUION.md §6.
 - No incluyas campos que calcula el pipeline (datos resueltos, tiempos, duraciones).`;
 
@@ -245,7 +249,7 @@ const chequeosPropios = (g: Crudo): string[] => {
   }
   if (g.plantilla === 'tesis') mal.push(...chequeosVisuales(escenas));
   if (g.plantilla === 'grafico') mal.push(...chequeosGanchoShort(p.gancho?.texto ?? '', p.gancho?.rotulo ?? ''));
-  if (g.plantilla === 'tesis') mal.push(...chequeosArranqueLargo(p));
+  if (g.plantilla === 'tesis') mal.push(...chequeosArranqueLargo(p), ...chequeosPedidoSuscripcion(p));
   return mal.slice(0, 10);
 };
 
@@ -270,6 +274,39 @@ export const chequeosArranqueLargo = (p: any): string[] => {
   // Lugar: un nombre propio que no sea la primera palabra de una oración (heurística barata).
   const propios = gancho.split(/(?<=[.?!…:])\s+/).flatMap((o) => o.split(/\s+/).slice(1)).filter((w) => /^[«"(¿¡]?\p{Lu}\p{Ll}/u.test(w));
   if (!propios.length) mal.push('arranque: el gancho no nombra un lugar (ciudad, puerto, calle, región) — la escena necesita dónde (§3b)');
+  return mal;
+};
+
+/**
+ * Pedido de suscripción del LARGO (GUION.md §3c): exactamente uno, con la voz, en una escena dato/giro del capítulo 2 o 3, con el
+ * 25–60 % de las palabras ya dichas. Que nazca del dato y no suene a plantilla lo juzga el revisor.
+ */
+const PEDIDO = /\bsuscr[ií]b\p{L}*/giu;
+const PEDIDO_GENERICO = /no (?:te )?olvides|dale (?:un )?(?:like|me gusta)|campanita|si te gust[oó]|ap[oó]yan|qu[eé]date hasta el final/i;
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export const chequeosPedidoSuscripcion = (p: any): string[] => {
+  const lineas: { donde: string; tipo: string; cap: number; texto: string }[] = [
+    { donde: 'gancho', tipo: 'gancho', cap: 0, texto: p.gancho?.texto ?? '' }, { donde: 'promesa', tipo: 'promesa', cap: 0, texto: p.promesa ?? '' },
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    ...(p.capitulos ?? []).flatMap((c: any, i: number) => (c.escenas ?? []).map((e: any, k: number) => ({ donde: `capítulo ${i + 1}, escena ${k + 1}`, tipo: e.tipo, cap: i + 1, texto: e.texto ?? '' }))),
+    { donde: 'número final', tipo: 'numero', cap: 0, texto: p.numeroQueNadieMira?.texto ?? '' },
+    { donde: 'remate', tipo: 'remate', cap: 0, texto: p.remate ?? '' }, { donde: 'siguiente', tipo: 'siguiente', cap: 0, texto: p.siguiente ?? '' },
+  ];
+  const veces = lineas.reduce((n, l) => n + (l.texto.match(PEDIDO)?.length ?? 0), 0);
+  if (veces !== 1) return [`suscripción: ${veces} pedidos con la voz (va exactamente 1, a mitad del largo, §3c)`];
+  const mal: string[] = [];
+  const total = lineas.reduce((n, l) => n + palabrasDe(l.texto), 0);
+  let antes = 0;
+  for (const l of lineas) {
+    const pos = l.texto.search(PEDIDO);
+    if (pos < 0) { antes += palabrasDe(l.texto); continue; }
+    const f = (antes + palabrasDe(l.texto.slice(0, pos))) / total;
+    if (!['dato', 'giro'].includes(l.tipo) || ![2, 3].includes(l.cap)) mal.push(`suscripción: el pedido está en ${l.donde} (${l.tipo}); va en una escena dato o giro del capítulo 2 o 3 (§3c)`);
+    if (f < 0.25 || f > 0.6) mal.push(`suscripción: el pedido cae al ${Math.round(f * 100)} % del texto (va entre 25 % y 60 %, §3c)`);
+    const g = l.texto.match(PEDIDO_GENERICO);
+    if (g) mal.push(`suscripción: fórmula genérica "${g[0]}" (§3c)`);
+    break;
+  }
   return mal;
 };
 

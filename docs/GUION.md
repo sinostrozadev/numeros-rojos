@@ -17,9 +17,9 @@ México, Argentina, Uruguay, Bolivia, Panamá, Venezuela, Brasil) y España; ven
 LatAm vs el mundo, "¿por qué A se hizo rico y B no?"). **Entender Chile = solo Chile** (regiones, ciudades, obras, noticias
 chilenas). NR **no** hace temas exclusivamente chilenos (el IPC de Chile, una región chilena, el presupuesto chileno): Chile
 entra como uno de los dos lados de una comparación, nunca como tema único.
-**Formato (2026-11-25, orden de Santiago; revierte el "solo largos" del 18-11):** 2 largos por semana (lun y jue 19:00) para las
-horas + **1 Short diario a las 13:00** para los suscriptores y como embudo al largo. Los días de largo el Short es su **tráiler**
-(§4c); los demás días, un Short de dato/paradoja entre países (§4, §4b, §4c).
+**Formato (2026-12-22; reemplaza el Short diario del 25-11 desde la semana del 28-12):** 2 largos por semana (jue y dom 19:00) +
+**3 Shorts (lun, mié, vie 13:00)**. El del miércoles y el del viernes son el **anticipo** del largo siguiente (§4c, diciendo "mañana" o
+"el domingo" en vez de "hoy"); el del lunes, un dato o paradoja entre países (§4, §4b, §4c).
 
 **Cómo le ganamos al referente** (Los Ecomonos, 9–12 min, 100–800 K vistas; la crítica que recibe: desinformar y catastrofismo):
 cada cifra se puede recalcular y aparece con su fuente; el tono es de **evidencia**, no de alarma. La tensión sale de una
@@ -68,8 +68,8 @@ Ritmo medido con la voz `es-MX-JorgeNeural` +4 %: ≈ 2,6–2,7 palabras/s. 1.40
 | 4 | **Significado** (escena del último capítulo) | 0:30–0:45 | 70–110 | Qué quiere decir para alguien que vive en Lima, Bogotá o Santiago. Lectura del dato, **nunca consejo**. Admite la limitación ("no es una receta") |
 | 5 | **Reenganche final** (último capítulo, última escena) | 0:05 | 15–30 | Anuncia el número que viene sin decirlo |
 | 6 | **El número que nadie mira** (`numeroQueNadieMira`) | 0:30–0:45 | 50–90 | UNA cifra contraintuitiva que resume el caso, con `comparacion` o `contador` (o `ranking` si es una posición). Empieza con "El número que nadie mira es…" o una variante |
-| 7 | **Remate** (`remate`, ≤ 130 c) | 0:05 | 10–20 | **Simétrico**: dos mitades espejo con la misma estructura ("Chile exportó lo que le dio la naturaleza. Corea exportó lo que aprendió a hacer."). No pide nada |
-| 8 | **Siguiente** (`siguiente`, ≤ 160 c) | 0:10 | 20–30 | Pregunta que abre el próximo largo (con su contradicción). Va también al comentario fijado. Si dice una cifra, que sea una del próximo guion ya verificada |
+| 7 | **Remate** (`remate`, ≤ 130 c) | 0:05 | 10–20 | **Simétrico**: dos mitades espejo con la misma estructura ("Chile exportó lo que le dio la naturaleza. Corea exportó lo que aprendió a hacer."). No pide nada: la suscripción se pide antes, a mitad del video (§3c) |
+| 8 | **Siguiente** (`siguiente`, ≤ 160 c) | 0:10 | 20–30 | Pregunta que abre el próximo largo (con su contradicción). Es el que de verdad sale después según `docs/PLAN-SEMANAL.md`; si aún no se sabe, manda a un largo ya publicado de la misma serie. Va también al comentario fijado. Si dice una cifra, que sea una del próximo guion ya verificada |
 
 **Reglas de los capítulos (las valida el schema):** la primera escena es `planteamiento`; hay ≥ 1 `dato` con gráfico; hay
 **exactamente 1 `giro`**; máximo 1 `respiro`; ≥ 1 escena con `fuenteEnVoz: true` **y la fuente dicha en el texto** ("según el
@@ -114,6 +114,19 @@ Antes → después (mismos datos):
   deuda nueve veces. ¿Qué pasó?"
 - Bien (Fortune of Nations, 66 K, 202 comentarios): "El 1 de diciembre de 1913, debajo de las calles de Buenos Aires, arranca
   un tren. Es el primer metro de América Latina…"
+
+## 3c. El pedido de suscripción: una vez, con la voz, a mitad del largo (propuesta 2026-12-22)
+
+Ninguno de los 26 largos lo pedía con la voz y el canal convierte 1,2 subs por cada 1.000 vistas (los pares, 4,6–5,3).
+- **Dónde:** al final de una escena `dato` o `giro` de los capítulos 2 o 3, entre el 25 % y el 60 % de las palabras, justo después de
+  que el video pagó algo. Nunca en gancho, promesa, `reenganche` (ahí va el anuncio), número final, remate ni `siguiente`.
+- **Cómo:** 1–2 oraciones, 12–35 palabras, con la palabra "suscríbete" una sola vez. La razón es la serie: dos países que
+  tomaron decisiones opuestas, y a quién le toca ahora (el país o la decisión del próximo largo real).
+- **Atado al dato que acaba de sonar.** Si la frase se puede pegar tal cual en otro video, se reescribe. No se repite la de los
+  últimos 5 largos. Prohibido: "no olvides", "dale like", "campanita", "si te gustó", "apóyanos", "quédate hasta el final".
+- **Cada afirmación del pedido se verifica como cualquier otra.** Nada de "sus vecinos no lo hicieron" sin comprobarlo.
+- Ejemplo (Perú, tras contar que tardó una generación en volver a su nivel): "Perú soltó los precios y también el dólar. Argentina, en 2011,
+  le puso cepo al suyo. Esa comparación también está en esta serie: si quieres ver a quién le fue mejor, suscríbete."
 
 ## 4. La fórmula del SHORT (`grafico`, 35–50 s, 85–120 palabras HABLADAS en total)
 
@@ -232,7 +245,15 @@ Cuidado: sin una serie de salarios con licencia, **no se afirma "tu sueldo perdi
 - **Fórmulas de sorpresa con moderación**: "lo que nadie mira", "lo que casi nunca se cuenta", "lo que nadie espera" → una sola
   vez por video (la del número). El revisor marcó seis en un borrador: suena a tic.
 - **Cada frase tiene algo que ver en pantalla.** Si no se puede dibujar (línea, barra, cifra, anotación, rótulo), se reescribe.
-- **El narrador no nombra la estructura**: nada de "y ahora el giro", "llegamos al tercer capítulo".
+- **El narrador no nombra la estructura**: nada de "y ahora el giro", "llegamos al tercer capítulo". Tampoco "primero, la línea de
+  partida", "ahora el otro lado de la cuenta", "falta la pieza de…", "toca el marcador", "con todo esto sobre la mesa".
+- **Muletillas del canal, vetadas desde 2026-12-22** (salían en varios largos seguidos): "lo que me llevo", "con la misma vara",
+  "el otro lado de la cuenta", "ojo con", "queda un número". Cada video busca su propia forma de decirlo.
+- **Alguien por capítulo:** una persona, oficio u objeto concreto y verificable (quien vende en el mercado, una factura de gas), que
+  hace algo. No se inventan testimonios: si no hay fuente, es un ejemplo y se dice "piensa en…".
+- **Una cifra por oración, dos por escena** como norma; el resto va en el gráfico. Tres porcentajes seguidos se oyen como informe.
+- **Dos momentos con voz propia** por largo, en primera persona: una duda o una opinión sobre el dato ("No sé qué pesó más", "Este
+  número me costó creerlo"). Que sea del guion y no una pose; nunca una vivencia inventada.
 
 ## 7. Dirección visual (segunda pasada, sobre el texto ya cerrado)
 
@@ -537,6 +558,8 @@ cifras. Alternativa probada: pantalla partida con fotos documentales A | B (Pana
 
 **Medida:** CTR ≥ 4,5 % e impresiones ≥ 1.500 a 7 días por largo (`docs/ESTRATEGIA.md` §0).
 
+**Rotación (propuesta 2026-12-22):** ningún remate de título ("¿Quién ganó?", "¿Qué pasó?") en más de 1 de cada 3 piezas de la semana. El conflicto se queda (dos países, una decisión, el país nombrado); lo que cambia es la pregunta.
+
 ## 11. Lista de verificación final (el generador y el revisor la pasan; todo bloqueante)
 
 - [ ] Valida contra `EnvoltorioTesis` / `EnvoltorioGrafico` (palabras, escenas, giros, reenganches, fuentes, cifras ≥ 6).
@@ -547,6 +570,7 @@ cifras. Alternativa probada: pantalla partida con fotos documentales A | B (Pana
 - [ ] ≥ 2 tipos de gráfico; ningún "las dos líneas" con indicadores distintos; `dice` literal.
 - [ ] Lista negra limpia; ninguna muletilla de sorpresa repetida; inicios de escena variados; frases ≤ 18 palabras.
 - [ ] Sin consejo, sin catastrofismo, sin opinión política, sin "experto"; causalidades con matiz.
+- [ ] Pedido de suscripción (§3c): uno, con la voz, entre el 25 % y el 60 %, atado al dato y a la serie; no repetido de otro largo.
 - [ ] Remate simétrico sin pedir nada; `siguiente` con gancho; título ≤ 60 sin prohibidas y no repetido.
 - [ ] Descripción: pregunta + líneas propias + fuentes + "Voz sintetizada" + "No es asesoría financiera".
 - [ ] Shorts derivados: `enlaceLargo` + texto 100 % nuevo. Rotación: la estructura no supera el 40 % del backlog.
