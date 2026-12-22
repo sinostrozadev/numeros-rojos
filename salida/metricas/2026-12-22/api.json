@@ -1,17 +1,17 @@
 {
   "fecha": "2026-12-22",
-  "generadoEn": "2026-12-22T03:45:25.833Z",
+  "generadoEn": "2026-12-22T17:16:40.833Z",
   "fuente": "Data API v3 + YouTube Analytics API v2 (metricas.yml)",
   "nota": "Analytics llega con 1–2 días de retraso; \"hoy\" no está. Impresiones y CTR NO salen por esta API (solo Studio).",
   "canal": {
     "id": "UC8uOwislkGbnnfoqsJ_FgAw",
     "titulo": "En Números Rojos",
-    "suscriptores": 128,
-    "vistas": 104065,
-    "videos": 57
+    "suscriptores": 129,
+    "vistas": 105395,
+    "videos": 58
   },
   "ypp": {
-    "suscriptores": 128,
+    "suscriptores": 129,
     "metaSuscriptores": 1000,
     "horasLargos365": 4027,
     "metaHoras": 4000,
@@ -246,13 +246,13 @@
   "trafico28": [
     {
       "insightTrafficSourceType": "SUBSCRIBER",
-      "views": 72052,
-      "estimatedMinutesWatched": 140974
+      "views": 72048,
+      "estimatedMinutesWatched": 140973
     },
     {
       "insightTrafficSourceType": "RELATED_VIDEO",
-      "views": 13413,
-      "estimatedMinutesWatched": 93276
+      "views": 13412,
+      "estimatedMinutesWatched": 93265
     },
     {
       "insightTrafficSourceType": "SHORTS",
@@ -266,12 +266,12 @@
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 389,
-      "estimatedMinutesWatched": 1561
+      "views": 390,
+      "estimatedMinutesWatched": 1562
     },
     {
       "insightTrafficSourceType": "NO_LINK_OTHER",
-      "views": 361,
+      "views": 360,
       "estimatedMinutesWatched": 1695
     },
     {
@@ -859,15 +859,26 @@
   ],
   "videos": [
     {
+      "id": "jO8QeGZA2tw",
+      "titulo": "Bolivia fijó el dólar y Paraguay no. ¿Y los precios?",
+      "publicado": "2026-12-22T16:00:07Z",
+      "duracion": "PT44S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 40,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
       "id": "v4l4tcSFMFA",
       "titulo": "México se ató a EE. UU. y Perú no. ¿Quién ganó?",
       "publicado": "2026-12-21T16:00:03Z",
       "duracion": "PT45S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 128,
+      "vistas": 139,
       "likes": 3,
-      "comentarios": 2
+      "comentarios": 3
     },
     {
       "id": "XgSMP9fnH2g",
@@ -876,7 +887,7 @@
       "duracion": "PT10M51S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 42,
+      "vistas": 47,
       "likes": 2,
       "comentarios": 1
     },
@@ -887,9 +898,9 @@
       "duracion": "PT42S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 865,
-      "likes": 12,
-      "comentarios": 1
+      "vistas": 1029,
+      "likes": 13,
+      "comentarios": 2
     },
     {
       "id": "XMkdjtQvwyw",
@@ -898,9 +909,9 @@
       "duracion": "PT46S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1003,
+      "vistas": 1010,
       "likes": 11,
-      "comentarios": 1
+      "comentarios": 2
     },
     {
       "id": "-YjLB2KgTIY",
@@ -909,7 +920,7 @@
       "duracion": "PT45S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 327,
+      "vistas": 328,
       "likes": 2,
       "comentarios": 1
     },
@@ -926,7 +937,7 @@
     },
     {
       "id": "DmrGCoZK9M4",
-      "titulo": "México duplicó su sueldo mínimo. ¿Y Perú? ¿Quién ganó?",
+      "titulo": "México duplicó su sueldo mínimo. ¿Y Perú?",
       "publicado": "2026-12-18T07:56:40Z",
       "duracion": "PT37S",
       "privacidad": "private",
@@ -937,7 +948,7 @@
     },
     {
       "id": "HsLFgqCSMVY",
-      "titulo": "Paraguay cobra 10 % a empresas; Perú, 29,5 %. ¿Quién ganó?",
+      "titulo": "Paraguay cobra 10 % a las empresas. Perú, casi el triple",
       "publicado": "2026-12-18T03:52:23Z",
       "duracion": "PT46S",
       "privacidad": "private",
@@ -948,7 +959,7 @@
     },
     {
       "id": "xMnLjQcJo30",
-      "titulo": "Costa Rica abolió su ejército y Perú no. ¿Quién ganó?",
+      "titulo": "Costa Rica no tiene ejército. ¿Vive mejor que Perú?",
       "publicado": "2026-12-18T03:52:15Z",
       "duracion": "PT43S",
       "privacidad": "private",
@@ -959,7 +970,7 @@
     },
     {
       "id": "KopmjK97L9I",
-      "titulo": "Argentina le puso cepo al dólar y Perú no. ¿Quién ganó?",
+      "titulo": "Argentina le puso cepo al dólar. ¿Le fue mejor que a Perú?",
       "publicado": "2026-12-18T03:46:13Z",
       "duracion": "PT46S",
       "privacidad": "private",
@@ -1002,26 +1013,15 @@
       "comentarios": 0
     },
     {
-      "id": "jO8QeGZA2tw",
-      "titulo": "Bolivia fijó el dólar y Paraguay no. ¿Quién ganó?",
-      "publicado": "2026-12-17T22:16:10Z",
-      "duracion": "PT44S",
-      "privacidad": "private",
-      "publishAt": "2026-12-22T16:00:00Z",
-      "vistas": 0,
-      "likes": 0,
-      "comentarios": 0
-    },
-    {
       "id": "OeKE1atx34Y",
       "titulo": "Perú casi alcanza a Chile en tamaño. ¿Quién vive mejor?",
       "publicado": "2026-12-17T22:00:11Z",
       "duracion": "PT11M17S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 120,
+      "vistas": 123,
       "likes": 4,
-      "comentarios": 3
+      "comentarios": 4
     },
     {
       "id": "l-0E0wkMBd0",
@@ -1041,9 +1041,9 @@
       "duracion": "PT11M36S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 16416,
-      "likes": 116,
-      "comentarios": 48
+      "vistas": 16650,
+      "likes": 117,
+      "comentarios": 55
     },
     {
       "id": "GHKEowWs0_A",
@@ -1052,7 +1052,7 @@
       "duracion": "PT53S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1185,
+      "vistas": 1187,
       "likes": 12,
       "comentarios": 1
     },
@@ -1162,9 +1162,9 @@
       "duracion": "PT11M55S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 72146,
+      "vistas": 72169,
       "likes": 352,
-      "comentarios": 144
+      "comentarios": 152
     },
     {
       "id": "PLp9KjKuZ88",
@@ -1175,7 +1175,7 @@
       "publishAt": null,
       "vistas": 118,
       "likes": 1,
-      "comentarios": 2
+      "comentarios": 3
     },
     {
       "id": "UQhBXRJ6xFo",
@@ -1351,7 +1351,7 @@
       "publishAt": null,
       "vistas": 1277,
       "likes": 19,
-      "comentarios": 1
+      "comentarios": 2
     },
     {
       "id": "l-hAd_pfL_Q",
@@ -1624,7 +1624,7 @@
       "duracion": "PT10M9S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 501,
+      "vistas": 513,
       "likes": 7,
       "comentarios": 3
     },
