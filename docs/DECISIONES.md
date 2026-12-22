@@ -277,3 +277,10 @@ Se conservan: México–Perú (jue 24 19:00) y, mientras siga en su ranura, `mO2
 - **Cambia la orden de Santiago del 25-11** (Short diario); la sesión principal se lo cuenta por correo. El canal sigue teniendo Shorts.
 - **Revisión el 2027-01-12:** si los subs por semana caen > 25 % respecto de las dos semanas previas, sin otra causa, vuelve el diario.
 - **Revertir:** `contenido/calendario.json` (`dias` [0..6]) y `prompts/ritual-jueves.md` §2.
+
+**5. Venezuela–Perú con pedido de suscripción (v3): NO sale; el dom 27 19:00 va `mO2HLdppeXU`, sin cambios.**
+- Revisor independiente: ronda 1, 4,12; ronda 2, 4,25 con Verdad 4 (umbral 4,3 y Verdad 5). Por `CRITERIOS-GUION.md` §3 no se produce, y una ronda 3 pide no tener
+  bloqueantes (`prompts/ritual-jueves.md` §4).
+- Los dos cambios obligatorios ya están aplicados en `contenido/reserva/tesis-venezuela-peru-precios-v3.json`, **sin aprobar**. Veredictos en
+  `salida/revisiones/guiones/tesis-venezuela-peru-precios-v3*.json`. El primer largo con el pedido será el del jue 31-12.
+- Aprendizaje: Venezuela y Perú no comparten frontera. "Vecinos" se dice solo si lo son; el `siguiente` de `mO2HLdppeXU` lo da a entender.

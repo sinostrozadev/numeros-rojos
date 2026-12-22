@@ -1,0 +1,52 @@
+{
+ "id": "pendiente-tesis-venezuela-peru-precios",
+ "guion": "contenido/reserva/tesis-venezuela-peru-precios-v3.json",
+ "canal": "numeros-rojos",
+ "titulo": "Venezuela fijó los precios y Perú los soltó. ¿Y después?",
+ "ronda": 1,
+ "revisor": "subagente Opus independiente",
+ "fecha": "2026-12-22",
+ "promedio": 4.12,
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "verdad": 4,
+  "ritmo_visual": 4,
+  "giro_por_capitulo": 5,
+  "pedido_suscripcion": 3,
+  "cierre": 5,
+  "parecido_ecomonos": 4
+ },
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": "no aplica (largo)",
+  "verdad_5": false
+ },
+ "aprobado": false,
+ "maquina": {
+  "verificar-cifras": "todas cuadran",
+  "revisar": "sin problemas"
+ },
+ "motivos": [
+  "Verdad 4 (bloqueante, se arregla con una frase): cap. 2 esc. 6 dice 'Esta serie compara vecinos que decidieron distinto'. Venezuela y Perú no comparten frontera, y México y Perú (largo del 24-12) tampoco. El resto de lo nuevo es cierto: 'una generación' son 24 años (1981-2005, Maddison).",
+  "Pedido 3: está bien ubicado (39 %) y no usa fórmulas vetadas, pero 'Perú va a volver a salir. Si quieres ver contra quién' se pega igual en cualquier largo con Perú y no nombra país ni decisión, como pide §3c. Tampoco conecta con el dato de los 24 años.",
+  "Ritmo 4: lo agregado deja unos 15 s (estimado) tras 'Recién', la última anotación del gráfico, sin que entre nada nuevo. --revisar no lo marca.",
+  "Gancho 4: la escena funciona y la pregunta es clara, pero la contradicción medible llega en el cap. 1. Claridad 4: cap. 2 esc. 5 lleva cuatro porcentajes seguidos. Parecido 4: falta la segunda voz propia y casi no hay personas concretas (§6).",
+  "Título, promesa y contenido calzan, y '¿Y después?' se contesta en el cap. 4. La carátula NO calza con miniatura.texto: el PNG v2 dice '¿QUIÉN GANÓ?', no '¿FIJAR O SOLTAR?' (es idéntico, por md5, al PNG v1)."
+ ],
+ "cambios": [
+  "OBLIGATORIO cap. 2 esc. 6, desde 'Esta serie compara…' hasta el final → 'Perú soltó los precios y también el dólar. Argentina, en 2011, le puso cepo al suyo. Esa comparación también está en esta serie: si quieres ver a quién le fue mejor, suscríbete.' (pieza real: KopmjK97L9I, lun 28-12 13:00).",
+  "OBLIGATORIO cap. 2 esc. 6: agregar rotulo {\"texto\":\"UNA GENERACIÓN\",\"dice\":\"generación\"} para cortar el tramo fijo.",
+  "OBLIGATORIO antes de publicar: carátula con '¿FIJAR O SOLTAR?' en contenido/caratulas/<clave del v3>.png; o, si se usa la actual, miniatura.texto = '¿QUIÉN GANÓ?'.",
+  "RECOMENDADO 'Con la vara de Maddison' (cap. 2 esc. 6 y cap. 4 esc. 2), pariente de la muletilla vetada → cap. 2: 'Según Maddison, en 1990 un peruano…'; cap. 4: 'Con los datos de Maddison se cruzan en 2017.'",
+  "RECOMENDADO voz propia (§6 pide dos momentos; al quitar 'Lo que me llevo' no queda opinión), cap. 3 esc. 9, final → '…caen sobre los mismos años. No sé cuál pesó más, y los datos no permiten separarlo.'",
+  "RECOMENDADO título de 56 caracteres (§10b pide ≤ 50; §10 admite 60) → 'Venezuela fijó precios y Perú los soltó. ¿Y luego?' (50).",
+  "OPCIONAL cap. 1 esc. 1: 'El otro exportaba sobre todo minerales' (43 % de sus exportaciones de bienes en 1980, WDI) → 'Lo que más exportaba el otro eran minerales.'"
+ ],
+ "nota": "CRITERIOS §3 pide 2 rondas como mínimo en el largo. Tras aplicar los cambios, correr los dos validadores y pasar la ronda 2."
+}

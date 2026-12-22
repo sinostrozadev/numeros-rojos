@@ -1,0 +1,51 @@
+{
+ "id": "pendiente-tesis-venezuela-peru-precios",
+ "guion": "contenido/reserva/tesis-venezuela-peru-precios-v3.json",
+ "canal": "numeros-rojos",
+ "titulo": "Venezuela fijó precios y Perú los soltó. ¿Y luego?",
+ "ronda": 2,
+ "revisor": "subagente Opus independiente",
+ "fecha": "2026-12-22",
+ "promedio": 4.25,
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "verdad": 4,
+  "ritmo_visual": 4,
+  "giro_por_capitulo": 5,
+  "pedido_suscripcion": 4,
+  "cierre": 5,
+  "parecido_ecomonos": 4
+ },
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": "no aplica (largo)",
+  "verdad_5": false
+ },
+ "aprobado": false,
+ "maquina": {
+  "verificar-cifras": "47 cifras, 0 fuera de tolerancia",
+  "revisar": "sin problemas"
+ },
+ "motivos": [
+  "Verdad 4 (bloqueante): `siguiente` dice 'Otra decisión que partió en dos a un par de vecinos'. 'Otra' da por hecho que Venezuela y Perú son vecinos, y no comparten frontera. Es el mismo error que la ronda 1 bloqueó en el cap. 2; quedó vivo en el cierre (ya venía en la v2).",
+  "Verdad (misma nota): cap. 2 esc. 6 dice 'Esa comparación también está en esta serie', pero KopmjK97L9I se publica el lun 28-12 13:00, 18 h después del estreno previsto del largo (dom 27-12 19:00). La frase viene del ejemplo de GUION.md §3c; se corrige con un verbo sin fecha.",
+  "Pedido 4: resuelto respecto de la ronda 1 (39 % del guion, un solo 'suscríbete', nombra país y decisión reales). No es 5 porque el salto de 'Una generación…' a 'Perú soltó los precios…' es brusco y por la fecha de arriba.",
+  "Ritmo 4: 'UNA GENERACIÓN' corta el tramo fijo y --revisar pasa; quedan unos 14 s (estimado) sobre el mismo gráfico mientras se habla de Argentina sin nada de Argentina en pantalla.",
+  "Gancho 4: escena, fecha, lugar y pregunta cumplen §3b; no hay contradicción medible. Claridad 4: cap. 2 esc. 5 lleva cuatro porcentajes. Parecido 4: solo un momento de voz propia ('No sé cuál pesó más'); §6 pide dos.",
+  "Lo demás pedido en la ronda 1 está bien resuelto: título de 50 caracteres, muletillas fuera, voz propia, minerales, y miniatura.texto = '¿QUIÉN GANÓ?', igual que el PNG. Carátula: calza con título y contenido y se lee sin el título; las flechas adelantan el resultado."
+ ],
+ "cambios": [
+  "OBLIGATORIO siguiente → 'Otra decisión opuesta, esta vez entre dos vecinos: Perú dejó de pagar su deuda y Colombia no. ¿Quién ganó? Ese largo ya está en el canal.'",
+  "OBLIGATORIO cap. 2 esc. 6, 'Esa comparación también está en esta serie:' → 'Esa comparación también es parte de esta serie:'",
+  "RECOMENDADO segunda voz propia, numeroQueNadieMira: tras 'En 2010 era casi cero.' agregar 'Este número me costó creerlo.'",
+  "RECOMENDADO GUION.md §3c: corregir el mismo ejemplo ('también es parte de esta serie').",
+  "AL PROGRAMAR: copiar el PNG con la clave que tenga el v3 en contenido/semana/ y sacar de ahí la v2 (reemplazo del mismo largo)."
+ ],
+ "nota": "Con los dos obligatorios aplicados tal cual, Verdad sería 5 y el promedio 4,38, sobre el umbral: no encontré otro impedimento. CRITERIOS §3 dice que un largo que no pasa la 2.ª ronda se descarta; si se corrige o se queda la v2 lo decide quien coordina. La v2 aprobada tiene la misma frase en `siguiente`."
+}

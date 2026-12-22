@@ -126,7 +126,7 @@ Ninguno de los 26 largos lo pedía con la voz y el canal convierte 1,2 subs por 
   últimos 5 largos. Prohibido: "no olvides", "dale like", "campanita", "si te gustó", "apóyanos", "quédate hasta el final".
 - **Cada afirmación del pedido se verifica como cualquier otra.** Nada de "sus vecinos no lo hicieron" sin comprobarlo.
 - Ejemplo (Perú, tras contar que tardó una generación en volver a su nivel): "Perú soltó los precios y también el dólar. Argentina, en 2011,
-  le puso cepo al suyo. Esa comparación también está en esta serie: si quieres ver a quién le fue mejor, suscríbete."
+  le puso cepo al suyo. Esa comparación también es parte de esta serie: si quieres ver a quién le fue mejor, suscríbete."
 
 ## 4. La fórmula del SHORT (`grafico`, 35–50 s, 85–120 palabras HABLADAS en total)
 
