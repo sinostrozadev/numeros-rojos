@@ -1,0 +1,44 @@
+{
+  "id": "pendiente-grafico-peru-ecuador-tlc-trailer",
+  "canal": "numeros-rojos",
+  "titulo": "Perú firmó con EE. UU. y Ecuador no. ¿A quién le fue mejor?",
+  "ronda": 1,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-24",
+  "promedio": 3.86,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 3,
+    "verdad": 4,
+    "ritmo_visual": 3,
+    "giro": 5,
+    "cierre": 4,
+    "parecido_ecomonos": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "B1-B7 pasan (verificar-cifras: TODAS LAS CIFRAS CUADRAN; --revisar: sin problemas; 117 palabras habladas; ningún 5-grama de la voz coincide con el largo salvo 'ese año un ecuatoriano producía', '8,30 dólares al día' y la hora, aceptable; enlaceLargo presente; dice 'mañana', nunca 'hoy'). NO aprueba por Verdad = 4: (1) el título 'Perú firmó con EE. UU. y Ecuador no' va sin fecha y Ecuador SÍ firmó con EE. UU. un Acuerdo de Comercio Recíproco el 13-03-2026 en Washington (Jaramillo y Greer; pendiente de la Asamblea tras el dictamen de la Corte Constitucional del 16-10-2026, no vigente). El Short, a diferencia del largo (cap. 4), nunca lo aclara, así que el título queda inexacto en diciembre de 2026. La voz del gancho sí es exacta porque ancla en 2006. (2) 'unos dieciséis mil dólares ... contra unos catorce mil trescientos' son valores de 2025 dichos sin año, pegados a 'Desde 2010': se oyen como cifras de 2010 (§9, 'di el año')."
+  },
+  "aprobado": false,
+  "cambios": [
+    "OBLIGATORIO (Verdad). Título con fecha: '2006: Perú firmó con EE. UU. y Ecuador no. ¿Y luego?' (52 c). Si se exige el tope de 50 c de §10b: 'En 2006 Perú firmó con EE. UU. y Ecuador no' (43 c). Así evita además repetir la mitad del título del largo con otra pregunta al final.",
+    "OBLIGATORIO (Verdad/claridad). En esc1 (dato), decir el año de las cifras y recortar para no pasar de 120 palabras: 'Según el Banco Mundial, y corregido por lo que cuesta vivir en cada país, ese año un ecuatoriano producía más. Desde 2010, el de arriba es el peruano: en 2025, unos dieciséis mil dólares contra unos catorce mil trescientos.' (+4 palabras habladas por 'en 2025' y −2 por 'al año': 119; re-correr --revisar y verificar-cifras, que no cambian).",
+    "RECOMENDADO (claridad). En el giro, 'uno de cada tres' (32,6) frente a 'el 36 %' se oye casi igual, porque 36 % también es 'uno de cada tres'. Mismo formato para los dos: 'Pero en pobreza gana Ecuador. En 2024, con menos de 8,30 dólares al día vivía el 33 % de los ecuatorianos; de los peruanos, el 36 %.' (cambiar texto de la cifra a 'el 33 %', valor 32.6; contar palabras de nuevo).",
+    "RECOMENDADO (gancho §4c-A.1). La 1.ª frase no nombra a Ecuador; la paradoja completa queda repartida en dos frases. Opción: 'En 2006, Perú firmó con Estados Unidos y Ecuador se quedó afuera. Mira dónde se cruzan.' (más corto que el actual: compensa palabras).",
+    "MENOR. Fuente 1 en props.fuentes dice 'MINCETUR' pero enlaza a OMPI (wipo.int). Poner 'OMPI, WIPO Lex: Acuerdo de Promoción Comercial Perú-EE. UU. (firmado el 12-04-2006, vigente desde el 01-02-2009)' o cambiar la URL a acuerdoscomerciales.gob.pe.",
+    "MENOR (ritmo). ~49 s está sobre el objetivo de 35-45 s de §4c-A.4; con los recortes de arriba conviene no subir de 115 palabras."
+  ],
+  "fuentes_abiertas": [
+    "WebSearch: Ecuador y EE. UU. firman el Acuerdo de Comercio Recíproco el 13-03-2026 en Washington, El Comercio https://www.elcomercio.com/actualidad/negocios/ecuador-estados-unidos-firman-acuerdo-comercial-reciproco-reducir-aranceles/ ; Infobae 14-03-2026 https://www.infobae.com/estados-unidos/2026/03/14/ecuador-y-estados-unidos-acordaron-eliminar-aranceles-y-ampliar-el-acceso-comercial-bilateral/",
+    "WebSearch: Corte Constitucional, 16-10-2026, exige aprobación de la Asamblea, Vistazo https://www.vistazo.com/politica/2026-10-16-corte-determina-acuerdo-comercial-ecuador-ee-uu-aprobacion-asamblea-MF11278589 ; Extra, aún no rige https://www.extra.ec/noticia/economia/acuerdo-comercial-ecuador-ee-uu-no-rige-falta-vigor-149100.html",
+    "WebSearch: EE. UU. suspende la negociación con Ecuador tras la caducidad de Occidental en el Bloque 15 (15-05-2006), NBC/AP https://www.nbcnews.com/news/amp/wbna12823121 ; IndustryWeek https://www.industryweek.com/finance/software-systems/article/21938474/us-suspends-free-trade-talks-with-ecuador ; Amazon Watch 17-05-2006 https://amazonwatch.org/news/2006/0517-us-halts-ecuador-talks-as-occidental-field-seized",
+    "No alcanzables por red en esta sesión (WebFetch ENOTFOUND): en.mercopress.com y www.wipo.int. La firma del 12-04-2006 y la vigencia del 01-02-2009 se aceptan por el informe de verificación del repo (USTR, OMPI, D. S. 009-2009-MINCETUR).",
+    "Caché WDI del repo, recalculada a mano: NY.GDP.PCAP.PP.KD Perú sobre Ecuador todos los años 2010-2025 (mínimo 2014, 1,013); 2006 Ecuador/Perú 1,145; 2025 16.079 vs 14.319. SI.POV.UMIC 2024: Ecuador 32,6, Perú 36,2 (Perú sin 2025)."
+  ]
+}

@@ -1,0 +1,247 @@
+{
+ "plantilla": "grafico",
+ "id": "pendiente-grafico-peru-ecuador-tlc-trailer",
+ "titulo": "En 2006 Perú firmó con EE. UU. y Ecuador no",
+ "descripcion": "Video completo: mañana jueves 31 de diciembre en el canal, a las 17:00 de Lima (19:00 en Chile).\n\nEn 2006 Perú firmó su tratado con Estados Unidos y la negociación con Ecuador se cortó. Corregido por lo que cuestan las cosas, Ecuador producía más por persona; en 2010 se cruzan y en 2025 Perú va adelante. Pero con la línea de 8,30 dólares al día, Ecuador tiene menos pobres. Este Short deja la pregunta abierta: el tratado, los metales y el petróleo, en el video largo.\n\nFuentes:\n- OMPI (WIPO Lex) y MINCETUR: Acuerdo de Promoción Comercial Perú y EE. UU., firmado el 12-04-2006, vigente desde el 01-02-2009 (DS 009-2009-MINCETUR).\n- AP/NBC y MercoPress (16 y 17-05-2006): EE. UU. suspende la negociación con Ecuador el 16-05-2006.\n- Banco Mundial, WDI (CC BY 4.0): NY.GDP.PCAP.PP.KD y SI.POV.UMIC https://data.worldbank.org\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+ "hashtags": [
+  "#shorts",
+  "#peru",
+  "#ecuador",
+  "#tlc",
+  "#economia"
+ ],
+ "props": {
+  "id": "pendiente-grafico-peru-ecuador-tlc-trailer",
+  "gancho": {
+   "texto": "En 2006, Perú firmó con Estados Unidos y Ecuador se quedó afuera. Mira dónde se cruzan.",
+   "rotulo": "UNO FIRMÓ, OTRO NO"
+  },
+  "grafico": {
+   "tipo": "lineas",
+   "titulo": "Producción por persona, ajustada por precios",
+   "datos": {
+    "fuente": "wdi",
+    "indicador": "NY.GDP.PCAP.PP.KD",
+    "paises": [
+     "PER",
+     "ECU"
+    ],
+    "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+    "unidad": "US$",
+    "desde": 2000,
+    "hasta": 2025
+   },
+   "destacar": {
+    "pais": "PER",
+    "anio": 2010
+   },
+   "anotaciones": [
+    {
+     "anio": 2006,
+     "texto": "2006: Perú firma"
+    },
+    {
+     "anio": 2010,
+     "texto": "Se cruzan"
+    }
+   ],
+   "formato": {
+    "prefijo": "US$ ",
+    "decimales": 0
+   },
+   "dice": "En"
+  },
+  "escenas": [
+   {
+    "tipo": "dato",
+    "fuenteEnVoz": true,
+    "usaGraficoPrincipal": true,
+    "texto": "Según el Banco Mundial, con precios ajustados en cada país, ese año un ecuatoriano producía más. Desde 2010, el de arriba es el peruano: en 2025, unos dieciséis mil dólares contra unos catorce mil trescientos.",
+    "cifras": [
+     {
+      "texto": "producía más",
+      "valor": 1.15,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.PP.KD",
+        "paises": [
+         "PER",
+         "ECU"
+        ],
+        "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+        "unidad": "US$",
+        "desde": 2000,
+        "hasta": 2025
+       },
+       "operacion": "razon",
+       "pais": "ECU",
+       "paisB": "PER",
+       "anio": 2006
+      }
+     },
+     {
+      "texto": "Desde 2010",
+      "valor": 1.03,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.PP.KD",
+        "paises": [
+         "PER",
+         "ECU"
+        ],
+        "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+        "unidad": "US$",
+        "desde": 2000,
+        "hasta": 2025
+       },
+       "operacion": "razon",
+       "pais": "PER",
+       "paisB": "ECU",
+       "anio": 2010
+      }
+     },
+     {
+      "texto": "unos dieciséis mil dólares",
+      "valor": 16079,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.PP.KD",
+        "paises": [
+         "PER",
+         "ECU"
+        ],
+        "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+        "unidad": "US$",
+        "desde": 2000,
+        "hasta": 2025
+       },
+       "operacion": "valor",
+       "pais": "PER",
+       "anio": 2025
+      }
+     },
+     {
+      "texto": "unos catorce mil trescientos",
+      "valor": 14319,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.PP.KD",
+        "paises": [
+         "PER",
+         "ECU"
+        ],
+        "etiqueta": "Producción por persona (PPA, US$ internacionales de 2021)",
+        "unidad": "US$",
+        "desde": 2000,
+        "hasta": 2025
+       },
+       "operacion": "valor",
+       "pais": "ECU",
+       "anio": 2025
+      }
+     }
+    ],
+    "rotulo": {
+     "texto": "PERÚ PASA ADELANTE",
+     "dice": "peruano:"
+    }
+   },
+   {
+    "tipo": "giro",
+    "texto": "Pero en pobreza gana Ecuador. En 2024, con menos de 8,30 dólares al día vivía el 33 % de los ecuatorianos; de los peruanos, el 36 %.",
+    "grafico": {
+     "tipo": "comparacion",
+     "titulo": "2024: pobres con 8,30 dólares al día",
+     "datos": {
+      "fuente": "wdi",
+      "indicador": "SI.POV.UMIC",
+      "paises": [
+       "ECU",
+       "PER"
+      ],
+      "etiqueta": "Pobreza con US$ 8,30 al día (PPA 2021)",
+      "unidad": "% de la población",
+      "desde": 2024,
+      "hasta": 2024
+     },
+     "destacar": {
+      "pais": "ECU"
+     },
+     "formato": {
+      "sufijo": " %",
+      "decimales": 0
+     },
+     "dice": "pobreza"
+    },
+    "cifras": [
+     {
+      "texto": "el 33 %",
+      "valor": 32.6,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.UMIC",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "etiqueta": "Pobreza con US$ 8,30 al día (PPA 2021)",
+        "unidad": "% de la población",
+        "desde": 2024,
+        "hasta": 2024
+       },
+       "operacion": "valor",
+       "pais": "ECU",
+       "anio": 2024
+      }
+     },
+     {
+      "texto": "el 36 %",
+      "valor": 36.2,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.UMIC",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "etiqueta": "Pobreza con US$ 8,30 al día (PPA 2021)",
+        "unidad": "% de la población",
+        "desde": 2024,
+        "hasta": 2024
+       },
+       "operacion": "valor",
+       "pais": "PER",
+       "anio": 2024
+      }
+     }
+    ],
+    "rotulo": {
+     "texto": "ECUADOR: MENOS POBRES",
+     "dice": "Ecuador."
+    }
+   }
+  ],
+  "remate": "¿Fue el tratado, los metales o el petróleo? Mañana en el largo: cinco de la tarde en Lima, siete en Chile.",
+  "fuentes": [
+   {
+    "texto": "OMPI, WIPO Lex: Acuerdo de Promoción Comercial Perú y EE. UU. (firmado el 12-IV-2006, vigente desde el 1-II-2009)",
+    "url": "https://www.wipo.int/wipolex/es/treaties/details/425"
+   },
+   {
+    "texto": "MercoPress (17-V-2006): EE. UU. frena la negociación con Ecuador",
+    "url": "https://en.mercopress.com/2006/05/17/white-house-says-ecuador-trade-talks-stall"
+   },
+   {
+    "texto": "Banco Mundial, WDI: NY.GDP.PCAP.PP.KD y SI.POV.UMIC, CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD"
+   }
+  ],
+  "enlaceLargo": "pendiente-tesis-peru-ecuador-tlc"
+ }
+}

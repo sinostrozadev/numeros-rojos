@@ -1,0 +1,1988 @@
+{
+  "plantilla": "tesis",
+  "id": "pendiente-tesis-peru-ecuador-tlc",
+  "titulo": "Perú tiene TLC con EE. UU. y Ecuador no. ¿Quién ganó?",
+  "descripcion": "¿A quién le fue mejor: a Perú, que tiene tratado de libre comercio con Estados Unidos desde 2009, o a Ecuador, que en 2006 se quedó sin él?\n\nDel 12 de abril de 2006 en Washington al acuerdo de comercio recíproco que Ecuador firmó en marzo de 2026, que no es un TLC y aún no rige: en diciembre de 2026 la Corte Constitucional declaró inconstitucionales diez de sus cláusulas. En 2006, cada ecuatoriano producía un 15 % más que cada peruano; en 2010 las líneas se cruzan y en 2025 el peruano produce un 12 % más.\nPero Perú ya aceleraba antes de que el tratado entrara en vigor (1 de febrero de 2009), Ecuador exporta igual o más como parte de su economía, y la caída del petróleo desde 2014 pudo pesar tanto como la firma. Ecuador gana en pobreza con la línea de 8,30 dólares al día y en desempleo; Perú, en consumo por persona, reparto del ingreso e inversión extranjera.\nAntes, Ecuador adoptó el dólar y Perú no: https://youtu.be/hRv0THGMPk4\n\nFuentes:\n- MINCETUR (acuerdoscomerciales.gob.pe): Acuerdo de Promoción Comercial Perú y EE. UU., firmado el 12-04-2006, vigente desde el 01-02-2009 (Decreto Supremo 009-2009-MINCETUR, El Peruano 17-01-2009).\n- USTR: firma del 12-04-2006 (Rob Portman y Alfredo Ferrero, con el presidente Alejandro Toledo).\n- AP/NBC, IndustryWeek y MercoPress (16 y 17-05-2006): EE. UU. suspende la negociación con Ecuador el 16-05-2006, al día siguiente de la caducidad del contrato de Occidental (15-05-2006).\n- El Universo 27-06-2013: Ecuador renuncia al ATPDEA.\n- USTR y El Comercio: Acuerdo de Comercio Recíproco Ecuador y EE. UU. (firmado el 13-03-2026; observado por la Corte Constitucional en diciembre de 2026, dictamen 1-26-TI/26A; pendiente de renegociación y de la Asamblea Nacional).\n- Banco Mundial, WDI (CC BY 4.0): NY.GDP.PCAP.KD, NE.EXP.GNFS.ZS, TX.VAL.MMTL.ZS.UN, NY.GDP.PETR.RT.ZS, NY.GDP.MINR.RT.ZS, NE.CON.PRVT.PC.KD, SI.POV.UMIC, SI.POV.GINI, SL.UEM.TOTL.ZS, BX.KLT.DINV.WD.GD.ZS, FP.CPI.TOTL.ZG https://data.worldbank.org\n\nVoz sintetizada. Guion, gráficos y montaje propios a partir de datos abiertos; fotos de Wikimedia Commons con su crédito abajo.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#peru",
+    "#ecuador",
+    "#economia",
+    "#tlc",
+    "#datos"
+  ],
+  "props": {
+    "id": "pendiente-tesis-peru-ecuador-tlc",
+    "cabecera": "PERÚ Y ECUADOR · EL TRATADO CON EE. UU.",
+    "gancho": {
+      "texto": "Washington, 12 de abril de 2006. Ante el presidente Alejandro Toledo, el ministro peruano Alfredo Ferrero firma un tratado de libre comercio con Estados Unidos. Ecuador negociaba lo mismo desde 2004. Un mes después, Quito declara caducado el contrato de una petrolera estadounidense, y Washington suspende la negociación. Ese año, un ecuatoriano producía un 15 % más que un peruano. Hoy, el peruano produce un 12 % más. ¿Quién ganó?",
+      "rotulo": "WASHINGTON, 2006",
+      "visuales": [
+        {
+          "tipo": "foto",
+          "busqueda": "Organization of American States building Washington",
+          "alternativas": [
+            "Pan American Union Building Washington",
+            "OAS building Washington DC"
+          ],
+          "pie": "Edificio de la OEA, Washington",
+          "sangrado": true
+        },
+        {
+          "tipo": "mapa",
+          "destacar": [
+            "PER",
+            "ECU",
+            "USA"
+          ],
+          "zoom": 1.4,
+          "centro": [
+            -80.0,
+            14.0
+          ],
+          "etiquetas": [
+            {
+              "texto": "Washington",
+              "en": [
+                -77.04,
+                38.9
+              ]
+            },
+            {
+              "texto": "Lima",
+              "en": [
+                -77.03,
+                -12.05
+              ]
+            },
+            {
+              "texto": "Quito",
+              "en": [
+                -78.47,
+                -0.18
+              ]
+            }
+          ],
+          "dice": "Ecuador"
+        },
+        {
+          "tipo": "foto",
+          "busqueda": "Quito panorama",
+          "alternativas": [
+            "Quito Ecuador city view",
+            "Quito Panecillo view"
+          ],
+          "pie": "Quito, Ecuador",
+          "dice": "producía",
+          "sangrado": true
+        }
+      ],
+      "cifras": [
+        {
+          "texto": "un 15 % más",
+          "valor": 1.15,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.KD",
+              "paises": [
+                "PER",
+                "ECU"
+              ],
+              "etiqueta": "Producción por persona (US$ constantes de 2015)",
+              "unidad": "US$",
+              "desde": 2000,
+              "hasta": 2025
+            },
+            "operacion": "razon",
+            "pais": "ECU",
+            "paisB": "PER",
+            "anio": 2006
+          }
+        },
+        {
+          "texto": "un 12 % más",
+          "valor": 1.12,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "NY.GDP.PCAP.KD",
+              "paises": [
+                "PER",
+                "ECU"
+              ],
+              "etiqueta": "Producción por persona (US$ constantes de 2015)",
+              "unidad": "US$",
+              "desde": 2000,
+              "hasta": 2025
+            },
+            "operacion": "razon",
+            "pais": "PER",
+            "paisB": "ECU",
+            "anio": 2025
+          }
+        }
+      ]
+    },
+    "promesa": "Mi apuesta: el tratado pesó, pero menos de lo que dicen sus defensores y sus críticos. En esta historia también juegan los metales, el petróleo y una moneda que Ecuador ya no tiene. Lo pongo a prueba con los dos vecinos, año por año, desde 2006.",
+    "promesaVisual": {
+      "tipo": "foto",
+      "busqueda": "Lima Peru skyline Miraflores",
+      "alternativas": [
+        "Miraflores Lima coast",
+        "Lima Peru panorama"
+      ],
+      "pie": "Lima, Perú",
+      "sangrado": true
+    },
+    "indice": [
+      "La firma",
+      "Qué vende cada uno",
+      "El petróleo",
+      "Quién vive mejor"
+    ],
+    "estructura": "comparacion",
+    "capitulos": [
+      {
+        "titulo": "En 2006 Perú firmó con EE. UU. y Ecuador no",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "texto": "La historia empieza en mayo de 2004, en Cartagena de Indias. Perú, Colombia y Ecuador se sientan juntos a negociar con Estados Unidos. Hubo rondas en Lima, en Guayaquil y en Washington. La idea era vender sin aranceles a la economía más grande del mundo, con reglas fijas para quien quisiera invertir.",
+            "visual": {
+              "tipo": "mapa",
+              "destacar": [
+                "PER",
+                "ECU",
+                "COL",
+                "USA"
+              ],
+              "zoom": 1.4,
+              "centro": [
+                -80.0,
+                14.0
+              ],
+              "etiquetas": [
+                {
+                  "texto": "Cartagena",
+                  "en": [
+                    -75.51,
+                    10.39
+                  ]
+                },
+                {
+                  "texto": "Lima",
+                  "en": [
+                    -77.03,
+                    -12.05
+                  ]
+                },
+                {
+                  "texto": "Guayaquil",
+                  "en": [
+                    -79.89,
+                    -2.19
+                  ]
+                },
+                {
+                  "texto": "Washington",
+                  "en": [
+                    -77.04,
+                    38.9
+                  ]
+                }
+              ],
+              "acercar": true
+            }
+          },
+          {
+            "tipo": "dato",
+            "fuenteEnVoz": true,
+            "texto": "El punto de partida lo pone el Banco Mundial. En 2006, cada ecuatoriano producía en promedio unos cuatro mil setecientos dólares al año. Cada peruano, unos cuatro mil cien. Son dólares de 2015, para que la inflación no engañe. Ecuador iba adelante.",
+            "grafico": {
+              "tipo": "comparacion",
+              "titulo": "2006: quién iba adelante",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$",
+                "desde": 2006,
+                "hasta": 2006
+              },
+              "destacar": {
+                "pais": "ECU"
+              },
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "Mundial."
+            },
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Quito historic center",
+              "alternativas": [
+                "Centro historico de Quito",
+                "Quito Plaza Grande"
+              ],
+              "pie": "Centro histórico de Quito, Ecuador"
+            },
+            "disposicion": "dividido",
+            "cifras": [
+              {
+                "texto": "unos cuatro mil setecientos dólares",
+                "valor": 4707,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                    "unidad": "US$",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2006
+                }
+              },
+              {
+                "texto": "unos cuatro mil cien",
+                "valor": 4091,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                    "unidad": "US$",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2006
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "ECUADOR IBA ADELANTE",
+              "dice": "adelante."
+            }
+          },
+          {
+            "tipo": "relato",
+            "texto": "El 15 de mayo de 2006, el gobierno de Ecuador declara caducado el contrato de Occidental, una petrolera de Estados Unidos, en el Bloque 15 de la Amazonía. Al día siguiente, Washington suspende la negociación. Ese tratado nunca se firmó.",
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Ecuador Amazon oil well",
+              "alternativas": [
+                "Lago Agrio oil field",
+                "Sucumbios oil Ecuador"
+              ],
+              "pie": "Explotación petrolera en la Amazonía de Ecuador",
+              "sangrado": true
+            },
+            "rotulo": {
+              "texto": "MAYO DE 2006",
+              "dice": "Occidental,"
+            }
+          },
+          {
+            "tipo": "relato",
+            "texto": "Perú siguió solo. Los congresos de los dos países aprobaron el texto, y el tratado entró en vigor el 1 de febrero de 2009. Lo que antes dependía de un permiso temporal, que Washington renovaba cada tanto, pasó a ser una regla fija.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "El camino de Perú",
+              "items": [
+                {
+                  "icono": "📝",
+                  "texto": "Firma: abril de 2006",
+                  "dice": "solo."
+                },
+                {
+                  "icono": "🏛️",
+                  "texto": "Dos congresos lo aprueban",
+                  "dice": "congresos"
+                },
+                {
+                  "icono": "✅",
+                  "texto": "Vigente: 1-II-2009",
+                  "marca": "si",
+                  "dice": "2009."
+                },
+                {
+                  "icono": "📜",
+                  "texto": "Regla fija",
+                  "marca": "si",
+                  "dice": "fija."
+                }
+              ]
+            }
+          },
+          {
+            "tipo": "relato",
+            "texto": "Piensa en una empresa de Trujillo que exporta fruta a Miami. Con un permiso que vence cada pocos años, cuesta plantar algo que tarda años en dar. Con un tratado, sabe a qué arancel venderá dentro de diez años. Esa era la promesa.",
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Port of Callao",
+              "alternativas": [
+                "Callao port Peru",
+                "Puerto del Callao"
+              ],
+              "pie": "Puerto del Callao, Perú",
+              "sangrado": true
+            },
+            "rotulo": {
+              "texto": "REGLAS A DIEZ AÑOS",
+              "dice": "tratado,"
+            }
+          },
+          {
+            "tipo": "dato",
+            "texto": "Mira ahora las dos líneas, en esos mismos dólares. En 2010, un año después de que el tratado arranca, se cruzan. Desde ahí, Perú no vuelve a quedar abajo. En 2025, cada peruano produce unos seis mil novecientos dólares. Cada ecuatoriano, unos seis mil doscientos.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Producción por persona, 2000-2025",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$",
+                "desde": 2000,
+                "hasta": 2025
+              },
+              "destacar": {
+                "pais": "PER",
+                "anio": 2010,
+                "texto": "2010: se cruzan"
+              },
+              "anotaciones": [
+                {
+                  "anio": 2009,
+                  "texto": "2009: rige el tratado",
+                  "dice": "arranca,"
+                },
+                {
+                  "anio": 2010,
+                  "texto": "Se cruzan",
+                  "dice": "cruzan."
+                }
+              ],
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "líneas,"
+            },
+            "cifras": [
+              {
+                "texto": "se cruzan",
+                "valor": 1.03,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                    "unidad": "US$",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "razon",
+                  "pais": "PER",
+                  "paisB": "ECU",
+                  "anio": 2010
+                }
+              },
+              {
+                "texto": "unos seis mil novecientos dólares",
+                "valor": 6891,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                    "unidad": "US$",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2025
+                }
+              },
+              {
+                "texto": "unos seis mil doscientos",
+                "valor": 6165,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                    "unidad": "US$",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2025
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "giro",
+            "texto": "Pero el cruce llega demasiado pronto para premiar solo al tratado. Entre 2006 y 2009, antes de que rigiera, lo que produce cada peruano ya había subido un 17 %. Lo del ecuatoriano, apenas un 4 %. Perú venía acelerando desde antes, y eso me hizo dudar del título.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Antes del tratado: 2004-2010",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$",
+                "desde": 2004,
+                "hasta": 2010
+              },
+              "destacar": {
+                "pais": "PER",
+                "anio": 2009,
+                "texto": "2009: recién rige"
+              },
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "cruce"
+            },
+            "cifras": [
+              {
+                "texto": "un 17 %",
+                "valor": 17.35,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                    "unidad": "US$",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "variacion",
+                  "pais": "PER",
+                  "anio": 2006,
+                  "anioB": 2009
+                }
+              },
+              {
+                "texto": "apenas un 4 %",
+                "valor": 4.3,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                    "unidad": "US$",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "variacion",
+                  "pais": "ECU",
+                  "anio": 2006,
+                  "anioB": 2009
+                },
+                "tolerancia": 0.1
+              }
+            ],
+            "sellos": [
+              {
+                "texto": "+17 %",
+                "pais": "PER",
+                "animo": "feliz",
+                "dice": "17"
+              }
+            ],
+            "mascota": {
+              "pose": "piensa",
+              "bocadillo": "¿Y antes del tratado?",
+              "dice": "antes,"
+            }
+          }
+        ]
+      },
+      {
+        "titulo": "Qué vende Perú y qué vende Ecuador",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "texto": "Un tratado así promete vender más afuera. Pero estos vecinos venden cosas muy distintas. Perú vive sobre todo de lo que saca de sus montañas: minerales. Ecuador vivía del petróleo de la Amazonía y de lo que cultiva y pesca en la costa.",
+            "visual": {
+              "tipo": "versus",
+              "titulo": "Lo que cada uno vende",
+              "lados": [
+                {
+                  "pais": "PER",
+                  "items": [
+                    {
+                      "icono": "⛏️",
+                      "texto": "Minerales",
+                      "marca": "si",
+                      "dice": "minerales."
+                    }
+                  ]
+                },
+                {
+                  "pais": "ECU",
+                  "items": [
+                    {
+                      "icono": "🛢️",
+                      "texto": "Petróleo",
+                      "marca": "si",
+                      "dice": "petróleo"
+                    },
+                    {
+                      "icono": "🦐",
+                      "texto": "Cultivo y pesca",
+                      "marca": "si",
+                      "dice": "pesca"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "tipo": "dato",
+            "fuenteEnVoz": true,
+            "texto": "Según el Banco Mundial, en 2024 los minerales y metales fueron casi la mitad de lo que Perú vendió al mundo en mercancías. En Ecuador, menos del 7 %.",
+            "grafico": {
+              "tipo": "comparacion",
+              "titulo": "2024: el peso de los metales",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "TX.VAL.MMTL.ZS.UN",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "etiqueta": "Minerales y metales (% de las exportaciones de mercancías)",
+                "unidad": "%",
+                "desde": 2024,
+                "hasta": 2024
+              },
+              "destacar": {
+                "pais": "PER"
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "minerales"
+            },
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Cerro Verde mine Arequipa",
+              "alternativas": [
+                "Antamina mine Peru",
+                "Toquepala mine Peru"
+              ],
+              "pie": "Minería a tajo abierto en Perú"
+            },
+            "disposicion": "dividido",
+            "cifras": [
+              {
+                "texto": "casi la mitad",
+                "valor": 47.77,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "TX.VAL.MMTL.ZS.UN",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Minerales y metales (% de las exportaciones de mercancías)",
+                    "unidad": "%",
+                    "desde": 2024,
+                    "hasta": 2024
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2024
+                }
+              },
+              {
+                "texto": "menos del 7 %",
+                "valor": 6.89,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "TX.VAL.MMTL.ZS.UN",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Minerales y metales (% de las exportaciones de mercancías)",
+                    "unidad": "%",
+                    "desde": 2024,
+                    "hasta": 2024
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2024
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "dato",
+            "texto": "Ecuador tenía su propia mina: el petróleo. En 2008, lo que dejaba el crudo, ya descontado lo que cuesta sacarlo, equivalía a casi una quinta parte de toda su economía. En Perú, a menos del 2 %.",
+            "grafico": {
+              "tipo": "area",
+              "titulo": "Lo que deja el petróleo (% de la economía)",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PETR.RT.ZS",
+                "paises": [
+                  "ECU",
+                  "PER"
+                ],
+                "etiqueta": "Rentas del petróleo (% del PIB)",
+                "unidad": "%",
+                "desde": 2000,
+                "hasta": 2021
+              },
+              "destacar": {
+                "pais": "ECU",
+                "anio": 2008
+              },
+              "anotaciones": [
+                {
+                  "anio": 2008,
+                  "texto": "Ecuador: casi 19 %",
+                  "dice": "quinta"
+                }
+              ],
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "petróleo."
+            },
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Trans-Ecuadorian Pipeline",
+              "alternativas": [
+                "Ecuador oil pipeline Andes",
+                "Oleoducto Transecuatoriano"
+              ],
+              "pie": "Oleoducto en Ecuador"
+            },
+            "disposicion": "dividido",
+            "cifras": [
+              {
+                "texto": "casi una quinta parte",
+                "valor": 18.65,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PETR.RT.ZS",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "etiqueta": "Rentas del petróleo (% del PIB)",
+                    "unidad": "%",
+                    "desde": 2000,
+                    "hasta": 2021
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2008
+                }
+              },
+              {
+                "texto": "menos del 2 %",
+                "valor": 1.52,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PETR.RT.ZS",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "etiqueta": "Rentas del petróleo (% del PIB)",
+                    "unidad": "%",
+                    "desde": 2000,
+                    "hasta": 2021
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2008
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "dato",
+            "texto": "Y Ecuador también empezó a mirar sus montañas. En 2006, los minerales y metales eran menos del 1 % de lo que vendía al mundo en mercancías. En 2025, casi el 9 %. Es poco al lado de Perú, pero es un cambio de rumbo.",
+            "grafico": {
+              "tipo": "area",
+              "titulo": "Ecuador: minerales y metales en lo que exporta",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "TX.VAL.MMTL.ZS.UN",
+                "paises": [
+                  "ECU"
+                ],
+                "etiqueta": "Minerales y metales (% de las exportaciones de mercancías)",
+                "unidad": "%",
+                "desde": 2000,
+                "hasta": 2025
+              },
+              "destacar": {
+                "pais": "ECU",
+                "anio": 2025
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "montañas."
+            },
+            "cifras": [
+              {
+                "texto": "menos del 1 %",
+                "valor": 0.71,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "TX.VAL.MMTL.ZS.UN",
+                    "paises": [
+                      "ECU"
+                    ],
+                    "etiqueta": "Minerales y metales (% de las exportaciones de mercancías)",
+                    "unidad": "%",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2006
+                }
+              },
+              {
+                "texto": "casi el 9 %",
+                "valor": 8.9,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "TX.VAL.MMTL.ZS.UN",
+                    "paises": [
+                      "ECU"
+                    ],
+                    "etiqueta": "Minerales y metales (% de las exportaciones de mercancías)",
+                    "unidad": "%",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2025
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "giro",
+            "texto": "Ahora, el dato que desarma la idea fácil. El país sin tratado no exporta menos. En 2025, Perú vendió afuera el equivalente al 30 % de su economía. Ecuador, algo más: el 31 %. Firmar no fue exportar más. En esta serie pongo frente a los datos a dos vecinos que tomaron decisiones opuestas, y miro el resultado sin elegir bando. Si quieres ver el próximo par, suscríbete.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Exportaciones como parte de la economía",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NE.EXP.GNFS.ZS",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+                "unidad": "%",
+                "desde": 2000,
+                "hasta": 2025
+              },
+              "destacar": {
+                "pais": "ECU",
+                "anio": 2025
+              },
+              "anotaciones": [
+                {
+                  "anio": 2009,
+                  "texto": "Rige el tratado de Perú"
+                }
+              ],
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "dato"
+            },
+            "cifras": [
+              {
+                "texto": "el equivalente al 30 %",
+                "valor": 29.97,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.EXP.GNFS.ZS",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+                    "unidad": "%",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2025
+                }
+              },
+              {
+                "texto": "el 31 %",
+                "valor": 31.44,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.EXP.GNFS.ZS",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+                    "unidad": "%",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2025
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "VECINOS FRENTE A FRENTE",
+              "dice": "serie"
+            },
+            "mascota": {
+              "pose": "sorpresa",
+              "bocadillo": "¿El que no firmó vende igual?",
+              "dice": "menos."
+            }
+          },
+          {
+            "tipo": "reenganche",
+            "texto": "Mientras el barril estuvo caro, el petróleo tapaba la diferencia entre los dos. Lo que pasó cuando se abarató puede pesar tanto como el tratado.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "Hasta aquí",
+              "items": [
+                {
+                  "icono": "🛢️",
+                  "texto": "Barril caro",
+                  "marca": "si",
+                  "dice": "caro,"
+                },
+                {
+                  "icono": "📉",
+                  "texto": "¿Y cuando bajó?",
+                  "dice": "abarató"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titulo": "2014: cuando el petróleo dejó de tapar",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "texto": "Hay un detalle que hace a Ecuador muy distinto de Perú. Desde el año 2000, su moneda es el dólar de Estados Unidos. Esa historia la conté en el video de Ecuador y el dólar. No puede devaluar ni imprimir billetes. Los dólares le entran por lo que exporta, y una de las grandes entradas era el petróleo.",
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Malecon 2000 Guayaquil",
+              "alternativas": [
+                "Guayaquil Malecon",
+                "Guayaquil Ecuador skyline"
+              ],
+              "pie": "Malecón de Guayaquil, Ecuador",
+              "sangrado": true
+            },
+            "rotulo": {
+              "texto": "MONEDA: EL DÓLAR",
+              "dice": "imprimir"
+            }
+          },
+          {
+            "tipo": "dato",
+            "texto": "El dólar le dio a Ecuador precios quietos. Entre 2015 y 2025, sus precios al consumidor subieron en promedio un 1,3 % al año. Los de Perú subieron un 3,5 %. Ese es un punto para Ecuador, aunque en esos años su economía también estuvo frenada, y eso ayuda a que los precios no suban.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Inflación, 2015-2025",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FP.CPI.TOTL.ZG",
+                "paises": [
+                  "ECU",
+                  "PER"
+                ],
+                "etiqueta": "Inflación (% anual, precios al consumidor)",
+                "unidad": "%",
+                "desde": 2015,
+                "hasta": 2025
+              },
+              "destacar": {
+                "pais": "ECU"
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 1
+              },
+              "dice": "quietos."
+            },
+            "cifras": [
+              {
+                "texto": "un 1,3 %",
+                "valor": 1.26,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FP.CPI.TOTL.ZG",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "etiqueta": "Inflación (% anual, precios al consumidor)",
+                    "unidad": "%",
+                    "desde": 2015,
+                    "hasta": 2025
+                  },
+                  "operacion": "promedio",
+                  "pais": "ECU"
+                }
+              },
+              {
+                "texto": "un 3,5 %",
+                "valor": 3.48,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FP.CPI.TOTL.ZG",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "etiqueta": "Inflación (% anual, precios al consumidor)",
+                    "unidad": "%",
+                    "desde": 2015,
+                    "hasta": 2025
+                  },
+                  "operacion": "promedio",
+                  "pais": "PER"
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "dato",
+            "fuenteEnVoz": true,
+            "texto": "Son datos del Banco Mundial. En 2014, lo que dejaba el petróleo era el 11 % de la economía ecuatoriana. Dos años después, poco más del 3 %. El barril se abarató, y esa entrada de dólares se encogió.",
+            "grafico": {
+              "tipo": "area",
+              "titulo": "Ecuador: lo que deja el petróleo, 2010-2021",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PETR.RT.ZS",
+                "paises": [
+                  "ECU"
+                ],
+                "etiqueta": "Rentas del petróleo (% del PIB)",
+                "unidad": "%",
+                "desde": 2010,
+                "hasta": 2021
+              },
+              "destacar": {
+                "pais": "ECU",
+                "anio": 2016
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "Banco"
+            },
+            "cifras": [
+              {
+                "texto": "el 11 %",
+                "valor": 11.08,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PETR.RT.ZS",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "etiqueta": "Rentas del petróleo (% del PIB)",
+                    "unidad": "%",
+                    "desde": 2000,
+                    "hasta": 2021
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2014
+                }
+              },
+              {
+                "texto": "poco más del 3 %",
+                "valor": 3.26,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PETR.RT.ZS",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "etiqueta": "Rentas del petróleo (% del PIB)",
+                    "unidad": "%",
+                    "desde": 2000,
+                    "hasta": 2021
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2016
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "DE 11 % A 3 %",
+              "dice": "3"
+            }
+          },
+          {
+            "tipo": "dato",
+            "texto": "Y esto pasó con lo que produce cada persona. De 2014 a 2025, el ecuatoriano casi no se movió: creció menos del 2 % en once años. El peruano, casi un 13 %.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Producción por persona, 2014-2025",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$",
+                "desde": 2014,
+                "hasta": 2025
+              },
+              "destacar": {
+                "pais": "PER",
+                "anio": 2025
+              },
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "persona."
+            },
+            "visual": {
+              "tipo": "mapa",
+              "destacar": [
+                "PER",
+                "ECU"
+              ],
+              "viaje": {
+                "desde": "ECU",
+                "hasta": "PER",
+                "dice": "peruano,"
+              }
+            },
+            "disposicion": "dividido",
+            "cifras": [
+              {
+                "texto": "menos del 2 %",
+                "valor": 1.81,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                    "unidad": "US$",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "variacion",
+                  "pais": "ECU",
+                  "anio": 2014,
+                  "anioB": 2025
+                }
+              },
+              {
+                "texto": "casi un 13 %",
+                "valor": 12.89,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                    "unidad": "US$",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "variacion",
+                  "pais": "PER",
+                  "anio": 2014,
+                  "anioB": 2025
+                }
+              }
+            ],
+            "sellos": [
+              {
+                "texto": "+13 %",
+                "pais": "PER",
+                "animo": "feliz",
+                "dice": "13"
+              }
+            ]
+          },
+          {
+            "tipo": "relato",
+            "texto": "Hubo también un portazo. Ecuador vendía a Estados Unidos sin arancel gracias a la ley de preferencias andinas, un permiso temporal. En junio de 2013, en plena disputa por el caso Snowden, su gobierno renunció a ella. Perú no dependía de ese permiso: tenía su tratado.",
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Ecuador rose farm",
+              "alternativas": [
+                "Ecuador flower plantation",
+                "Cayambe roses Ecuador"
+              ],
+              "pie": "Cultivo de flores en Ecuador",
+              "sangrado": true
+            },
+            "rotulo": {
+              "texto": "SIN PERMISO DESDE 2013",
+              "dice": "2013,"
+            }
+          },
+          {
+            "tipo": "giro",
+            "texto": "Pero Perú también vio caer lo que dejaba su minería: de casi un 13 % de la economía en 2007 a poco más del 3 % en 2015. Aun así, entre 2014 y 2019, lo que produce cada peruano creció casi un 9 %. Lo de cada ecuatoriano cayó.",
+            "grafico": {
+              "tipo": "area",
+              "titulo": "Perú: lo que deja la minería (% de la economía)",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.MINR.RT.ZS",
+                "paises": [
+                  "PER"
+                ],
+                "etiqueta": "Rentas de los minerales (% del PIB)",
+                "unidad": "%",
+                "desde": 2000,
+                "hasta": 2021
+              },
+              "destacar": {
+                "pais": "PER",
+                "anio": 2015
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "caer"
+            },
+            "cifras": [
+              {
+                "texto": "casi un 13 %",
+                "valor": 12.61,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.MINR.RT.ZS",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Rentas de los minerales (% del PIB)",
+                    "unidad": "%",
+                    "desde": 2000,
+                    "hasta": 2021
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2007
+                }
+              },
+              {
+                "texto": "poco más del 3 %",
+                "valor": 3.24,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.MINR.RT.ZS",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Rentas de los minerales (% del PIB)",
+                    "unidad": "%",
+                    "desde": 2000,
+                    "hasta": 2021
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2015
+                }
+              },
+              {
+                "texto": "casi un 9 %",
+                "valor": 8.56,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                    "unidad": "US$",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "variacion",
+                  "pais": "PER",
+                  "anio": 2014,
+                  "anioB": 2019
+                }
+              },
+              {
+                "texto": "cayó",
+                "valor": -1.38,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                    "unidad": "US$",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "variacion",
+                  "pais": "ECU",
+                  "anio": 2014,
+                  "anioB": 2019
+                },
+                "tolerancia": 0.25
+              }
+            ],
+            "mascota": {
+              "pose": "sorpresa",
+              "bocadillo": "¿Y Perú cómo aguantó?",
+              "dice": "cayó."
+            }
+          },
+          {
+            "tipo": "reenganche",
+            "texto": "Producir más no siempre es vivir mejor. Y en esa cuenta, Ecuador tiene algo que mostrar.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "La pregunta de la casa",
+              "items": [
+                {
+                  "icono": "🏭",
+                  "texto": "Producir más",
+                  "dice": "Producir"
+                },
+                {
+                  "icono": "🏠",
+                  "texto": "¿Vivir mejor?",
+                  "dice": "mejor."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titulo": "Perú y Ecuador hoy: ¿quién vive mejor?",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "fuenteEnVoz": true,
+            "texto": "Para ver quién vive mejor, miro cuatro cosas con datos del Banco Mundial. Cuánto consume cada familia. Cuánta gente es pobre. Qué tan repartido está el ingreso. Y cuántos buscan trabajo sin encontrarlo.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "Cuatro preguntas",
+              "items": [
+                {
+                  "icono": "🛒",
+                  "texto": "Consumo",
+                  "dice": "consume"
+                },
+                {
+                  "icono": "🧺",
+                  "texto": "Pobreza",
+                  "dice": "pobre."
+                },
+                {
+                  "icono": "⚖️",
+                  "texto": "Reparto del ingreso",
+                  "dice": "repartido"
+                },
+                {
+                  "icono": "👷",
+                  "texto": "Desempleo",
+                  "dice": "encontrarlo."
+                }
+              ]
+            }
+          },
+          {
+            "tipo": "dato",
+            "texto": "Empiezo por el consumo de los hogares por persona, en dólares de 2015. En 2006, el ecuatoriano consumía unos tres mil dólares al año. El peruano, unos dos mil quinientos. En 2025 es al revés: unos cuatro mil seiscientos contra unos tres mil novecientos.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Consumo por persona, 2000-2025",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NE.CON.PRVT.PC.KD",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "etiqueta": "Consumo de los hogares por persona (US$ constantes de 2015)",
+                "unidad": "US$",
+                "desde": 2000,
+                "hasta": 2025
+              },
+              "destacar": {
+                "pais": "PER"
+              },
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "consumo"
+            },
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Mercado de Surquillo Lima",
+              "alternativas": [
+                "Mercado Central de Lima",
+                "Lima market Peru"
+              ],
+              "pie": "Mercado en Lima, Perú"
+            },
+            "disposicion": "dividido",
+            "cifras": [
+              {
+                "texto": "unos tres mil dólares al año",
+                "valor": 2986,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.CON.PRVT.PC.KD",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Consumo de los hogares por persona (US$ constantes de 2015)",
+                    "unidad": "US$",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2006
+                }
+              },
+              {
+                "texto": "unos dos mil quinientos",
+                "valor": 2492,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.CON.PRVT.PC.KD",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Consumo de los hogares por persona (US$ constantes de 2015)",
+                    "unidad": "US$",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2006
+                }
+              },
+              {
+                "texto": "unos cuatro mil seiscientos",
+                "valor": 4566,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.CON.PRVT.PC.KD",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Consumo de los hogares por persona (US$ constantes de 2015)",
+                    "unidad": "US$",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2025
+                }
+              },
+              {
+                "texto": "unos tres mil novecientos",
+                "valor": 3950,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.CON.PRVT.PC.KD",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Consumo de los hogares por persona (US$ constantes de 2015)",
+                    "unidad": "US$",
+                    "desde": 2000,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2025
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "giro",
+            "texto": "Y aquí gana Ecuador. Con la línea de pobreza de 8,30 dólares al día, corregidos por lo que cuestan las cosas, en 2024 era pobre el 33 % de los ecuatorianos. En Perú, el 36 %. Perú bajó más desde 2006, pero sigue con más pobres.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Pobreza con 8,30 dólares al día",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SI.POV.UMIC",
+                "paises": [
+                  "ECU",
+                  "PER"
+                ],
+                "etiqueta": "Pobreza con US$ 8,30 al día (PPA 2021)",
+                "unidad": "% de la población",
+                "desde": 2006,
+                "hasta": 2025
+              },
+              "destacar": {
+                "pais": "ECU",
+                "anio": 2024
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "Ecuador."
+            },
+            "cifras": [
+              {
+                "texto": "el 33 %",
+                "valor": 32.6,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SI.POV.UMIC",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "etiqueta": "Pobreza con US$ 8,30 al día (PPA 2021)",
+                    "unidad": "% de la población",
+                    "desde": 2006,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2024
+                }
+              },
+              {
+                "texto": "el 36 %",
+                "valor": 36.2,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SI.POV.UMIC",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "etiqueta": "Pobreza con US$ 8,30 al día (PPA 2021)",
+                    "unidad": "% de la población",
+                    "desde": 2006,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2024
+                }
+              }
+            ],
+            "sellos": [
+              {
+                "texto": "33 %",
+                "pais": "ECU",
+                "animo": "feliz",
+                "dice": "36"
+              }
+            ],
+            "mascota": {
+              "pose": "piensa",
+              "bocadillo": "¿Produce menos y tiene menos pobres?",
+              "dice": "pobres."
+            }
+          },
+          {
+            "tipo": "dato",
+            "texto": "El reparto lo gana Perú. El índice de Gini, donde cero es que todos ganan lo mismo, da 40 en Perú y 45 en Ecuador, en 2024.",
+            "grafico": {
+              "tipo": "comparacion",
+              "titulo": "2024: qué tan repartido está el ingreso",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SI.POV.GINI",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "etiqueta": "Índice de Gini (0 = igualdad total)",
+                "unidad": "índice",
+                "desde": 2024,
+                "hasta": 2024
+              },
+              "destacar": {
+                "pais": "PER"
+              },
+              "formato": {
+                "decimales": 0
+              },
+              "dice": "reparto"
+            },
+            "cifras": [
+              {
+                "texto": "da 40",
+                "valor": 40.1,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SI.POV.GINI",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Índice de Gini (0 = igualdad total)",
+                    "unidad": "índice",
+                    "desde": 2024,
+                    "hasta": 2024
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2024
+                }
+              },
+              {
+                "texto": "45 en Ecuador",
+                "valor": 45.2,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SI.POV.GINI",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "etiqueta": "Índice de Gini (0 = igualdad total)",
+                    "unidad": "índice",
+                    "desde": 2024,
+                    "hasta": 2024
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2024
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "dato",
+            "texto": "En desempleo, la ventaja vuelve a Ecuador. Con estimaciones de la Organización Internacional del Trabajo, en 2025 no encontraba trabajo el 3,3 % de los ecuatorianos que trabajan o buscan trabajo. En Perú llegaba al 5,1 %.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Desempleo, 2015-2025",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SL.UEM.TOTL.ZS",
+                "paises": [
+                  "ECU",
+                  "PER"
+                ],
+                "etiqueta": "Desempleo (% de la fuerza laboral, estimación OIT)",
+                "unidad": "%",
+                "desde": 2015,
+                "hasta": 2025
+              },
+              "destacar": {
+                "pais": "ECU",
+                "anio": 2025
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 1
+              },
+              "dice": "desempleo,"
+            },
+            "cifras": [
+              {
+                "texto": "el 3,3 %",
+                "valor": 3.31,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SL.UEM.TOTL.ZS",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "etiqueta": "Desempleo (% de la fuerza laboral, estimación OIT)",
+                    "unidad": "%",
+                    "desde": 2015,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2025
+                }
+              },
+              {
+                "texto": "al 5,1 %",
+                "valor": 5.12,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SL.UEM.TOTL.ZS",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "etiqueta": "Desempleo (% de la fuerza laboral, estimación OIT)",
+                    "unidad": "%",
+                    "desde": 2015,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2025
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "relato",
+            "texto": "Y la historia no terminó en 2006. En marzo de 2026, Ecuador firmó en Washington un acuerdo de comercio recíproco con Estados Unidos. En diciembre, la Corte Constitucional declaró inconstitucionales diez de sus cláusulas: hay que renegociarlas antes de que pase a la Asamblea. Todavía no rige.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "Ecuador, veinte años después",
+              "items": [
+                {
+                  "icono": "📝",
+                  "texto": "Firma: marzo de 2026",
+                  "marca": "si",
+                  "dice": "firmó"
+                },
+                {
+                  "icono": "⚖️",
+                  "texto": "Corte: diez cláusulas",
+                  "marca": "no",
+                  "dice": "cláusulas:"
+                },
+                {
+                  "icono": "⏳",
+                  "texto": "Aún no rige",
+                  "marca": "no",
+                  "dice": "rige."
+                }
+              ]
+            },
+            "rotulo": {
+              "texto": "MARZO DE 2026",
+              "dice": "2026,"
+            }
+          },
+          {
+            "tipo": "significado",
+            "texto": "Para alguien en Lima, en Quito o en Guayaquil, esto no es una receta. El tratado no hizo rico a Perú por sí solo: Perú ya crecía más antes de que rigiera, y los metales lo ayudaron. Ecuador no se quedó atrás solo por no firmar: le pesó la caída del petróleo, en una economía que no puede mover su moneda. Lo que sí muestran los datos es que hoy el peruano produce y consume más. Y que el ecuatoriano vive con menos pobreza y menos desempleo. Cada uno ganó casillas distintas.",
+            "visual": {
+              "tipo": "mapa",
+              "destacar": [
+                "PER",
+                "ECU"
+              ],
+              "zoom": 3.2,
+              "etiquetas": [
+                {
+                  "texto": "Lima",
+                  "en": [
+                    -77.03,
+                    -12.05
+                  ]
+                },
+                {
+                  "texto": "Quito",
+                  "en": [
+                    -78.47,
+                    -0.18
+                  ]
+                },
+                {
+                  "texto": "Guayaquil",
+                  "en": [
+                    -79.89,
+                    -2.19
+                  ]
+                }
+              ]
+            },
+            "rotulo": {
+              "texto": "CASILLAS DISTINTAS",
+              "dice": "distintas."
+            }
+          },
+          {
+            "tipo": "reenganche",
+            "texto": "Falta una cifra. Es la que más separa a los dos vecinos desde 2009."
+          }
+        ]
+      }
+    ],
+    "numeroQueNadieMira": {
+      "texto": "El número que nadie mira es este: menos del 1 %. Es lo que entró en promedio cada año a Ecuador como inversión extranjera directa desde 2009, medido contra su economía. Antes, entre 2000 y 2008, era casi el 1,6 %. Perú, desde que rige su tratado, recibió más del 3,5 % al año. El tratado no lo explica todo: en Ecuador ya había caído en 2006 y 2007, y también pesan los metales y las leyes de cada país. Mi lectura: quien llega a construir una mina o una fábrica mira las reglas a veinte años, y Perú las firmó.",
+      "grafico": {
+        "tipo": "lineas",
+        "titulo": "Inversión extranjera que llega (% de la economía)",
+        "datos": {
+          "fuente": "wdi",
+          "indicador": "BX.KLT.DINV.WD.GD.ZS",
+          "paises": [
+            "PER",
+            "ECU"
+          ],
+          "etiqueta": "Inversión extranjera directa, entradas netas (% del PIB)",
+          "unidad": "%",
+          "desde": 2000,
+          "hasta": 2025
+        },
+        "destacar": {
+          "pais": "ECU"
+        },
+        "anotaciones": [
+          {
+            "anio": 2009,
+            "texto": "2009: rige el tratado de Perú",
+            "dice": "2009,"
+          },
+          {
+            "anio": 2012,
+            "texto": "Perú: más de 7 %",
+            "dice": "3,5"
+          }
+        ],
+        "formato": {
+          "sufijo": " %",
+          "decimales": 1
+        },
+        "dice": "este:"
+      },
+      "cifras": [
+        {
+          "texto": "menos del 1 %",
+          "valor": 0.77,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "BX.KLT.DINV.WD.GD.ZS",
+              "paises": [
+                "PER",
+                "ECU"
+              ],
+              "etiqueta": "Inversión extranjera directa, entradas netas (% del PIB)",
+              "unidad": "%",
+              "desde": 2009,
+              "hasta": 2025
+            },
+            "operacion": "promedio",
+            "pais": "ECU"
+          }
+        },
+        {
+          "texto": "casi el 1,6 %",
+          "valor": 1.58,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "BX.KLT.DINV.WD.GD.ZS",
+              "paises": [
+                "PER",
+                "ECU"
+              ],
+              "etiqueta": "Inversión extranjera directa, entradas netas (% del PIB)",
+              "unidad": "%",
+              "desde": 2000,
+              "hasta": 2008
+            },
+            "operacion": "promedio",
+            "pais": "ECU"
+          }
+        },
+        {
+          "texto": "más del 3,5 %",
+          "valor": 3.61,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "BX.KLT.DINV.WD.GD.ZS",
+              "paises": [
+                "PER",
+                "ECU"
+              ],
+              "etiqueta": "Inversión extranjera directa, entradas netas (% del PIB)",
+              "unidad": "%",
+              "desde": 2009,
+              "hasta": 2025
+            },
+            "operacion": "promedio",
+            "pais": "PER"
+          }
+        }
+      ]
+    },
+    "remate": "Perú amarró sus reglas a un tratado. Ecuador amarró su moneda al dólar.",
+    "siguiente": "Y si te quedó la duda del dólar: Ecuador adoptó el dólar y Perú no. ¿Quién ganó? Ese largo ya está en el canal.",
+    "miniatura": {
+      "texto": "CON TLC · SIN TLC"
+    },
+    "fuentes": [
+      {
+        "texto": "OMPI (WIPO Lex) y MINCETUR: Acuerdo de Promoción Comercial Perú-EE. UU. (firmado el 12-IV-2006; vigente desde el 1-II-2009, DS 009-2009-MINCETUR)",
+        "url": "https://www.wipo.int/wipolex/es/treaties/details/425"
+      },
+      {
+        "texto": "MINCETUR: informe de la 1.ª ronda del TLC andino con EE. UU., Cartagena, 18 y 19-V-2004",
+        "url": "https://acuerdoscomerciales.gob.pe/en_vigencia/EEUU/Documentos/docs/1_CARTAGENA_Informe_Consolidado.pdf"
+      },
+      {
+        "texto": "USTR: Estados Unidos y Perú firman el Acuerdo de Promoción Comercial (12-IV-2006)",
+        "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/archives/2006/april/united-states-and-peru-sign-trade-promotion"
+      },
+      {
+        "texto": "MercoPress (17-V-2006): la Casa Blanca frena la negociación con Ecuador tras la caducidad del contrato de Occidental",
+        "url": "https://en.mercopress.com/2006/05/17/white-house-says-ecuador-trade-talks-stall"
+      },
+      {
+        "texto": "El Universo (27-VI-2013): Ecuador renuncia unilateralmente al ATPDEA",
+        "url": "https://www.eluniverso.com/noticias/2013/06/27/nota/1083461/ecuador-renuncia-unilateralmente-atpdea-eeuu/"
+      },
+      {
+        "texto": "USTR (III-2026): firma del Acuerdo de Comercio Recíproco Estados Unidos y Ecuador",
+        "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/march/ambassador-greer-signs-united-states-ecuador-agreement-reciprocal-trade"
+      },
+      {
+        "texto": "El Comercio (XII-2026): la Corte Constitucional declara parcialmente inconstitucional el acuerdo con EE. UU.",
+        "url": "https://www.elcomercio.com/actualidad/politica/corte-constitucional-declara-parcialmente-inconstitucional-acuerdo-comercial-entre-ecuador-estados-unidos/"
+      },
+      {
+        "texto": "Banco Mundial, WDI (CC BY 4.0): NY.GDP.PCAP.KD, NE.CON.PRVT.PC.KD, BX.KLT.DINV.WD.GD.ZS, NE.EXP.GNFS.ZS",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD"
+      },
+      {
+        "texto": "Banco Mundial, WDI (CC BY 4.0): TX.VAL.MMTL.ZS.UN, NY.GDP.PETR.RT.ZS, NY.GDP.MINR.RT.ZS",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS"
+      },
+      {
+        "texto": "Banco Mundial, WDI (CC BY 4.0): SI.POV.UMIC, SI.POV.GINI, SL.UEM.TOTL.ZS (estimación OIT)",
+        "url": "https://data.worldbank.org/indicator/SI.POV.UMIC"
+      }
+    ]
+  }
+}

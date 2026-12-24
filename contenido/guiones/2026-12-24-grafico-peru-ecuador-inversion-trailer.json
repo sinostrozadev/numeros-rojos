@@ -1,0 +1,299 @@
+{
+ "plantilla": "grafico",
+ "id": "pendiente-grafico-peru-ecuador-inversion-trailer",
+ "titulo": "¿Por qué Perú atrae más inversión que Ecuador?",
+ "descripcion": "Video completo: mañana jueves 31 de diciembre en el canal, a las 17:00 de Lima (19:00 en Chile).\n\n¿Por qué las empresas extranjeras ponen mucho más dinero en Perú que en Ecuador?\nEn 2008, la inversión extranjera directa que llegó a Perú sumó el 5,7 % de su economía; la que llegó a Ecuador, el 1,7 %, su techo de 2005 a 2025. La brecha ya estaba abierta cuando el acuerdo de Perú con Washington empezó a regir, en febrero de 2009. Y ese mismo 2008, Ecuador exportaba una parte mayor de lo que producía: 40 % contra 30 % (en dólares, Perú vendía más). En 2025, medida contra el tamaño de cada economía, la distancia sigue (3,1 % contra 1,0 % del PIB). Qué pesó y qué no, en el video largo.\n\nFuentes:\n- Banco Mundial, WDI (CC BY 4.0): BX.KLT.DINV.WD.GD.ZS (inversión extranjera directa, entradas netas, % del PIB) y NE.EXP.GNFS.ZS (exportaciones de bienes y servicios, % del PIB) https://data.worldbank.org\n- MINCETUR: Acuerdo de Promoción Comercial Perú y EE. UU., firmado el 12-04-2006, vigente desde el 01-02-2009 (Decreto Supremo 009-2009-MINCETUR) https://www.acuerdoscomerciales.gob.pe\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+ "hashtags": [
+  "#shorts",
+  "#peru",
+  "#ecuador",
+  "#inversion",
+  "#economia"
+ ],
+ "props": {
+  "id": "pendiente-grafico-peru-ecuador-inversion-trailer",
+  "gancho": {
+   "texto": "En 2008, Perú atraía más del triple de inversión extranjera que Ecuador. Y su tratado con Estados Unidos aún no regía.",
+   "rotulo": "MÁS DEL TRIPLE",
+   "cifras": [
+    {
+     "texto": "más del triple",
+     "valor": 3.32,
+     "calculo": {
+      "datos": {
+       "fuente": "wdi",
+       "indicador": "BX.KLT.DINV.WD.GD.ZS",
+       "paises": [
+        "PER",
+        "ECU"
+       ],
+       "etiqueta": "Inversión extranjera directa, entradas netas (% del PIB)",
+       "unidad": "%",
+       "desde": 2000,
+       "hasta": 2025
+      },
+      "operacion": "razon",
+      "pais": "PER",
+      "paisB": "ECU",
+      "anio": 2008
+     }
+    }
+   ]
+  },
+  "grafico": {
+   "tipo": "lineas",
+   "titulo": "Inversión extranjera por cada 100 US$ producidos",
+   "datos": {
+    "fuente": "wdi",
+    "indicador": "BX.KLT.DINV.WD.GD.ZS",
+    "paises": [
+     "PER",
+     "ECU"
+    ],
+    "etiqueta": "Inversión extranjera directa, entradas netas (% del PIB)",
+    "unidad": "%",
+    "desde": 2000,
+    "hasta": 2025
+   },
+   "destacar": {
+    "pais": "PER",
+    "anio": 2008
+   },
+   "anotaciones": [
+    {
+     "anio": 2008,
+     "texto": "2008: 5,7 contra 1,7"
+    },
+    {
+     "anio": 2009,
+     "texto": "Feb. 2009: entra en vigor"
+    }
+   ],
+   "formato": {
+    "sufijo": " %",
+    "decimales": 1
+   },
+   "dice": "En"
+  },
+  "escenas": [
+   {
+    "tipo": "dato",
+    "fuenteEnVoz": true,
+    "usaGraficoPrincipal": true,
+    "texto": "Datos del Banco Mundial: en Perú entraban casi seis dólares de esa inversión por cada cien que producía el país. En Ecuador, menos de dos.",
+    "cifras": [
+     {
+      "texto": "casi seis dólares",
+      "valor": 5.74,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "BX.KLT.DINV.WD.GD.ZS",
+        "paises": [
+         "PER",
+         "ECU"
+        ],
+        "etiqueta": "Inversión extranjera directa, entradas netas (% del PIB)",
+        "unidad": "%",
+        "desde": 2000,
+        "hasta": 2025
+       },
+       "operacion": "valor",
+       "pais": "PER",
+       "anio": 2008
+      }
+     },
+     {
+      "texto": "menos de dos",
+      "valor": 1.73,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "BX.KLT.DINV.WD.GD.ZS",
+        "paises": [
+         "PER",
+         "ECU"
+        ],
+        "etiqueta": "Inversión extranjera directa, entradas netas (% del PIB)",
+        "unidad": "%",
+        "desde": 2000,
+        "hasta": 2025
+       },
+       "operacion": "valor",
+       "pais": "ECU",
+       "anio": 2008
+      }
+     }
+    ],
+    "rotulo": {
+     "texto": "PERÚ 5,7 · ECUADOR 1,7",
+     "dice": "seis"
+    }
+   },
+   {
+    "tipo": "giro",
+    "texto": "Lo raro: Ecuador vendía al mundo una parte mayor de lo que producía. Cuatro de cada diez dólares de su economía; Perú, tres.",
+    "grafico": {
+     "tipo": "comparacion",
+     "titulo": "2008: exportaciones (% del PIB)",
+     "datos": {
+      "fuente": "wdi",
+      "indicador": "NE.EXP.GNFS.ZS",
+      "paises": [
+       "ECU",
+       "PER"
+      ],
+      "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+      "unidad": "%",
+      "desde": 2008,
+      "hasta": 2008
+     },
+     "destacar": {
+      "pais": "ECU"
+     },
+     "formato": {
+      "sufijo": " %",
+      "decimales": 0
+     },
+     "dice": "raro:"
+    },
+    "cifras": [
+     {
+      "texto": "Cuatro de cada diez dólares",
+      "valor": 40.28,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NE.EXP.GNFS.ZS",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+        "unidad": "%",
+        "desde": 2008,
+        "hasta": 2008
+       },
+       "operacion": "valor",
+       "pais": "ECU",
+       "anio": 2008
+      }
+     },
+     {
+      "texto": "Perú, tres",
+      "valor": 29.73,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NE.EXP.GNFS.ZS",
+        "paises": [
+         "ECU",
+         "PER"
+        ],
+        "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+        "unidad": "%",
+        "desde": 2008,
+        "hasta": 2008
+       },
+       "operacion": "valor",
+       "pais": "PER",
+       "anio": 2008
+      }
+     }
+    ],
+    "rotulo": {
+     "texto": "ECUADOR 4 · PERÚ 3 DE 10",
+     "dice": "producía."
+    }
+   },
+   {
+    "tipo": "dato",
+    "texto": "Desde 2005, Ecuador nunca llegó a dos. En 2025, por cada dólar de su economía, Perú recibió casi el triple.",
+    "grafico": {
+     "tipo": "barras",
+     "titulo": "2025: inversión de empresas extranjeras (% del PIB)",
+     "datos": {
+      "fuente": "wdi",
+      "indicador": "BX.KLT.DINV.WD.GD.ZS",
+      "paises": [
+       "PER",
+       "ECU"
+      ],
+      "etiqueta": "Inversión extranjera directa, entradas netas (% del PIB)",
+      "unidad": "%",
+      "desde": 2025,
+      "hasta": 2025
+     },
+     "destacar": {
+      "pais": "PER"
+     },
+     "formato": {
+      "sufijo": " %",
+      "decimales": 1
+     },
+     "dice": "2025,"
+    },
+    "cifras": [
+     {
+      "texto": "nunca llegó a dos",
+      "valor": 1.73,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "BX.KLT.DINV.WD.GD.ZS",
+        "paises": [
+         "PER",
+         "ECU"
+        ],
+        "etiqueta": "Inversión extranjera directa, entradas netas (% del PIB)",
+        "unidad": "%",
+        "desde": 2005,
+        "hasta": 2025
+       },
+       "operacion": "maximo",
+       "pais": "ECU"
+      }
+     },
+     {
+      "texto": "casi el triple",
+      "valor": 2.99,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "BX.KLT.DINV.WD.GD.ZS",
+        "paises": [
+         "PER",
+         "ECU"
+        ],
+        "etiqueta": "Inversión extranjera directa, entradas netas (% del PIB)",
+        "unidad": "%",
+        "desde": 2000,
+        "hasta": 2025
+       },
+       "operacion": "razon",
+       "pais": "PER",
+       "paisB": "ECU",
+       "anio": 2025
+      }
+     }
+    ],
+    "rotulo": {
+     "texto": "2025: TRIPLE, EN PROPORCIÓN",
+     "dice": "triple."
+    }
+   }
+  ],
+  "remate": "¿Por qué el dinero eligió a Perú? Mañana en el largo: cinco de la tarde en Lima, siete en Chile.",
+  "fuentes": [
+   {
+    "texto": "Banco Mundial, WDI: inversión extranjera directa (BX.KLT.DINV.WD.GD.ZS) y exportaciones (NE.EXP.GNFS.ZS), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS"
+   },
+   {
+    "texto": "MINCETUR: Acuerdo de Promoción Comercial Perú y EE. UU. (firmado el 12-IV-2006, vigente desde el 1-II-2009, DS 009-2009-MINCETUR)",
+    "url": "https://www.acuerdoscomerciales.gob.pe"
+   }
+  ],
+  "enlaceLargo": "pendiente-tesis-peru-ecuador-tlc"
+ }
+}

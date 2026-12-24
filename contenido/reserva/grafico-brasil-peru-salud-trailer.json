@@ -1,0 +1,212 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-brasil-peru-salud-trailer",
+  "titulo": "Brasil gasta más en salud. ¿Por qué Perú vive más?",
+  "descripcion": "Video completo: el domingo 3 de enero en el canal, a las 17:00 de Lima (19:00 en Chile y en Brasilia).\n\n¿Vive más el país que gasta más en salud? En 2023, Brasil gastó unos 1.010 dólares por persona en salud y Perú unos 446 (dólares corrientes, sin corregir por precios). En 2024, el peruano espera vivir casi dos años más; entre 2019 y 2021, con la pandemia, Perú perdió casi cinco. Por qué pasa eso, con el SUS brasileño y el sistema peruano frente a frente, está en el video largo.\n\nFuentes:\n- Banco Mundial, WDI (CC BY 4.0): SH.XPD.CHEX.PC.CD, SP.DYN.LE00.IN https://data.worldbank.org\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es consejo médico ni asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#brasil",
+    "#peru",
+    "#salud",
+    "#economia"
+  ],
+  "props": {
+    "id": "pendiente-grafico-brasil-peru-salud-trailer",
+    "gancho": {
+      "texto": "Brasil gasta en la salud de cada persona más del doble que Perú. Adivina quién vive más.",
+      "rotulo": "MÁS DEL DOBLE",
+      "cifras": [
+        {
+          "texto": "más del doble",
+          "valor": 2.27,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "SH.XPD.CHEX.PC.CD",
+              "paises": [
+                "BRA",
+                "PER"
+              ],
+              "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+              "unidad": "US$",
+              "desde": 2023,
+              "hasta": 2023
+            },
+            "operacion": "razon",
+            "pais": "BRA",
+            "paisB": "PER",
+            "anio": 2023
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "comparacion",
+      "titulo": "Gasto en salud por persona, 2023",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "SH.XPD.CHEX.PC.CD",
+        "paises": [
+          "BRA",
+          "PER"
+        ],
+        "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+        "unidad": "US$",
+        "desde": 2023,
+        "hasta": 2023
+      },
+      "destacar": {
+        "pais": "BRA"
+      },
+      "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+      },
+      "dice": "Brasil"
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Mil diez dólares al año por cada brasileño. Cuatrocientos cuarenta y seis por cada peruano. Son cifras del Banco Mundial para 2023.",
+        "usaGraficoPrincipal": true,
+        "fuenteEnVoz": true,
+        "cifras": [
+          {
+            "texto": "Mil diez dólares",
+            "valor": 1009.8,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SH.XPD.CHEX.PC.CD",
+                "paises": [
+                  "BRA",
+                  "PER"
+                ],
+                "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+                "unidad": "US$",
+                "desde": 2023,
+                "hasta": 2023
+              },
+              "operacion": "valor",
+              "pais": "BRA",
+              "anio": 2023
+            }
+          },
+          {
+            "texto": "Cuatrocientos cuarenta y seis",
+            "valor": 445.5,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SH.XPD.CHEX.PC.CD",
+                "paises": [
+                  "BRA",
+                  "PER"
+                ],
+                "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+                "unidad": "US$",
+                "desde": 2023,
+                "hasta": 2023
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 2023
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "1.010 CONTRA 446",
+          "dice": "peruano."
+        }
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y el que vive más es el peruano: en 2024, casi dos años por encima. Aunque entre 2019 y 2021, con la pandemia, Perú perdió casi cinco.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Años de vida esperados al nacer",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "SP.DYN.LE00.IN",
+            "paises": [
+              "PER",
+              "BRA"
+            ],
+            "etiqueta": "Esperanza de vida al nacer (años)",
+            "unidad": "años",
+            "desde": 2015,
+            "hasta": 2024
+          },
+          "destacar": {
+            "pais": "PER",
+            "anio": 2021
+          },
+          "formato": {
+            "sufijo": " años",
+            "decimales": 0
+          },
+          "dice": "vive"
+        },
+        "cifras": [
+          {
+            "texto": "casi dos años por encima",
+            "valor": 1.92,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SP.DYN.LE00.IN",
+                "paises": [
+                  "PER",
+                  "BRA"
+                ],
+                "etiqueta": "Esperanza de vida al nacer (años)",
+                "unidad": "años",
+                "desde": 2015,
+                "hasta": 2024
+              },
+              "operacion": "diferencia",
+              "pais": "PER",
+              "paisB": "BRA",
+              "anio": 2024
+            }
+          },
+          {
+            "texto": "perdió casi cinco",
+            "valor": -4.68,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SP.DYN.LE00.IN",
+                "paises": [
+                  "PER",
+                  "BRA"
+                ],
+                "etiqueta": "Esperanza de vida al nacer (años)",
+                "unidad": "años",
+                "desde": 2015,
+                "hasta": 2024
+              },
+              "operacion": "diferencia",
+              "pais": "PER",
+              "anio": 2019,
+              "anioB": 2021
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "PERÚ VIVE MÁS",
+          "dice": "peruano:"
+        }
+      }
+    ],
+    "remate": "¿Por qué el que gasta menos vive más? Lo explico el domingo, a las cinco de la tarde de Perú.",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, WDI: gasto corriente en salud por persona (SH.XPD.CHEX.PC.CD) y esperanza de vida (SP.DYN.LE00.IN), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=BR-PE"
+      }
+    ],
+    "enlaceLargo": "pendiente-tesis-brasil-peru-salud"
+  },
+  "nota_reserva": "Ronda 2: 4,0 con B7 (título y descripción calcados del largo). Título ya cambiado; falta reescribir la línea 2 de la descripción y una ronda nueva. No se produce así."
+}

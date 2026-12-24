@@ -1,0 +1,316 @@
+{
+ "plantilla": "grafico",
+ "id": "pendiente-grafico-brasil-peru-bebes-trailer",
+ "titulo": "Perú perdía más bebés que Brasil. ¿Qué cambió?",
+ "descripcion": "Video completo: el domingo 3 de enero en el canal, a las 17:00 de Lima (19:00 en Chile).\n\n¿Cómo pasó Perú de perder más bebés que Brasil a perder menos?\nEn 1990, por cada mil nacidos vivos morían 60 bebés antes del año en Perú y unos 52 en Brasil. Desde 2016 la tasa peruana queda bajo la brasileña en todos los años con dato, también en la pandemia; la estimación de 2024 es 11 frente a 12,3. El gasto va al revés: por cada brasileño se gastaron en salud unos 1.010 dólares corrientes en 2023; por cada peruano, unos 446. Este Short deja abierta la pregunta de qué más pesa además del dinero: eso está en el video largo.\n\nFuentes:\n- Banco Mundial, WDI (CC BY 4.0): SP.DYN.IMRT.IN, SH.XPD.CHEX.PC.CD https://data.worldbank.org\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es consejo médico ni asesoría financiera: el video describe lo que muestran los datos.",
+ "hashtags": [
+  "#shorts",
+  "#peru",
+  "#brasil",
+  "#salud",
+  "#datos"
+ ],
+ "props": {
+  "id": "pendiente-grafico-brasil-peru-bebes-trailer",
+  "gancho": {
+   "texto": "Perú gasta en salud menos de la mitad que Brasil, y mueren menos bebés.",
+   "rotulo": "MENOS DE LA MITAD",
+   "cifras": [
+    {
+     "texto": "menos de la mitad",
+     "valor": 0.44,
+     "calculo": {
+      "datos": {
+       "fuente": "wdi",
+       "indicador": "SH.XPD.CHEX.PC.CD",
+       "paises": [
+        "BRA",
+        "PER"
+       ],
+       "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+       "unidad": "US$",
+       "desde": 2023,
+       "hasta": 2023
+      },
+      "operacion": "razon",
+      "pais": "PER",
+      "anio": 2023,
+      "paisB": "BRA"
+     }
+    }
+   ]
+  },
+  "grafico": {
+   "tipo": "lineas",
+   "titulo": "Muertes en el primer año, por cada mil nacidos",
+   "datos": {
+    "fuente": "wdi",
+    "indicador": "SP.DYN.IMRT.IN",
+    "paises": [
+     "PER",
+     "BRA"
+    ],
+    "etiqueta": "Mortalidad infantil (por mil nacidos vivos)",
+    "unidad": "por mil nacidos",
+    "desde": 1990,
+    "hasta": 2024
+   },
+   "destacar": {
+    "pais": "PER",
+    "anio": 2024
+   },
+   "anotaciones": [
+    {
+     "anio": 1990,
+     "texto": "Perú 60 · Brasil 52"
+    },
+    {
+     "anio": 2016,
+     "texto": "Se cruzan"
+    }
+   ],
+   "formato": {
+    "decimales": 0
+   },
+   "dice": "Perú"
+  },
+  "escenas": [
+   {
+    "tipo": "dato",
+    "texto": "Según el Banco Mundial, en 1990 morían en Perú sesenta de cada mil bebés en su primer año. En Brasil, unos cincuenta y dos.",
+    "usaGraficoPrincipal": true,
+    "fuenteEnVoz": true,
+    "cifras": [
+     {
+      "texto": "sesenta de cada mil bebés",
+      "valor": 60.0,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SP.DYN.IMRT.IN",
+        "paises": [
+         "PER",
+         "BRA"
+        ],
+        "etiqueta": "Mortalidad infantil (por mil nacidos vivos)",
+        "unidad": "por mil nacidos",
+        "desde": 1990,
+        "hasta": 2024
+       },
+       "operacion": "valor",
+       "pais": "PER",
+       "anio": 1990
+      }
+     },
+     {
+      "texto": "unos cincuenta y dos",
+      "valor": 51.9,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SP.DYN.IMRT.IN",
+        "paises": [
+         "PER",
+         "BRA"
+        ],
+        "etiqueta": "Mortalidad infantil (por mil nacidos vivos)",
+        "unidad": "por mil nacidos",
+        "desde": 1990,
+        "hasta": 2024
+       },
+       "operacion": "valor",
+       "pais": "BRA",
+       "anio": 1990
+      }
+     }
+    ],
+    "rotulo": {
+     "texto": "1990: PERÚ PARTE ATRÁS",
+     "dice": "sesenta"
+    }
+   },
+   {
+    "tipo": "giro",
+    "texto": "En 2016, Perú pasa por debajo y ahí se queda, también en la pandemia. En 2024: once contra algo más de doce.",
+    "grafico": {
+     "tipo": "lineas",
+     "titulo": "El cruce, por cada mil nacidos",
+     "datos": {
+      "fuente": "wdi",
+      "indicador": "SP.DYN.IMRT.IN",
+      "paises": [
+       "PER",
+       "BRA"
+      ],
+      "etiqueta": "Mortalidad infantil (por mil nacidos vivos)",
+      "unidad": "por mil nacidos",
+      "desde": 2010,
+      "hasta": 2024
+     },
+     "destacar": {
+      "pais": "PER",
+      "anio": 2016
+     },
+     "formato": {
+      "decimales": 1
+     },
+     "dice": "Perú"
+    },
+    "cifras": [
+     {
+      "texto": "Perú pasa por debajo",
+      "valor": 0.92,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SP.DYN.IMRT.IN",
+        "paises": [
+         "PER",
+         "BRA"
+        ],
+        "etiqueta": "Mortalidad infantil (por mil nacidos vivos)",
+        "unidad": "por mil nacidos",
+        "desde": 2010,
+        "hasta": 2024
+       },
+       "operacion": "razon",
+       "pais": "PER",
+       "anio": 2016,
+       "paisB": "BRA"
+      }
+     },
+     {
+      "texto": "once",
+      "valor": 11.0,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SP.DYN.IMRT.IN",
+        "paises": [
+         "PER",
+         "BRA"
+        ],
+        "etiqueta": "Mortalidad infantil (por mil nacidos vivos)",
+        "unidad": "por mil nacidos",
+        "desde": 2010,
+        "hasta": 2024
+       },
+       "operacion": "valor",
+       "pais": "PER",
+       "anio": 2024
+      }
+     },
+     {
+      "texto": "algo más de doce",
+      "valor": 12.3,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SP.DYN.IMRT.IN",
+        "paises": [
+         "PER",
+         "BRA"
+        ],
+        "etiqueta": "Mortalidad infantil (por mil nacidos vivos)",
+        "unidad": "por mil nacidos",
+        "desde": 2010,
+        "hasta": 2024
+       },
+       "operacion": "valor",
+       "pais": "BRA",
+       "anio": 2024
+      }
+     }
+    ],
+    "rotulo": {
+     "texto": "2016: SE CRUZAN",
+     "dice": "queda,"
+    }
+   },
+   {
+    "tipo": "dato",
+    "texto": "El dinero va al revés. En 2023, Brasil gastó en salud unos mil diez dólares corrientes por persona. Perú, unos cuatrocientos cuarenta y seis.",
+    "grafico": {
+     "tipo": "comparacion",
+     "titulo": "Gasto en salud por persona, 2023",
+     "datos": {
+      "fuente": "wdi",
+      "indicador": "SH.XPD.CHEX.PC.CD",
+      "paises": [
+       "BRA",
+       "PER"
+      ],
+      "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+      "unidad": "US$",
+      "desde": 2023,
+      "hasta": 2023
+     },
+     "destacar": {
+      "pais": "BRA"
+     },
+     "formato": {
+      "prefijo": "US$ ",
+      "decimales": 0
+     },
+     "dice": "dinero"
+    },
+    "cifras": [
+     {
+      "texto": "unos mil diez dólares",
+      "valor": 1009.8,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SH.XPD.CHEX.PC.CD",
+        "paises": [
+         "BRA",
+         "PER"
+        ],
+        "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+        "unidad": "US$",
+        "desde": 2023,
+        "hasta": 2023
+       },
+       "operacion": "valor",
+       "pais": "BRA",
+       "anio": 2023
+      }
+     },
+     {
+      "texto": "unos cuatrocientos cuarenta y seis",
+      "valor": 445.5,
+      "calculo": {
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SH.XPD.CHEX.PC.CD",
+        "paises": [
+         "BRA",
+         "PER"
+        ],
+        "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+        "unidad": "US$",
+        "desde": 2023,
+        "hasta": 2023
+       },
+       "operacion": "valor",
+       "pais": "PER",
+       "anio": 2023
+      }
+     }
+    ],
+    "rotulo": {
+     "texto": "1.010 CONTRA 446",
+     "dice": "cuarenta"
+    }
+   }
+  ],
+  "remate": "¿El dinero lo explica todo? El domingo, en el video largo: cinco de la tarde en Lima, siete en Chile.",
+  "fuentes": [
+   {
+    "texto": "Banco Mundial, WDI: mortalidad infantil (SP.DYN.IMRT.IN) y gasto corriente en salud por persona (SH.XPD.CHEX.PC.CD), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=PE-BR"
+   }
+  ],
+  "enlaceLargo": "pendiente-tesis-brasil-peru-salud"
+ }
+}

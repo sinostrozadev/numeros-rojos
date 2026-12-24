@@ -1,0 +1,47 @@
+{
+  "id": "pendiente-grafico-brasil-peru-salud-trailer",
+  "canal": "numeros-rojos",
+  "titulo": "Brasil gasta el doble que Perú en salud. ¿Vive más?",
+  "ronda": 2,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-24",
+  "promedio": 4.0,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 5,
+    "ritmo_visual": 4,
+    "giro": 4,
+    "cierre": 3,
+    "parecido_ecomonos": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": false,
+    "nota": "Re-corridos: verificar-cifras 'TODAS LAS CIFRAS CUADRAN' (5/5, desvío máx. 0,1 %); --revisar 'sin problemas'. B4: solo WDI CC BY 4.0. B5: sin consejo ni bando; el remate deja la causa abierta. Verdad = 5: la falla de la ronda 1 está corregida ('entre 2019 y 2021, con la pandemia, Perú perdió casi cinco' = 71,60 − 76,28 = −4,68 con la operación 2019→2021 en voz y descripción); 2023 Brasil 1.009,8 / Perú 445,5 US$ corrientes; 2024 Perú 77,9 − Brasil 76,0 = +1,92 (WDI caché 2026-11-25; The Global Economy 77,94 y 76,02). Horario: 03-01-2027 es domingo; 19:00 Chile (UTC−3) = 17:00 Lima (UTC−5) = 19:00 Brasilia; sin 'hoy' ni 'mañana'; título sin '¿Quién ganó?'. 'El doble' en el título con 2,27×: exacto como piso (redondea hacia abajo, no exagera; el video dice 'más del doble' y lo cumple). B7 FALLA por el empaque, no por la voz: la voz es 100 % nueva frente al largo (ninguna frase coincide) y enlaceLargo = pendiente-tesis-brasil-peru-salud, pero el título del Short ('Brasil gasta el doble que Perú en salud. ¿Vive más?') es el del largo ('Brasil gasta el doble en salud que Perú. ¿Quién vive más?') con dos palabras movidas: GUION §10 prohíbe 'repetir ni parafrasear un título usado' y §4/§4c-A.4 piden texto 100 % nuevo frente al largo. La ronda 1 lo propuso advirtiendo 'evitar el calco exacto del título del largo' y el resultado es casi calco. Además mide 51 c (tope §10b: 50). La línea 2 de la descripción también parafrasea la del largo ('En 2024, un peruano espera vivir casi dos años más que un brasileño. En la pandemia fue al revés: entre 2019 y 2021, Perú perdió casi cinco años…'). Arreglo de una línea; tras él, el guion aprueba (promedio 4,0, ninguno < 3, Verdad 5)."
+  },
+  "aprobado": false,
+  "cambios": [
+    "OBLIGATORIO (B7 + §10b ≤ 50 c). Título distinto del largo. Propuesta: 'Brasil gasta más en salud. ¿Por qué Perú vive más?' (50 c, molde 3 paradoja; la respuesta queda para el largo). Alternativa: 'Perú gasta menos en salud que Brasil. ¿Vive menos?' (50 c).",
+    "OBLIGATORIO (B7, descripción). Reescribir la línea 'En 2024, el peruano espera vivir casi dos años más; entre 2019 y 2021, con la pandemia, Perú perdió casi cinco.' para que no calque la del largo, p. ej.: 'Con menos de la mitad del gasto, Perú le saca casi dos años de vida a Brasil en 2024. La pandemia lo dio vuelta por un tiempo: entre 2019 y 2021 Perú perdió casi cinco años de esperanza de vida.' (mismas cifras ya verificadas: 0,44×, +1,92, −4,68; añadir 'años de esperanza de vida' también aclara la unidad).",
+    "Recomendado (cierre, 81 % de la audiencia es de Chile). remate: 'a las cinco de la tarde de Perú' deja al chileno haciendo la conversión. Propuesta: '¿Por qué el que gasta menos vive más? Lo explico el domingo en el video largo.' (la hora por país ya está en la línea 1 de la descripción) o 'el domingo, a las siete en Chile y cinco en Perú' si cabe en el tiempo.",
+    "Recomendado (claridad). giro: 'Perú perdió casi cinco' sin unidad; 'casi cinco años' cuesta una palabra y quita la duda (cifras[1].texto puede quedar igual o pasar a 'perdió casi cinco años').",
+    "Nota de riesgo, no bloquea: el IBGE da 76,6 años para Brasil en 2024 (brecha ~1,3, no ~1,9). El Short cita al Banco Mundial y cuadra con su serie; si un comentario lo señala, la respuesta es 'serie WDI, otra metodología que la tabla del IBGE'."
+  ],
+  "fuentes_abiertas": [
+    "contenido/guiones/2026-12-24-grafico-brasil-peru-salud-trailer.json y contenido/guiones/2026-12-24-tesis-brasil-peru-salud.json (comparación de título, descripción y voz para B7)",
+    "salida/revisiones/guiones/grafico-brasil-peru-salud-trailer.json (ronda 1)",
+    "contenido/verificaciones/brasil-peru-salud.md",
+    "contenido/datos/wdi/SP.DYN.LE00.IN.json y contenido/datos/wdi/SH.XPD.CHEX.PC.CD.json (caché 2026-11-25) vía scripts/verificar-cifras.mts",
+    "https://www.theglobaleconomy.com/Peru/Life_expectancy/ (Perú 2024: 77,94; fragmento de búsqueda)",
+    "https://www.theglobaleconomy.com/Brazil/Life_expectancy/ (Brasil 2024: 76,02; fragmento de búsqueda)",
+    "https://hia.paho.org/pt/node/127 (OPS: Perú 2024 77,9 años; fragmento de búsqueda)",
+    "https://agenciadenoticias.ibge.gov.br/en/agencia-news/45291-life-expectancy-reaches-76-6-years-in.html (IBGE: Brasil 2024 76,6 años, serie nacional distinta)",
+    "fred.stlouisfed.org y theglobaleconomy.com no resuelven desde esta sesión (fuera de los dominios permitidos): solo fragmentos de WebSearch"
+  ]
+}

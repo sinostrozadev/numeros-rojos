@@ -1,0 +1,56 @@
+{
+  "id": "tesis-peru-ecuador-tlc",
+  "canal": "numeros-rojos",
+  "titulo": "Perú firmó con Estados Unidos y Ecuador no. ¿Quién ganó?",
+  "ronda": 1,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-24",
+  "promedio": 4.25,
+  "puntajes": {
+    "gancho": 5,
+    "claridad": 4,
+    "verdad": 3,
+    "ritmo_visual": 5,
+    "giro": 5,
+    "pedido_suscripcion": 3,
+    "cierre": 5,
+    "parecido_ecomonos": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "B1, B2, B3 y B6 pasan por máquina (verificar-cifras: TODAS LAS CIFRAS CUADRAN, 40; --revisar: sin problemas; re-corridos por este revisor). B4: solo WDI y fuentes oficiales o prensa para hechos. B5: la causalidad va con matiz ('no lo explica todo', 'Mi lectura'), sin consejo ni bando. B7 no aplica al largo. Pero Verdad = 3, y eso basta para rechazar: (1) el título y la miniatura dicen que Ecuador 'no firmó', cuando Ecuador SÍ firmó con EE. UU. el 13-03-2026 (USTR, El Comercio, Bloomberg). Es exacto solo si se lee como 'en 2006', y el título no lo dice; (2) c1 e3 dice 'Dos días después' (17-05), pero AP/NBC cuenta que la Casa Blanca rompió la negociación el martes 16-05-2006, un día después de la caducidad del 15-05 (lunes); el 17 es la fecha de las notas de MercoPress y la BBC; (3) c4 e6 dice solo 'le falta pasar por la Asamblea Nacional', y omite que en diciembre de 2026 la Corte Constitucional declaró inconstitucionales en parte unas diez cláusulas (dictamen 1-26-TI/26A, 5 votos contra 4, fechado el 10-12 o el 16-12 según la fuente) que hay que renegociar antes de la Asamblea. Ninguno de los tres es difícil de arreglar."
+  },
+  "aprobado": false,
+  "cambios": [
+    "OBLIGATORIO (título, verdad): 'Perú firmó con Estados Unidos y Ecuador no. ¿Quién ganó?' promete algo que el cap. 4 desmiente: Ecuador firmó un acuerdo con EE. UU. el 13-03-2026. Un ecuatoriano lo va a corregir en los comentarios y tendrá razón. Propuesta: 'Perú tiene TLC con EE. UU. y Ecuador no. ¿Quién ganó?' (53 c; exacto hoy: el acuerdo de Ecuador no es un TLC y no rige). Alternativa: 'Perú firmó con EE. UU. en 2006 y Ecuador no. ¿Quién ganó?' (57 c). Se puede conservar '¿Quién ganó?': es el único de los 5 títulos de la semana del 28-12 que lo usa. Hacer el mismo cambio en el título del Short anticipo ('Perú firmó con EE. UU. y Ecuador no. ¿A quién le fue mejor?'), en capitulos[0].titulo ('Perú firmó con EE. UU. y Ecuador se quedó afuera', sirve si se le agrega 'en 2006') y en la descripción si hace falta.",
+    "OBLIGATORIO (miniatura): miniatura.texto 'FIRMÓ · NO FIRMÓ' tiene el mismo problema. Propuesta: 'CON TLC · SIN TLC'.",
+    "OBLIGATORIO (c1 e3, capitulos[0].escenas[2], verdad): 'Dos días después, Washington suspende la negociación.' → 'Al día siguiente, Washington suspende la negociación.' (AP/NBC: el gobierno de Bush lo anunció el martes 16-05-2006; la caducidad fue el lunes 15-05). Para no depender del día exacto también sirve: 'Esa misma semana, Washington suspende la negociación.' Corregir también la fila 8 del informe de verificación.",
+    "OBLIGATORIO (c4 e6, capitulos[3].escenas[5], verdad por omisión): 'A fines de 2026 todavía no rige: le falta pasar por la Asamblea Nacional.' → 'A fines de 2026 todavía no rige: en diciembre, la Corte Constitucional pidió cambiar unas diez cláusulas, y después tendrá que aprobarlo la Asamblea Nacional.' Ajustar items[1] de iconos a 'Corte: cambiar cláusulas' o dejar 'Aún no rige'. En la descripción, cambiar 'pendiente de la Asamblea Nacional' por 'observado por la Corte Constitucional en diciembre de 2026; pendiente de la Asamblea Nacional'.",
+    "RECOMENDADO (c2 e5, capitulos[1].escenas[4], pedido de suscripción, sube de 3 a 5): '...así comparo a los vecinos andinos en esta serie... Si quieres ver el próximo par, suscríbete.' sirve en cualquier video y no dice a quién le toca. Propuesta: 'Firmar no fue exportar más. En esta serie pongo a dos países con decisiones opuestas frente a los datos, y el próximo par es Brasil y Perú: uno gasta el doble en salud. Si quieres ver quién vive más, suscríbete.' (ojo: queda en ~35 palabras de pedido; recortar si pasa el tope).",
+    "RECOMENDADO (c4 e5, capitulos[3].escenas[4], claridad, §9 nombrar bien el indicador): 'no encontraba trabajo el 3,3 % de los ecuatorianos que lo buscaban' está mal dicho: la tasa es sobre la fuerza laboral, no sobre los que buscan (estos serían el 100 % de los desempleados). → 'no encontraba trabajo el 3,3 % de los ecuatorianos que trabajan o buscan trabajo. En Perú, el 5,1 %.'",
+    "SUGERIDO (numeroQueNadieMira): la inversión que llega a Ecuador ya había caído en 2006 y 2007 (0,6 % y 0,4 % del PIB en la caché WDI), antes de que rigiera el tratado de Perú. La frase 'El tratado no lo explica todo' lo cubre, pero agregar 'y en Ecuador ya había caído desde 2006' haría el matiz exacto y quitaría la objeción obvia."
+  ],
+  "fuentes_abiertas": [
+    "https://www.nbcnews.com/news/amp/wbna12823121",
+    "https://www.industryweek.com/finance/software-systems/article/21938474/us-suspends-free-trade-talks-with-ecuador",
+    "https://en.mercopress.com/2006/05/17/white-house-says-ecuador-trade-talks-stall",
+    "https://en.mercopress.com/2006/05/14/us-ecuador-free-trade-agreement-frozen",
+    "https://www.citizenstrade.org/ctc/wp-content/uploads/2011/05/bbc_ecuadoroilmove_05172006.pdf",
+    "https://www.eluniverso.com/noticias/2013/06/27/nota/1083461/ecuador-renuncia-unilateralmente-atpdea-eeuu/",
+    "https://radio.uchile.cl/2013/06/27/ecuador-renuncia-a-preferencias-arancelarias-de-eeuu-por-el-caso-snowden/",
+    "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/march/ambassador-greer-signs-united-states-ecuador-agreement-reciprocal-trade",
+    "https://www.elcomercio.com/actualidad/negocios/ecuador-estados-unidos-firman-acuerdo-comercial-reciproco-reducir-aranceles/",
+    "https://www.bloomberg.com/news/articles/2026-03-13/trump-administration-finalizes-ecuador-trade-deal-to-cut-tariffs",
+    "https://www.vistazo.com/politica/2026-10-16-corte-determina-acuerdo-comercial-ecuador-ee-uu-aprobacion-asamblea-MF11278589",
+    "https://www.elcomercio.com/actualidad/politica/corte-constitucional-declara-parcialmente-inconstitucional-acuerdo-comercial-entre-ecuador-estados-unidos/",
+    "https://www.primicias.ec/economia/corte-constitucional-dictamen-acuerdo-comercio-reciproco-estados-unidos-139612/",
+    "https://www.extra.ec/noticia/ecuador/acuerdo-comercial-ecuador-estados-unidos-debe-cambiar-dictamen-corte-171525.html",
+    "https://www.wipo.int/wipolex/es/treaties/details/425"
+  ]
+}

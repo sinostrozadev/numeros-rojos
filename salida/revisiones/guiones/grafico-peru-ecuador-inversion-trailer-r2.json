@@ -1,0 +1,44 @@
+{
+  "id": "pendiente-grafico-peru-ecuador-inversion-trailer",
+  "canal": "numeros-rojos",
+  "titulo": "¿Por qué Perú atrae más inversión que Ecuador?",
+  "ronda": 2,
+  "revisor": "opus (contexto limpio, independiente de la ronda 1)",
+  "fecha": "2026-12-24",
+  "promedio": 4.14,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 5,
+    "ritmo_visual": 4,
+    "giro": 4,
+    "cierre": 4,
+    "parecido_ecomonos": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "Re-corridos: verificar-cifras 'TODAS LAS CIFRAS CUADRAN' (7); --revisar 'sin problemas'. Título 46 c, sin '¿Quién ganó?'. Recalculado desde la caché WDI (IED 05-11-2026; PIB en US$ para montos): IED neta % PIB 2008 Perú 5,74 / Ecuador 1,73 (razón 3,32; en dólares 6.924 M contra 1.057 M, 6,5 veces, así que 'más del triple' vale en los dos sentidos); 2025 Perú 3,09 / Ecuador 1,04 (2,99; en dólares 10.353 M contra 1.349 M, por eso el ancla 'por cada dólar de su economía' es necesaria y ya está); máximo de Ecuador 2005 a 2025 = 1,73 en 2008 (2004: 2,38, 'desde 2005' exacto); exportaciones % PIB 2008 Ecuador 40,3 / Perú 29,7 ('cuatro de cada diez / tres' exacto; en dólares Perú 35.840 M contra 24.624 M, y la voz ya no dice 'más' a secas). Cambios de r1 comprobados: giro en proporción (voz y rótulo 'ECUADOR 4 · PERÚ 3 DE 10'), escena 3 anclada, título del gráfico con unidad en el frame 0 ('por cada 100 US$ producidos'), escena 1 reescrita (ya no imita la frase del largo sobre el petróleo). La descripción no trae montos en dólares como se declaró, solo '(en dólares, Perú vendía más)': es exacto y basta. Descripción: 5,7 / 1,7 / techo 2005 a 2025 / 40 contra 30 / 3,1 contra 1,0, todo cuadra. Fechas: APC adoptado el 12-04-2006, en vigor el 01-02-2009 por DS 009-2009-MINCETUR (comprobado en web: texto del DS en gob.pe y ficha WIPO Lex); 31-12-2026 es jueves y 30-12-2026 miércoles; 19:00 Chile (UTC-3, horario de verano) = 17:00 Lima; 'mañana' en voz y descripción, ningún 'hoy'. Nada sobre Ecuador y EE. UU. hoy (el 'su tratado' del gancho es el de Perú). B7: 4-gramas contra todo el texto del largo solo coinciden en 'datos del Banco Mundial'; 3-gramas sueltos de función ('de su economía', 'febrero de 2009', 'vendía al mundo' en otro contexto). Causalidad matizada (el gancho subraya que la brecha precede al tratado; el remate es pregunta). Observaciones menores, no bloquean: (1) 'Desde 2005, Ecuador nunca llegó a dos' llega justo después del giro de exportaciones ('cuatro de cada diez'), así que 'dos' puede leerse como 'dos de diez'; el título del gráfico de la escena dice 'inversión', pero ese gráfico es de barras 2025 y no muestra la serie 2005 a 2025 que sustenta la frase. (2) El 'lo raro' del giro no es una contradicción lógica fuerte (2008 es el pico del petróleo para Ecuador), aunque es cierto y abre bien la pregunta del largo. (3) Rótulo del giro de 6 tokens, por encima del ideal de 4 de §4b."
+  },
+  "aprobado": true,
+  "cambios": [
+    "Opcional (claridad): en la escena 3 decir 'Desde 2005, Ecuador nunca llegó a dos dólares de inversión por cada cien' o similar, para que 'dos' no se lea como 'dos de cada diez' de exportaciones; o usar el gráfico de líneas 2000 a 2025 en esa frase antes de las barras de 2025.",
+    "Opcional: actualizar la línea de 'Anticipo inversión' en contenido/verificaciones/peru-ecuador-tlc.md si se declara que la descripción lleva montos en dólares: hoy solo dice '(en dólares, Perú vendía más)'."
+  ],
+  "fuentes_abiertas": [
+    "contenido/datos/wdi/BX.KLT.DINV.WD.GD.ZS.json (caché del 05-11-2026; PER y ECU 2000 a 2025)",
+    "contenido/datos/wdi/NE.EXP.GNFS.ZS.json (PER y ECU 2008, 2025)",
+    "contenido/datos/wdi/NY.GDP.MKTP.CD.json (para pasar IED y exportaciones a dólares)",
+    "contenido/guiones/2026-12-24-tesis-peru-ecuador-tlc.json (comparado por 3 y 4-gramas)",
+    "contenido/verificaciones/peru-ecuador-tlc.md, sección 'Anticipo inversión'",
+    "salida/revisiones/guiones/grafico-peru-ecuador-inversion-trailer.json (ronda 1)",
+    "docs/CRITERIOS-GUION.md; docs/GUION.md §4, §4b, §4c-A, §9, §10",
+    "https://cdn.www.gob.pe/uploads/document/file/38717/Imagen.aspx (DS 009-2009-MINCETUR: vigencia desde el 01-02-2009)",
+    "https://www.wipo.int/wipolex/es/treaties/textdetails/12638 (adoptado el 12-04-2006, en vigor el 01-02-2009)"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "pendiente-grafico-peru-ecuador-inversion-trailer",
+  "canal": "numeros-rojos",
+  "titulo": "¿Por qué Perú atrae más inversión que Ecuador?",
+  "ronda": 1,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-24",
+  "promedio": 3.86,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 3,
+    "verdad": 4,
+    "ritmo_visual": 4,
+    "giro": 4,
+    "cierre": 4,
+    "parecido_ecomonos": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "Re-corridos: verificar-cifras 'TODAS LAS CIFRAS CUADRAN' (7 cifras); --revisar 'sin problemas'; título 46 c, sin '¿Quién ganó?'. Recalculado a mano desde la caché WDI (consultada el 05-11-2026): IED neta % PIB 2008 Perú 5,74 / Ecuador 1,73 (razón 3,32); 2025 Perú 3,09 / Ecuador 1,04 (2,99); máximo de Ecuador 2005-2025 = 1,73 en 2008 (en 2004 tenía 2,38, por eso 'desde 2005' es exacto); exportaciones % PIB 2008 Ecuador 40,3 / Perú 29,7. Fechas: APC firmado el 12-04-2006, vigente el 01-02-2009 (el gancho 'aún no regía' en 2008 es exacto); 31-12-2026 es jueves; 17:00 Lima = 19:00 Chile; 'mañana' en voz y descripción, ningún 'hoy'. El Short no afirma nada de Ecuador y EE. UU. en 2026: sin choque con el acuerdo de comercio recíproco de marzo de 2026. B7 cumple: 4-gramas contra todo el JSON del largo (título, 4 títulos de capítulo, indice, descripción, escenas) solo coinciden en fuentes, avisos legales y 'datos del Banco Mundial'; el largo usa promedios 2000-2008 / desde 2009 y exportaciones de 2025, el Short años sueltos y exportaciones de 2008. Eco estructural menor: 'equivalía a casi ... En X, a menos de ...' imita una frase del largo sobre el petróleo (otros hechos, no bloquea). FALLA DE VERDAD (Verdad 4, no aprueba): 'Ecuador vendía más al mundo' es falso en dólares. Con NY.GDP.MKTP.CD x NE.EXP.GNFS.ZS de la caché, en 2008 Perú exportó unos 35.800 millones de dólares y Ecuador unos 24.600 millones: Perú vendía más al mundo. Lo que es cierto es la proporción (40 % contra 30 % de cada economía), que la frase siguiente dice, pero la afirmación de apertura del giro queda dicha y rotulada en absoluto ('ECUADOR EXPORTABA MÁS'). Es el error de §9 'por persona vs país'. Riesgo menor de la misma familia: 'En 2025, Perú recibió casi el triple' sin marco de proporción; en dólares Perú recibió unas 7,6 veces lo de Ecuador (10.300 contra 1.360 millones), así que 'casi el triple' sólo vale en % del PIB. El gancho 'más del triple' sí vale en ambos sentidos (en dólares, unas 6,5 veces en 2008). Causalidad: bien matizada (el gancho subraya que la brecha es anterior al tratado; el remate es pregunta)."
+  },
+  "aprobado": false,
+  "cambios": [
+    "Giro: reemplazar 'Ecuador vendía más al mundo' por una frase en proporción (p. ej. 'Ecuador vendía al mundo una parte mayor de lo que producía') y el rótulo 'ECUADOR EXPORTABA MÁS' por uno relativo (p. ej. 'ECUADOR 4 · PERÚ 3 DE CADA 10'). En dólares, en 2008 Perú exportó unos 35.800 millones y Ecuador unos 24.600 millones.",
+    "Escena 3: anclar 'casi el triple' a la proporción (p. ej. 'En 2025, por cada dólar de su economía, Perú recibió casi el triple'); en dólares la razón es de unas 7,6 veces. Igual en el rótulo '2025: CASI EL TRIPLE' si cabe.",
+    "Opcional (claridad): la primera mención de la unidad llega recién en la escena 1; si se puede, que el gráfico del frame 0 o el rótulo del gancho ya diga 'de su economía'.",
+    "Opcional (B7, menor): cambiar la construcción 'equivalía a casi ... En Ecuador, a menos de dos', que repite la forma de una frase del largo sobre el petróleo.",
+    "Tras los cambios, re-correr verificar-cifras, --revisar y preparar-grafico (la duración puede subir unos segundos; sigue holgada bajo 55 s), y actualizar la tabla de 'Anticipo inversión' en contenido/verificaciones/peru-ecuador-tlc.md, que hoy dice que el Short 'solo dice que exportaba más en proporción'."
+  ],
+  "fuentes_abiertas": [
+    "contenido/datos/wdi/BX.KLT.DINV.WD.GD.ZS.json (caché del 05-11-2026; PER y ECU 1995-2025)",
+    "contenido/datos/wdi/NE.EXP.GNFS.ZS.json (caché del 05-11-2026; PER y ECU 1995-2025)",
+    "contenido/datos/wdi/NY.GDP.MKTP.CD.json (caché del 15-12-2026; para pasar exportaciones e IED a dólares)",
+    "contenido/guiones/2026-12-24-tesis-peru-ecuador-tlc.json (título, capítulos, indice, descripción y escenas, comparados por 3 y 4-gramas)",
+    "contenido/verificaciones/peru-ecuador-tlc.md, sección 'Anticipo inversión' (fechas del APC: 12-04-2006 y 01-02-2009, DS 009-2009-MINCETUR)",
+    "salida/revisiones/guiones/grafico-peru-ecuador-tlc-trailer-r2.json (antecedente B7)",
+    "docs/CRITERIOS-GUION.md; docs/GUION.md §4, §4b, §4c-A, §9, §10",
+    "Sin red: no se abrió data.worldbank.org ni acuerdoscomerciales.gob.pe; las fechas del APC se aceptan por el informe de verificación y coinciden con lo conocido (vigencia 01-02-2009)."
+  ]
+}

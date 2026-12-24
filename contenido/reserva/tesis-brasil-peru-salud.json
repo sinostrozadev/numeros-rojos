@@ -1,0 +1,2352 @@
+{
+ "plantilla": "tesis",
+ "id": "pendiente-tesis-brasil-peru-salud",
+ "titulo": "Brasil gasta el doble en salud que Perú. ¿Quién vive más?",
+ "descripcion": "¿Vive más quien gasta más en salud? Brasil gasta más del doble por persona que Perú, y los años de vida no siguen al dinero.\n\nDesde la Constitución brasileña del 5 de octubre de 1988 («La salud es derecho de todos y deber del Estado») y el SUS de 1990, hasta el sistema peruano repartido entre EsSalud, el SIS, las sanidades y las clínicas. En 2023, Brasil gastó unos 1.010 dólares por persona en salud y Perú unos 446 (dólares corrientes, al tipo de cambio de cada año: no corrigen por precios). En 2024, un peruano espera vivir casi dos años más que un brasileño. En la pandemia fue al revés: entre 2019 y 2021, Perú perdió casi cinco años de esperanza de vida y Brasil casi tres.\nLos datos no separan cuánto pesa el sistema de salud y cuánto pesan el agua, las vacunas, la dieta, la desigualdad o la violencia.\n\nFuentes:\n- Banco Mundial, WDI (CC BY 4.0): SH.XPD.CHEX.PC.CD, SP.DYN.LE00.IN, SP.DYN.IMRT.IN, NY.GDP.PCAP.CD, SP.POP.TOTL, PA.NUS.FCRF, SI.POV.GINI, SI.POV.UMIC https://data.worldbank.org\n- Constitución de Brasil (1988), art. 196 https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm\n- Ley 8.080 del 19 de septiembre de 1990 (SUS) https://www.planalto.gov.br/ccivil_03/leis/l8080.htm\n- Cámara de Diputados de Brasil, discurso de Ulysses Guimarães (5-X-1988) https://www2.camara.leg.br/atividade-legislativa/plenario/discursos/escrevendohistoria/centenario-deputado-ulysses-guimaraes/discurso-de-05101988\n- Perú, Decreto de Urgencia 017-2019 (SIS para todo residente sin seguro) https://www.gob.pe/institucion/sis/pages/8970-afiliarte-al-sis-para-todos\n- Revisión de muertes por COVID-19 del 31 de mayo de 2021: Andina https://andina.pe/agencia/noticia-pcm-numero-fallecidos-covid19-el-peru-supera-los-180000-847351.aspx y CNN en Español https://cnnespanol.cnn.com/2021/05/31/peru-muertes-covid-19-revision-orix\n\nVoz sintetizada. Guion, gráficos y montaje propios a partir de datos abiertos; fotos de Wikimedia Commons con su crédito abajo.\nNo es consejo médico ni asesoría financiera: el video describe lo que muestran los datos.",
+ "hashtags": [
+  "#brasil",
+  "#peru",
+  "#salud",
+  "#economia",
+  "#datos"
+ ],
+ "props": {
+  "id": "pendiente-tesis-brasil-peru-salud",
+  "cabecera": "BRASIL Y PERÚ · SALUD Y AÑOS DE VIDA",
+  "gancho": {
+   "texto": "Brasilia, 5 de octubre de 1988. En el Congreso, el diputado Ulysses Guimarães levanta en alto la nueva Constitución. Uno de sus artículos dice: «La salud es derecho de todos y deber del Estado». Treinta y cinco años después, Brasil gasta en salud más del doble por persona que su vecino, Perú. ¿Quién vive más?",
+   "rotulo": "BRASILIA, OCTUBRE DE 1988",
+   "visuales": [
+    {
+     "tipo": "foto",
+     "busqueda": "Congresso Nacional Brasília",
+     "alternativas": [
+      "National Congress of Brazil Brasilia",
+      "Congresso Nacional Brasilia Niemeyer"
+     ],
+     "pie": "Congreso Nacional, Brasilia",
+     "sangrado": true
+    },
+    {
+     "tipo": "mapa",
+     "destacar": [
+      "BRA",
+      "PER"
+     ],
+     "zoom": 3,
+     "centro": [
+      -62,
+      -10
+     ],
+     "etiquetas": [
+      {
+       "texto": "Brasilia",
+       "en": [
+        -47.88,
+        -15.79
+       ]
+      },
+      {
+       "texto": "Lima",
+       "en": [
+        -77.03,
+        -12.05
+       ]
+      }
+     ],
+     "dice": "Treinta"
+    }
+   ],
+   "cifras": [
+    {
+     "texto": "más del doble",
+     "valor": 2.27,
+     "calculo": {
+      "datos": {
+       "fuente": "wdi",
+       "indicador": "SH.XPD.CHEX.PC.CD",
+       "paises": [
+        "BRA",
+        "PER"
+       ],
+       "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+       "unidad": "US$",
+       "desde": 2023,
+       "hasta": 2023
+      },
+      "operacion": "razon",
+      "pais": "BRA",
+      "paisB": "PER",
+      "anio": 2023
+     }
+    }
+   ]
+  },
+  "promesa": "La respuesta fácil es: el que gasta más. Los datos no la confirman. Tampoco premian al que gasta menos. Desde 1990, la ventaja cambió de manos varias veces, y la pandemia le dio vuelta al marcador.",
+  "promesaVisual": {
+   "tipo": "foto",
+   "busqueda": "Plaza Mayor de Lima",
+   "alternativas": [
+    "Lima Plaza de Armas cathedral",
+    "Lima historic centre Plaza Mayor"
+   ],
+   "pie": "Plaza Mayor de Lima",
+   "sangrado": true
+  },
+  "indice": [
+   "Quién gasta más",
+   "Quién vive más",
+   "La prueba de 2020",
+   "Lo que no compra"
+  ],
+  "estructura": "comparacion",
+  "capitulos": [
+   {
+    "titulo": "Brasil gasta más del doble en salud que Perú",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Empiezo por el mapa. Brasil y Perú son vecinos: comparten una frontera larga en plena Amazonía. Brasil tiene más de seis veces la población de Perú, así que no comparo países enteros. Comparo lo que se gasta en la salud de cada persona. Piensa en una familia de Manaos y otra de Iquitos, las dos a orillas de la misma cuenca. ¿A cuál le toca más dinero para cuidarse?",
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "BRA",
+        "PER"
+       ],
+       "zoom": 3,
+       "centro": [
+        -62,
+        -10
+       ],
+       "etiquetas": [
+        {
+         "texto": "Brasilia",
+         "en": [
+          -47.88,
+          -15.79
+         ]
+        },
+        {
+         "texto": "Lima",
+         "en": [
+          -77.03,
+          -12.05
+         ]
+        }
+       ],
+       "acercar": true,
+       "dice": "mapa."
+      },
+      "disposicion": "completo",
+      "cifras": [
+       {
+        "texto": "más de seis veces",
+        "valor": 6.15,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.POP.TOTL",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Población",
+          "unidad": "personas",
+          "desde": 2025,
+          "hasta": 2025
+         },
+         "operacion": "razon",
+         "pais": "BRA",
+         "paisB": "PER",
+         "anio": 2025
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "relato",
+      "texto": "En 1990, la ley ocho mil ochenta pone en marcha el Sistema Único de Salud, el SUS. Es público y universal. No pide un seguro, y en los servicios públicos no se cobra al atenderse.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🏥",
+         "texto": "Público",
+         "dice": "público"
+        },
+        {
+         "icono": "🌎",
+         "texto": "Universal",
+         "dice": "universal."
+        },
+        {
+         "icono": "🆓",
+         "texto": "Sin cobro al atenderse",
+         "dice": "cobra"
+        }
+       ],
+       "titulo": "Brasil, desde 1990"
+      },
+      "rotulo": {
+       "texto": "BRASIL, 1990: EL SUS",
+       "dice": "SUS."
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Perú armó otra cosa: varios sistemas que conviven. EsSalud atiende a los trabajadores en planilla y sus familias. El SIS cubre a quien no tiene otro seguro. Militares y policías tienen sus propias sanidades. Y quien puede, paga una clínica. Cada pieza tiene sus propios hospitales y su propio dinero.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🏢",
+         "texto": "EsSalud",
+         "dice": "EsSalud"
+        },
+        {
+         "icono": "🩺",
+         "texto": "SIS",
+         "dice": "SIS"
+        },
+        {
+         "icono": "🎖️",
+         "texto": "Sanidades",
+         "dice": "sanidades."
+        },
+        {
+         "icono": "🏨",
+         "texto": "Clínicas privadas",
+         "dice": "clínica."
+        }
+       ],
+       "titulo": "Perú: varios sistemas"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "El Banco Mundial suma lo que cada país gasta en salud por persona, público y privado. En 2023, Brasil gastó unos mil diez dólares por habitante. Perú, unos 446. Más del doble.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "2023: gasto en salud por persona",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SH.XPD.CHEX.PC.CD",
+        "paises": [
+         "BRA",
+         "PER"
+        ],
+        "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+        "unidad": "US$",
+        "desde": 2023,
+        "hasta": 2023
+       },
+       "destacar": {
+        "pais": "BRA"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "Banco"
+      },
+      "cifras": [
+       {
+        "texto": "unos mil diez dólares",
+        "valor": 1009.8,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SH.XPD.CHEX.PC.CD",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+          "unidad": "US$",
+          "desde": 2023,
+          "hasta": 2023
+         },
+         "operacion": "valor",
+         "pais": "BRA",
+         "anio": 2023
+        }
+       },
+       {
+        "texto": "unos 446",
+        "valor": 445.5,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SH.XPD.CHEX.PC.CD",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+          "unidad": "US$",
+          "desde": 2023,
+          "hasta": 2023
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2023
+        }
+       },
+       {
+        "texto": "Más del doble",
+        "valor": 2.27,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SH.XPD.CHEX.PC.CD",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+          "unidad": "US$",
+          "desde": 2023,
+          "hasta": 2023
+         },
+         "operacion": "razon",
+         "pais": "BRA",
+         "paisB": "PER",
+         "anio": 2023
+        }
+       }
+      ],
+      "fuenteEnVoz": true,
+      "sellos": [
+       {
+        "texto": "×2,3",
+        "pais": "BRA",
+        "animo": "feliz",
+        "dice": "doble."
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Para ubicarlo en la región: el promedio de América Latina y el Caribe fue de unos 816 dólares. Brasil queda por encima. Perú gasta poco más de la mitad de ese promedio.",
+      "grafico": {
+       "tipo": "barras",
+       "titulo": "2023: gasto en salud por persona",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SH.XPD.CHEX.PC.CD",
+        "paises": [
+         "BRA",
+         "LCN",
+         "PER"
+        ],
+        "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+        "unidad": "US$",
+        "desde": 2023,
+        "hasta": 2023
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "región:"
+      },
+      "cifras": [
+       {
+        "texto": "unos 816 dólares",
+        "valor": 816.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SH.XPD.CHEX.PC.CD",
+          "paises": [
+           "BRA",
+           "LCN",
+           "PER"
+          ],
+          "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+          "unidad": "US$",
+          "desde": 2023,
+          "hasta": 2023
+         },
+         "operacion": "valor",
+         "pais": "LCN",
+         "anio": 2023
+        }
+       },
+       {
+        "texto": "poco más de la mitad",
+        "valor": 0.546,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SH.XPD.CHEX.PC.CD",
+          "paises": [
+           "BRA",
+           "LCN",
+           "PER"
+          ],
+          "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+          "unidad": "US$",
+          "desde": 2023,
+          "hasta": 2023
+         },
+         "operacion": "razon",
+         "pais": "PER",
+         "paisB": "LCN",
+         "anio": 2023
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "¿Es que Brasil es mucho más rico? No tanto. En dólares de 2023, igual que el gasto, la producción de un brasileño era poco menos de un tercio mayor que la de un peruano. El gasto en salud, más del doble. Brasil no solo produce más: le dedica a la salud una tajada más grande.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "2023: producción por persona, en dólares",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "NY.GDP.PCAP.CD",
+        "paises": [
+         "BRA",
+         "PER"
+        ],
+        "etiqueta": "PIB por persona (US$ corrientes)",
+        "unidad": "US$",
+        "desde": 2023,
+        "hasta": 2023
+       },
+       "destacar": {
+        "pais": "BRA"
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "rico?"
+      },
+      "cifras": [
+       {
+        "texto": "poco menos de un tercio mayor",
+        "valor": 1.31,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "NY.GDP.PCAP.CD",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "PIB por persona (US$ corrientes)",
+          "unidad": "US$",
+          "desde": 2023,
+          "hasta": 2023
+         },
+         "operacion": "razon",
+         "pais": "BRA",
+         "paisB": "PER",
+         "anio": 2023
+        }
+       },
+       {
+        "texto": "más del doble",
+        "valor": 2.27,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SH.XPD.CHEX.PC.CD",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+          "unidad": "US$",
+          "desde": 2023,
+          "hasta": 2023
+         },
+         "operacion": "razon",
+         "pais": "BRA",
+         "paisB": "PER",
+         "anio": 2023
+        }
+       }
+      ],
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Avenida Paulista São Paulo",
+       "alternativas": [
+        "São Paulo skyline Paulista",
+        "Paulista Avenue São Paulo Brazil"
+       ],
+       "pie": "Avenida Paulista, São Paulo",
+       "dice": "brasileño"
+      },
+      "disposicion": "dividido"
+     },
+     {
+      "tipo": "giro",
+      "texto": "Pero ese gasto está en dólares, y los dólares se mueven con la moneda. Entre 2014 y 2015, el de Brasil cae casi un cuarto. En esos mismos años, el dólar pasa de costar unos 2,4 reales a más de 3,3. El doble del título es real, pero el tipo de cambio también lo estira o lo encoge.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Brasil: gasto en salud por persona, en dólares",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SH.XPD.CHEX.PC.CD",
+        "paises": [
+         "BRA"
+        ],
+        "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+        "unidad": "US$",
+        "desde": 2010,
+        "hasta": 2023
+       },
+       "destacar": {
+        "pais": "BRA",
+        "anio": 2015
+       },
+       "anotaciones": [
+        {
+         "anio": 2015,
+         "texto": "2015: el real se abarata",
+         "dice": "reales"
+        }
+       ],
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "dólares,"
+      },
+      "cifras": [
+       {
+        "texto": "cae casi un cuarto",
+        "valor": -22.75,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SH.XPD.CHEX.PC.CD",
+          "paises": [
+           "BRA"
+          ],
+          "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+          "unidad": "US$",
+          "desde": 2010,
+          "hasta": 2023
+         },
+         "operacion": "variacion",
+         "pais": "BRA",
+         "anio": 2014,
+         "anioB": 2015
+        }
+       },
+       {
+        "texto": "unos 2,4 reales",
+        "valor": 2.35,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "PA.NUS.FCRF",
+          "paises": [
+           "BRA"
+          ],
+          "etiqueta": "Tipo de cambio oficial (reales por dólar)",
+          "unidad": "reales por US$",
+          "desde": 2010,
+          "hasta": 2023
+         },
+         "operacion": "valor",
+         "pais": "BRA",
+         "anio": 2014
+        }
+       },
+       {
+        "texto": "más de 3,3",
+        "valor": 3.33,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "PA.NUS.FCRF",
+          "paises": [
+           "BRA"
+          ],
+          "etiqueta": "Tipo de cambio oficial (reales por dólar)",
+          "unidad": "reales por US$",
+          "desde": 2010,
+          "hasta": 2023
+         },
+         "operacion": "valor",
+         "pais": "BRA",
+         "anio": 2015
+        }
+       }
+      ],
+      "mascota": {
+       "pose": "piensa",
+       "bocadillo": "¿Gasto o tipo de cambio?",
+       "dice": "moneda."
+      }
+     }
+    ]
+   },
+   {
+    "titulo": "¿Quién vive más, un peruano o un brasileño?",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Si el dinero comprara años de vida, la respuesta sería fácil. Para comprobarlo, miro la esperanza de vida al nacer: cuántos años viviría en promedio un bebé si todo siguiera como en el año en que nace. Resume en un solo número cuánto se muere a cada edad.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Maternity ward hospital Brazil",
+       "alternativas": [
+        "Hospital maternity Brazil newborn",
+        "Maternidade hospital Brasil"
+       ],
+       "pie": "Maternidad en un hospital de Brasil"
+      },
+      "rotulo": {
+       "texto": "ESPERANZA DE VIDA",
+       "dice": "nace."
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Según el Banco Mundial, en 1990 un brasileño esperaba vivir unos 66 años. Un peruano, unos 64. Brasil iba casi dos años adelante.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "1990: años de vida esperados al nacer",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SP.DYN.LE00.IN",
+        "paises": [
+         "BRA",
+         "PER"
+        ],
+        "etiqueta": "Esperanza de vida al nacer (años)",
+        "unidad": "años",
+        "desde": 1990,
+        "hasta": 1990
+       },
+       "destacar": {
+        "pais": "BRA"
+       },
+       "formato": {
+        "sufijo": " años",
+        "decimales": 1
+       },
+       "dice": "Banco"
+      },
+      "cifras": [
+       {
+        "texto": "unos 66 años",
+        "valor": 65.86,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 1990,
+          "hasta": 1990
+         },
+         "operacion": "valor",
+         "pais": "BRA",
+         "anio": 1990
+        }
+       },
+       {
+        "texto": "unos 64",
+        "valor": 63.98,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 1990,
+          "hasta": 1990
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 1990
+        }
+       },
+       {
+        "texto": "casi dos años adelante",
+        "valor": 1.88,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 1990,
+          "hasta": 1990
+         },
+         "operacion": "diferencia",
+         "pais": "BRA",
+         "paisB": "PER",
+         "anio": 1990
+        }
+       }
+      ],
+      "fuenteEnVoz": true
+     },
+     {
+      "tipo": "dato",
+      "texto": "Después, las dos líneas se persiguen. Perú pasa adelante en 1999. Brasil recupera el primer lugar en 2008. En 2014, Perú vuelve a pasar.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Esperanza de vida al nacer, 1990-2019",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SP.DYN.LE00.IN",
+        "paises": [
+         "BRA",
+         "PER"
+        ],
+        "etiqueta": "Esperanza de vida al nacer (años)",
+        "unidad": "años",
+        "desde": 1990,
+        "hasta": 2019
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "anotaciones": [
+        {
+         "anio": 1999,
+         "texto": "1999: pasa Perú",
+         "dice": "1999."
+        },
+        {
+         "anio": 2008,
+         "texto": "2008: vuelve Brasil",
+         "dice": "2008."
+        },
+        {
+         "anio": 2014,
+         "texto": "2014: otra vez Perú",
+         "dice": "2014,"
+        }
+       ],
+       "formato": {
+        "sufijo": " años",
+        "decimales": 0
+       },
+       "dice": "líneas"
+      },
+      "cifras": [
+       {
+        "texto": "Perú pasa adelante en 1999",
+        "valor": 1.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 1990,
+          "hasta": 2019
+         },
+         "operacion": "razon",
+         "pais": "PER",
+         "paisB": "BRA",
+         "anio": 1999
+        }
+       },
+       {
+        "texto": "Brasil recupera el primer lugar en 2008",
+        "valor": 1.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 1990,
+          "hasta": 2019
+         },
+         "operacion": "razon",
+         "pais": "BRA",
+         "paisB": "PER",
+         "anio": 2008
+        }
+       },
+       {
+        "texto": "Perú vuelve a pasar",
+        "valor": 1.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 1990,
+          "hasta": 2019
+         },
+         "operacion": "razon",
+         "pais": "PER",
+         "paisB": "BRA",
+         "anio": 2014
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "La foto más reciente es de 2024. Un peruano espera vivir casi 78 años. Un brasileño, unos 76. Casi dos años a favor del país que gasta menos de la mitad.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "2024: años de vida esperados al nacer",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SP.DYN.LE00.IN",
+        "paises": [
+         "BRA",
+         "PER"
+        ],
+        "etiqueta": "Esperanza de vida al nacer (años)",
+        "unidad": "años",
+        "desde": 2024,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "sufijo": " años",
+        "decimales": 1
+       },
+       "dice": "foto"
+      },
+      "cifras": [
+       {
+        "texto": "casi 78 años",
+        "valor": 77.94,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "unos 76",
+        "valor": 76.02,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "BRA",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "Casi dos años",
+        "valor": 1.92,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "diferencia",
+         "pais": "PER",
+         "paisB": "BRA",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "menos de la mitad",
+        "valor": 0.44,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SH.XPD.CHEX.PC.CD",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+          "unidad": "US$",
+          "desde": 2023,
+          "hasta": 2023
+         },
+         "operacion": "razon",
+         "pais": "PER",
+         "paisB": "BRA",
+         "anio": 2023
+        }
+       }
+      ],
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Lima Miraflores malecon",
+       "alternativas": [
+        "Miraflores Lima coast",
+        "Lima Peru Miraflores cliffs"
+       ],
+       "pie": "Malecón de Miraflores, Lima",
+       "dice": "peruano"
+      },
+      "disposicion": "dividido",
+      "sellos": [
+       {
+        "texto": "+1,9 AÑOS",
+        "pais": "PER",
+        "animo": "feliz",
+        "dice": "Casi"
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Mira también a los bebés. En 1990, de cada mil nacidos en Perú, morían 60 antes de cumplir un año. En Brasil, unos 52. Los dos países bajaron mucho esa cifra. Hoy, en Perú, de cada mil bebés, unos 49 más que en 1990 llegan a su primer cumpleaños.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Bebés que mueren antes del año, por cada mil",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SP.DYN.IMRT.IN",
+        "paises": [
+         "PER",
+         "BRA"
+        ],
+        "etiqueta": "Mortalidad infantil (por cada 1.000 nacidos vivos)",
+        "unidad": "por mil",
+        "desde": 1990,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 1990
+       },
+       "formato": {
+        "decimales": 0
+       },
+       "dice": "bebés."
+      },
+      "cifras": [
+       {
+        "texto": "morían 60",
+        "valor": 60.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.IMRT.IN",
+          "paises": [
+           "PER",
+           "BRA"
+          ],
+          "etiqueta": "Mortalidad infantil (por cada 1.000 nacidos vivos)",
+          "unidad": "por mil",
+          "desde": 1990,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 1990
+        }
+       },
+       {
+        "texto": "unos 52",
+        "valor": 51.9,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.IMRT.IN",
+          "paises": [
+           "PER",
+           "BRA"
+          ],
+          "etiqueta": "Mortalidad infantil (por cada 1.000 nacidos vivos)",
+          "unidad": "por mil",
+          "desde": 1990,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "BRA",
+         "anio": 1990
+        }
+       },
+       {
+        "texto": "unos 49 más",
+        "valor": -49.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.IMRT.IN",
+          "paises": [
+           "PER",
+           "BRA"
+          ],
+          "etiqueta": "Mortalidad infantil (por cada 1.000 nacidos vivos)",
+          "unidad": "por mil",
+          "desde": 1990,
+          "hasta": 2024
+         },
+         "operacion": "diferencia",
+         "pais": "PER",
+         "anio": 1990,
+         "anioB": 2024
+        }
+       }
+      ],
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "👶",
+         "texto": "1990: mueren 60",
+         "dice": "1990,"
+        },
+        {
+         "icono": "🎂",
+         "texto": "Hoy, 49 más cumplen un año",
+         "dice": "cumpleaños.",
+         "marca": "si"
+        }
+       ],
+       "titulo": "De cada mil bebés en Perú"
+      },
+      "disposicion": "dividido"
+     },
+     {
+      "tipo": "giro",
+      "texto": "Y el orden se dio vuelta. En 2024, la estimación es de 11 en Perú y unos 12 en Brasil. Brasil puso la salud en su Constitución; Perú la repartió en varios sistemas. Dos vecinos, una decisión de cada lado y el resultado en datos: esa es la serie. Si quieres ver la próxima pareja, suscríbete.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "2024: bebés que mueren antes del año, por mil",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SP.DYN.IMRT.IN",
+        "paises": [
+         "PER",
+         "BRA"
+        ],
+        "etiqueta": "Mortalidad infantil (por cada 1.000 nacidos vivos)",
+        "unidad": "por mil",
+        "desde": 2024,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "decimales": 1
+       },
+       "dice": "orden"
+      },
+      "cifras": [
+       {
+        "texto": "11 en Perú",
+        "valor": 11.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.IMRT.IN",
+          "paises": [
+           "PER",
+           "BRA"
+          ],
+          "etiqueta": "Mortalidad infantil (por cada 1.000 nacidos vivos)",
+          "unidad": "por mil",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "unos 12 en Brasil",
+        "valor": 12.3,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.IMRT.IN",
+          "paises": [
+           "PER",
+           "BRA"
+          ],
+          "etiqueta": "Mortalidad infantil (por cada 1.000 nacidos vivos)",
+          "unidad": "por mil",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "BRA",
+         "anio": 2024
+        }
+       }
+      ],
+      "mascota": {
+       "pose": "sorpresa",
+       "bocadillo": "¿Gastando menos?",
+       "dice": "Constitución;"
+      }
+     },
+     {
+      "tipo": "reenganche",
+      "texto": "La ventaja peruana en años de vida no aguantó todos los años. Hubo dos en que se dio vuelta, los peores para los dos países.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "🇵🇪",
+         "texto": "2019: Perú",
+         "dice": "ventaja"
+        },
+        {
+         "icono": "❓",
+         "texto": "Los peores años",
+         "dice": "peores"
+        }
+       ],
+       "titulo": "¿Quién va adelante?"
+      }
+     }
+    ]
+   },
+   {
+    "titulo": "La pandemia: los años en que Perú perdió más",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Lima, 2020 y 2021. Afuera de las plantas de oxígeno se forman colas en que la gente duerme en la calle. Son familias que esperan su turno para recargar un balón para un enfermo que está en casa.",
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Hospital Edgardo Rebagliati Martins Lima",
+       "alternativas": [
+        "Rebagliati hospital Lima Peru",
+        "EsSalud Rebagliati Lima"
+       ],
+       "pie": "Hospital Rebagliati (EsSalud), Lima",
+       "sangrado": true
+      },
+      "disposicion": "completo",
+      "rotulo": {
+       "texto": "LIMA, 2020 Y 2021",
+       "dice": "duerme"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Tres meses antes del primer caso, en noviembre de 2019, un decreto de urgencia había abierto el SIS a toda persona residente sin seguro. En el papel, todos podían tener seguro. Pero un seguro no es una cama libre ni un balón lleno.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "📜",
+         "texto": "Decreto de urgencia",
+         "dice": "decreto"
+        },
+        {
+         "icono": "🪪",
+         "texto": "SIS para todo residente",
+         "dice": "SIS"
+        },
+        {
+         "icono": "🛏️",
+         "texto": "¿Cama libre?",
+         "dice": "cama",
+         "marca": "no"
+        }
+       ],
+       "titulo": "Perú, noviembre de 2019"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Los números de 2020 ya avisaban. Según el Banco Mundial, ese primer año la esperanza de vida en Perú bajó casi dos años y medio. En Brasil, poco más de uno. Ese año, Brasil ya pasaba adelante. Y lo peor todavía no había llegado.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "2020: años de vida esperados al nacer",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SP.DYN.LE00.IN",
+        "paises": [
+         "BRA",
+         "PER"
+        ],
+        "etiqueta": "Esperanza de vida al nacer (años)",
+        "unidad": "años",
+        "desde": 2020,
+        "hasta": 2020
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "sufijo": " años",
+        "decimales": 1
+       },
+       "dice": "2020"
+      },
+      "cifras": [
+       {
+        "texto": "casi dos años y medio",
+        "valor": -2.44,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2019,
+          "hasta": 2020
+         },
+         "operacion": "diferencia",
+         "pais": "PER",
+         "anio": 2019,
+         "anioB": 2020
+        }
+       },
+       {
+        "texto": "poco más de uno",
+        "valor": -1.3,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2019,
+          "hasta": 2020
+         },
+         "operacion": "diferencia",
+         "pais": "BRA",
+         "anio": 2019,
+         "anioB": 2020
+        }
+       },
+       {
+        "texto": "Brasil ya pasaba adelante",
+        "valor": 1.009,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2019,
+          "hasta": 2020
+         },
+         "operacion": "razon",
+         "pais": "BRA",
+         "paisB": "PER",
+         "anio": 2020
+        }
+       }
+      ],
+      "fuenteEnVoz": true
+     },
+     {
+      "tipo": "dato",
+      "texto": "El golpe completo se ve en 2021. Con los dos años juntos, entre 2019 y 2021 la de Perú cae casi cinco años. La de Brasil, casi tres. En 2020 y en 2021, Brasil queda adelante.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Esperanza de vida al nacer, 2015-2024",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SP.DYN.LE00.IN",
+        "paises": [
+         "BRA",
+         "PER"
+        ],
+        "etiqueta": "Esperanza de vida al nacer (años)",
+        "unidad": "años",
+        "desde": 2015,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 2021
+       },
+       "anotaciones": [
+        {
+         "anio": 2021,
+         "texto": "2021: Perú, −4,7 años",
+         "dice": "cinco"
+        }
+       ],
+       "formato": {
+        "sufijo": " años",
+        "decimales": 0
+       },
+       "dice": "golpe"
+      },
+      "cifras": [
+       {
+        "texto": "cae casi cinco años",
+        "valor": -4.68,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2015,
+          "hasta": 2024
+         },
+         "operacion": "diferencia",
+         "pais": "PER",
+         "anio": 2019,
+         "anioB": 2021
+        }
+       },
+       {
+        "texto": "casi tres",
+        "valor": -2.77,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2015,
+          "hasta": 2024
+         },
+         "operacion": "diferencia",
+         "pais": "BRA",
+         "anio": 2019,
+         "anioB": 2021
+        }
+       },
+       {
+        "texto": "En 2020 y en 2021, Brasil queda adelante",
+        "valor": 1.009,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2015,
+          "hasta": 2024
+         },
+         "operacion": "razon",
+         "pais": "BRA",
+         "paisB": "PER",
+         "anio": 2020
+        }
+       },
+       {
+        "texto": "Brasil queda adelante",
+        "valor": 1.02,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2015,
+          "hasta": 2024
+         },
+         "operacion": "razon",
+         "pais": "BRA",
+         "paisB": "PER",
+         "anio": 2021
+        }
+       }
+      ],
+      "sellos": [
+       {
+        "texto": "−4,7",
+        "pais": "PER",
+        "animo": "triste",
+        "dice": "años."
+       }
+      ]
+     },
+     {
+      "tipo": "relato",
+      "texto": "El 31 de mayo de 2021, el gobierno peruano revisó con nuevos criterios su conteo de muertes por COVID. Con esa revisión, Perú pasó a tener la tasa de muertes por habitante más alta del mundo.",
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "PER"
+       ],
+       "zoom": 5,
+       "etiquetas": [
+        {
+         "texto": "Lima",
+         "en": [
+          -77.03,
+          -12.05
+         ]
+        }
+       ]
+      },
+      "rotulo": {
+       "texto": "31 DE MAYO DE 2021",
+       "dice": "revisó"
+      }
+     },
+     {
+      "tipo": "relato",
+      "texto": "Brasil tampoco se salvó de esa escasez. El 14 de enero de 2021 se acabó el oxígeno en varios hospitales de Manaos. Hubo pacientes que tuvieron que ser trasladados a otros estados.",
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "BRA",
+        "PER"
+       ],
+       "zoom": 4,
+       "etiquetas": [
+        {
+         "texto": "Manaos",
+         "en": [
+          -60.02,
+          -3.12
+         ]
+        },
+        {
+         "texto": "Iquitos",
+         "en": [
+          -73.25,
+          -3.75
+         ]
+        }
+       ],
+       "viaje": {
+        "desde": "PER",
+        "hasta": "BRA",
+        "dice": "Manaos."
+       }
+      },
+      "rotulo": {
+       "texto": "MANAOS, ENERO DE 2021",
+       "dice": "Manaos."
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "En plena pandemia, Brasil seguía gastando más. En 2021 gastaba unos 768 dólares por persona. Perú gastaba unos 455, su máximo hasta el último dato.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Gasto en salud por persona, en dólares",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SH.XPD.CHEX.PC.CD",
+        "paises": [
+         "BRA",
+         "PER"
+        ],
+        "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+        "unidad": "US$",
+        "desde": 2015,
+        "hasta": 2023
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 2021
+       },
+       "formato": {
+        "prefijo": "US$ ",
+        "decimales": 0
+       },
+       "dice": "gastando"
+      },
+      "cifras": [
+       {
+        "texto": "unos 768 dólares",
+        "valor": 768.3,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SH.XPD.CHEX.PC.CD",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+          "unidad": "US$",
+          "desde": 2015,
+          "hasta": 2023
+         },
+         "operacion": "valor",
+         "pais": "BRA",
+         "anio": 2021
+        }
+       },
+       {
+        "texto": "unos 455",
+        "valor": 455.4,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SH.XPD.CHEX.PC.CD",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+          "unidad": "US$",
+          "desde": 2015,
+          "hasta": 2023
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2021
+        }
+       },
+       {
+        "texto": "su máximo",
+        "valor": 455.4,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SH.XPD.CHEX.PC.CD",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+          "unidad": "US$",
+          "desde": 2000,
+          "hasta": 2023
+         },
+         "operacion": "maximo",
+         "pais": "PER"
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "giro",
+      "texto": "Y después, un rebote. En 2022, la esperanza de vida de Perú ya estaba por encima de la de 2019. La de Brasil seguía por debajo. Me costó creerlo, hasta recordar cómo se mide: refleja las muertes de cada año, y cuando la ola pasa, el número vuelve a subir.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "2022 frente a 2019: años de vida",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SP.DYN.LE00.IN",
+        "paises": [
+         "BRA",
+         "PER"
+        ],
+        "etiqueta": "Esperanza de vida al nacer (años)",
+        "unidad": "años",
+        "desde": 2015,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "PER",
+        "anio": 2022
+       },
+       "formato": {
+        "sufijo": " años",
+        "decimales": 1
+       },
+       "dice": "rebote."
+      },
+      "cifras": [
+       {
+        "texto": "por encima de la de 2019",
+        "valor": 0.56,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2015,
+          "hasta": 2024
+         },
+         "operacion": "diferencia",
+         "pais": "PER",
+         "anio": 2019,
+         "anioB": 2022
+        },
+        "tolerancia": 0.1
+       },
+       {
+        "texto": "seguía por debajo",
+        "valor": -0.94,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2015,
+          "hasta": 2024
+         },
+         "operacion": "diferencia",
+         "pais": "BRA",
+         "anio": 2019,
+         "anioB": 2022
+        },
+        "tolerancia": 0.1
+       }
+      ],
+      "mascota": {
+       "pose": "piensa",
+       "bocadillo": "Un número que rebota",
+       "dice": "creerlo,"
+      }
+     },
+     {
+      "tipo": "reenganche",
+      "texto": "Si el gasto no ordena el marcador, algo más lo hace. Los datos dejan pistas fuera del hospital."
+     }
+    ]
+   },
+   {
+    "titulo": "Lo que el gasto en salud no explica",
+    "escenas": [
+     {
+      "tipo": "planteamiento",
+      "texto": "Los años de vida dependen de mucho más que del hospital: el agua limpia, las vacunas, lo que se come, la desigualdad y la violencia. No tengo datos de todo eso para los dos países, así que miro los que sí tengo.",
+      "visual": {
+       "tipo": "iconos",
+       "items": [
+        {
+         "icono": "💧",
+         "texto": "Agua limpia",
+         "dice": "agua"
+        },
+        {
+         "icono": "💉",
+         "texto": "Vacunas",
+         "dice": "vacunas,"
+        },
+        {
+         "icono": "🍲",
+         "texto": "Lo que se come",
+         "dice": "come,"
+        },
+        {
+         "icono": "⚖️",
+         "texto": "Desigualdad",
+         "dice": "desigualdad"
+        },
+        {
+         "icono": "🚨",
+         "texto": "Violencia",
+         "dice": "violencia."
+        }
+       ],
+       "titulo": "Lo que también pesa"
+      }
+     },
+     {
+      "tipo": "dato",
+      "texto": "Empiezo por la desigualdad. Según el Banco Mundial, el índice de Gini, donde cero es que todos ganan lo mismo, da 50 en Brasil en 2024. En Perú, 40. Diez puntos de distancia.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "2024: desigualdad (índice de Gini)",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.GINI",
+        "paises": [
+         "BRA",
+         "PER"
+        ],
+        "etiqueta": "Índice de Gini (0 = igualdad total)",
+        "unidad": "índice",
+        "desde": 2024,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "BRA"
+       },
+       "formato": {
+        "decimales": 1
+       },
+       "dice": "Gini,"
+      },
+      "cifras": [
+       {
+        "texto": "da 50",
+        "valor": 50.3,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.GINI",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Índice de Gini (0 = igualdad total)",
+          "unidad": "índice",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "BRA",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "En Perú, 40",
+        "valor": 40.1,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.GINI",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Índice de Gini (0 = igualdad total)",
+          "unidad": "índice",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "Diez puntos",
+        "valor": 10.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.GINI",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Índice de Gini (0 = igualdad total)",
+          "unidad": "índice",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "diferencia",
+         "pais": "BRA",
+         "paisB": "PER",
+         "anio": 2024
+        }
+       }
+      ],
+      "fuenteEnVoz": true,
+      "visual": {
+       "tipo": "foto",
+       "busqueda": "Rocinha Rio de Janeiro",
+       "alternativas": [
+        "Rocinha favela view",
+        "Rio de Janeiro Rocinha hillside"
+       ],
+       "pie": "Rocinha, Río de Janeiro",
+       "dice": "desigualdad."
+      },
+      "disposicion": "dividido"
+     },
+     {
+      "tipo": "dato",
+      "texto": "Esa distancia viene de lejos, aunque los dos la achicaron. En 2001, Brasil marcaba 58 y Perú, 51. Desde entonces, Brasil bajó unos ocho puntos. Perú bajó once. Los dos se volvieron menos desiguales, y Perú lo hizo más rápido.",
+      "grafico": {
+       "tipo": "lineas",
+       "titulo": "Desigualdad (índice de Gini), 2001-2024",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.GINI",
+        "paises": [
+         "BRA",
+         "PER"
+        ],
+        "etiqueta": "Índice de Gini (0 = igualdad total)",
+        "unidad": "índice",
+        "desde": 2001,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "anotaciones": [
+        {
+         "anio": 2001,
+         "texto": "2001: 58 contra 51",
+         "dice": "2001,"
+        }
+       ],
+       "formato": {
+        "decimales": 0
+       },
+       "dice": "distancia"
+      },
+      "cifras": [
+       {
+        "texto": "Brasil marcaba 58",
+        "valor": 58.4,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.GINI",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Índice de Gini (0 = igualdad total)",
+          "unidad": "índice",
+          "desde": 2001,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "BRA",
+         "anio": 2001
+        }
+       },
+       {
+        "texto": "Perú, 51",
+        "valor": 51.3,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.GINI",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Índice de Gini (0 = igualdad total)",
+          "unidad": "índice",
+          "desde": 2001,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2001
+        }
+       },
+       {
+        "texto": "unos ocho puntos",
+        "valor": -8.1,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.GINI",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Índice de Gini (0 = igualdad total)",
+          "unidad": "índice",
+          "desde": 2001,
+          "hasta": 2024
+         },
+         "operacion": "diferencia",
+         "pais": "BRA",
+         "anio": 2001,
+         "anioB": 2024
+        }
+       },
+       {
+        "texto": "Perú bajó once",
+        "valor": -11.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.GINI",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Índice de Gini (0 = igualdad total)",
+          "unidad": "índice",
+          "desde": 2001,
+          "hasta": 2024
+         },
+         "operacion": "diferencia",
+         "pais": "PER",
+         "anio": 2001,
+         "anioB": 2024
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "dato",
+      "texto": "Vuelvo a los años de vida, ahora frente a la región. En 2024, en América Latina y el Caribe se esperaba vivir unos 76 años. Brasil, que gasta más que la región, queda justo en el promedio. Perú, que gasta menos, unos dos años por encima.",
+      "grafico": {
+       "tipo": "barras",
+       "titulo": "2024: años de vida esperados al nacer",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SP.DYN.LE00.IN",
+        "paises": [
+         "BRA",
+         "PER",
+         "LCN"
+        ],
+        "etiqueta": "Esperanza de vida al nacer (años)",
+        "unidad": "años",
+        "desde": 2024,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "sufijo": " años",
+        "decimales": 1
+       },
+       "dice": "Vuelvo"
+      },
+      "cifras": [
+       {
+        "texto": "unos 76 años",
+        "valor": 75.82,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER",
+           "LCN"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "LCN",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "justo en el promedio",
+        "valor": 1.0,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER",
+           "LCN"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "razon",
+         "pais": "BRA",
+         "paisB": "LCN",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "unos dos años por encima",
+        "valor": 2.12,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SP.DYN.LE00.IN",
+          "paises": [
+           "BRA",
+           "PER",
+           "LCN"
+          ],
+          "etiqueta": "Esperanza de vida al nacer (años)",
+          "unidad": "años",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "diferencia",
+         "pais": "PER",
+         "paisB": "LCN",
+         "anio": 2024
+        }
+       }
+      ]
+     },
+     {
+      "tipo": "giro",
+      "texto": "Y aquí la cuenta se enreda. Con la línea de pobreza de 8,30 dólares al día, corregidos por precios, en 2024 era pobre uno de cada cinco brasileños. En Perú, más de uno de cada tres. Brasil tiene menos pobres y gasta más en salud. Aun así, vive menos.",
+      "grafico": {
+       "tipo": "comparacion",
+       "titulo": "2024: pobreza con 8,30 dólares al día",
+       "datos": {
+        "fuente": "wdi",
+        "indicador": "SI.POV.UMIC",
+        "paises": [
+         "PER",
+         "BRA"
+        ],
+        "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+        "unidad": "% de la población",
+        "desde": 2024,
+        "hasta": 2024
+       },
+       "destacar": {
+        "pais": "PER"
+       },
+       "formato": {
+        "sufijo": " %",
+        "decimales": 0
+       },
+       "dice": "cuenta"
+      },
+      "cifras": [
+       {
+        "texto": "uno de cada cinco brasileños",
+        "valor": 20.6,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "PER",
+           "BRA"
+          ],
+          "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+          "unidad": "% de la población",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "BRA",
+         "anio": 2024
+        }
+       },
+       {
+        "texto": "más de uno de cada tres",
+        "valor": 36.2,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SI.POV.UMIC",
+          "paises": [
+           "PER",
+           "BRA"
+          ],
+          "etiqueta": "Pobreza (US$ 8,30/día, PPA 2021)",
+          "unidad": "% de la población",
+          "desde": 2024,
+          "hasta": 2024
+         },
+         "operacion": "valor",
+         "pais": "PER",
+         "anio": 2024
+        }
+       }
+      ],
+      "mascota": {
+       "pose": "tapa-ojos",
+       "bocadillo": "¿Entonces qué pesa?",
+       "dice": "enreda."
+      }
+     },
+     {
+      "tipo": "significado",
+      "texto": "Hoy, gastar más del doble no le da a Brasil más años de vida que a su vecino. Desde 2014, salvo en la pandemia, Perú vive más con menos dinero y un sistema repartido en varios. No siempre fue así: hasta 1998 y entre 2008 y 2013, iba adelante Brasil. Y en la pandemia, Perú fue el que más perdió, y tuvo que revisar el conteo de sus muertos. No sé cuánto de la ventaja peruana viene de sus hospitales y cuánto de otras cosas, como una sociedad menos desigual. Los datos no lo separan. Sí muestran que, en la última década, gastar más no alcanzó para vivir más.",
+      "cifras": [
+       {
+        "texto": "más del doble",
+        "valor": 2.27,
+        "calculo": {
+         "datos": {
+          "fuente": "wdi",
+          "indicador": "SH.XPD.CHEX.PC.CD",
+          "paises": [
+           "BRA",
+           "PER"
+          ],
+          "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+          "unidad": "US$",
+          "desde": 2023,
+          "hasta": 2023
+         },
+         "operacion": "razon",
+         "pais": "BRA",
+         "paisB": "PER",
+         "anio": 2023
+        }
+       }
+      ],
+      "visual": {
+       "tipo": "mapa",
+       "destacar": [
+        "BRA",
+        "PER"
+       ],
+       "zoom": 3,
+       "centro": [
+        -62,
+        -10
+       ],
+       "etiquetas": [
+        {
+         "texto": "Lima",
+         "en": [
+          -77.03,
+          -12.05
+         ]
+        },
+        {
+         "texto": "São Paulo",
+         "en": [
+          -46.63,
+          -23.55
+         ]
+        }
+       ]
+      },
+      "rotulo": {
+       "texto": "GASTAR MÁS NO ALCANZÓ",
+       "dice": "alcanzó"
+      }
+     },
+     {
+      "tipo": "reenganche",
+      "texto": "Falta un número, y no es de Brasil. Es del gasto peruano."
+     }
+    ]
+   }
+  ],
+  "numeroQueNadieMira": {
+   "texto": "El número que nadie mira es cinco. Por más de cinco se multiplicó el gasto en salud por persona de Perú entre 2000 y 2023, en dólares de cada año, con la inflación adentro. En 2000, Brasil gastaba casi cuatro veces lo de Perú. En 2023, poco más del doble. La distancia del título se achicó.",
+   "grafico": {
+    "tipo": "lineas",
+    "titulo": "Gasto en salud por persona, 2000-2023",
+    "datos": {
+     "fuente": "wdi",
+     "indicador": "SH.XPD.CHEX.PC.CD",
+     "paises": [
+      "BRA",
+      "PER"
+     ],
+     "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+     "unidad": "US$",
+     "desde": 2000,
+     "hasta": 2023
+    },
+    "destacar": {
+     "pais": "PER",
+     "anio": 2023
+    },
+    "anotaciones": [
+     {
+      "anio": 2000,
+      "texto": "2000: ×3,8",
+      "dice": "cuatro"
+     },
+     {
+      "anio": 2023,
+      "texto": "2023: ×2,3",
+      "dice": "doble."
+     }
+    ],
+    "formato": {
+     "prefijo": "US$ ",
+     "decimales": 0
+    },
+    "dice": "cinco."
+   },
+   "cifras": [
+    {
+     "texto": "más de cinco",
+     "valor": 432.7,
+     "calculo": {
+      "datos": {
+       "fuente": "wdi",
+       "indicador": "SH.XPD.CHEX.PC.CD",
+       "paises": [
+        "BRA",
+        "PER"
+       ],
+       "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+       "unidad": "US$",
+       "desde": 2000,
+       "hasta": 2023
+      },
+      "operacion": "variacion",
+      "pais": "PER",
+      "anio": 2000,
+      "anioB": 2023
+     }
+    },
+    {
+     "texto": "casi cuatro veces",
+     "valor": 3.75,
+     "calculo": {
+      "datos": {
+       "fuente": "wdi",
+       "indicador": "SH.XPD.CHEX.PC.CD",
+       "paises": [
+        "BRA",
+        "PER"
+       ],
+       "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+       "unidad": "US$",
+       "desde": 2000,
+       "hasta": 2023
+      },
+      "operacion": "razon",
+      "pais": "BRA",
+      "paisB": "PER",
+      "anio": 2000
+     }
+    },
+    {
+     "texto": "poco más del doble",
+     "valor": 2.27,
+     "calculo": {
+      "datos": {
+       "fuente": "wdi",
+       "indicador": "SH.XPD.CHEX.PC.CD",
+       "paises": [
+        "BRA",
+        "PER"
+       ],
+       "etiqueta": "Gasto corriente en salud por persona (US$ corrientes)",
+       "unidad": "US$",
+       "desde": 2000,
+       "hasta": 2023
+      },
+      "operacion": "razon",
+      "pais": "BRA",
+      "paisB": "PER",
+      "anio": 2023
+     }
+    }
+   ]
+  },
+  "remate": "Brasil gastó más y vive menos. Perú gastó menos y perdió más en la pandemia.",
+  "siguiente": "Otra decisión entre vecinos: Perú firmó un TLC con Estados Unidos y Ecuador no. ¿Quién ganó? Ese largo ya está en el canal.",
+  "miniatura": {
+   "texto": "¿MÁS DINERO, MÁS VIDA?"
+  },
+  "fuentes": [
+   {
+    "texto": "Banco Mundial, WDI: gasto corriente en salud por persona (SH.XPD.CHEX.PC.CD, US$ corrientes), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=BR-PE"
+   },
+   {
+    "texto": "Banco Mundial, WDI: esperanza de vida (SP.DYN.LE00.IN) y mortalidad infantil (SP.DYN.IMRT.IN), CC BY 4.0",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR-PE"
+   },
+   {
+    "texto": "Banco Mundial, WDI: PIB por persona en US$ corrientes (NY.GDP.PCAP.CD), población (SP.POP.TOTL), tipo de cambio (PA.NUS.FCRF), Gini (SI.POV.GINI) y pobreza (SI.POV.UMIC), CC BY 4.0",
+    "url": "https://data.worldbank.org"
+   },
+   {
+    "texto": "Constituição da República Federativa do Brasil (5-X-1988), art. 196",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+   },
+   {
+    "texto": "Brasil, Lei 8.080 (19-IX-1990), crea el SUS; art. 43, gratuidad en los servicios públicos",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm"
+   },
+   {
+    "texto": "Cámara de Diputados de Brasil: discurso de Ulysses Guimarães en la promulgación (5-X-1988)",
+    "url": "https://www2.camara.leg.br/atividade-legislativa/plenario/discursos/escrevendohistoria/centenario-deputado-ulysses-guimaraes/discurso-de-05101988"
+   },
+   {
+    "texto": "Perú, Decreto de Urgencia 017-2019 (28-XI-2019): afiliación al SIS de toda persona residente sin seguro",
+    "url": "https://www.gob.pe/institucion/sis/pages/8970-afiliarte-al-sis-para-todos"
+   },
+   {
+    "texto": "Andina (agencia estatal del Perú): la PCM actualiza a 180.764 los fallecidos por COVID-19 (31-V-2021)",
+    "url": "https://andina.pe/agencia/noticia-pcm-numero-fallecidos-covid19-el-peru-supera-los-180000-847351.aspx"
+   },
+   {
+    "texto": "CNN en Español: Perú revisa sus muertes por COVID-19 y pasa a la mayor tasa per cápita del mundo (31-V-2021)",
+    "url": "https://cnnespanol.cnn.com/2021/05/31/peru-muertes-covid-19-revision-orix"
+   },
+   {
+    "texto": "Andina: Vizcarra confirma el primer caso de coronavirus en el Perú (6-III-2020)",
+    "url": "https://andina.pe/agencia/noticia-presidente-vizcarra-confirma-primer-caso-coronavirus-el-peru-787293.aspx"
+   }
+  ]
+ }
+}

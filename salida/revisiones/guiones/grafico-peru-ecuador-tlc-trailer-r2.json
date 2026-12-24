@@ -1,0 +1,42 @@
+{
+  "id": "pendiente-grafico-peru-ecuador-tlc-trailer",
+  "canal": "numeros-rojos",
+  "titulo": "En 2006 Perú firmó con EE. UU. y Ecuador no",
+  "ronda": 2,
+  "revisor": "opus (contexto limpio, independiente)",
+  "fecha": "2026-12-24",
+  "promedio": 4.14,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 5,
+    "ritmo_visual": 3,
+    "giro": 5,
+    "cierre": 4,
+    "parecido_ecomonos": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": false,
+    "nota": "Re-corridos: verificar-cifras 'TODAS LAS CIFRAS CUADRAN' (6 cifras); --revisar 'sin problemas'. Los cinco cambios de ronda 1 están hechos y son correctos: título con 2006 (43 c, sin '¿Quién ganó?', exacto aunque Ecuador firmó en 2026 un acuerdo de comercio recíproco que no rige); 'en 2025' antes de 16.079 y 14.319; 'el 33 %' (32,6) frente a 'el 36 %' (36,2), ambos 2024 (Perú no tiene 2025 en SI.POV.UMIC); Ecuador en la 1.ª frase (13 palabras habladas, sin fuente ni jerga); fuente 1 rotulada OMPI con URL de wipo.int. Serie PPA recalculada a mano desde la caché: Ecuador arriba 2000-2009 (2006: 1,145), cruce en 2010 (1,034) y Perú arriba todos los años 2010-2025 (mínimo 2014: 1,013), así que 'Desde 2010, el de arriba es el peruano' y 'Mira dónde se cruzan' (un solo cruce en pantalla) son exactos. 'Mañana' en voz y descripción, ningún 'hoy'; 31-12-2026 es jueves; 17:00 Lima = 19:00 Chile en diciembre. Hechos de 2006 (firma 12-04-2006, suspensión 16-05-2006 tras la caducidad de Oxy) cuadran con el informe de verificación y la ronda 1. B7 FALLA por el empaque: el título del Short es, letra por letra, el título del capítulo 1 del largo (contenido/guiones/2026-12-24-tesis-peru-ecuador-tlc.json línea 146, 'En 2006 Perú firmó con EE. UU. y Ecuador no'), que se ve en la tarjeta de capítulo y entra como capítulo en la descripción del largo (preparar-tesis.mts línea 132-137 pasa c.titulo a los capítulos). El encargo exige empaque 100 % nuevo frente al largo. Además la descripción del Short repite frases de la descripción del largo ('en 2010 se cruzan y en 2025' frente a 'en 2010 las líneas se cruzan y en 2025'; 'corregido por lo que cuestan las cosas' sale de la escena de pobreza del largo, línea 1555). La voz del giro ('8,30 dólares al día ... el 33 % de los ecuatorianos') es casi la frase del largo (línea 1555: 'de 8,30 dólares al día ... era pobre el 33 % de los ecuatorianos'): mismos hechos, aceptable, pero conviene cambiar el giro de la frase."
+  },
+  "aprobado": false,
+  "cambios": [
+    "OBLIGATORIO (B7). Romper la coincidencia del título con el capítulo 1 del largo. Lo más limpio: cambiar el título del capítulo 1 del largo a 'La firma' (ya es su nombre en 'indice'), sin tocar el Short. Si se prefiere tocar el Short: 'Perú firmó en 2006. Ecuador se quedó afuera' (43 c).",
+    "OBLIGATORIO (B7, descripción). Reescribir la 2.ª línea de la descripción sin las frases del largo, por ejemplo: 'Hasta 2009, con precios ajustados en cada país, el ecuatoriano producía más; desde 2010 manda el peruano. Pero en pobreza Ecuador sale mejor parado.' (sin 'se cruzan y en 2025' ni 'lo que cuestan las cosas').",
+    "RECOMENDADO (B7, voz). Giro con otra construcción que la del largo: 'Pero en pobreza gana Ecuador. En 2024, de cada cien ecuatorianos, treinta y tres vivían con menos de 8,30 dólares al día; de cada cien peruanos, treinta y seis.' (re-correr verificar-cifras con los nuevos 'texto' y contar palabras: no pasar de 120).",
+    "MENOR (claridad). 'ese año un ecuatoriano producía más' llega después de 'Mira dónde se cruzan': se puede oír como el año del cruce. Decir 'en 2006' en vez de 'ese año' (+2 palabras habladas).",
+    "MENOR (ritmo). ~48 s sigue sobre el objetivo de 35-45 s de §4c-A.4; solo dos gráficos (líneas y comparación). No bloquea."
+  ],
+  "fuentes_abiertas": [
+    "Caché WDI del repo, recalculada a mano: NY.GDP.PCAP.PP.KD PER/ECU 2000-2025 (ECU arriba 2000-2009; PER arriba 2010-2025; 2025: 16.079 y 14.319); SI.POV.UMIC 2024: ECU 32,6, PER 36,2.",
+    "contenido/verificaciones/peru-ecuador-tlc.md filas 1, 7, 8 y 13 (firma 12-04-2006 OMPI/USTR; caducidad Oxy 15-05-2006; suspensión 16-05-2006 NBC/AP; acuerdo recíproco del 13-03-2026 no vigente).",
+    "Revisión de ronda 1: salida/revisiones/guiones/grafico-peru-ecuador-tlc-trailer.json (búsquedas web de El Comercio, Infobae, Vistazo, NBC/AP, IndustryWeek).",
+    "contenido/guiones/2026-12-24-tesis-peru-ecuador-tlc.json líneas 5, 146 y 1555 (descripción, título del capítulo 1 y escena de pobreza del largo)."
+  ]
+}

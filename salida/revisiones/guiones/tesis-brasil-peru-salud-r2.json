@@ -1,0 +1,61 @@
+{
+  "id": "tesis-brasil-peru-salud",
+  "canal": "numeros-rojos",
+  "titulo": "Brasil gasta el doble en salud que Perú. ¿Quién vive más?",
+  "ronda": 2,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-24",
+  "promedio": 4.13,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 4,
+    "ritmo_visual": 4,
+    "giro": 4,
+    "pedido_suscripcion": 4,
+    "cierre": 5,
+    "parecido_ecomonos": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": false,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "B2: verificar-cifras re-corrido aquí: TODAS LAS CIFRAS CUADRAN (55); --revisar sin problemas. Pero una frase sin número contradice la caché: c2e7 ('Esa ventaja peruana no aguantó todos los años. Hubo dos años en que se dio vuelta') viene justo después de la mortalidad infantil (c2e6, 11 contra 12,3) y del pedido, así que 'esa ventaja' se refiere a la de los bebés; en SP.DYN.IMRT.IN Perú va por debajo de Brasil todos los años desde 2016, también en 2020 (12,2 / 12,8) y 2021 (11,9 / 12,7). Solo se dio vuelta la esperanza de vida (SP.DYN.LE00.IN: 2020 73,83 / 74,51; 2021 71,60 / 73,04). Además el anticipo del vie 01-01 (grafico-brasil-peru-bebes-trailer) dice que esa ventaja 'ahí se queda, también en la pandemia': el espectador que llega del anticipo oye lo contrario. Con 'cualquier duda = bloqueante', Verdad no llega a 5. Matiz menor del mismo tipo: c4e6 'en los noventa ... iba adelante Brasil', y en 1999 iba adelante Perú (69,30 / 69,21), cosa que el propio c2e3 dice. B5 ya cumple: la conclusión quedó anclada ('Hoy', 'Desde 2014, salvo en la pandemia', 'en la última década'), comprobado año por año: Perú adelante 2014 a 2019 y 2022 a 2024, Brasil 1990 a 1998, 2008 a 2013, 2020 y 2021. B3: las fotos de Commons siguen sin resolver (pendiente de preparar-tesis). B6: 1.436 palabras habladas, ritmo simulado 9:18 a 10:05. B7 no aplica (largo). Hechos no numéricos revisados: DU 017-2019 del 28-11-2019 'autoriza/faculta' al SIS a afiliar (la voz ahora dice 'abrió', correcto); primer caso 06-03-2020 (unos tres meses después, correcto); Ley 8.080 del 19-09-1990; art. 196; promulgación del 05-10-1988; revisión peruana del 31-05-2021; Manaos 14-01-2021, ya verificados en la ronda 1 y sin cambios de texto que los afecten."
+  },
+  "aprobado": false,
+  "revision_de_cambios_ronda1": {
+    "1_c3e4_brasil_adelante_2020_y_2021": "Aplicado bien. Texto y cifras declaradas para 2020 (1,009) y 2021 (1,02) cuadran con la caché.",
+    "2_reenganche_promesa_c3e3": "Aplicado en la voz (c2e7 'dos años', promesa 'la pandemia le dio vuelta al marcador', c3e3 'Ese año, Brasil ya pasaba adelante'). Quedan dos restos: el icono de c2e7 aún dice 'El peor año' y el título del capítulo 3 sigue diciendo 'el año en que Perú perdió más'. Además el cambio dejó expuesto el referente equivocado de 'Esa ventaja peruana' (ver bloqueante B2).",
+    "3_c4e6_significado_anclado": "Aplicado y B5 resuelto. Error nuevo menor: 'en los noventa' incluye 1999, año en que iba adelante Perú. Y la escena creció a 122 palabras (tope 70 a 110 del significado y 90 por escena en §3).",
+    "4_c3e2_decreto_de_urgencia": "Aplicado bien ('había abierto el SIS'); coincide con el art. 2.1 del DU 017-2019.",
+    "5_c1e6_misma_unidad_y_anio": "Aplicado bien en la voz y en cifras[] (NY.GDP.PCAP.CD 2023: 10.377,6 / 7.919,0 = 1,31, 'poco menos de un tercio mayor'); props.fuentes actualizado. Resto: la descripción sigue listando NY.GDP.PCAP.PP.KD en las fuentes WDI y omite NY.GDP.PCAP.CD, que es el que se usa.",
+    "6_siguiente": "Aplicado: apunta al largo del jue 31-12 (TLC Perú y Ecuador), 123 caracteres. Correcto solo si ese largo sale de verdad el 31-12; si no se aprueba, 'Ese largo ya está en el canal' pasa a ser falso.",
+    "7_pedido_c2e6": "Aplicado: está al 45 % de las palabras, en un giro del capítulo 2, una sola vez 'suscríbete', nombra la decisión de cada país. No nombra el próximo par (aún no decidido), aceptable.",
+    "recomendados": "Remate espejo, c2e5, c3e1 y el tono de c4e6 aplicados. La promesa sigue en 37 palabras (tope 35). El título sigue en 57 caracteres (tope 50 de §10b)."
+  },
+  "cambios": [
+    "OBLIGATORIO (Verdad). c2e7: 'Esa ventaja peruana no aguantó todos los años. Hubo dos años en que se dio vuelta, los peores para los dos países.' → 'La ventaja peruana en años de vida no aguantó todos los años. Hubo dos en que se dio vuelta, los peores para los dos países.' (la de los bebés sí aguantó en 2020 y 2021, y el anticipo del 01-01 lo dice). Cambiar también el icono 'El peor año' → 'Los peores años' (con dice 'peores').",
+    "OBLIGATORIO (Verdad fina). c4e6: 'No siempre fue así: en los noventa y entre 2008 y 2013, iba adelante Brasil.' → 'No siempre fue así: hasta 1998 y entre 2008 y 2013, iba adelante Brasil.' (en 1999 iba adelante Perú, como dice c2e3).",
+    "OBLIGATORIO (fuentes). descripcion: en la lista WDI cambiar 'NY.GDP.PCAP.PP.KD' por 'NY.GDP.PCAP.CD' (es el indicador que usa c1e6 tras la ronda 1).",
+    "Recomendado (coherencia). Título del capítulo 3: 'La pandemia: el año en que Perú perdió más' → 'La pandemia: los años en que Perú perdió más' (o 'La pandemia: cuando Perú perdió más').",
+    "Recomendado (§3, ritmo). c4e6 tiene 122 palabras: quitar 'Para alguien en Lima o en São Paulo, esto dice algo concreto.' o 'y tuvo que revisar el conteo de sus muertos' para bajar hacia 110.",
+    "Recomendado (§3 tabla). promesa de 37 palabras: quitar 'pero' y dejar 'Los datos no la confirman. Tampoco premian al que gasta menos.' o recortar 'Desde 1990,'.",
+    "Condición (siguiente): si el largo TLC Perú y Ecuador no queda programado para el 31-12, reemplazar el siguiente por un largo ya publicado de la serie (p. ej. 'México duplicó su sueldo mínimo y Perú no. ¿Quién ganó? Ese largo ya está en el canal.').",
+    "Recomendado (§10b). Título de 57 caracteres para un tope de 50: 'Brasil gasta el doble que Perú. ¿Quién vive más?' (46). Ojo: el siguiente del largo TLC cita el título actual, cambiarlo en los dos."
+  ],
+  "fuentes_abiertas": [
+    "contenido/datos/wdi/SP.DYN.LE00.IN.json (BRA/PER/LCN 1990-2024, año por año)",
+    "contenido/datos/wdi/SP.DYN.IMRT.IN.json (Perú bajo Brasil 2016-2024, también 2020 y 2021)",
+    "contenido/datos/wdi/SH.XPD.CHEX.PC.CD.json, NY.GDP.PCAP.CD.json, SI.POV.GINI.json",
+    "contenido/verificaciones/brasil-peru-salud.md (sección Anticipo bebés: 'ahí se queda, también en la pandemia')",
+    "contenido/guiones/2026-12-24-tesis-peru-ecuador-tlc.json (siguiente y pedido cruzados con este largo)",
+    "https://lpderecho.pe/decreto-urgencia-establece-medidas-cobertura-universal-salud/",
+    "https://andina.pe/ingles/noticia-gobierno-autoriza-al-sis-afiliar-a-todo-peruano-no-cuente-seguro-salud-845873.aspx",
+    "https://larepublica.pe/sociedad/2019/11/29/amplian-acceso-al-sis-para-mas-de-4-millones-sin-seguro-de-salud-lrnd",
+    "https://planalto.gov.br/ccivil_03/leis/l8080.htm (resultado de búsqueda; no abierto)"
+  ]
+}

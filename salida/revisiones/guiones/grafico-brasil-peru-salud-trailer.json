@@ -1,0 +1,45 @@
+{
+  "id": "pendiente-grafico-brasil-peru-salud-trailer",
+  "canal": "numeros-rojos",
+  "titulo": "Brasil gasta más del doble en salud. ¿Vive más?",
+  "ronda": 1,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-24",
+  "promedio": 4.0,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 4,
+    "ritmo_visual": 4,
+    "giro": 4,
+    "cierre": 4,
+    "parecido_ecomonos": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "B1-B3 y B6 pasan por máquina (verificar-cifras: TODAS LAS CIFRAS CUADRAN; --revisar: sin problemas; 91 palabras habladas). B4: solo WDI (CC BY 4.0). B5: sin consejo ni bando; sin causalidad afirmada (el remate deja la pregunta abierta). B7: ninguna frase coincide con el largo (comparadas todas las escenas del largo); enlaceLargo = pendiente-tesis-brasil-peru-salud. Horarios: dom 03-01-2027 existe (01-01-2027 es viernes); 19:00 Chile (UTC-3, horario de verano) = 22:00 UTC = 17:00 Lima (UTC-5) = 19:00 Brasilia (UTC-3, sin horario de verano desde 2019): correcto. No hay 'hoy' ni 'mañana'. El título no usa '¿Quién ganó?'. NO APRUEBA por Verdad = 4: la voz dice 'en 2021, en plena pandemia, Perú perdió casi cinco años de golpe', pero −4,68 es la caída acumulada 2019→2021 (2020: 76,28→73,83, −2,45; 2021: 73,83→71,60, −2,24). En 2021 solo se perdieron ~2,2 años; 'en 2021 … de golpe' atribuye a un año lo que pasó en dos. El propio largo lo dice bien ('Con los dos años juntos, entre 2019 y 2021'). Confirmado con la serie WDI publicada por FRED."
+  },
+  "aprobado": false,
+  "cambios": [
+    "OBLIGATORIO (Verdad). escenas[1].texto: cambiar 'Aunque en 2021, en plena pandemia, Perú perdió casi cinco años de golpe.' por 'Aunque entre 2019 y 2021, con la pandemia, Perú perdió casi cinco.' y ajustar cifras[1].texto a 'perdió casi cinco' (la operación diferencia 2019→2021 ya es la correcta). Mantener el destacado del gráfico en 2021 como punto más bajo.",
+    "OBLIGATORIO (Verdad, misma falla en la descripción). Cambiar 'en 2021, con la pandemia, Perú había perdido casi cinco.' por 'entre 2019 y 2021, con la pandemia, Perú perdió casi cinco.'",
+    "Recomendado (cierre/claridad). remate: 'a las siete de la noche' es la hora de Chile, pero el tema atrae a Perú (allá son las 17:00). Proponer: '¿Por qué el que gasta menos vive más? Lo explico el domingo en el video largo.' (la hora ya está, por país, en la descripción).",
+    "Recomendado (título, §10b: los dos países nombrados). El título actual no dice frente a quién es 'más del doble'. Proponer: 'Brasil gasta el doble que Perú en salud. ¿Vive más?' (49 c) o 'Perú gasta la mitad que Brasil en salud. ¿Vive menos?' (52 c, pasa el tope de 50: preferir la primera). Evitar el calco exacto del título del largo.",
+    "Opcional (verdad fina). gancho: 'Brasil pone en la salud de cada persona' sugiere gasto del Estado; el indicador suma público y privado. Alternativa: 'En la salud de cada brasileño se gasta más del doble que en la de un peruano. Adivina quién vive más.' (primera frase de 16 palabras: si se usa, recortar a ≤ 14, p. ej. 'Por cada brasileño se gasta en salud más del doble que por un peruano.')."
+  ],
+  "fuentes_abiertas": [
+    "contenido/datos/wdi/SP.DYN.LE00.IN.json (BRA/PER 2015-2024) y contenido/datos/wdi/SH.XPD.CHEX.PC.CD.json (BRA 1009,84 / PER 445,53 en 2023)",
+    "https://fred.stlouisfed.org/data/SPDYNLE00INPER (WDI vía FRED: Perú 2019 76,275; 2020 73,832; 2021 71,596; 2022 76,834; 2023 77,740)",
+    "https://www.theglobaleconomy.com/rankings/Health_spending_per_capita/ (Brasil 2023: 1009,84 US$ corrientes)",
+    "https://geofactbook.com/countries/brazil/per-capita-health-expenditure (Brasil 2023: US$ 1.010, serie OMS/Banco Mundial)",
+    "contenido/verificaciones/brasil-peru-salud.md",
+    "contenido/guiones/2026-12-24-tesis-brasil-peru-salud.json (comparación B7)",
+    "api.worldbank.org no resuelve desde esta sesión (fuera de los dominios permitidos)"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "tesis-peru-ecuador-tlc",
+  "ronda": "2-delta",
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-24",
+  "mantiene_aprobacion": true,
+  "puntaje_pedido_suscripcion": 3,
+  "promedio_recalculado": 4.5,
+  "verificacion": "Re-corridos: verificar-cifras 'TODAS LAS CIFRAS CUADRAN'; --revisar 'pendiente-tesis-peru-ecuador-tlc: sin problemas'. Búsqueda de 'brasil', 'salud', 'SH.XPD' y 'BRA' en todo el JSON (voz, rótulos, mascotas, descripción, fuentes): 0 resultados. 'suscr' aparece 1 sola vez (props.capitulos[1].escenas[4], giro del cap. 2, al final de la escena, ~43 % de las palabras). Verdad sigue en 5: los cambios no agregan cifras y los dos matices ('puede pesar', 'pudo pesar') bajan la afirmación causal que r2 marcó.",
+  "problemas": [
+    "Pedido (c2e5, §3c): 29 palabras, 'suscríbete' una vez, lugar correcto y sin frases prohibidas, pero ya no nace del dato (exportaciones 30 % contra 31 %) ni nombra a quién le toca: 'el próximo par' se puede pegar tal cual en cualquier largo de la serie. Fila de CRITERIOS: 'está, pero serviría en cualquier video' = 3 (r2 le dio 4). Con 3 el promedio queda 36/8 = 4,5 >= 4,3 y ninguno < 3: se mantiene la aprobación.",
+    "Menor: el pedido es casi un parafraseo del de contenido/reserva/tesis-brasil-peru-salud.json ('Dos vecinos, una decisión de cada lado... la próxima pareja, suscríbete'). Ese largo no salió, así que no viola 'no se repite la de los últimos 5 largos', pero si algún día se publica habrá que cambiar uno de los dos.",
+    "Menor: el pedido promete 'el próximo par' y `siguiente` mira hacia atrás (al largo del dólar ya publicado). §8 lo permite cuando el próximo largo aún no se sabe (jue 31-12 'por escribir' en docs/PLAN-SEMANAL.md), y `siguiente` es coherente con la voz (c3 ya dice 'Esa historia la conté en el video de Ecuador y el dólar') y con el remate ('Ecuador amarró su moneda al dólar')."
+  ],
+  "cambios": [
+    "RECOMENDADO (sube el pedido a 4 o 5): atarlo al dato y nombrar la próxima decisión cuando se sepa. Ej.: 'Firmar no fue exportar más. Esta serie pone a dos vecinos con decisiones opuestas frente a los datos; si quieres ver el próximo, suscríbete.' sigue siendo genérico; mejor, si el largo que sigue es Venezuela y Perú (precios), 'El próximo par: Venezuela, que fijó sus precios, y Perú, que los soltó. Si quieres ver quién ganó, suscríbete.' (verificar la afirmación antes, §3c).",
+    "OPCIONAL: si el pedido termina nombrando el próximo largo real, que `siguiente` apunte a ese mismo largo para que el cierre y el pedido no se contradigan."
+  ]
+}

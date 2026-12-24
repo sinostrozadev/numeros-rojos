@@ -1,0 +1,88 @@
+{
+  "id": "tesis-peru-ecuador-tlc",
+  "canal": "numeros-rojos",
+  "titulo": "Perú tiene TLC con EE. UU. y Ecuador no. ¿Quién ganó?",
+  "ronda": 2,
+  "revisor": "opus (contexto limpio, no escribió el guion ni la ronda 1)",
+  "fecha": "2026-12-24",
+  "promedio": 4.63,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 5,
+    "verdad": 5,
+    "ritmo_visual": 5,
+    "giro": 5,
+    "pedido_suscripcion": 4,
+    "cierre": 5,
+    "parecido_ecomonos": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "Re-corridos por este revisor: verificar-cifras 'TODAS LAS CIFRAS CUADRAN' (41) y --revisar 'sin problemas'. B6: 1.461 palabras habladas. B4: solo WDI y fuentes oficiales o prensa para hechos. B5 pasa, pero c2e6 y la descripción afirman una comparación de causas sin matiz (ver cambios RECOMENDADOS). B7 no aplica al largo. Frases sin número comprobadas año por año contra la caché WDI: Perú sobre Ecuador en NY.GDP.PCAP.KD todos los años 2010 a 2025 (mínimo 2014, 1,008); consumo 2025 Perú 4.566 y Ecuador 3.950 (Perú adelante desde 2012); exportaciones/PIB: Ecuador mayor en 2000 a 2015, 2019, 2020 y 2022 a 2025 ('no exporta menos' vale); Perú 2014 a 2019 +8,6 %, Ecuador −1,4 %; pobreza 8,30 Perú −24,4 pts y Ecuador −14,2 pts desde 2006; IED Perú 2012 = 7,36 % (anotación 'más de 7 %'); IED Ecuador 2006 0,59 % y 2007 0,39 %; salud Brasil/Perú 2023 = 2,27 ('más del doble' y 'el doble' en siguiente). Hechos web: USTR confirma la firma del Acuerdo de Comercio Recíproco el 13-03-2026 en Washington (Greer y Jaramillo; entra en vigor 30 días después de completar los trámites internos). Dictamen 1-26-TI/26A: aprobado el 10-12-2026 (5 votos contra 4, ponente Alejandra Cárdenas), difundido hacia el 16-12; diez disposiciones incompatibles con la Constitución (cuatro del cuerpo, seis del Anexo III); ruta: modificar el texto con EE. UU., nuevo control de la Corte y Asamblea; la Presidencia pidió aclaración y ampliación el 16-12 y no encontré respuesta. La voz ('declaró inconstitucionales diez de sus cláusulas: hay que renegociarlas antes de que pase a la Asamblea. Todavía no rige') es exacta; 'en diciembre' sin día evita el conflicto de fechas."
+  },
+  "aprobado": true,
+  "revision_de_cambios_ronda1": [
+    {
+      "cambio": "OBLIGATORIO título",
+      "estado": "aplicado",
+      "comprobacion": "'Perú tiene TLC con EE. UU. y Ecuador no. ¿Quién ganó?': exacto al 24-12-2026 (el acuerdo de 2026 no es TLC y no rige). capitulos[0].titulo ahora 'En 2006 Perú firmó con EE. UU. y Ecuador no'; descripción reescrita. Ojo: 53 caracteres, sobre el tope de 50 de GUION §10b (lo propuso la ronda 1); no bloquea."
+    },
+    {
+      "cambio": "OBLIGATORIO miniatura",
+      "estado": "aplicado",
+      "comprobacion": "miniatura.texto = 'CON TLC · SIN TLC'."
+    },
+    {
+      "cambio": "OBLIGATORIO c1e3 'Al día siguiente'",
+      "estado": "aplicado",
+      "comprobacion": "c1e3: 'El 15 de mayo de 2006 ... Al día siguiente, Washington suspende la negociación.' Fila 8 del informe de verificación corregida (16-05-2006, AP/NBC)."
+    },
+    {
+      "cambio": "OBLIGATORIO c4e6 dictamen de la Corte",
+      "estado": "aplicado",
+      "comprobacion": "c4e6 nombra el dictamen de diciembre, las diez cláusulas, la renegociación antes de la Asamblea y que no rige; iconos 'Corte: diez cláusulas'; descripción y fuentes con 1-26-TI/26A. Confirmado por búsqueda (El Comercio, Primicias, Teleamazonas, Extra, Lexis)."
+    },
+    {
+      "cambio": "RECOMENDADO pedido de suscripción",
+      "estado": "aplicado con un desvío menor",
+      "comprobacion": "c2e5 (giro del cap. 2, 42,6 % a 45,1 % de las palabras): nombra el próximo par (Brasil y Perú) y la cifra declarada. Son 36 palabras, una sobre el tope de 35 de §3c, y el puente con el dato de exportaciones es flojo. Distinto del pedido del largo Brasil-Perú."
+    },
+    {
+      "cambio": "RECOMENDADO c4e5 desempleo",
+      "estado": "aplicado",
+      "comprobacion": "'el 3,3 % de los ecuatorianos que trabajan o buscan trabajo', con 'estimaciones de la OIT' en voz."
+    },
+    {
+      "cambio": "SUGERIDO número final",
+      "estado": "aplicado",
+      "comprobacion": "'en Ecuador ya había caído en 2006 y 2007' (0,59 % y 0,39 % en la caché)."
+    }
+  ],
+  "cambios": [
+    "RECOMENDADO (c2e6, capitulos[1].escenas[5], B5 causalidad): 'Lo que pasó cuando se abarató explica más que el tratado.' compara dos causas como hecho, sin medirlo; el propio c3e6 muestra que Perú también perdió rentas de recursos y creció. Propuesta: 'Mi sospecha: lo que pasó cuando se abarató pesa más que el tratado.' o 'Lo que pasó cuando se abarató también cuenta, y mucho.'",
+    "RECOMENDADO (descripción, B5): 'la caída del petróleo desde 2014 pesó tanto como cualquier firma' → 'la caída del petróleo desde 2014 también pesó'. Mismo motivo.",
+    "RECOMENDADO (c2e5, §3c): recortar una palabra del pedido para quedar en 35, p. ej. 'En esta serie pongo frente a los datos a dos países con decisiones opuestas; el próximo par es Brasil y Perú...' (quitar 'y').",
+    "SUGERIDO (numeroQueNadieMira, simetría): se dan el antes y el después de Ecuador (1,6 % → 0,8 %) pero solo el después de Perú (3,6 %). Perú 2000 a 2008 promediaba 3,4 %: la brecha creció sobre todo porque Ecuador cayó, no porque Perú subiera. La frase actual no es falsa (y 'Mi lectura' marca la opinión), pero decir 'Perú ya recibía más del 3 % antes y lo mantuvo' cierra la objeción obvia.",
+    "SUGERIDO (largo de bloques, GUION §3/§3b): gancho 70 palabras (molde 30 a 55) con la contradicción en la 5.ª frase; promesa 46 (20 a 35); número final 101 (50 a 90); c4e7 92 (escenas hasta 90); c4e8 14 (reenganche final 15 a 30). El validador no los marca y el ritmo simulado da 9:39 a 10:27; por eso gancho 4 y no 5.",
+    "SUGERIDO (c4e2, claridad): 'En 2025 es al revés: unos cuatro mil seiscientos contra unos tres mil novecientos' no dice quién es quién; 'En 2025 es al revés: el peruano, unos cuatro mil seiscientos; el ecuatoriano, unos tres mil novecientos.'"
+  ],
+  "fuentes_abiertas": [
+    "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/march/ambassador-greer-signs-united-states-ecuador-agreement-reciprocal-trade",
+    "https://www.supplychaindive.com/news/us-ecuador-finalize-reciprocal-trade-agreement/814802/",
+    "https://www.freshfruitportal.com/news/2026/03/18/ecuador-trade-agreement/",
+    "https://www.elcomercio.com/actualidad/politica/corte-constitucional-declara-parcialmente-inconstitucional-acuerdo-comercial-entre-ecuador-estados-unidos/",
+    "https://www.elcomercio.com/actualidad/politica/que-falta-ratificar-acuerdo-comercial-ecuador-estados-unidos-2026/",
+    "https://www.primicias.ec/economia/corte-constitucional-dictamen-acuerdo-comercio-reciproco-estados-unidos-139612/",
+    "https://www.primicias.ec/economia/acuerdo-comercial-reciproco-ecuador-estados-unidos-aclaracion-dictamen-corte-139641/",
+    "https://www.teleamazonas.com/actualidad/noticias/economia/corte-constitucional-detecta-incompatibilidad-acuerdo-comercio-ecuador-ee-uu-136290/",
+    "https://www.extra.ec/noticia/ecuador/acuerdo-comercial-ecuador-estados-unidos-debe-cambiar-dictamen-corte-171525.html",
+    "https://www.lexis.com.ec/noticias/acuerdo-con-ee-uu-corte-constitucional-halla-incompatibilidades",
+    "https://kchcomunicacion.com/2026/12/17/presidencia-pide-a-la-corte-constitucional-aclarar-y-ampliar-dictamen-sobre-acuerdo-con-estados-unidos/"
+  ]
+}
