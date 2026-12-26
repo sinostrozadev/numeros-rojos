@@ -1,0 +1,1820 @@
+{
+  "fecha": "2026-12-26",
+  "generadoEn": "2026-12-26T15:56:13.658Z",
+  "fuente": "Data API v3 + YouTube Analytics API v2 (metricas.yml)",
+  "nota": "Analytics llega con 1–2 días de retraso; \"hoy\" no está. Impresiones y CTR NO salen por esta API (solo Studio).",
+  "canal": {
+    "id": "UC8uOwislkGbnnfoqsJ_FgAw",
+    "titulo": "En Números Rojos",
+    "suscriptores": 135,
+    "vistas": 108430,
+    "videos": 62
+  },
+  "ypp": {
+    "suscriptores": 135,
+    "metaSuscriptores": 1000,
+    "horasLargos365": 4138,
+    "metaHoras": 4000,
+    "vistasShorts90": 15833,
+    "metaVistasShorts90": 10000000,
+    "nota": "Desde 2027-02-01 las metas suben (ver skill monetizacion-youtube). Las horas oficiales del YPP solo cuentan videos públicos: esto es aproximado."
+  },
+  "porTipo90": [
+    {
+      "creatorContentType": "creatorContentTypeUnspecified",
+      "views": 0,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 15
+    },
+    {
+      "creatorContentType": "shorts",
+      "views": 15833,
+      "estimatedMinutesWatched": 3258,
+      "subscribersGained": 15
+    },
+    {
+      "creatorContentType": "videoOnDemand",
+      "views": 90991,
+      "estimatedMinutesWatched": 248295,
+      "subscribersGained": 109
+    }
+  ],
+  "porTipo365": [
+    {
+      "creatorContentType": "creatorContentTypeUnspecified",
+      "views": 0,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 15
+    },
+    {
+      "creatorContentType": "shorts",
+      "views": 15833,
+      "estimatedMinutesWatched": 3258,
+      "subscribersGained": 15
+    },
+    {
+      "creatorContentType": "videoOnDemand",
+      "views": 90991,
+      "estimatedMinutesWatched": 248295,
+      "subscribersGained": 109
+    }
+  ],
+  "porDia28": [
+    {
+      "day": "2026-11-28",
+      "views": 599,
+      "estimatedMinutesWatched": 175,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-29",
+      "views": 1653,
+      "estimatedMinutesWatched": 344,
+      "subscribersGained": 2,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-30",
+      "views": 90,
+      "estimatedMinutesWatched": 31,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-01",
+      "views": 20,
+      "estimatedMinutesWatched": 6,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-02",
+      "views": 173,
+      "estimatedMinutesWatched": 183,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-03",
+      "views": 701,
+      "estimatedMinutesWatched": 122,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-04",
+      "views": 404,
+      "estimatedMinutesWatched": 66,
+      "subscribersGained": 1,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-12-05",
+      "views": 324,
+      "estimatedMinutesWatched": 100,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-06",
+      "views": 191,
+      "estimatedMinutesWatched": 38,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-07",
+      "views": 477,
+      "estimatedMinutesWatched": 88,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-08",
+      "views": 393,
+      "estimatedMinutesWatched": 86,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-09",
+      "views": 298,
+      "estimatedMinutesWatched": 53,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-10",
+      "views": 1133,
+      "estimatedMinutesWatched": 3095,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-11",
+      "views": 16541,
+      "estimatedMinutesWatched": 41836,
+      "subscribersGained": 24,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-12-12",
+      "views": 14724,
+      "estimatedMinutesWatched": 50971,
+      "subscribersGained": 23,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-13",
+      "views": 14792,
+      "estimatedMinutesWatched": 38888,
+      "subscribersGained": 16,
+      "subscribersLost": 2
+    },
+    {
+      "day": "2026-12-14",
+      "views": 11414,
+      "estimatedMinutesWatched": 28674,
+      "subscribersGained": 12,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-12-15",
+      "views": 8265,
+      "estimatedMinutesWatched": 19757,
+      "subscribersGained": 7,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-12-16",
+      "views": 9888,
+      "estimatedMinutesWatched": 26954,
+      "subscribersGained": 12,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-17",
+      "views": 7726,
+      "estimatedMinutesWatched": 20098,
+      "subscribersGained": 11,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-18",
+      "views": 3262,
+      "estimatedMinutesWatched": 6457,
+      "subscribersGained": 6,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-19",
+      "views": 2561,
+      "estimatedMinutesWatched": 3628,
+      "subscribersGained": 4,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-12-20",
+      "views": 2772,
+      "estimatedMinutesWatched": 3441,
+      "subscribersGained": 5,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-21",
+      "views": 1340,
+      "estimatedMinutesWatched": 2094,
+      "subscribersGained": 4,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-12-22",
+      "views": 752,
+      "estimatedMinutesWatched": 1117,
+      "subscribersGained": 1,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-12-23",
+      "views": 675,
+      "estimatedMinutesWatched": 537,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    }
+  ],
+  "trafico28": [
+    {
+      "insightTrafficSourceType": "SUBSCRIBER",
+      "views": 75103,
+      "estimatedMinutesWatched": 145937
+    },
+    {
+      "insightTrafficSourceType": "RELATED_VIDEO",
+      "views": 13616,
+      "estimatedMinutesWatched": 94487
+    },
+    {
+      "insightTrafficSourceType": "SHORTS",
+      "views": 10548,
+      "estimatedMinutesWatched": 2064
+    },
+    {
+      "insightTrafficSourceType": "YT_SEARCH",
+      "views": 494,
+      "estimatedMinutesWatched": 542
+    },
+    {
+      "insightTrafficSourceType": "YT_OTHER_PAGE",
+      "views": 433,
+      "estimatedMinutesWatched": 1643
+    },
+    {
+      "insightTrafficSourceType": "NO_LINK_OTHER",
+      "views": 374,
+      "estimatedMinutesWatched": 1725
+    },
+    {
+      "insightTrafficSourceType": "YT_CHANNEL",
+      "views": 242,
+      "estimatedMinutesWatched": 515
+    },
+    {
+      "insightTrafficSourceType": "NOTIFICATION",
+      "views": 169,
+      "estimatedMinutesWatched": 756
+    },
+    {
+      "insightTrafficSourceType": "END_SCREEN",
+      "views": 122,
+      "estimatedMinutesWatched": 885
+    },
+    {
+      "insightTrafficSourceType": "EXT_URL",
+      "views": 38,
+      "estimatedMinutesWatched": 87
+    },
+    {
+      "insightTrafficSourceType": "PLAYLIST",
+      "views": 27,
+      "estimatedMinutesWatched": 199
+    },
+    {
+      "insightTrafficSourceType": "SHORTS_CONTENT_LINKS",
+      "views": 2,
+      "estimatedMinutesWatched": 7
+    }
+  ],
+  "porVideo28": [
+    {
+      "video": "hRv0THGMPk4",
+      "views": 72197,
+      "estimatedMinutesWatched": 205621,
+      "averageViewDuration": 353,
+      "averageViewPercentage": 49.47,
+      "subscribersGained": 80,
+      "likes": 352,
+      "comments": 58,
+      "shares": 38
+    },
+    {
+      "video": "3zvq8JBgSpM",
+      "views": 17327,
+      "estimatedMinutesWatched": 38894,
+      "averageViewDuration": 323,
+      "averageViewPercentage": 46.52,
+      "subscribersGained": 24,
+      "likes": 120,
+      "comments": 38,
+      "shares": 18
+    },
+    {
+      "video": "FQp6ZZQJ-M0",
+      "views": 1494,
+      "estimatedMinutesWatched": 292,
+      "averageViewDuration": 20,
+      "averageViewPercentage": 49.21,
+      "subscribersGained": 3,
+      "likes": 19,
+      "comments": 2,
+      "shares": 0
+    },
+    {
+      "video": "GHKEowWs0_A",
+      "views": 1191,
+      "estimatedMinutesWatched": 497,
+      "averageViewDuration": 47,
+      "averageViewPercentage": 88.9,
+      "subscribersGained": 1,
+      "likes": 12,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "NnBAOtzbA6g",
+      "views": 1053,
+      "estimatedMinutesWatched": 285,
+      "averageViewDuration": 32,
+      "averageViewPercentage": 76.2,
+      "subscribersGained": 2,
+      "likes": 13,
+      "comments": 2,
+      "shares": 0
+    },
+    {
+      "video": "XMkdjtQvwyw",
+      "views": 1022,
+      "estimatedMinutesWatched": 109,
+      "averageViewDuration": 25,
+      "averageViewPercentage": 55.60000000000001,
+      "subscribersGained": 0,
+      "likes": 11,
+      "comments": 2,
+      "shares": 0
+    },
+    {
+      "video": "AjsFHND-spM",
+      "views": 699,
+      "estimatedMinutesWatched": 55,
+      "averageViewDuration": 14,
+      "averageViewPercentage": 38.96,
+      "subscribersGained": 2,
+      "likes": 6,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "video": "_BbvmhwQ_9g",
+      "views": 698,
+      "estimatedMinutesWatched": 128,
+      "averageViewDuration": 25,
+      "averageViewPercentage": 54.65,
+      "subscribersGained": 0,
+      "likes": 7,
+      "comments": 2,
+      "shares": 0
+    },
+    {
+      "video": "7En5VDCaipY",
+      "views": 499,
+      "estimatedMinutesWatched": 66,
+      "averageViewDuration": 20,
+      "averageViewPercentage": 45.79,
+      "subscribersGained": 0,
+      "likes": 2,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "Lhk4vEHPttE",
+      "views": 466,
+      "estimatedMinutesWatched": 43,
+      "averageViewDuration": 15,
+      "averageViewPercentage": 37.01,
+      "subscribersGained": 1,
+      "likes": 2,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "DzmImUcyySs",
+      "views": 435,
+      "estimatedMinutesWatched": 107,
+      "averageViewDuration": 29,
+      "averageViewPercentage": 60.45,
+      "subscribersGained": 0,
+      "likes": 4,
+      "comments": 2,
+      "shares": 0
+    },
+    {
+      "video": "BCjyOnKk1kA",
+      "views": 412,
+      "estimatedMinutesWatched": 87,
+      "averageViewDuration": 26,
+      "averageViewPercentage": 59.52,
+      "subscribersGained": 0,
+      "likes": 2,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "aLEBv-UO1JE",
+      "views": 402,
+      "estimatedMinutesWatched": 58,
+      "averageViewDuration": 26,
+      "averageViewPercentage": 53.620000000000005,
+      "subscribersGained": 1,
+      "likes": 2,
+      "comments": 3,
+      "shares": 0
+    },
+    {
+      "video": "-YjLB2KgTIY",
+      "views": 328,
+      "estimatedMinutesWatched": 63,
+      "averageViewDuration": 25,
+      "averageViewPercentage": 57.379999999999995,
+      "subscribersGained": 0,
+      "likes": 2,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "l-0E0wkMBd0",
+      "views": 321,
+      "estimatedMinutesWatched": 85,
+      "averageViewDuration": 32,
+      "averageViewPercentage": 74.8,
+      "subscribersGained": 0,
+      "likes": 3,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "BYvpBTIjuCQ",
+      "views": 280,
+      "estimatedMinutesWatched": 69,
+      "averageViewDuration": 37,
+      "averageViewPercentage": 90.31,
+      "subscribersGained": 0,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "zWQmrZk0pCY",
+      "views": 225,
+      "estimatedMinutesWatched": 22,
+      "averageViewDuration": 23,
+      "averageViewPercentage": 53.77000000000001,
+      "subscribersGained": 0,
+      "likes": 1,
+      "comments": 2,
+      "shares": 0
+    },
+    {
+      "video": "jO8QeGZA2tw",
+      "views": 223,
+      "estimatedMinutesWatched": 38,
+      "averageViewDuration": 27,
+      "averageViewPercentage": 62.11,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "UQhBXRJ6xFo",
+      "views": 215,
+      "estimatedMinutesWatched": 37,
+      "averageViewDuration": 25,
+      "averageViewPercentage": 66.49,
+      "subscribersGained": 1,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "video": "Y0YuFr1AWwo",
+      "views": 209,
+      "estimatedMinutesWatched": 24,
+      "averageViewDuration": 20,
+      "averageViewPercentage": 47.23,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "cICCR3RUX6c",
+      "views": 189,
+      "estimatedMinutesWatched": 10,
+      "averageViewDuration": 11,
+      "averageViewPercentage": 22.75,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "v4l4tcSFMFA",
+      "views": 155,
+      "estimatedMinutesWatched": 37,
+      "averageViewDuration": 33,
+      "averageViewPercentage": 74.71,
+      "subscribersGained": 0,
+      "likes": 3,
+      "comments": 2,
+      "shares": 0
+    },
+    {
+      "video": "OeKE1atx34Y",
+      "views": 124,
+      "estimatedMinutesWatched": 591,
+      "averageViewDuration": 299,
+      "averageViewPercentage": 44.2,
+      "subscribersGained": 0,
+      "likes": 4,
+      "comments": 3,
+      "shares": 2
+    },
+    {
+      "video": "PLp9KjKuZ88",
+      "views": 118,
+      "estimatedMinutesWatched": 24,
+      "averageViewDuration": 27,
+      "averageViewPercentage": 68.52,
+      "subscribersGained": 0,
+      "likes": 1,
+      "comments": 2,
+      "shares": 0
+    },
+    {
+      "video": "AuMaUJ9CHy4",
+      "views": 104,
+      "estimatedMinutesWatched": 21,
+      "averageViewDuration": 20,
+      "averageViewPercentage": 51.78,
+      "subscribersGained": 0,
+      "likes": 2,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "k5B0LfgnuuA",
+      "views": 99,
+      "estimatedMinutesWatched": 12,
+      "averageViewDuration": 21,
+      "averageViewPercentage": 51.6,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "n7YcWwqupvY",
+      "views": 84,
+      "estimatedMinutesWatched": 9,
+      "averageViewDuration": 36,
+      "averageViewPercentage": 80.95,
+      "subscribersGained": 0,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "1z-GqyVu2-0",
+      "views": 77,
+      "estimatedMinutesWatched": 403,
+      "averageViewDuration": 353,
+      "averageViewPercentage": 53.13,
+      "subscribersGained": 1,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "EPyqg1wKfSc",
+      "views": 74,
+      "estimatedMinutesWatched": 3,
+      "averageViewDuration": 13,
+      "averageViewPercentage": 33.11,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "XgSMP9fnH2g",
+      "views": 68,
+      "estimatedMinutesWatched": 304,
+      "averageViewDuration": 294,
+      "averageViewPercentage": 45.19,
+      "subscribersGained": 0,
+      "likes": 2,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "video": "K5ma4A5VFj8",
+      "views": 59,
+      "estimatedMinutesWatched": 104,
+      "averageViewDuration": 225,
+      "averageViewPercentage": 37.07,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "T1eBkqA59N4",
+      "views": 43,
+      "estimatedMinutesWatched": 118,
+      "averageViewDuration": 244,
+      "averageViewPercentage": 35.35,
+      "subscribersGained": 0,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "n8fV62smf04",
+      "views": 42,
+      "estimatedMinutesWatched": 75,
+      "averageViewDuration": 166,
+      "averageViewPercentage": 26.289999999999996,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "K1y43ptjkvs",
+      "views": 38,
+      "estimatedMinutesWatched": 9,
+      "averageViewDuration": 24,
+      "averageViewPercentage": 57.99999999999999,
+      "subscribersGained": 0,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "vRrVLHRROnA",
+      "views": 36,
+      "estimatedMinutesWatched": 156,
+      "averageViewDuration": 343,
+      "averageViewPercentage": 55.53,
+      "subscribersGained": 0,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "GPI5h-uw66M",
+      "views": 30,
+      "estimatedMinutesWatched": 90,
+      "averageViewDuration": 267,
+      "averageViewPercentage": 39.24,
+      "subscribersGained": 1,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "BQNaK5R-yrk",
+      "views": 28,
+      "estimatedMinutesWatched": 128,
+      "averageViewDuration": 328,
+      "averageViewPercentage": 54.72,
+      "subscribersGained": 0,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "3vTK9EZLDlY",
+      "views": 27,
+      "estimatedMinutesWatched": 2,
+      "averageViewDuration": 11,
+      "averageViewPercentage": 26.009999999999998,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "PpkBOxDMuLg",
+      "views": 17,
+      "estimatedMinutesWatched": 66,
+      "averageViewDuration": 372,
+      "averageViewPercentage": 60.35,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "419I0beU4SA",
+      "views": 13,
+      "estimatedMinutesWatched": 14,
+      "averageViewDuration": 168,
+      "averageViewPercentage": 24.84,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "JBZm6fouVPM",
+      "views": 12,
+      "estimatedMinutesWatched": 41,
+      "averageViewDuration": 395,
+      "averageViewPercentage": 64.76,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "3m2VqXoQIO0",
+      "views": 9,
+      "estimatedMinutesWatched": 22,
+      "averageViewDuration": 471,
+      "averageViewPercentage": 79.87,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "LLiqQewooNI",
+      "views": 5,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "7z5bMWnsmH0",
+      "views": 4,
+      "estimatedMinutesWatched": 1,
+      "averageViewDuration": 48,
+      "averageViewPercentage": 103.61,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "4F169bS8QJA",
+      "views": 3,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "yl7eM7b4w8g",
+      "views": 3,
+      "estimatedMinutesWatched": 1,
+      "averageViewDuration": 30,
+      "averageViewPercentage": 64.77,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "8JBkI1LW1B4",
+      "views": 2,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "HjK40z0q9Us",
+      "views": 2,
+      "estimatedMinutesWatched": 8,
+      "averageViewDuration": 267,
+      "averageViewPercentage": 41.95,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "Vp8sDNnlmUw",
+      "views": 2,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "3AvxhLm01zQ",
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 2,
+      "averageViewPercentage": 0.4,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "AgGIMWE67oI",
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "BILBHyyu_h8",
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "l-hAd_pfL_Q",
+      "views": 1,
+      "estimatedMinutesWatched": 1,
+      "averageViewDuration": 101,
+      "averageViewPercentage": 14.730000000000002,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "stdmviRmBIY",
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 40,
+      "averageViewPercentage": 80,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    }
+  ],
+  "videos": [
+    {
+      "id": "HsLFgqCSMVY",
+      "titulo": "Paraguay cobra 10 % a las empresas. Perú, casi el triple",
+      "publicado": "2026-12-25T16:00:10Z",
+      "duracion": "PT46S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 291,
+      "likes": 6,
+      "comentarios": 2
+    },
+    {
+      "id": "RB32M2r7yzs",
+      "titulo": "México duplicó su sueldo mínimo y Perú no. ¿Quién ganó?",
+      "publicado": "2026-12-24T22:00:16Z",
+      "duracion": "PT10M20S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 57,
+      "likes": 1,
+      "comentarios": 1
+    },
+    {
+      "id": "cFlmbAzBeco",
+      "titulo": "¿Por qué Perú atrae más inversión que Ecuador?",
+      "publicado": "2026-12-24T21:34:10Z",
+      "duracion": "PT45S",
+      "privacidad": "private",
+      "publishAt": "2026-12-30T16:00:00Z",
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "DmrGCoZK9M4",
+      "titulo": "México duplicó su sueldo mínimo. ¿Y Perú?",
+      "publicado": "2026-12-24T16:00:25Z",
+      "duracion": "PT37S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 846,
+      "likes": 8,
+      "comentarios": 4
+    },
+    {
+      "id": "BYvpBTIjuCQ",
+      "titulo": "Desde 2000, Perú creció casi el doble que Ecuador",
+      "publicado": "2026-12-23T16:00:37Z",
+      "duracion": "PT41S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 488,
+      "likes": 5,
+      "comentarios": 0
+    },
+    {
+      "id": "jO8QeGZA2tw",
+      "titulo": "Bolivia fijó el dólar y Paraguay no. ¿Y los precios?",
+      "publicado": "2026-12-22T16:00:07Z",
+      "duracion": "PT44S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 226,
+      "likes": 0,
+      "comentarios": 1
+    },
+    {
+      "id": "v4l4tcSFMFA",
+      "titulo": "México se ató a EE. UU. y Perú no. ¿Quién ganó?",
+      "publicado": "2026-12-21T16:00:03Z",
+      "duracion": "PT45S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 160,
+      "likes": 3,
+      "comentarios": 3
+    },
+    {
+      "id": "XgSMP9fnH2g",
+      "titulo": "Perú dejó de pagar su deuda y Colombia no. ¿Quién ganó?",
+      "publicado": "2026-12-20T22:00:01Z",
+      "duracion": "PT10M51S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 94,
+      "likes": 2,
+      "comentarios": 1
+    },
+    {
+      "id": "NnBAOtzbA6g",
+      "titulo": "Perú dejó de pagar y Colombia no. Hoy casi empatan",
+      "publicado": "2026-12-20T16:00:28Z",
+      "duracion": "PT42S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1057,
+      "likes": 13,
+      "comentarios": 2
+    },
+    {
+      "id": "XMkdjtQvwyw",
+      "titulo": "Perú produce más. Bolivia tenía menos pobreza en 2024",
+      "publicado": "2026-12-19T16:00:10Z",
+      "duracion": "PT46S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1025,
+      "likes": 11,
+      "comentarios": 2
+    },
+    {
+      "id": "-YjLB2KgTIY",
+      "titulo": "Las reservas de Bolivia cayeron 87 %. Las de Perú subieron",
+      "publicado": "2026-12-18T16:00:06Z",
+      "duracion": "PT45S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 328,
+      "likes": 2,
+      "comentarios": 1
+    },
+    {
+      "id": "xMnLjQcJo30",
+      "titulo": "Costa Rica no tiene ejército. ¿Vive mejor que Perú?",
+      "publicado": "2026-12-18T03:52:15Z",
+      "duracion": "PT43S",
+      "privacidad": "private",
+      "publishAt": "2026-12-26T16:00:00Z",
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "KopmjK97L9I",
+      "titulo": "Argentina le puso cepo al dólar. ¿Le fue mejor que a Perú?",
+      "publicado": "2026-12-18T03:46:13Z",
+      "duracion": "PT46S",
+      "privacidad": "private",
+      "publishAt": "2026-12-28T16:00:00Z",
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "mO2HLdppeXU",
+      "titulo": "Venezuela controló precios y Perú los liberó. ¿Quién ganó?",
+      "publicado": "2026-12-18T03:44:58Z",
+      "duracion": "PT11M43S",
+      "privacidad": "private",
+      "publishAt": "2026-12-27T22:00:00Z",
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "kqE3L9XrRQE",
+      "titulo": "Venezuela controló precios y Perú los liberó. ¿Quién ganó? (revisar)",
+      "publicado": "2026-12-18T03:27:04Z",
+      "duracion": "PT11M43S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "u7736GkhMkY",
+      "titulo": "Perú pasó a Venezuela en 2017. ¿Fueron los precios?",
+      "publicado": "2026-12-17T22:17:00Z",
+      "duracion": "PT47S",
+      "privacidad": "private",
+      "publishAt": "2026-12-27T16:00:00Z",
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "OeKE1atx34Y",
+      "titulo": "Perú casi alcanza a Chile en tamaño. ¿Quién vive mejor?",
+      "publicado": "2026-12-17T22:00:11Z",
+      "duracion": "PT11M17S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 124,
+      "likes": 4,
+      "comentarios": 4
+    },
+    {
+      "id": "l-0E0wkMBd0",
+      "titulo": "Perú tiene banco central autónomo. ¿Se nota en los precios?",
+      "publicado": "2026-12-16T16:00:08Z",
+      "duracion": "PT44S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 321,
+      "likes": 3,
+      "comentarios": 1
+    },
+    {
+      "id": "3zvq8JBgSpM",
+      "titulo": "Bolivia nacionalizó el gas y Perú no. ¿Quién ganó?",
+      "publicado": "2026-12-15T22:00:04Z",
+      "duracion": "PT11M36S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 17730,
+      "likes": 123,
+      "comentarios": 57
+    },
+    {
+      "id": "GHKEowWs0_A",
+      "titulo": "Perú y Bolivia partieron iguales. Luego, rumbos opuestos",
+      "publicado": "2026-12-15T16:00:33Z",
+      "duracion": "PT53S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1193,
+      "likes": 12,
+      "comentarios": 1
+    },
+    {
+      "id": "k5B0LfgnuuA",
+      "titulo": "¿Dónde suben menos los precios: en Perú o en Ecuador?",
+      "publicado": "2026-12-14T16:00:10Z",
+      "duracion": "PT42S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 99,
+      "likes": 0,
+      "comentarios": 1
+    },
+    {
+      "id": "x3uu8pvszYU",
+      "titulo": "En 1994 Perú vendió sus teléfonos. Chile, nunca Codelco",
+      "publicado": "2026-12-14T05:57:02Z",
+      "duracion": "PT51S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "wQ82W0qI01w",
+      "titulo": "Las reservas de Bolivia cayeron 87 %. Las de Perú subieron (versión anterior)",
+      "publicado": "2026-12-14T05:55:25Z",
+      "duracion": "PT45S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "3AvxhLm01zQ",
+      "titulo": "Bolivia nacionalizó el gas y Perú no. ¿Quién ganó? (versión anterior)",
+      "publicado": "2026-12-14T02:11:44Z",
+      "duracion": "PT11M9S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 1,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "HjK40z0q9Us",
+      "titulo": "Chile guardó Codelco y Perú vendió. ¿Quién ganó? (versión anterior)",
+      "publicado": "2026-12-14T02:03:44Z",
+      "duracion": "PT10M38S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 2,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "Y0YuFr1AWwo",
+      "titulo": "Costa Rica era más pobre que México. ¿Qué pasó?",
+      "publicado": "2026-12-13T16:00:36Z",
+      "duracion": "PT44S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 209,
+      "likes": 0,
+      "comentarios": 1
+    },
+    {
+      "id": "n7YcWwqupvY",
+      "titulo": "Brasil era más rico que Dominicana. ¿Qué pasó?",
+      "publicado": "2026-12-12T16:00:24Z",
+      "duracion": "PT45S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 84,
+      "likes": 1,
+      "comentarios": 1
+    },
+    {
+      "id": "AjsFHND-spM",
+      "titulo": "Bolivia era más rica que Vietnam. ¿Qué pasó?",
+      "publicado": "2026-12-11T16:00:26Z",
+      "duracion": "PT38S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 701,
+      "likes": 6,
+      "comentarios": 1
+    },
+    {
+      "id": "hRv0THGMPk4",
+      "titulo": "Ecuador adoptó el dólar y Perú no. ¿Quién ganó?",
+      "publicado": "2026-12-10T22:00:08Z",
+      "duracion": "PT11M55S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 72202,
+      "likes": 352,
+      "comentarios": 152
+    },
+    {
+      "id": "PLp9KjKuZ88",
+      "titulo": "Ecuador usa el dólar y Perú no. Su inflación, casi igual",
+      "publicado": "2026-12-10T16:00:10Z",
+      "duracion": "PT40S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 118,
+      "likes": 1,
+      "comentarios": 3
+    },
+    {
+      "id": "UQhBXRJ6xFo",
+      "titulo": "México era más rico que Polonia. ¿Qué pasó?",
+      "publicado": "2026-12-09T16:00:12Z",
+      "duracion": "PT39S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 215,
+      "likes": 1,
+      "comentarios": 1
+    },
+    {
+      "id": "BCjyOnKk1kA",
+      "titulo": "Un guyanés producía menos que medio chileno. Hoy, 2,7 veces",
+      "publicado": "2026-12-08T16:00:27Z",
+      "duracion": "PT45S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 412,
+      "likes": 2,
+      "comentarios": 1
+    },
+    {
+      "id": "1z-GqyVu2-0",
+      "titulo": "¿Por qué Uruguay se hizo rico y Paraguay no?",
+      "publicado": "2026-12-07T22:00:17Z",
+      "duracion": "PT11M6S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 77,
+      "likes": 1,
+      "comentarios": 1
+    },
+    {
+      "id": "7En5VDCaipY",
+      "titulo": "Paraguay crece más rápido que Uruguay. Y queda más lejos",
+      "publicado": "2026-12-07T16:00:20Z",
+      "duracion": "PT45S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 499,
+      "likes": 2,
+      "comentarios": 1
+    },
+    {
+      "id": "cICCR3RUX6c",
+      "titulo": "Costa Rica le ganaba a Panamá en 1990. ¿Qué pasó?",
+      "publicado": "2026-12-06T16:00:30Z",
+      "duracion": "PT49S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 189,
+      "likes": 0,
+      "comentarios": 1
+    },
+    {
+      "id": "T1eBkqA59N4",
+      "titulo": "Haití era más rico que República Dominicana. ¿Qué pasó?",
+      "publicado": "2026-12-05T22:00:29Z",
+      "duracion": "PT11M31S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 43,
+      "likes": 1,
+      "comentarios": 1
+    },
+    {
+      "id": "zWQmrZk0pCY",
+      "titulo": "Portugal producía 2,5 veces lo de Chile. Hoy, 1,4",
+      "publicado": "2026-12-05T16:00:26Z",
+      "duracion": "PT44S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 225,
+      "likes": 1,
+      "comentarios": 2
+    },
+    {
+      "id": "EPyqg1wKfSc",
+      "titulo": "En 1954, Haití era más rico que su vecino. ¿Qué pasó?",
+      "publicado": "2026-12-05T14:00:20Z",
+      "duracion": "PT41S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 76,
+      "likes": 0,
+      "comentarios": 1
+    },
+    {
+      "id": "aLEBv-UO1JE",
+      "titulo": "Singapur y Chile iban casi parejos en 1960. ¿Qué pasó?",
+      "publicado": "2026-12-04T16:00:37Z",
+      "duracion": "PT49S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 402,
+      "likes": 2,
+      "comentarios": 5
+    },
+    {
+      "id": "GPI5h-uw66M",
+      "titulo": "Perú tuvo peor inflación que Argentina. ¿Qué pasó?",
+      "publicado": "2026-12-03T22:00:13Z",
+      "duracion": "PT11M22S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 30,
+      "likes": 0,
+      "comentarios": 1
+    },
+    {
+      "id": "Lhk4vEHPttE",
+      "titulo": "En 2024, Argentina 208 % y Perú 5 %. En 1990, al revés",
+      "publicado": "2026-12-03T16:00:01Z",
+      "duracion": "PT42S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 466,
+      "likes": 2,
+      "comentarios": 1
+    },
+    {
+      "id": "DzmImUcyySs",
+      "titulo": "Un puertorriqueño produce más que un panameño. Y son menos",
+      "publicado": "2026-12-02T16:00:21Z",
+      "duracion": "PT48S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 435,
+      "likes": 4,
+      "comentarios": 1
+    },
+    {
+      "id": "3vTK9EZLDlY",
+      "titulo": "Argentina producía más que Uruguay. Desde 2014, al revés",
+      "publicado": "2026-12-01T16:00:30Z",
+      "duracion": "PT45S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 27,
+      "likes": 0,
+      "comentarios": 1
+    },
+    {
+      "id": "FQp6ZZQJ-M0",
+      "titulo": "Perú tuvo más de 7.000 % de inflación. Hoy, menos que Chile",
+      "publicado": "2026-11-29T16:00:12Z",
+      "duracion": "PT42S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1494,
+      "likes": 19,
+      "comentarios": 2
+    },
+    {
+      "id": "_BbvmhwQ_9g",
+      "titulo": "Argentina le sacaba 55 % a Chile en 1990. Hoy va detrás",
+      "publicado": "2026-11-28T16:00:21Z",
+      "duracion": "PT46S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 698,
+      "likes": 7,
+      "comentarios": 3
+    },
+    {
+      "id": "AuMaUJ9CHy4",
+      "titulo": "Un chileno vive más que un estadounidense. ¿Cómo?",
+      "publicado": "2026-11-27T16:00:38Z",
+      "duracion": "PT40S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1277,
+      "likes": 19,
+      "comentarios": 2
+    },
+    {
+      "id": "l-hAd_pfL_Q",
+      "titulo": "Haití era más rico que República Dominicana. ¿Qué pasó? (versión anterior)",
+      "publicado": "2026-11-27T05:09:16Z",
+      "duracion": "PT11M31S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 2,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "n8fV62smf04",
+      "titulo": "¿Por qué Nueva Zelanda se hizo rica y Chile no?",
+      "publicado": "2026-11-26T22:00:13Z",
+      "duracion": "PT10M32S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 48,
+      "likes": 0,
+      "comentarios": 1
+    },
+    {
+      "id": "K1y43ptjkvs",
+      "titulo": "Chile se acercó a Nueva Zelanda en 1928. ¿Qué pasó?",
+      "publicado": "2026-11-26T16:00:01Z",
+      "duracion": "PT43S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 612,
+      "likes": 6,
+      "comentarios": 1
+    },
+    {
+      "id": "7z5bMWnsmH0",
+      "titulo": "Corea gasta 12 veces más que Chile en investigar",
+      "publicado": "2026-11-24T16:00:27Z",
+      "duracion": "PT47S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 199,
+      "likes": 4,
+      "comentarios": 0
+    },
+    {
+      "id": "7z5bMWnsmH0",
+      "titulo": "Corea gasta 12 veces más que Chile en investigar",
+      "publicado": "2026-11-24T16:00:27Z",
+      "duracion": "PT47S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 199,
+      "likes": 4,
+      "comentarios": 0
+    },
+    {
+      "id": "3m2VqXoQIO0",
+      "titulo": "¿Por qué Irlanda creció 25 % en un año y su gente no?",
+      "publicado": "2026-11-23T22:00:25Z",
+      "duracion": "PT9M50S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 9,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "8JBkI1LW1B4",
+      "titulo": "Irlanda produce el doble que Alemania. Gasta lo mismo",
+      "publicado": "2026-11-23T16:00:32Z",
+      "duracion": "PT47S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 33,
+      "likes": 1,
+      "comentarios": 0
+    },
+    {
+      "id": "4F169bS8QJA",
+      "titulo": "Colombia casi duplicó su ingreso. Chile casi lo triplicó",
+      "publicado": "2026-11-22T16:00:17Z",
+      "duracion": "PT47S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 254,
+      "likes": 2,
+      "comentarios": 0
+    },
+    {
+      "id": "Vp8sDNnlmUw",
+      "titulo": "Japón creció un 28 % en 33 años. Corea casi lo alcanza",
+      "publicado": "2026-11-21T16:00:30Z",
+      "duracion": "PT47S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 23,
+      "likes": 1,
+      "comentarios": 0
+    },
+    {
+      "id": "PpkBOxDMuLg",
+      "titulo": "Venezuela era más rica que España. ¿Qué pasó?",
+      "publicado": "2026-11-20T22:00:02Z",
+      "duracion": "PT10M18S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 22,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "l2WHrXxAxng",
+      "titulo": "Noruega y Venezuela casi empataban en 1970. En 2022, 17 a 1",
+      "publicado": "2026-11-19T16:00:04Z",
+      "duracion": "PT53S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 24,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "419I0beU4SA",
+      "titulo": "México era más rico que Chile. ¿Qué pasó?",
+      "publicado": "2026-11-18T22:00:04Z",
+      "duracion": "PT11M17S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 143,
+      "likes": 3,
+      "comentarios": 0
+    },
+    {
+      "id": "6VVjuWsOVQE",
+      "titulo": "Exportar pesa el triple en México. Su ingreso subió 22 %",
+      "publicado": "2026-11-18T16:00:35Z",
+      "duracion": "PT47S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 257,
+      "likes": 5,
+      "comentarios": 0
+    },
+    {
+      "id": "3_oHrD018nY",
+      "titulo": "Venezuela producía en 2022 menos de la mitad que en 1960",
+      "publicado": "2026-11-17T16:00:31Z",
+      "duracion": "PT44S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 171,
+      "likes": 2,
+      "comentarios": 0
+    },
+    {
+      "id": "vRrVLHRROnA",
+      "titulo": "Panamá produce más que Chile. Su gente consume menos",
+      "publicado": "2026-11-16T22:00:21Z",
+      "duracion": "PT10M18S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 216,
+      "likes": 2,
+      "comentarios": 1
+    },
+    {
+      "id": "KXbVulf_zZc",
+      "titulo": "Panamá pasó a Chile en 2012 y no lo volvió a soltar",
+      "publicado": "2026-11-16T16:00:28Z",
+      "duracion": "PT48S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 153,
+      "likes": 1,
+      "comentarios": 0
+    },
+    {
+      "id": "BQNaK5R-yrk",
+      "titulo": "¿Por qué Argentina dejó de ser rica? 1895 vs hoy",
+      "publicado": "2026-11-15T22:00:07Z",
+      "duracion": "PT10M1S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 74,
+      "likes": 3,
+      "comentarios": 1
+    },
+    {
+      "id": "yl7eM7b4w8g",
+      "titulo": "Bolivia tenía 15.000 millones en reservas. En 2024, 2.000",
+      "publicado": "2026-11-15T16:00:26Z",
+      "duracion": "PT47S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 176,
+      "likes": 1,
+      "comentarios": 0
+    },
+    {
+      "id": "GBOC-nitB5c",
+      "titulo": "Argentina tuvo 3.000 % de inflación. En 1993, negativa",
+      "publicado": "2026-11-14T16:00:34Z",
+      "duracion": "PT44S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 169,
+      "likes": 1,
+      "comentarios": 0
+    },
+    {
+      "id": "JBZm6fouVPM",
+      "titulo": "¿Por qué Uruguay es tan caro?",
+      "publicado": "2026-11-13T22:00:34Z",
+      "duracion": "PT10M11S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 62,
+      "likes": 1,
+      "comentarios": 0
+    },
+    {
+      "id": "stdmviRmBIY",
+      "titulo": "Argentina empataba con Australia en 1895. ¿Qué pasó?",
+      "publicado": "2026-11-13T16:00:29Z",
+      "duracion": "PT50S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 96,
+      "likes": 1,
+      "comentarios": 0
+    },
+    {
+      "id": "IOD-VbAXEbg",
+      "titulo": "México gastaba el doble que Chile. En 2025, gasta menos",
+      "publicado": "2026-11-12T16:00:15Z",
+      "duracion": "PT48S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 3,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "BILBHyyu_h8",
+      "titulo": "En Chile, lo que costaba 100 en 2010 hoy cuesta 185",
+      "publicado": "2026-11-10T16:00:16Z",
+      "duracion": "PT44S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 45,
+      "likes": 1,
+      "comentarios": 0
+    },
+    {
+      "id": "mx9le_OLFx8",
+      "titulo": "España tenía la mitad que Argentina. Hoy tiene el doble",
+      "publicado": "2026-11-09T16:00:28Z",
+      "duracion": "PT43S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 319,
+      "likes": 4,
+      "comentarios": 0
+    },
+    {
+      "id": "K5ma4A5VFj8",
+      "titulo": "Chile era 3 veces más rico que Corea. ¿Qué pasó?",
+      "publicado": "2026-11-08T22:00:35Z",
+      "duracion": "PT10M9S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 543,
+      "likes": 7,
+      "comentarios": 3
+    },
+    {
+      "id": "9SmuQH7bghE",
+      "titulo": "Panamá estaba bajo Chile en 1990. Hoy le saca un 20 %",
+      "publicado": "2026-11-08T16:00:05Z",
+      "duracion": "PT46S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 414,
+      "likes": 6,
+      "comentarios": 1
+    },
+    {
+      "id": "bBeAk-psx5c",
+      "titulo": "Chile era 3 veces más rico que Corea. ¿Qué pasó? · PRUEBA V3",
+      "publicado": "2026-11-08T01:51:29Z",
+      "duracion": "PT10M11S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 2,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "LLiqQewooNI",
+      "titulo": "Chile le ganaba 3 a 1 a Corea. En 1982 se dio vuelta",
+      "publicado": "2026-11-07T16:00:01Z",
+      "duracion": "PT44S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 658,
+      "likes": 7,
+      "comentarios": 1
+    },
+    {
+      "id": "fHVOchMTSE0",
+      "titulo": "Bolivia tenía 15.000 millones en reservas. En 2024, 2.000 (versión anterior)",
+      "publicado": "2026-11-07T12:15:02Z",
+      "duracion": "PT50S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "k8gTTX8R9Ao",
+      "titulo": "México gastaba el doble que Chile. En 2025, gasta menos (versión anterior)",
+      "publicado": "2026-11-07T12:13:30Z",
+      "duracion": "PT49S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "m_Lp1dgEsvA",
+      "titulo": "Irlanda creció un 25 % en un año. Su gente, un 2 % (versión anterior)",
+      "publicado": "2026-11-07T12:10:11Z",
+      "duracion": "PT9M46S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 2,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "b1F1JlfZwIw",
+      "titulo": "Argentina era más rica que Alemania. ¿Qué pasó después? (versión anterior)",
+      "publicado": "2026-11-07T07:23:40Z",
+      "duracion": "PT9M51S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 3,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "eTq0TBuEWIs",
+      "titulo": "Chile era 3 veces más rico que Corea. ¿Qué pasó? (versión anterior)",
+      "publicado": "2026-11-07T07:00:01Z",
+      "duracion": "PT10M",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 5,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "2mGAJicF93o",
+      "titulo": "Irlanda creció un 25 % en un año. Su gente, un 2 % (versión anterior)",
+      "publicado": "2026-11-06T12:03:01Z",
+      "duracion": "PT9M46S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "yJV1sIgJJQ8",
+      "titulo": "Irlanda produce el doble que Alemania. Gasta lo mismo (versión anterior)",
+      "publicado": "2026-11-06T11:59:51Z",
+      "duracion": "PT48S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 1,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "a3akU1RoM6M",
+      "titulo": "Argentina era más rica que Alemania. ¿Qué pasó después? (versión anterior)",
+      "publicado": "2026-11-06T11:57:44Z",
+      "duracion": "PT9M51S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "vQT5ObEGz5U",
+      "titulo": "Chile era 3 veces más rico que Corea. ¿Qué pasó? (versión anterior)",
+      "publicado": "2026-11-06T11:50:35Z",
+      "duracion": "PT9M59S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 4,
+      "likes": 0,
+      "comentarios": 0
+    }
+  ],
+  "errores": []
+}
