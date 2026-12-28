@@ -26,8 +26,8 @@
 | lun 28-12 | 13:00 | Short DATO | Argentina le puso cepo al dólar. ¿Le fue mejor que a Perú? | (ritual 17-12) | programado `KopmjK97L9I` (publishAt 2026-12-28T16:00Z) |
 | mié 30-12 | 13:00 | Short ANTICIPO | ¿Por qué Perú atrae más inversión que Ecuador? | r2 4,14 | programado `cFlmbAzBeco` · publishAt 2026-12-30T16:00Z verificado por API |
 | jue 31-12 | 19:00 | largo | **Perú tiene TLC con EE. UU. y Ecuador no. ¿Quién ganó?** (carátula GPT) | r2 4,63 · r3-delta visual | programado `2jA3FGpsGuM` · publishAt 2026-12-31T22:00Z verificado por API |
-| vie 01-01 | 13:00 | Short ANTICIPO | Perú agrandó su colchón de dólares. ¿Y Argentina? | r3-delta 4,14 | en contenido/semana, sube la nube · `contenido/semana/2027-01-01-1300-grafico-argentina-peru-reservas-trailer.json` |
-| dom 03-01 | 19:00 | largo | **Argentina cerró el dólar y Perú lo soltó. ¿Qué pasó?** (carátula GPT) | r3 4,38 (excepción, ver DECISIONES 27-12) | en contenido/semana, sube la nube · `contenido/semana/2027-01-03-1900-tesis-argentina-peru-dolar.json` |
+| vie 01-01 | 13:00 | Short ANTICIPO | Perú agrandó su colchón de dólares. ¿Y Argentina? | r3-delta 4,14 | programado `F2BY7prG6tA` · publishAt 2027-01-01T16:00Z verificado por API |
+| dom 03-01 | 19:00 | largo | **Argentina cerró el dólar y Perú lo soltó. ¿Qué pasó?** (carátula GPT) | r3 4,38 (excepción, ver DECISIONES 27-12) | programado `TrYMgrSH6Iw` · publishAt 2027-01-03T22:00Z verificado por API |
 
 ## 🔒 Semana 2026-12-21 (lun) → 2026-12-27 (dom) · ritual en la nube jue 2026-12-17
 
@@ -1363,13 +1363,13 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "contingencia": null,
       "referente": "hRv0THGMPk4 (viral propio)",
       "bloqueo": null,
-      "videoId": null,
+      "videoId": "F2BY7prG6tA",
       "fecha": "2027-01-01",
       "hora": "13:00",
       "formato": "short",
       "plantilla": "grafico",
       "tema": "Perú agrandó su colchón de dólares. ¿Y Argentina?",
-      "estado": "en-semana",
+      "estado": "programado",
       "guion": "contenido/semana/2027-01-01-1300-grafico-argentina-peru-reservas-trailer.json",
       "porQue": "anticipo del largo del dom 03 (r3-delta 4,14)"
     },
@@ -1379,13 +1379,13 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "contingencia": null,
       "referente": "hRv0THGMPk4 (viral propio)",
       "bloqueo": null,
-      "videoId": null,
+      "videoId": "TrYMgrSH6Iw",
       "fecha": "2027-01-03",
       "hora": "19:00",
       "formato": "largo",
       "plantilla": "tesis",
       "tema": "Argentina cerró el dólar y Perú lo soltó. ¿Qué pasó?",
-      "estado": "en-semana",
+      "estado": "programado",
       "guion": "contenido/semana/2027-01-03-1900-tesis-argentina-peru-dolar.json",
       "porQue": "el otro país toma la decisión y Perú es el \"no\" (r3 4,38)"
     }
