@@ -1,0 +1,2037 @@
+{
+  "plantilla": "tesis",
+  "id": "pendiente-tesis-argentina-peru-dolar",
+  "titulo": "Argentina cerró el dólar y Perú lo soltó. ¿Qué pasó?",
+  "descripcion": "¿Qué pasa cuando un país decide quién puede comprar dólares y otro deja que los tenga cualquiera?\n\nDel lunes 31 de octubre de 2011, cuando los cajeros argentinos dejaron de ofrecer dólares, al jirón Ocoña de Lima, la calle de los cambistas. En 2011 los dos países guardaban casi las mismas reservas; en 2025, Perú guarda más del doble.\nPero el cepo no lo explica todo: entre 2015 y 2019, casi todo ese tiempo sin control, la producción por persona de Argentina también cayó. Las exportaciones de Perú también bajaron hasta 2015. Y en 2025 un argentino todavía produce casi el doble que un peruano.\nAntes, la inflación de los dos: https://youtu.be/GPI5h-uw66M\n\nFuentes:\n- Banco Mundial, WDI (CC BY 4.0): PA.NUS.FCRF, FI.RES.TOTL.CD, FI.RES.TOTL.MO, NY.GDP.PCAP.KD, NE.EXP.GNFS.ZS, GC.NLD.TOTL.GD.ZS, NE.CON.PRVT.PC.KD, SI.POV.UMIC, SL.UEM.TOTL.ZS https://data.worldbank.org\n- AFIP, Resolución General 3210/2011 (Boletín Oficial, 31-10-2011).\n- Decreto 609/2019 (Argentina).\n- BCRA, Informe de Política Monetaria, julio de 2019.\n- Banco Central de la República Argentina, Comunicaciones «A» 6770, «A» 6815 y «A» 8226; Informe de la evolución del mercado de cambios, diciembre de 2018.\n- Perú: Decreto Legislativo 668 (1991) y Constitución de 1993, artículo 64.\n- Diario de Cuyo, 31-10-2012.\n- La República (Perú), 09-12-2024.\nEl dato de pobreza de Argentina cubre solo ciudades. El tipo de cambio es el oficial, promedio de cada año.\n\nVoz sintetizada. Guion, gráficos y montaje propios a partir de datos abiertos; fotos de Wikimedia Commons con su crédito abajo.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#argentina",
+    "#peru",
+    "#dolar",
+    "#economia",
+    "#datos"
+  ],
+  "props": {
+    "id": "pendiente-tesis-argentina-peru-dolar",
+    "cabecera": "ARGENTINA Y PERÚ · EL DÓLAR, 2011–2025",
+    "gancho": {
+      "texto": "Buenos Aires, lunes 31 de octubre de 2011. Alguien va al cajero de su banco a comprar dólares, y el cajero ya no los ofrece. El viernes, el ministro Amado Boudou había dicho: «todos los argentinos pueden comprar dólares y lo seguirán haciendo». En Perú, ese mismo lunes, nadie tenía que pedir permiso. Ese año los dos países guardaban casi los mismos dólares. En 2025, Perú guarda más del doble. ¿Qué pasó?",
+      "rotulo": "BUENOS AIRES, 2011",
+      "visuales": [
+        {
+          "tipo": "foto",
+          "busqueda": "Calle Florida Buenos Aires",
+          "alternativas": [
+            "Florida Street Buenos Aires",
+            "Avenida Corrientes Buenos Aires"
+          ],
+          "pie": "Banco de la Nación Argentina, Buenos Aires",
+          "sangrado": true,
+          "archivo": "File:Banco de la Nación Argentina, Buenos Aires 02.jpg"
+        },
+        {
+          "tipo": "iconos",
+          "titulo": "Tres días antes",
+          "items": [
+            {
+              "icono": "📅",
+              "texto": "Viernes: el anuncio",
+              "dice": "viernes,"
+            },
+            {
+              "icono": "🗣️",
+              "texto": "«Pueden comprar dólares»",
+              "dice": "pueden comprar"
+            }
+          ],
+          "dice": "viernes,"
+        },
+        {
+          "tipo": "mapa",
+          "destacar": [
+            "ARG",
+            "PER"
+          ],
+          "zoom": 2.6,
+          "centro": [
+            -68,
+            -24
+          ],
+          "etiquetas": [
+            {
+              "texto": "Buenos Aires",
+              "en": [
+                -58.38,
+                -34.6
+              ]
+            },
+            {
+              "texto": "Lima",
+              "en": [
+                -77.03,
+                -12.05
+              ]
+            }
+          ],
+          "dice": "Perú,"
+        }
+      ],
+      "cifras": [
+        {
+          "texto": "casi los mismos dólares",
+          "valor": 1.06,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "FI.RES.TOTL.CD",
+              "paises": [
+                "ARG",
+                "PER"
+              ],
+              "desde": 2010,
+              "hasta": 2025
+            },
+            "operacion": "razon",
+            "pais": "PER",
+            "paisB": "ARG",
+            "anio": 2011
+          }
+        },
+        {
+          "texto": "más del doble",
+          "valor": 2.2,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "FI.RES.TOTL.CD",
+              "paises": [
+                "ARG",
+                "PER"
+              ],
+              "desde": 2010,
+              "hasta": 2025
+            },
+            "operacion": "razon",
+            "pais": "PER",
+            "paisB": "ARG",
+            "anio": 2025
+          }
+        }
+      ]
+    },
+    "promesa": "¿Fue el candado lo que separó a los dos países, o el candado llegó porque algo ya andaba mal? Hay un tramo, de 2015 a 2019, que complica la respuesta fácil. Vamos a seguir los dólares, año por año.",
+    "promesaVisual": {
+      "tipo": "foto",
+      "busqueda": "Lima Peru skyline Miraflores",
+      "alternativas": [
+        "Miraflores Lima coast",
+        "Lima Peru panorama"
+      ],
+      "pie": "Lima, Perú",
+      "sangrado": true,
+      "archivo": "File:Miraflores foggy Skyline (Lima Peru).jpg"
+    },
+    "indice": [
+      "Un candado y una calle",
+      "Adónde fue el dólar",
+      "Cuando se abrió",
+      "La vida en casa"
+    ],
+    "estructura": "autopsia",
+    "capitulos": [
+      {
+        "titulo": "2011: el cepo argentino y el dólar libre en Perú",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "texto": "Piensa en un ahorrista de Buenos Aires. Hasta el viernes podía pedir dólares por teléfono, por internet o en el cajero. Desde ese lunes, cada operación se consulta en línea con la AFIP, la oficina de impuestos. En las casas de cambio, ese mismo día, se cayó el sistema. La gente le puso un nombre a todo eso: el cepo.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "Lunes 31 de octubre de 2011",
+              "items": [
+                {
+                  "icono": "📞",
+                  "texto": "Por teléfono",
+                  "marca": "no",
+                  "dice": "teléfono,"
+                },
+                {
+                  "icono": "💻",
+                  "texto": "Por internet",
+                  "marca": "no",
+                  "dice": "internet"
+                },
+                {
+                  "icono": "🏧",
+                  "texto": "En el cajero",
+                  "marca": "no",
+                  "dice": "cajero."
+                },
+                {
+                  "icono": "🏛️",
+                  "texto": "Consulta a la AFIP",
+                  "dice": "AFIP,"
+                },
+                {
+                  "icono": "🖥️",
+                  "texto": "Se cayó el sistema",
+                  "marca": "no",
+                  "dice": "sistema."
+                },
+                {
+                  "icono": "🔒",
+                  "texto": "El cepo",
+                  "dice": "cepo."
+                }
+              ]
+            },
+            "disposicion": "completo"
+          },
+          {
+            "tipo": "dato",
+            "fuenteEnVoz": true,
+            "texto": "¿Cuántos dólares guardaba cada país? Según el Banco Mundial, en 2011 Argentina tenía unos cuarenta y seis mil millones de dólares en reservas. Perú tenía unos cuarenta y nueve mil millones. Las reservas son la caja de dólares de un país: con ella puede pagar lo que trae de afuera cuando los demás dólares no alcanzan. Partían casi iguales.",
+            "grafico": {
+              "tipo": "comparacion",
+              "titulo": "2011: dos cajas casi iguales",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FI.RES.TOTL.CD",
+                "paises": [
+                  "ARG",
+                  "PER"
+                ],
+                "desde": 2011,
+                "hasta": 2011,
+                "etiqueta": "Reservas internacionales (US$ corrientes)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "ARG"
+              },
+              "formato": {
+                "prefijo": "US$ "
+              },
+              "dice": "guardaba"
+            },
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Banco Central de la Republica Argentina",
+              "alternativas": [
+                "Banco Central Argentina Reconquista",
+                "Banco de la Nacion Argentina headquarters"
+              ],
+              "pie": "Banco Central de la República Argentina",
+              "archivo": "File:Banco Central de la República Argentina (Reconquista).JPG"
+            },
+            "disposicion": "dividido",
+            "cifras": [
+              {
+                "texto": "unos cuarenta y seis mil millones de dólares",
+                "valor": 46000000000,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FI.RES.TOTL.CD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2011
+                }
+              },
+              {
+                "texto": "unos cuarenta y nueve mil millones",
+                "valor": 49000000000,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FI.RES.TOTL.CD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2011
+                }
+              },
+              {
+                "texto": "casi iguales",
+                "valor": 1.06,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FI.RES.TOTL.CD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "razon",
+                  "pais": "PER",
+                  "paisB": "ARG",
+                  "anio": 2011
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "LA CAJA DE DÓLARES",
+              "dice": "caja"
+            }
+          },
+          {
+            "tipo": "relato",
+            "texto": "Perú no siempre tuvo el dólar suelto. En los años ochenta también puso controles, y llegó a tener varios dólares a la vez, cada uno con su precio. Uno de ellos tenía hasta sigla: el dólar MUC.",
+            "visual": {
+              "tipo": "mapa",
+              "destacar": [
+                "PER",
+                "ARG"
+              ],
+              "viaje": {
+                "desde": "ARG",
+                "hasta": "PER",
+                "dice": "Perú"
+              }
+            },
+            "disposicion": "completo",
+            "rotulo": {
+              "texto": "VARIOS DÓLARES A LA VEZ",
+              "dice": "varios"
+            }
+          },
+          {
+            "tipo": "relato",
+            "texto": "En 1991, el Decreto Legislativo 668 cambió la regla: cualquiera puede tener dólares, usarlos y disponer de ellos. Dos años después, la Constitución lo repitió en su artículo 64.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "Perú, 1991: la regla nueva",
+              "items": [
+                {
+                  "icono": "💵",
+                  "texto": "Tener dólares",
+                  "marca": "si",
+                  "dice": "tener"
+                },
+                {
+                  "icono": "🛍️",
+                  "texto": "Usarlos",
+                  "marca": "si",
+                  "dice": "usarlos"
+                },
+                {
+                  "icono": "🤝",
+                  "texto": "Disponer de ellos",
+                  "marca": "si",
+                  "dice": "disponer"
+                },
+                {
+                  "icono": "📜",
+                  "texto": "Constitución, art. 64",
+                  "marca": "si",
+                  "dice": "Constitución"
+                }
+              ]
+            },
+            "disposicion": "completo"
+          },
+          {
+            "tipo": "dato",
+            "texto": "En el centro de Lima hay una calle de cambistas, el jirón Ocoña. La llaman la Wall Street peruana. En 2011, el dólar oficial costaba en Perú menos de tres soles. En 2025, unos tres soles y medio. Y suelto no quiere decir abandonado: el Banco Central de Reserva sale a comprar y a vender para suavizar los saltos, sin fijar el precio.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Cuántos soles cuesta un dólar",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "PA.NUS.FCRF",
+                "paises": [
+                  "PER"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Tipo de cambio oficial, promedio anual (soles por US$)",
+                "unidad": "soles"
+              },
+              "destacar": {
+                "pais": "PER"
+              },
+              "formato": {
+                "sufijo": " soles",
+                "decimales": 2
+              },
+              "dice": "2011,"
+            },
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Jiron de la Union Lima",
+              "alternativas": [
+                "Centro historico de Lima street",
+                "Plaza San Martin Lima"
+              ],
+              "pie": "Ocoña y Carabaya, Lima (2017)",
+              "archivo": "File:2017 Lima - Edificio en la plaza San Martín, jirones Ocoña y Carabaya.jpg"
+            },
+            "disposicion": "dividido",
+            "cifras": [
+              {
+                "texto": "menos de tres soles",
+                "valor": 2.75,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "PA.NUS.FCRF",
+                    "paises": [
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2011
+                }
+              },
+              {
+                "texto": "unos tres soles y medio",
+                "valor": 3.5,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "PA.NUS.FCRF",
+                    "paises": [
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2025
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "SUELTO, NO ABANDONADO",
+              "dice": "abandonado:"
+            }
+          },
+          {
+            "tipo": "giro",
+            "texto": "Ahora, lo que no cuadra. La puerta no la cerró el país más pobre de los dos. En 2011, medido en dólares de 2015, cada argentino producía más de dos veces y media lo que un peruano. El que tenía más con qué era el que racionaba los dólares. Algo faltaba, y no era riqueza.",
+            "grafico": {
+              "tipo": "comparacion",
+              "titulo": "2011: lo que producía cada persona",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "ARG",
+                  "PER"
+                ],
+                "desde": 2011,
+                "hasta": 2011,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "ARG"
+              },
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "cuadra."
+            },
+            "cifras": [
+              {
+                "texto": "más de dos veces y media",
+                "valor": 2.57,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2003,
+                    "hasta": 2025
+                  },
+                  "operacion": "razon",
+                  "pais": "ARG",
+                  "paisB": "PER",
+                  "anio": 2011
+                }
+              }
+            ],
+            "sellos": [
+              {
+                "texto": "2,6×",
+                "pais": "ARG",
+                "animo": "feliz",
+                "dice": "media"
+              }
+            ],
+            "mascota": {
+              "pose": "sorpresa",
+              "bocadillo": "¿Cerró el más rico?",
+              "dice": "racionaba"
+            }
+          }
+        ]
+      },
+      {
+        "titulo": "Reservas: adónde se fueron los dólares",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "texto": "¿De dónde saca dólares un país? En buena medida, de lo que exporta. Piensa en un exportador de soja argentino. Cobra en moneda extranjera, pero la entrega al precio oficial y recibe pesos. Si ese precio le parece bajo, tiene motivos para esperar. Y mientras espera, esos dólares no llegan a la caja.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "El camino de un dólar",
+              "items": [
+                {
+                  "icono": "🌱",
+                  "texto": "Exporta soja",
+                  "dice": "soja"
+                },
+                {
+                  "icono": "💵",
+                  "texto": "Cobra en dólares",
+                  "dice": "Cobra"
+                },
+                {
+                  "icono": "🏛️",
+                  "texto": "Entrega al precio oficial",
+                  "dice": "oficial"
+                },
+                {
+                  "icono": "⏳",
+                  "texto": "O espera",
+                  "dice": "esperar."
+                },
+                {
+                  "icono": "📦",
+                  "texto": "La caja no recibe",
+                  "marca": "no",
+                  "dice": "caja."
+                }
+              ]
+            },
+            "disposicion": "completo"
+          },
+          {
+            "tipo": "dato",
+            "fuenteEnVoz": true,
+            "texto": "Mira esa caja, con cifras del Banco Mundial. Entre 2011 y 2015, con el cepo puesto, las reservas argentinas cayeron un 45 %. Las peruanas, sin candado, subieron algo más de una cuarta parte. El cepo se puso para que los dólares no se fueran. En esos cuatro años, la caja se achicó igual.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Los dólares que guarda cada país",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FI.RES.TOTL.CD",
+                "paises": [
+                  "ARG",
+                  "PER"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Reservas internacionales (US$ corrientes)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "ARG"
+              },
+              "anotaciones": [
+                {
+                  "anio": 2011,
+                  "texto": "2011: empieza el cepo"
+                },
+                {
+                  "anio": 2015,
+                  "texto": "2015: se levanta"
+                },
+                {
+                  "anio": 2019,
+                  "texto": "2019: vuelve"
+                }
+              ],
+              "formato": {
+                "prefijo": "US$ "
+              },
+              "dice": "caja,"
+            },
+            "cifras": [
+              {
+                "texto": "un 45 %",
+                "valor": -45,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FI.RES.TOTL.CD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "variacion",
+                  "pais": "ARG",
+                  "anio": 2011,
+                  "anioB": 2015
+                }
+              },
+              {
+                "texto": "algo más de una cuarta parte",
+                "valor": 26,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FI.RES.TOTL.CD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "variacion",
+                  "pais": "PER",
+                  "anio": 2011,
+                  "anioB": 2015
+                }
+              }
+            ],
+            "sellos": [
+              {
+                "texto": "−45 %",
+                "pais": "ARG",
+                "animo": "triste",
+                "dice": "45"
+              }
+            ]
+          },
+          {
+            "tipo": "dato",
+            "texto": "¿Y nuestro exportador? En 2011, las exportaciones equivalían a más de un 18 % de la economía argentina. En 2015 quedaban en menos de un 11 %. Justo cuando más dólares hacían falta, vender afuera pesaba menos en la economía.",
+            "grafico": {
+              "tipo": "area",
+              "titulo": "Cuánto pesa exportar en Argentina",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NE.EXP.GNFS.ZS",
+                "paises": [
+                  "ARG"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "ARG",
+                "anio": 2015
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 1
+              },
+              "dice": "exportador?"
+            },
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "soybean field Argentina",
+              "alternativas": [
+                "soja Argentina campo",
+                "soybean harvest Argentina"
+              ],
+              "pie": "Campo de soja en Argentina (2005)",
+              "archivo": "File:Sembrado de soja en argentina.jpg"
+            },
+            "disposicion": "dividido",
+            "cifras": [
+              {
+                "texto": "más de un 18 %",
+                "valor": 18.5,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.EXP.GNFS.ZS",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2011
+                }
+              },
+              {
+                "texto": "menos de un 11 %",
+                "valor": 10.7,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.EXP.GNFS.ZS",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2015
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "giro",
+            "texto": "Pero mira la línea de Perú en esos mismos años. También baja: de un 30 % a un 21 %. Y allí nadie había cerrado nada. En esos años bajó el precio de los metales, la principal exportación de Perú. Así que el cepo pudo empujar la caída argentina, y aun así no la explica entera.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Perú también exportó menos hasta 2015",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NE.EXP.GNFS.ZS",
+                "paises": [
+                  "PER",
+                  "ARG"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Exportaciones de bienes y servicios (% del PIB)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "PER",
+                "anio": 2015
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 1
+              },
+              "dice": "línea"
+            },
+            "cifras": [
+              {
+                "texto": "un 30 %",
+                "valor": 30.5,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.EXP.GNFS.ZS",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2011
+                }
+              },
+              {
+                "texto": "un 21 %",
+                "valor": 21.3,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.EXP.GNFS.ZS",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2015
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "NO FUE SOLO EL CEPO",
+              "dice": "empujar"
+            },
+            "mascota": {
+              "pose": "piensa",
+              "bocadillo": "¿Perú también bajó?",
+              "dice": "baja:"
+            }
+          },
+          {
+            "tipo": "dato",
+            "texto": "El candado tampoco congeló el precio oficial. En 2011, un dólar costaba en Argentina unos cuatro pesos. En 2015 ya eran más de nueve. En 2025, más de mil doscientos. Limitar quién puede comprarlo es una cosa. Que el peso conserve su valor es otra, y los años muestran que la primera no trajo la segunda.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Cuántos pesos cuesta un dólar oficial",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "PA.NUS.FCRF",
+                "paises": [
+                  "ARG"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Tipo de cambio oficial, promedio anual (pesos por US$)",
+                "unidad": "pesos"
+              },
+              "destacar": {
+                "pais": "ARG"
+              },
+              "formato": {
+                "prefijo": "$ ",
+                "decimales": 0,
+                "escala": "log"
+              },
+              "dice": "candado"
+            },
+            "cifras": [
+              {
+                "texto": "unos cuatro pesos",
+                "valor": 4,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "PA.NUS.FCRF",
+                    "paises": [
+                      "ARG"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2011
+                }
+              },
+              {
+                "texto": "más de nueve",
+                "valor": 9.2,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "PA.NUS.FCRF",
+                    "paises": [
+                      "ARG"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2015
+                }
+              },
+              {
+                "texto": "más de mil doscientos",
+                "valor": 1241,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "PA.NUS.FCRF",
+                    "paises": [
+                      "ARG"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2025
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "DE 4 A MÁS DE 1.200 PESOS",
+              "dice": "doscientos."
+            }
+          },
+          {
+            "tipo": "dato",
+            "texto": "Volvamos a las dos cajas que partieron iguales. En 2025, Perú guarda unos noventa mil millones de dólares. Argentina guarda unos cuarenta y un mil millones. Es más del doble a favor del que dejó el dólar suelto. A la misma pregunta, dos países dieron respuestas opuestas. Ecuador dio una tercera, y también está en esta serie: si quieres ver a qué par de países le toca, suscríbete.",
+            "grafico": {
+              "tipo": "comparacion",
+              "titulo": "2025: las mismas dos cajas",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FI.RES.TOTL.CD",
+                "paises": [
+                  "PER",
+                  "ARG"
+                ],
+                "desde": 2025,
+                "hasta": 2025,
+                "etiqueta": "Reservas internacionales (US$ corrientes)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "PER"
+              },
+              "formato": {
+                "prefijo": "US$ "
+              },
+              "dice": "cajas"
+            },
+            "cifras": [
+              {
+                "texto": "unos noventa mil millones de dólares",
+                "valor": 90000000000,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FI.RES.TOTL.CD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2025
+                }
+              },
+              {
+                "texto": "unos cuarenta y un mil millones",
+                "valor": 41000000000,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FI.RES.TOTL.CD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2025
+                }
+              },
+              {
+                "texto": "más del doble",
+                "valor": 2.2,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FI.RES.TOTL.CD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "razon",
+                  "pais": "PER",
+                  "paisB": "ARG",
+                  "anio": 2025
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "MÁS DEL DOBLE",
+              "dice": "doble"
+            }
+          },
+          {
+            "tipo": "reenganche",
+            "texto": "Hasta aquí parece fácil echarle la culpa al candado. Pero un día lo quitaron. Y lo que vino después arruina la explicación cómoda."
+          }
+        ]
+      },
+      {
+        "titulo": "2015: se levanta el cepo. ¿Volvió a crecer?",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "texto": "El 17 de diciembre de 2015, ya con Mauricio Macri de presidente, el cepo se levanta. Queda un tope de dos millones de dólares al mes, muy lejos del bolsillo de cualquier ahorrista. Si el candado era el problema, aquí tendría que volver el crecimiento.",
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Casa Rosada Buenos Aires",
+              "alternativas": [
+                "Casa Rosada Plaza de Mayo",
+                "Plaza de Mayo Buenos Aires"
+              ],
+              "pie": "Casa Rosada, Buenos Aires",
+              "archivo": "File:Casa Rosada - Buenos Aires.jpg"
+            },
+            "disposicion": "completo",
+            "rotulo": {
+              "texto": "TOPE: 2 MILLONES AL MES",
+              "dice": "tope"
+            }
+          },
+          {
+            "tipo": "dato",
+            "fuenteEnVoz": true,
+            "texto": "Al principio, la caja se llenó. Según el Banco Mundial, las reservas argentinas pasaron de unos veinticinco mil millones de dólares en 2015 a unos sesenta y seis mil millones en 2018. La caja estaba más llena que antes del cepo. Pero una parte era prestada: en 2018, el Fondo Monetario Internacional empezó a girarle un crédito a Argentina.",
+            "grafico": {
+              "tipo": "area",
+              "titulo": "La caja argentina, con cepo y sin él",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FI.RES.TOTL.CD",
+                "paises": [
+                  "ARG"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Reservas internacionales (US$ corrientes)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "ARG",
+                "anio": 2018
+              },
+              "anotaciones": [
+                {
+                  "anio": 2015,
+                  "texto": "Se levanta el cepo"
+                },
+                {
+                  "anio": 2018,
+                  "texto": "La caja, llena",
+                  "dice": "2018."
+                }
+              ],
+              "formato": {
+                "prefijo": "US$ "
+              },
+              "dice": "caja"
+            },
+            "cifras": [
+              {
+                "texto": "unos veinticinco mil millones de dólares",
+                "valor": 25500000000,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FI.RES.TOTL.CD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2015
+                }
+              },
+              {
+                "texto": "unos sesenta y seis mil millones",
+                "valor": 66000000000,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "FI.RES.TOTL.CD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2018
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "giro",
+            "texto": "¿Y lo que produce la gente? Entre 2015 y 2019, casi todo ese tiempo sin cepo, la producción por persona cayó un 7 %. Con el cepo puesto, de 2011 a 2015, había bajado menos de un 3 %. Este número me incomoda, porque rompe la historia simple. El candado se fue, y en 2019 cada argentino producía menos que en 2015.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Argentina cayó con cepo y sin cepo",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "ARG"
+                ],
+                "desde": 2003,
+                "hasta": 2025,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "ARG",
+                "anio": 2015
+              },
+              "anotaciones": [
+                {
+                  "anio": 2011,
+                  "texto": "Empieza el cepo"
+                },
+                {
+                  "anio": 2015,
+                  "texto": "Se levanta"
+                },
+                {
+                  "anio": 2019,
+                  "texto": "Vuelve"
+                }
+              ],
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "produce"
+            },
+            "cifras": [
+              {
+                "texto": "un 7 %",
+                "valor": -7.1,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2003,
+                    "hasta": 2025
+                  },
+                  "operacion": "variacion",
+                  "pais": "ARG",
+                  "anio": 2015,
+                  "anioB": 2019
+                }
+              },
+              {
+                "texto": "menos de un 3 %",
+                "valor": -2.6,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2003,
+                    "hasta": 2025
+                  },
+                  "operacion": "variacion",
+                  "pais": "ARG",
+                  "anio": 2011,
+                  "anioB": 2015
+                },
+                "tolerancia": 0.1
+              }
+            ],
+            "sellos": [
+              {
+                "texto": "−7 %",
+                "pais": "ARG",
+                "animo": "triste",
+                "dice": "7"
+              }
+            ],
+            "mascota": {
+              "pose": "sorpresa",
+              "bocadillo": "¿Sin cepo también?",
+              "dice": "incomoda,"
+            }
+          },
+          {
+            "tipo": "relato",
+            "texto": "El 1 de septiembre de 2019, el mismo Macri volvió a poner límites: diez mil dólares al mes por persona. El 28 de octubre bajaron a doscientos. Eran ocho años justos desde aquel anuncio del ministro. En los años del cepo, el dólar informal se había ganado un apodo: el blue.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "2019: el candado vuelve",
+              "items": [
+                {
+                  "icono": "🔒",
+                  "texto": "Vuelven los límites",
+                  "dice": "límites:"
+                },
+                {
+                  "icono": "💵",
+                  "texto": "10.000 dólares al mes",
+                  "dice": "diez"
+                },
+                {
+                  "icono": "✂️",
+                  "texto": "200 dólares al mes",
+                  "dice": "doscientos."
+                },
+                {
+                  "icono": "📅",
+                  "texto": "Ocho años justos",
+                  "dice": "ocho"
+                },
+                {
+                  "icono": "💙",
+                  "texto": "El dólar blue",
+                  "dice": "blue."
+                }
+              ]
+            },
+            "disposicion": "completo"
+          },
+          {
+            "tipo": "dato",
+            "texto": "¿Por qué volvía el mismo candado? Una pista está en la cuenta del gobierno. En 2015 gastaba más de lo que recaudaba: le faltaba más de un 3 % de la economía. En 2019, el año en que el cepo volvió, casi un 5 %. Venía de tres años con un hueco aún mayor. Un Estado así necesita que le presten. Pero el propio decreto del cepo hablaba de incertidumbre electoral. Y con dudas, muchos pesos buscan dólares. El cepo pudo tapar esa presión. Que la tapara no quiere decir que la curara.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Lo que le falta o le sobra al gobierno",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "GC.NLD.TOTL.GD.ZS",
+                "paises": [
+                  "ARG"
+                ],
+                "desde": 2014,
+                "hasta": 2024,
+                "etiqueta": "Superávit o déficit del gobierno central (% del PIB)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "ARG"
+              },
+              "anotaciones": [
+                {
+                  "anio": 2019,
+                  "texto": "2019: casi un 5 %",
+                  "dice": "2019,"
+                }
+              ],
+              "formato": {
+                "sufijo": " %",
+                "decimales": 1
+              },
+              "dice": "candado?"
+            },
+            "cifras": [
+              {
+                "texto": "más de un 3 %",
+                "valor": -3.4,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "GC.NLD.TOTL.GD.ZS",
+                    "paises": [
+                      "ARG"
+                    ],
+                    "desde": 2015,
+                    "hasta": 2024
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2015
+                }
+              },
+              {
+                "texto": "casi un 5 %",
+                "valor": -4.9,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "GC.NLD.TOTL.GD.ZS",
+                    "paises": [
+                      "ARG"
+                    ],
+                    "desde": 2015,
+                    "hasta": 2024
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2019
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "TAPAR NO ES CURAR",
+              "dice": "tapar"
+            }
+          },
+          {
+            "tipo": "dato",
+            "texto": "¿Y Perú, con el dólar suelto todo ese tiempo? De 2011 a 2025, lo que produce cada peruano subió un 26 %. Lo que produce cada argentino bajó un 5 %. No sé cuánto de esa distancia se debe al dólar. En esos años también pesaron las cuentas de cada gobierno y el precio de lo que exportan.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Lo que produce cada persona",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "PER",
+                  "ARG"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "PER"
+              },
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "dólar"
+            },
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Port of Callao",
+              "alternativas": [
+                "Callao port Peru",
+                "Puerto del Callao"
+              ],
+              "pie": "Puerto del Callao, Perú",
+              "archivo": "File:Puerto de Callao.jpg"
+            },
+            "disposicion": "dividido",
+            "cifras": [
+              {
+                "texto": "un 26 %",
+                "valor": 26.4,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2003,
+                    "hasta": 2025
+                  },
+                  "operacion": "variacion",
+                  "pais": "PER",
+                  "anio": 2011,
+                  "anioB": 2025
+                }
+              },
+              {
+                "texto": "un 5 %",
+                "valor": -5.3,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2003,
+                    "hasta": 2025
+                  },
+                  "operacion": "variacion",
+                  "pais": "ARG",
+                  "anio": 2011,
+                  "anioB": 2025
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "PERÚ SUBE, ARGENTINA BAJA",
+              "dice": "argentino"
+            }
+          },
+          {
+            "tipo": "reenganche",
+            "texto": "Desde el 14 de abril de 2025, las personas ya no tienen ese tope en Argentina. Las empresas siguen con trabas. ¿Y en la casa de cada uno, qué quedó de todos estos años?",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "Argentina, desde abril de 2025",
+              "items": [
+                {
+                  "icono": "🙋",
+                  "texto": "Personas: sin ese tope",
+                  "marca": "si",
+                  "dice": "personas"
+                },
+                {
+                  "icono": "🏢",
+                  "texto": "Empresas: con trabas",
+                  "marca": "no",
+                  "dice": "empresas"
+                },
+                {
+                  "icono": "🏠",
+                  "texto": "¿Y en casa?",
+                  "dice": "casa"
+                }
+              ]
+            },
+            "disposicion": "completo"
+          }
+        ]
+      },
+      {
+        "titulo": "Quién vive mejor: Argentina o Perú",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "texto": "Una familia no mira las reservas. Mira el carrito del supermercado, el alquiler y si alcanza para un gusto. Dejemos los bancos centrales un momento y entremos a la cocina.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "Lo que mira una familia",
+              "items": [
+                {
+                  "icono": "🛒",
+                  "texto": "Supermercado",
+                  "dice": "supermercado,"
+                },
+                {
+                  "icono": "🏠",
+                  "texto": "Alquiler",
+                  "dice": "alquiler"
+                },
+                {
+                  "icono": "🎁",
+                  "texto": "Un gusto",
+                  "dice": "gusto."
+                },
+                {
+                  "icono": "🍳",
+                  "texto": "La cocina",
+                  "dice": "cocina."
+                }
+              ]
+            },
+            "disposicion": "completo"
+          },
+          {
+            "tipo": "dato",
+            "fuenteEnVoz": true,
+            "texto": "Lo que consume cada persona en un año también lo publica el Banco Mundial, sin el efecto de la inflación. En Argentina eran unos nueve mil dólares en 2011. En 2025, prácticamente lo mismo: catorce años y la línea vuelve a su punto de partida. En Perú, el consumo por persona subió un 33 %. Viene de mucho más abajo, y todavía es la mitad del argentino.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Lo que consume cada persona",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NE.CON.PRVT.PC.KD",
+                "paises": [
+                  "ARG",
+                  "PER"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Consumo de los hogares por persona (US$ de 2015)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "PER"
+              },
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "consume"
+            },
+            "cifras": [
+              {
+                "texto": "unos nueve mil dólares",
+                "valor": 9000,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.CON.PRVT.PC.KD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2011
+                }
+              },
+              {
+                "texto": "prácticamente lo mismo",
+                "valor": 9000,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.CON.PRVT.PC.KD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2025
+                }
+              },
+              {
+                "texto": "un 33 %",
+                "valor": 33,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.CON.PRVT.PC.KD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "variacion",
+                  "pais": "PER",
+                  "anio": 2011,
+                  "anioB": 2025
+                }
+              },
+              {
+                "texto": "la mitad del argentino",
+                "valor": 0.51,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NE.CON.PRVT.PC.KD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2025
+                  },
+                  "operacion": "razon",
+                  "pais": "PER",
+                  "paisB": "ARG",
+                  "anio": 2025
+                }
+              }
+            ],
+            "sellos": [
+              {
+                "texto": "+33 %",
+                "pais": "PER",
+                "animo": "feliz",
+                "dice": "33"
+              }
+            ]
+          },
+          {
+            "tipo": "dato",
+            "texto": "La pobreza también se movió en direcciones contrarias. La línea es de ocho dólares con treinta al día, ajustados a lo que cuesta vivir en cada país. En Argentina pasó de un 11 % en 2011 a un 15 % en 2024, y ese dato cubre solo las ciudades. En Perú bajó, aunque todavía no vuelve a su nivel de 2019, y quedó en un 36 %. Argentina empeoró, y sigue lejos de esa cifra.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Cuánta gente vive en la pobreza",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SI.POV.UMIC",
+                "paises": [
+                  "PER",
+                  "ARG"
+                ],
+                "desde": 2011,
+                "hasta": 2024,
+                "etiqueta": "Pobreza a US$ 8,30 al día (Argentina: solo ciudades)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "ARG"
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 1
+              },
+              "dice": "pobreza"
+            },
+            "cifras": [
+              {
+                "texto": "un 11 %",
+                "valor": 11.3,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SI.POV.UMIC",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2024
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2011
+                }
+              },
+              {
+                "texto": "un 15 %",
+                "valor": 15.2,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SI.POV.UMIC",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2024
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2024
+                }
+              },
+              {
+                "texto": "un 36 %",
+                "valor": 36.2,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SI.POV.UMIC",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2010,
+                    "hasta": 2024
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2024
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "ARGENTINA: SOLO CIUDADES",
+              "dice": "ciudades."
+            }
+          },
+          {
+            "tipo": "giro",
+            "texto": "Y aquí la historia se resiste a tener un ganador. En 2025, cada argentino todavía produce casi el doble que un peruano. La ventaja se achicó desde 2011, pero no desapareció. En desempleo es al revés: un 5 % en Perú y un 7 % en Argentina. Uno sigue más arriba. El otro viene subiendo desde más abajo.",
+            "grafico": {
+              "tipo": "comparacion",
+              "titulo": "2025: lo que produce cada persona",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "ARG",
+                  "PER"
+                ],
+                "desde": 2025,
+                "hasta": 2025,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "destacar": {
+                "pais": "ARG"
+              },
+              "formato": {
+                "prefijo": "US$ ",
+                "decimales": 0
+              },
+              "dice": "historia"
+            },
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Avenida 9 de Julio Buenos Aires",
+              "alternativas": [
+                "9 de Julio Avenue Buenos Aires",
+                "Obelisco Buenos Aires"
+              ],
+              "pie": "Avenida 9 de Julio, Buenos Aires (2007)",
+              "archivo": "File:Avenida 9 de Julio.jpg"
+            },
+            "disposicion": "dividido",
+            "cifras": [
+              {
+                "texto": "casi el doble",
+                "valor": 1.93,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.PCAP.KD",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2003,
+                    "hasta": 2025
+                  },
+                  "operacion": "razon",
+                  "pais": "ARG",
+                  "paisB": "PER",
+                  "anio": 2025
+                }
+              },
+              {
+                "texto": "un 5 %",
+                "valor": 5.1,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SL.UEM.TOTL.ZS",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2011,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2025
+                }
+              },
+              {
+                "texto": "un 7 %",
+                "valor": 7.1,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "SL.UEM.TOTL.ZS",
+                    "paises": [
+                      "ARG",
+                      "PER"
+                    ],
+                    "desde": 2011,
+                    "hasta": 2025
+                  },
+                  "operacion": "valor",
+                  "pais": "ARG",
+                  "anio": 2025
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "CASI EL DOBLE",
+              "dice": "doble"
+            }
+          },
+          {
+            "tipo": "significado",
+            "texto": "¿Qué le dice esto a alguien en Lima, en Buenos Aires o en Santiago? Que la falta de dólares se parece a la fiebre. Avisa de que algo anda mal, y un control actúa sobre la fiebre, no sobre lo que la provoca. Es mi lectura: los datos la sugieren, no la prueban.",
+            "visual": {
+              "tipo": "mapa",
+              "destacar": [
+                "ARG",
+                "PER",
+                "CHL"
+              ],
+              "centro": [
+                -68,
+                -24
+              ],
+              "zoom": 2.6,
+              "acercar": true,
+              "etiquetas": [
+                {
+                  "texto": "Lima",
+                  "en": [
+                    -77.03,
+                    -12.05
+                  ]
+                },
+                {
+                  "texto": "Buenos Aires",
+                  "en": [
+                    -58.38,
+                    -34.6
+                  ]
+                },
+                {
+                  "texto": "Santiago",
+                  "en": [
+                    -70.67,
+                    -33.45
+                  ]
+                }
+              ]
+            },
+            "disposicion": "completo",
+            "rotulo": {
+              "texto": "¿SÍNTOMA O ENFERMEDAD?",
+              "dice": "fiebre."
+            }
+          },
+          {
+            "tipo": "significado",
+            "texto": "Abrir la puerta tampoco alcanzó: Argentina la abrió en 2015 y cuatro años después producía menos por persona. Y en Perú el dólar suelto no estuvo solo. Lo acompañó un banco central que amortigua los saltos. Por eso, cuando un país anuncia quién puede comprar dólares, hay una pregunta anterior: por qué están faltando.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "Lo que muestran los dos casos",
+              "items": [
+                {
+                  "icono": "🚪",
+                  "texto": "Abrir no alcanzó",
+                  "marca": "no",
+                  "dice": "alcanzó:"
+                },
+                {
+                  "icono": "💵",
+                  "texto": "Suelto, no solo",
+                  "dice": "suelto"
+                },
+                {
+                  "icono": "🏦",
+                  "texto": "Alguien amortigua",
+                  "marca": "si",
+                  "dice": "amortigua"
+                },
+                {
+                  "icono": "❓",
+                  "texto": "¿Por qué faltan?",
+                  "dice": "faltando."
+                }
+              ]
+            },
+            "disposicion": "completo"
+          },
+          {
+            "tipo": "reenganche",
+            "texto": "Hay otra manera de mirar esa caja de dólares. No por cuánto guarda, sino por cuánto tiempo dura."
+          }
+        ]
+      }
+    ],
+    "numeroQueNadieMira": {
+      "texto": "El número que nadie mira se cuenta en meses. Si mañana dejaran de entrar dólares, ¿cuánto tiempo podría cada país seguir pagando lo que trae de afuera? Según el Banco Mundial, en 2025 a Perú le alcanzaba para más de diez meses. A Argentina, para cuatro. Y dos años antes había estado peor: menos de dos meses y medio.",
+      "grafico": {
+        "tipo": "lineas",
+        "titulo": "Cuántos meses dura la caja",
+        "datos": {
+          "fuente": "wdi",
+          "indicador": "FI.RES.TOTL.MO",
+          "paises": [
+            "PER",
+            "ARG"
+          ],
+          "desde": 2011,
+          "hasta": 2025,
+          "etiqueta": "Reservas en meses de importaciones",
+          "unidad": "meses"
+        },
+        "destacar": {
+          "pais": "PER"
+        },
+        "anotaciones": [
+          {
+            "anio": 2025,
+            "texto": "Perú: más de 10 meses",
+            "dice": "diez"
+          },
+          {
+            "anio": 2023,
+            "texto": "Argentina: menos de 2 y medio",
+            "dice": "peor:"
+          }
+        ],
+        "formato": {
+          "sufijo": " meses",
+          "decimales": 1
+        },
+        "dice": "número"
+      },
+      "cifras": [
+        {
+          "texto": "más de diez meses",
+          "valor": 10.4,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "FI.RES.TOTL.MO",
+              "paises": [
+                "ARG",
+                "PER"
+              ],
+              "desde": 2010,
+              "hasta": 2025
+            },
+            "operacion": "valor",
+            "pais": "PER",
+            "anio": 2025
+          }
+        },
+        {
+          "texto": "para cuatro",
+          "valor": 4,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "FI.RES.TOTL.MO",
+              "paises": [
+                "ARG",
+                "PER"
+              ],
+              "desde": 2010,
+              "hasta": 2025
+            },
+            "operacion": "valor",
+            "pais": "ARG",
+            "anio": 2025
+          }
+        },
+        {
+          "texto": "menos de dos meses y medio",
+          "valor": 2.4,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "FI.RES.TOTL.MO",
+              "paises": [
+                "ARG",
+                "PER"
+              ],
+              "desde": 2010,
+              "hasta": 2025
+            },
+            "operacion": "valor",
+            "pais": "ARG",
+            "anio": 2023
+          }
+        }
+      ]
+    },
+    "remate": "Argentina cuidó la puerta de los dólares. Perú cuidó la caja de los dólares.",
+    "siguiente": "Antes de soltar el dólar, Perú tuvo peor inflación que Argentina. ¿Qué pasó? Esa comparación ya está en el canal.",
+    "miniatura": {
+      "texto": "CERRADO VS SUELTO",
+      "grafico": {
+        "tipo": "lineas",
+        "titulo": "Los dólares que guarda cada país",
+        "datos": {
+          "fuente": "wdi",
+          "indicador": "FI.RES.TOTL.CD",
+          "paises": [
+            "ARG",
+            "PER"
+          ],
+          "desde": 2011,
+          "hasta": 2025,
+          "etiqueta": "Reservas internacionales (US$ corrientes)",
+          "unidad": "US$"
+        },
+        "destacar": {
+          "pais": "ARG"
+        }
+      }
+    },
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, WDI: Tipo de cambio oficial, promedio anual (PA.NUS.FCRF), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=AR-PE"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Reservas internacionales, US$ corrientes (FI.RES.TOTL.CD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=AR-PE"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Reservas en meses de importaciones (FI.RES.TOTL.MO), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/FI.RES.TOTL.MO?locations=AR-PE"
+      },
+      {
+        "texto": "Banco Mundial, WDI: PIB per cápita, US$ constantes de 2015 (NY.GDP.PCAP.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=AR-PE"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Exportaciones de bienes y servicios, % del PIB (NE.EXP.GNFS.ZS), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=AR-PE"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Superávit o déficit fiscal, % del PIB (GC.NLD.TOTL.GD.ZS), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/GC.NLD.TOTL.GD.ZS?locations=AR"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Consumo de los hogares por persona, US$ de 2015 (NE.CON.PRVT.PC.KD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NE.CON.PRVT.PC.KD?locations=AR-PE"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Pobreza a US$ 8,30 al día, PPA 2021 (SI.POV.UMIC), CC BY 4.0; Argentina, solo zonas urbanas",
+        "url": "https://data.worldbank.org/indicator/SI.POV.UMIC?locations=AR-PE"
+      },
+      {
+        "texto": "Banco Mundial, WDI: Desempleo, % de la fuerza laboral (SL.UEM.TOTL.ZS), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=AR-PE"
+      },
+      {
+        "texto": "AFIP, Resolución General 3210/2011, Boletín Oficial de la República Argentina, 31-10-2011",
+        "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/59735/20111031"
+      },
+      {
+        "texto": "Argentina, Decreto 609/2019 (1 de septiembre de 2019)",
+        "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-609-2019-327566/texto"
+      },
+      {
+        "texto": "Banco Central de la República Argentina, Comunicación «A» 6770 (1 de septiembre de 2019): tope de 10.000 dólares al mes",
+        "url": "https://formularios.bancopatagonia.com.ar/empresas/docs/A6770.pdf"
+      },
+      {
+        "texto": "Banco Central de la República Argentina, Comunicación «A» 6815 (28-10-2019)",
+        "url": "https://www.bcra.gob.ar/noticias/adecuaciones-para-proteger-la-estabilidad-cambiaria/"
+      },
+      {
+        "texto": "Banco Central de la República Argentina, Comunicación «A» 8226 (abril de 2025), Boletín Oficial",
+        "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/324125/20250416"
+      },
+      {
+        "texto": "Perú, Decreto Legislativo 668 (1991), citado por SUNAT, Informe 064-2008",
+        "url": "https://www.sunat.gob.pe/legislacion/oficiosAd/2008/informes/i064_2008.htm"
+      },
+      {
+        "texto": "Constitución Política del Perú de 1993, artículo 64",
+        "url": "https://lpderecho.pe/articulo-64-de-la-constitucion-tenencia-y-disposicion-de-moneda-extranjera/"
+      },
+      {
+        "texto": "Banco Central de Reserva del Perú, Reporte de Inflación, diciembre de 2019, recuadro 4",
+        "url": "https://www.bcrp.gob.pe/docs/Publicaciones/Reporte-Inflacion/2019/diciembre/ri-diciembre-2019-recuadro-4.pdf"
+      },
+      {
+        "texto": "Diario de Cuyo, «El día que el dólar quedó bajo la lupa de la AFIP», 31-10-2012",
+        "url": "https://www.diariodecuyo.com.ar/noticias/el-dia-que-el-dolar-quedo-bajo-la-lupa-de-la-afip-823958.html"
+      },
+      {
+        "texto": "La República (Perú), historia del jirón Ocoña, 09-12-2024",
+        "url": "https://larepublica.pe/sociedad/2024/12/09/la-wall-street-peruana-conoce-la-historia-de-jr-ocona-la-calle-de-lima-que-jugo-un-rol-fundamental-en-la-economia-del-peru-evat-890100"
+      },
+      {
+        "texto": "Banco Central de la República Argentina, Informe de la evolución del mercado de cambios, diciembre de 2018 (desembolsos del FMI)",
+        "url": "https://www.bcra.gob.ar/publicaciones/informe-de-la-evolucion-del-mercado-de-cambios-y-balance-cambiario-55/"
+      },
+      {
+        "texto": "BCRA, Informe de Política Monetaria, julio de 2019",
+        "url": "https://www.bcra.gob.ar/publicaciones/informe-de-politica-monetaria-julio-de-2019/"
+      },
+      {
+        "texto": "Exitosa (Perú): el dólar MUC en los años ochenta",
+        "url": "https://www.exitosanoticias.pe/politica/factor-ag-su-politica-economica-popular-le-duro-poco-n11435"
+      }
+    ]
+  }
+}

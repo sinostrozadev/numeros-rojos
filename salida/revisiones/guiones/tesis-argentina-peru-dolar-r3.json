@@ -1,0 +1,57 @@
+{
+  "id": "pendiente-tesis-argentina-peru-dolar",
+  "canal": "numeros-rojos",
+  "titulo": "Argentina cerró el dólar y Perú lo soltó. ¿Qué pasó?",
+  "ronda": 3,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-27",
+  "promedio": 4.38,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 5,
+    "ritmo_visual": 4,
+    "giro_por_capitulo": 5,
+    "pedido_suscripcion": 4,
+    "cierre": 5,
+    "parecido_referente": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "B1/B3: --revisar sin problemas; prep3.log con voz real: 11:05, ritmo sin errores (0 avisos). B2: verificar-cifras, todas cuadran. B4: WDI y fuentes oficiales; el crédito del FMI se cita por un informe del BCRA, sin datos del FMI. B5: causalidad con matiz. El déficit de 2019 se presenta como 'una pista', con la salvedad de los tres años de hueco mayor (WDI 2016 -5,33; 2017 -5,52; 2018 -5,34; 2019 -4,93) y el motivo electoral del Decreto 609. B6: 1.597 palabras. B7: no aplica (largo). Tendencias sin número revisadas año por año en WDI: correctas. La fiebre no contradice los datos, porque dice que el control 'actúa sobre' la fiebre, no que la cure."
+  },
+  "aprobado": true,
+  "cambios": [
+    "RECOMENDADO (cap 3, relato del 1 de septiembre de 2019): tras «El 28 de octubre bajaron a doscientos. Eran ocho años justos desde aquel anuncio del ministro.» añadir «Ese año la caja argentina perdió casi un tercio.» y declarar la cifra (FI.RES.TOTL.CD, ARG, variación 2018→2019 = -32,2 %). Motivo: falta el hecho más directo de 2019; hoy la explicación descansa en el déficit y la incertidumbre.",
+    "RECOMENDADO (fuentes y descripción): agregar las dos que sostienen frases sin fuente citada: precio de los metales, BCRP Memoria 2015 (https://www.bcrp.gob.pe/docs/Publicaciones/Memoria/2015/memoria-bcrp-2015-1.pdf); y el apodo 'blue', https://www.iprofesional.com/finanzas/359560-la-verdad-sobre-dolar-blue-cuando-nacio-y-por-que-se-llama-asi. Para 'varios dólares a la vez' es mejor la Memoria BCRP 1988 (https://www.bcrp.gob.pe/docs/Publicaciones/Memoria/Memoria-BCRP-1988.pdf) que Exitosa, que solo habla del MUC y del paralelo.",
+    "RECOMENDADO (gancho): tiene 72 palabras y la guía §3b pide 30–55. Si se regenera la voz, quitar «Ese año los dos países guardaban casi los mismos dólares. En 2025, Perú guarda más del doble.» y dejar «Catorce años después, Perú guarda más del doble de dólares que Argentina.» (mantener declarada la razón 2025 = 2,205 y quitar la de 2011 si deja de decirse).",
+    "RECOMENDADO (visual): 9 fotos contra las 4–8 de la guía. La prescindible es c3e1 (Mercado Central de Lima: fachada con cortinas cerradas y un cartel de 'CLAUSURADO') justo cuando la voz dice que el consumo peruano subió un 33 %: cambiarla por un mercado con puestos abiertos o quitarla. Los pies de g0, p0, c0e1, c2e0 y c2e5 no llevan año."
+  ],
+  "fuentes_abiertas": [
+    "https://www.diariodecuyo.com.ar/noticias/el-dia-que-el-dolar-quedo-bajo-la-lupa-de-la-afip-823958.html",
+    "https://www.boletinoficial.gob.ar/detalleAviso/primera/59735/20111031",
+    "https://www.bloomberglinea.com/latinoamerica/argentina/a-15-anos-del-regreso-del-cepo-cambiario-en-argentina-que-impacto-economico-tuvo",
+    "https://www.diariodecuyo.com.ar/noticias/se-puede-comprar-dolares-sin-pedir-permiso-a-la-afip-610137.html",
+    "https://www.argentina.gob.ar/normativa/nacional/decreto-609-2019-327566/texto",
+    "https://www.bcra.gob.ar/noticias/adecuaciones-para-proteger-la-estabilidad-cambiaria/",
+    "https://www.bcra.gob.ar/noticias/conferencia-de-prensa-de-guido-sandleris-4/",
+    "https://www.bcra.gob.ar/publicaciones/informe-de-politica-monetaria-julio-de-2019/ (leída la primera parte)",
+    "https://www.bcra.gob.ar/publicaciones/informe-de-la-evolucion-del-mercado-de-cambios-y-balance-cambiario-55/",
+    "https://www.boletinoficial.gob.ar/detalleAviso/primera/324125/20250416",
+    "https://www.sunat.gob.pe/legislacion/oficiosAd/2008/informes/i064_2008.htm",
+    "https://larepublica.pe/sociedad/2024/12/09/la-wall-street-peruana-conoce-la-historia-de-jr-ocona-la-calle-de-lima-que-jugo-un-rol-fundamental-en-la-economia-del-peru-evat-890100",
+    "https://www.exitosanoticias.pe/politica/factor-ag-su-politica-economica-popular-le-duro-poco-n11435",
+    "https://www.iprofesional.com/finanzas/359560-la-verdad-sobre-dolar-blue-cuando-nacio-y-por-que-se-llama-asi",
+    "https://commons.wikimedia.org/wiki/File:Avenida_9_de_Julio.jpg",
+    "https://commons.wikimedia.org/wiki/File:Sembrado_de_soja_en_argentina.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercado_Central_de_Lima_07.jpg"
+  ],
+  "fuentes_no_abiertas": "403: lpderecho.pe (art. 64), BCRP recuadro 4 de 2019 y Memoria BCRP 2015. A6770.pdf sin texto legible. Sus afirmaciones se confirmaron por extractos de buscador (art. 64; intervención del BCRP; tipos de cambio múltiples en las Memorias BCRP 1988-1989; precio del cobre a la baja cada año desde 2011, USGS) y, el tope de 10.000 dólares, en Bloomberg Línea.",
+  "nota_posterior": "Puntajes y aprobación escritos antes de abrir r1 y r2. Tras leerlos se retiró un solo cambio RECOMENDADO, que proponía «un control puede bajar la fiebre por un rato»: reintroducía el error que r2 marcó como obligatorio (con el cepo las reservas cayeron un 45 %). La frase actual es la correcta; no tocarla."
+}

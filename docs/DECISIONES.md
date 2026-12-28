@@ -295,3 +295,4 @@ Se conservan: México–Perú (jue 24 19:00) y, mientras siga en su ranura, `mO2
   imagen. El ritual lo había probado con fotos supuestas. Ahora cada foto lleva `archivo` ("File:…") y `scripts/lib/imagenes.mts` reintenta. **Regla práctica:
   correr `preparar-tesis` con fotos reales antes de aprobar, y mirar las fotos** (una búsqueda de "US dollar banknotes" trajo un billete confederado).
 - **Tema del dom 03:** nace de los dos virales (el otro país toma la decisión fuerte y Perú es el "no") y del pedido del público sobre el dólar.
+- **Resultado:** la 3.ª ronda aprobó (4,38, Verdad 5, sin bloqueantes; `tesis-argentina-peru-dolar-r3.json`). Después solo se quitó una foto (un mercado con cartel "CLAUSURADO"), como recomendó el revisor.

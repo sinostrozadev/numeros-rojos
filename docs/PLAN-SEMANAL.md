@@ -16,6 +16,7 @@
 > Escrita y verificada en la nube (WebSearch; WDI en caché, sin red a api.worldbank.org, Commons ni al servicio de voz). Revisor independiente Opus, un subagente nuevo por ronda; veredictos en `salida/revisiones/guiones/`.
 > **Ritmo de los largos probado con voz ESTIMADA** (`problemasDeRitmo` con 0,32 / 0,335 / 0,35 s por palabra; 0,335 dio 10:29 para México–Perú, que real dura 10:20): sin errores en los tres. La voz real la sintetiza la nube.
 > Cadencia 2026-12-22: 3 Shorts (lun, mié, vie) + 2 largos (jue, dom). "¿Quién ganó?" solo en el largo del jue (1 de 5).
+> **27-12 noche (sesión local):** jue 31 reparado y programado; vie 01 y dom 03 llenados con Argentina–Perú (el dólar). Si el largo del dom 03 fallara, desprogramar su anticipo del vie 01 (dice "el domingo").
 > **Ranura vacía antes que guion malo:** Brasil–Perú (salud) no pasó la 2.ª ronda (4,13 con B2) y se descarta esta semana (CRITERIOS §3): el dom 03 19:00 y su anticipo del vie 01 quedan vacíos.
 > **Plan B:** no hay pieza de reserva aprobada. Si el largo del jue 31 falla en la nube, desprogramar su anticipo del mié 30 (`"desprogramar"` en su registro de `salida/subidas/`): su voz dice "mañana".
 > **Carátula del jue 31:** pedida a Entender Chile (`contenido/urgente/PEDIDO-numeros-rojos-peru-ecuador-tlc.md`, salida `contenido/caratulas/externos/numeros-rojos/2026-12-31-peru-ecuador-tlc.png`). No llegó durante el ritual: copiarla a `contenido/caratulas/2026-12-31-1900-tesis-peru-ecuador-tlc.png` y commitear; `semana.yml` sube el largo en cuanto llegue.
@@ -23,10 +24,10 @@
 | Día | Hora | Formato | Pieza | Revisor | Estado |
 |---|---|---|---|---|---|
 | lun 28-12 | 13:00 | Short DATO | Argentina le puso cepo al dólar. ¿Le fue mejor que a Perú? | (ritual 17-12) | programado `KopmjK97L9I` (publishAt 2026-12-28T16:00Z) |
-| mié 30-12 | 13:00 | Short ANTICIPO | ¿Por qué Perú atrae más inversión que Ecuador? (anticipo del jue 31: dice "mañana") | r1 3,86 · r2 4,14 | en contenido/semana, sube la nube · `contenido/semana/2026-12-30-1300-grafico-peru-ecuador-inversion-trailer.json` |
-| jue 31-12 | 19:00 | largo | **Perú tiene TLC con EE. UU. y Ecuador no. ¿Quién ganó?** | r2 4,63 (delta 4,5) | en contenido/semana, sube la nube · `contenido/semana/2026-12-31-1900-tesis-peru-ecuador-tlc.json` · **espera carátula** |
-| vie 01-01 | 13:00 | Short ANTICIPO | vacía (era el anticipo de Brasil–Perú; en reserva `contenido/reserva/grafico-brasil-peru-bebes-trailer.json`, sin revisar) | — | vacía |
-| dom 03-01 | 19:00 | largo | vacía (Brasil–Perú salud a `contenido/reserva/tesis-brasil-peru-salud.json`, r2 4,13 con B2, cambios de r2 ya aplicados: necesita ronda nueva) | r1 3,5 · r2 4,13 | vacía |
+| mié 30-12 | 13:00 | Short ANTICIPO | ¿Por qué Perú atrae más inversión que Ecuador? | r2 4,14 | programado `cFlmbAzBeco` · publishAt 2026-12-30T16:00Z verificado por API |
+| jue 31-12 | 19:00 | largo | **Perú tiene TLC con EE. UU. y Ecuador no. ¿Quién ganó?** (carátula GPT) | r2 4,63 · r3-delta visual | programado `2jA3FGpsGuM` · publishAt 2026-12-31T22:00Z verificado por API |
+| vie 01-01 | 13:00 | Short ANTICIPO | Perú agrandó su colchón de dólares. ¿Y Argentina? | r3-delta 4,14 | en contenido/semana, sube la nube · `contenido/semana/2027-01-01-1300-grafico-argentina-peru-reservas-trailer.json` |
+| dom 03-01 | 19:00 | largo | **Argentina cerró el dólar y Perú lo soltó. ¿Qué pasó?** (carátula GPT) | r3 4,38 (excepción, ver DECISIONES 27-12) | en contenido/semana, sube la nube · `contenido/semana/2027-01-03-1900-tesis-argentina-peru-dolar.json` |
 
 ## 🔒 Semana 2026-12-21 (lun) → 2026-12-27 (dom) · ritual en la nube jue 2026-12-17
 
@@ -194,7 +195,7 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
   "version": 1,
   "canal": "numeros-rojos",
   "zona": "America/Santiago",
-  "actualizado": "2026-12-24T23:30:00Z",
+  "actualizado": "2026-12-28T03:00:00Z",
   "semanas": [
     {
       "inicio": "2026-12-21",
@@ -1269,9 +1270,9 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "tipo": "evergreen",
       "serie": "Vecinos: ¿quién ganó?",
       "contingencia": null,
-      "estado": "en contenido/semana (sube la nube)",
+      "estado": "publicado",
       "guion": "contenido/semana/2026-12-27-1300-grafico-venezuela-peru-trailer-v2.json",
-      "videoId": null,
+      "videoId": "u7736GkhMkY",
       "referente": "hRv0THGMPk4 (viral propio)",
       "porQue": "eje andino tras el viral; ritual nube 17-12",
       "bloqueo": null
@@ -1285,9 +1286,9 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "tipo": "evergreen",
       "serie": "Vecinos: ¿quién ganó?",
       "contingencia": null,
-      "estado": "en contenido/semana (sube la nube; v2 reemplaza kqE3L9XrRQE)",
+      "estado": "publicado",
       "guion": "contenido/semana/2026-12-27-1900-tesis-venezuela-peru-precios-v2.json",
-      "videoId": null,
+      "videoId": "mO2HLdppeXU",
       "referente": "hRv0THGMPk4 (viral propio)",
       "porQue": "eje andino tras el viral; ritual nube 17-12",
       "bloqueo": null
@@ -1330,13 +1331,13 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "contingencia": null,
       "referente": "hRv0THGMPk4 (viral propio)",
       "bloqueo": null,
-      "videoId": null,
+      "videoId": "cFlmbAzBeco",
       "fecha": "2026-12-30",
       "hora": "13:00",
       "formato": "short",
       "plantilla": "grafico",
       "tema": "¿Por qué Perú atrae más inversión que Ecuador?",
-      "estado": "en-semana",
+      "estado": "programado",
       "guion": "contenido/semana/2026-12-30-1300-grafico-peru-ecuador-inversion-trailer.json",
       "porQue": "anticipo del largo del jue 31 (revisor r2 4,14)"
     },
@@ -1345,14 +1346,14 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "serie": "Vecinos: ¿quién ganó?",
       "contingencia": null,
       "referente": "hRv0THGMPk4 (viral propio)",
-      "bloqueo": "espera carátula contenido/caratulas/2026-12-31-1900-tesis-peru-ecuador-tlc.png",
-      "videoId": null,
+      "bloqueo": null,
+      "videoId": "2jA3FGpsGuM",
       "fecha": "2026-12-31",
       "hora": "19:00",
       "formato": "largo",
       "plantilla": "tesis",
       "tema": "Perú tiene TLC con EE. UU. y Ecuador no. ¿Quién ganó?",
-      "estado": "en-semana",
+      "estado": "programado",
       "guion": "contenido/semana/2026-12-31-1900-tesis-peru-ecuador-tlc.json",
       "porQue": "hermano del viral Ecuador–Perú (revisor r2 4,63)"
     },
@@ -1367,10 +1368,10 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "hora": "13:00",
       "formato": "short",
       "plantilla": "grafico",
-      "tema": "(vacía: anticipo de Brasil–Perú, largo descartado)",
-      "estado": "vacia",
-      "guion": null,
-      "porQue": "ranura vacía antes que guion malo"
+      "tema": "Perú agrandó su colchón de dólares. ¿Y Argentina?",
+      "estado": "en-semana",
+      "guion": "contenido/semana/2027-01-01-1300-grafico-argentina-peru-reservas-trailer.json",
+      "porQue": "anticipo del largo del dom 03 (r3-delta 4,14)"
     },
     {
       "tipo": "evergreen",
@@ -1383,10 +1384,10 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "hora": "19:00",
       "formato": "largo",
       "plantilla": "tesis",
-      "tema": "(vacía: Brasil–Perú salud no pasó la 2.ª ronda)",
-      "estado": "vacia",
-      "guion": "contenido/reserva/tesis-brasil-peru-salud.json",
-      "porQue": "r2 4,13 con B2; CRITERIOS §3"
+      "tema": "Argentina cerró el dólar y Perú lo soltó. ¿Qué pasó?",
+      "estado": "en-semana",
+      "guion": "contenido/semana/2027-01-03-1900-tesis-argentina-peru-dolar.json",
+      "porQue": "el otro país toma la decisión y Perú es el \"no\" (r3 4,38)"
     }
   ]
 }

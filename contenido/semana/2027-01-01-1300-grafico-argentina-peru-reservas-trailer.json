@@ -1,0 +1,339 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-argentina-peru-reservas-trailer",
+  "titulo": "Perú agrandó su colchón de dólares. ¿Y Argentina?",
+  "descripcion": "¿Qué le pasó al colchón de dólares de Argentina mientras el de Perú crecía?\n\nLas reservas son lo que un país tiene guardado para pagar afuera; aquí van medidas en dólares e incluyen el oro. Las argentinas bajaron hasta 2015, con límites para comprar dólares; subieron hasta 2018, ya sin ellos; en 2023, con los límites de vuelta desde 2019, marcaron su punto más bajo, y desde entonces recuperaron una parte. Las peruanas terminaron 2025 en su nivel más alto desde 2011.\nEstos datos no dicen cuánto pesó cada decisión ni de dónde salió cada dólar.\nVideo completo: domingo 3 de enero a las 19:00 (hora de Chile) en el canal.\n\nFuentes:\n- Banco Mundial, WDI: reservas internacionales, incluido el oro, en US$ corrientes (FI.RES.TOTL.CD), CC BY 4.0 https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=AR-PE\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#argentina",
+    "#peru",
+    "#dolar",
+    "#datos"
+  ],
+  "props": {
+    "id": "pendiente-grafico-argentina-peru-reservas-trailer",
+    "gancho": {
+      "texto": "Desde 2011, Perú casi duplicó sus dólares guardados. Argentina tiene menos que entonces.",
+      "rotulo": "PERÚ +85 % DESDE 2011",
+      "cifras": [
+        {
+          "texto": "casi duplicó",
+          "valor": 85,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "FI.RES.TOTL.CD",
+              "paises": [
+                "ARG",
+                "PER"
+              ],
+              "desde": 2011,
+              "hasta": 2025,
+              "etiqueta": "Reservas internacionales (US$ corrientes)",
+              "unidad": "US$"
+            },
+            "operacion": "variacion",
+            "pais": "PER",
+            "anio": 2011,
+            "anioB": 2025
+          }
+        },
+        {
+          "texto": "menos que entonces",
+          "valor": -11.4,
+          "calculo": {
+            "datos": {
+              "fuente": "wdi",
+              "indicador": "FI.RES.TOTL.CD",
+              "paises": [
+                "ARG",
+                "PER"
+              ],
+              "desde": 2011,
+              "hasta": 2025,
+              "etiqueta": "Reservas internacionales (US$ corrientes)",
+              "unidad": "US$"
+            },
+            "operacion": "variacion",
+            "pais": "ARG",
+            "anio": 2011,
+            "anioB": 2025
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "El colchón de dólares, 2011–2025",
+      "datos": {
+        "fuente": "wdi",
+        "indicador": "FI.RES.TOTL.CD",
+        "paises": [
+          "ARG",
+          "PER"
+        ],
+        "desde": 2011,
+        "hasta": 2025,
+        "etiqueta": "Reservas internacionales (US$ corrientes)",
+        "unidad": "US$"
+      },
+      "destacar": {
+        "pais": "ARG"
+      },
+      "formato": {
+        "prefijo": "US$ "
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "Son las reservas: el colchón de un país para pagar afuera en un apuro. Partieron parejos, según el Banco Mundial: cuarenta y seis mil millones Argentina, cuarenta y nueve mil millones Perú.",
+        "fuenteEnVoz": true,
+        "grafico": {
+          "tipo": "comparacion",
+          "titulo": "2011: parten parejos",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "FI.RES.TOTL.CD",
+            "paises": [
+              "ARG",
+              "PER"
+            ],
+            "desde": 2011,
+            "hasta": 2011,
+            "etiqueta": "Reservas internacionales (US$ corrientes)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "ARG"
+          },
+          "formato": {
+            "prefijo": "US$ "
+          },
+          "dice": "reservas:"
+        },
+        "cifras": [
+          {
+            "texto": "cuarenta y seis mil millones",
+            "valor": 46000000000,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FI.RES.TOTL.CD",
+                "paises": [
+                  "ARG",
+                  "PER"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Reservas internacionales (US$ corrientes)",
+                "unidad": "US$"
+              },
+              "operacion": "valor",
+              "pais": "ARG",
+              "anio": 2011
+            }
+          },
+          {
+            "texto": "cuarenta y nueve mil millones",
+            "valor": 49000000000,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FI.RES.TOTL.CD",
+                "paises": [
+                  "ARG",
+                  "PER"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Reservas internacionales (US$ corrientes)",
+                "unidad": "US$"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 2011
+            }
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "A fines de 2011, Argentina puso límites para comprar dólares. Perdió casi la mitad del colchón. Los quitó, y en 2018 tenía sesenta y seis mil millones. Se desinfló, volvieron los límites, y en 2023 tocó fondo: veintitrés mil millones.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Argentina: el colchón sube y baja",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "FI.RES.TOTL.CD",
+            "paises": [
+              "ARG",
+              "PER"
+            ],
+            "desde": 2011,
+            "hasta": 2025,
+            "etiqueta": "Reservas internacionales (US$ corrientes)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "ARG"
+          },
+          "anotaciones": [
+            {
+              "anio": 2015,
+              "texto": "2015: se quitan los límites",
+              "dice": "quitó,"
+            },
+            {
+              "anio": 2018,
+              "texto": "2018: el punto más alto",
+              "dice": "2018"
+            },
+            {
+              "anio": 2023,
+              "texto": "2023: el más bajo",
+              "dice": "2023"
+            }
+          ],
+          "formato": {
+            "prefijo": "US$ "
+          },
+          "dice": "límites"
+        },
+        "cifras": [
+          {
+            "texto": "casi la mitad",
+            "valor": -45,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FI.RES.TOTL.CD",
+                "paises": [
+                  "ARG",
+                  "PER"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Reservas internacionales (US$ corrientes)",
+                "unidad": "US$"
+              },
+              "operacion": "variacion",
+              "pais": "ARG",
+              "anio": 2011,
+              "anioB": 2015
+            }
+          },
+          {
+            "texto": "sesenta y seis mil millones",
+            "valor": 66000000000,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FI.RES.TOTL.CD",
+                "paises": [
+                  "ARG",
+                  "PER"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Reservas internacionales (US$ corrientes)",
+                "unidad": "US$"
+              },
+              "operacion": "valor",
+              "pais": "ARG",
+              "anio": 2018
+            }
+          },
+          {
+            "texto": "veintitrés mil millones",
+            "valor": 23000000000,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FI.RES.TOTL.CD",
+                "paises": [
+                  "ARG",
+                  "PER"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Reservas internacionales (US$ corrientes)",
+                "unidad": "US$"
+              },
+              "operacion": "valor",
+              "pais": "ARG",
+              "anio": 2023
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "SE INFLA Y SE DESINFLA",
+          "dice": "desinfló,"
+        },
+        "enfasis": {
+          "pais": "ARG"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "Después recuperó una parte, pero el colchón peruano ya mide más del doble.",
+        "grafico": {
+          "tipo": "comparacion",
+          "titulo": "2025: uno mide más del doble",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "FI.RES.TOTL.CD",
+            "paises": [
+              "PER",
+              "ARG"
+            ],
+            "desde": 2025,
+            "hasta": 2025,
+            "etiqueta": "Reservas internacionales (US$ corrientes)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "PER"
+          },
+          "formato": {
+            "prefijo": "US$ "
+          },
+          "dice": "recuperó"
+        },
+        "cifras": [
+          {
+            "texto": "más del doble",
+            "valor": 2.2,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "FI.RES.TOTL.CD",
+                "paises": [
+                  "ARG",
+                  "PER"
+                ],
+                "desde": 2011,
+                "hasta": 2025,
+                "etiqueta": "Reservas internacionales (US$ corrientes)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "PER",
+              "paisB": "ARG",
+              "anio": 2025
+            }
+          }
+        ]
+      }
+    ],
+    "remate": "Poner límites no bastó. Quitarlos, tampoco. ¿Qué faltó? El domingo, el video largo.",
+    "fuentes": [
+      {
+        "texto": "Banco Mundial, World Development Indicators: Reservas internacionales, incluido el oro, US$ corrientes (FI.RES.TOTL.CD), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=AR-PE"
+      }
+    ],
+    "enlaceLargo": "pendiente-tesis-argentina-peru-dolar"
+  }
+}
