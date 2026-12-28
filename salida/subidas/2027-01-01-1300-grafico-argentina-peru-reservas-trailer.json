@@ -1,0 +1,24 @@
+{
+  "clave": "2027-01-01-1300-grafico-argentina-peru-reservas-trailer",
+  "videoId": "F2BY7prG6tA",
+  "titulo": "Perú agrandó su colchón de dólares. ¿Y Argentina?",
+  "publishAt": "2027-01-01T16:00:00.000Z",
+  "canal": "UC8uOwislkGbnnfoqsJ_FgAw",
+  "subidoEn": "2026-12-28T02:29:49.806Z",
+  "run": "https://github.com/sinostrozadev/numeros-rojos/actions/runs/52209507702",
+  "subidoAqui": true,
+  "comentario": "Perú agrandó su colchón de dólares. ¿Y Argentina? 👇",
+  "hoja": "salida/revisiones/hojas/2026-12-27-grafico-argentina-peru-reservas-trailer-2.jpg",
+  "verificado": {
+    "videoId": "F2BY7prG6tA",
+    "titulo": "Perú agrandó su colchón de dólares. ¿Y Argentina?",
+    "privacyStatus": "private",
+    "publishAt": "2027-01-01T16:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT54S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-28T02:29:49.806Z"
+  }
+}
