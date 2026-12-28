@@ -45,8 +45,23 @@ const espera = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const pedir = async (url: string): Promise<Response> => {
   for (let intento = 1; ; intento++) {
     const r = await fetch(url, { headers: { 'User-Agent': USER_AGENT, 'Api-User-Agent': USER_AGENT } });
-    if (r.ok || intento >= 3 || (r.status !== 429 && r.status < 500)) return r;
-    await espera(1500 * intento);
+    if (r.ok || intento >= 5 || (r.status !== 429 && r.status < 500)) return r;
+    const pedido = Number(r.headers.get('retry-after')) * 1000; // Commons limita por IP: respetar lo que pide (tope 30 s)
+    await espera(Math.min(30_000, Math.max(2500 * intento, Number.isFinite(pedido) ? pedido : 0)));
+  }
+};
+
+type RespuestaCommons = { error?: { code?: string; info?: string }; query?: { pages?: Record<string, Pagina> } };
+/** Consulta con reintento cuando la API responde 200 con `error` o con la búsqueda vacía (pasa bajo carga: 27-12-2026, 4 fotos perdidas). */
+const consultarApi = async (p: URLSearchParams): Promise<Pagina[]> => {
+  for (let intento = 1; ; intento++) {
+    const r = await pedir(`${API}?${p}`);
+    if (!r.ok) throw new Error(`Commons respondió ${r.status}`);
+    const d = (await r.json()) as RespuestaCommons;
+    const paginas = Object.values(d.query?.pages ?? {});
+    if (paginas.length) return paginas;
+    if (intento >= 3) { if (d.error) throw new Error(`Commons: ${d.error.code ?? d.error.info}`); return []; }
+    await espera(2000 * intento);
   }
 };
 
@@ -68,10 +83,7 @@ const consultar = async (busqueda: string): Promise<Pagina[]> => {
     iiextmetadatafilter: 'LicenseShortName|LicenseUrl|Artist|Credit|ObjectName|Restrictions',
     generator: 'search', gsrsearch: `${busqueda} filetype:bitmap`, gsrnamespace: '6', gsrlimit: String(RESULTADOS),
   });
-  const r = await pedir(`${API}?${p}`);
-  if (!r.ok) throw new Error(`Commons respondió ${r.status}`);
-  const d = (await r.json()) as { query?: { pages?: Record<string, Pagina> } };
-  return Object.values(d.query?.pages ?? {}).sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
+  return (await consultarApi(p)).sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 };
 
 /** v4: trae un archivo EXACTO de Commons por su título ("File:….jpg"); pasa por el mismo `elegir` (licencia, tamaño…). */
@@ -82,10 +94,7 @@ const consultarArchivo = async (titulo: string): Promise<Pagina[]> => {
     iiprop: 'url|extmetadata|size|mime', iiurlwidth: String(ANCHO_DESCARGA),
     iiextmetadatafilter: 'LicenseShortName|LicenseUrl|Artist|Credit|ObjectName|Restrictions',
   });
-  const r = await pedir(`${API}?${p}`);
-  if (!r.ok) throw new Error(`Commons respondió ${r.status}`);
-  const d = (await r.json()) as { query?: { pages?: Record<string, Pagina> } };
-  return Object.values(d.query?.pages ?? {});
+  return (await consultarApi(p));
 };
 
 type Candidata = Omit<FotoResuelta, 'archivo'> & { descarga: string; ext: string; clase: Clase; licenciaUrl?: string };

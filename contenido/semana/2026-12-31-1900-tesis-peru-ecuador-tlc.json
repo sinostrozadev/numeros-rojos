@@ -25,7 +25,8 @@
             "OAS building Washington DC"
           ],
           "pie": "Edificio de la OEA, Washington",
-          "sangrado": true
+          "sangrado": true,
+          "archivo": "File:OAS Building, 17th St. and Constitution Ave., NW, Washington, D.C LCCN2010641581.jpg"
         },
         {
           "tipo": "mapa",
@@ -71,9 +72,10 @@
             "Quito Ecuador city view",
             "Quito Panecillo view"
           ],
-          "pie": "Quito, Ecuador",
+          "pie": "Plaza Grande, Quito, Ecuador",
           "dice": "producía",
-          "sangrado": true
+          "sangrado": true,
+          "archivo": "File:Plaza Grande, Quito, Ecuador, 2015-07-22, DD 71.JPG"
         }
       ],
       "cifras": [
@@ -229,7 +231,8 @@
                 "Centro historico de Quito",
                 "Quito Plaza Grande"
               ],
-              "pie": "Centro histórico de Quito, Ecuador"
+              "pie": "Centro histórico de Quito, Ecuador",
+              "archivo": "File:Quito calle García Moreno.jpg"
             },
             "disposicion": "dividido",
             "cifras": [
@@ -285,14 +288,26 @@
             "tipo": "relato",
             "texto": "El 15 de mayo de 2006, el gobierno de Ecuador declara caducado el contrato de Occidental, una petrolera de Estados Unidos, en el Bloque 15 de la Amazonía. Al día siguiente, Washington suspende la negociación. Ese tratado nunca se firmó.",
             "visual": {
-              "tipo": "foto",
-              "busqueda": "Ecuador Amazon oil well",
-              "alternativas": [
-                "Lago Agrio oil field",
-                "Sucumbios oil Ecuador"
-              ],
-              "pie": "Explotación petrolera en la Amazonía de Ecuador",
-              "sangrado": true
+              "tipo": "iconos",
+              "titulo": "Ecuador, mayo de 2006",
+              "items": [
+                {
+                  "icono": "🛢️",
+                  "texto": "Contrato petrolero caducado",
+                  "dice": "caducado"
+                },
+                {
+                  "icono": "✋",
+                  "texto": "Negociación suspendida",
+                  "dice": "suspende"
+                },
+                {
+                  "icono": "📄",
+                  "texto": "Tratado sin firma",
+                  "marca": "no",
+                  "dice": "firmó."
+                }
+              ]
             },
             "rotulo": {
               "texto": "MAYO DE 2006",
@@ -342,7 +357,8 @@
                 "Puerto del Callao"
               ],
               "pie": "Puerto del Callao, Perú",
-              "sangrado": true
+              "sangrado": true,
+              "archivo": "File:Puerto de Callao.jpg"
             },
             "rotulo": {
               "texto": "REGLAS A DIEZ AÑOS",
@@ -620,12 +636,13 @@
             },
             "visual": {
               "tipo": "foto",
-              "busqueda": "Cerro Verde mine Arequipa",
+              "busqueda": "Toquepala mine Peru",
               "alternativas": [
                 "Antamina mine Peru",
-                "Toquepala mine Peru"
+                "Cuajone mine Peru"
               ],
-              "pie": "Minería a tajo abierto en Perú"
+              "pie": "Tren minero Ilo-Toquepala, Perú",
+              "archivo": "File:SPCC GP22ECO Ilo - Toquepala.jpg"
             },
             "disposicion": "dividido",
             "cifras": [
@@ -708,16 +725,6 @@
               },
               "dice": "petróleo."
             },
-            "visual": {
-              "tipo": "foto",
-              "busqueda": "Trans-Ecuadorian Pipeline",
-              "alternativas": [
-                "Ecuador oil pipeline Andes",
-                "Oleoducto Transecuatoriano"
-              ],
-              "pie": "Oleoducto en Ecuador"
-            },
-            "disposicion": "dividido",
             "cifras": [
               {
                 "texto": "casi una quinta parte",
@@ -951,14 +958,33 @@
             "tipo": "planteamiento",
             "texto": "Hay un detalle que hace a Ecuador muy distinto de Perú. Desde el año 2000, su moneda es el dólar de Estados Unidos. Esa historia la conté en el video de Ecuador y el dólar. No puede devaluar ni imprimir billetes. Los dólares le entran por lo que exporta, y una de las grandes entradas era el petróleo.",
             "visual": {
-              "tipo": "foto",
-              "busqueda": "Malecon 2000 Guayaquil",
-              "alternativas": [
-                "Guayaquil Malecon",
-                "Guayaquil Ecuador skyline"
-              ],
-              "pie": "Malecón de Guayaquil, Ecuador",
-              "sangrado": true
+              "tipo": "iconos",
+              "titulo": "Ecuador: vivir con el dólar",
+              "items": [
+                {
+                  "icono": "💵",
+                  "texto": "El dólar, desde el 2000",
+                  "dice": "moneda"
+                },
+                {
+                  "icono": "📉",
+                  "texto": "No puede devaluar",
+                  "marca": "no",
+                  "dice": "devaluar"
+                },
+                {
+                  "icono": "🖨️",
+                  "texto": "No imprime billetes",
+                  "marca": "no",
+                  "dice": "imprimir"
+                },
+                {
+                  "icono": "🚢",
+                  "texto": "Dólares por exportar",
+                  "marca": "si",
+                  "dice": "exporta,"
+                }
+              ]
             },
             "rotulo": {
               "texto": "MONEDA: EL DÓLAR",
@@ -1219,7 +1245,8 @@
                 "Cayambe roses Ecuador"
               ],
               "pie": "Cultivo de flores en Ecuador",
-              "sangrado": true
+              "sangrado": true,
+              "archivo": "File:Rose plantation ecuador.jpg"
             },
             "rotulo": {
               "texto": "SIN PERMISO DESDE 2013",
@@ -1438,7 +1465,8 @@
                 "Mercado Central de Lima",
                 "Lima market Peru"
               ],
-              "pie": "Mercado en Lima, Perú"
+              "pie": "Mercado en Lima, Perú",
+              "archivo": "File:Mercado Surquillo 1 Lima PE.jpg"
             },
             "disposicion": "dividido",
             "cifras": [

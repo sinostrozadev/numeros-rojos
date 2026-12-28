@@ -1,0 +1,58 @@
+{
+  "id": "tesis-peru-ecuador-tlc",
+  "ronda": "3-delta",
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-27",
+  "mantiene_aprobacion": true,
+  "puntaje_ritmo_visual": 4,
+  "comprobaciones": {
+    "voz_sin_cambios": "SÍ (2.ª pasada). Comparación campo a campo contra HEAD: ninguna diferencia en la voz; solo cambian visuales, pies y `archivo`.",
+    "cifras": "verificar-cifras: TODAS LAS CIFRAS CUADRAN.",
+    "revisar": "--revisar: sin problemas. salida/tmp/prep.log, con la voz real: 'ritmo: sin errores (0 avisos)', 10:13, 8/8 fotos.",
+    "dice": "Los 7 dice nuevos son literales, con su puntuación, y entran en el orden de la voz: caducado / suspende / firmó. (c0e2); moneda / devaluar / imprimir / exporta, (c2e0).",
+    "iconos_c0e2": "Los tres rótulos son verdaderos: 'Contrato petrolero caducado', 'Negociación suspendida', 'Tratado sin firma'. Título: 'Ecuador, mayo de 2006'.",
+    "iconos_c2e0": "Los cuatro son fieles a la voz ('Dólares por exportar' corregido).",
+    "fotos": {
+      "g0": "Pie verdadero: es la sede de la OEA (se lee el friso). La foto es vertical (1920x2528) y el sujeto es la estatua de Isabel la Católica; Foto.tsx la mostrará entera, angosta, sobre fondo desenfocado, y es el primer cuadro del video.",
+      "g2": "Foto nueva, 1920x988. Pie verdadero: Plaza Grande de Quito, con el monumento a la Independencia y el Palacio de Carondelet.",
+      "p0": "Pie verdadero: Miraflores, Lima.",
+      "c0e1": "Pie verdadero: calle García Moreno, centro histórico, con El Panecillo al fondo.",
+      "c0e4": "Pie verdadero: puerto del Callao.",
+      "c1e1": "Pie nuevo verdadero según el título de Commons (SPCC, Ilo - Toquepala) y la imagen: tren de Southern en el desierto. Coherente con los minerales de la voz.",
+      "c1e2": "Visual retirado; la escena conserva su gráfico de rentas del petróleo, que entra en la primera frase ('petróleo.').",
+      "c2e4": "Pie verdadero: rosas en invernadero, Ecuador según el título de Commons.",
+      "c3e1": "Pie verdadero: Mercado n.º 1 de Surquillo, Lima."
+    },
+    "caratula": "Apta. '¿QUIÉN GANÓ?', 'PERÚ' y 'ECUADOR' con tildes y signos correctos; las dos siluetas son reconocibles y bien orientadas; sin cifras ni texto falso. La flecha dorada junto a la costa peruana no dice nada, pero no engaña.",
+    "no_comprobado": "No se vio ningún render."
+  },
+  "problemas": [
+    "Menor, g0: el primer cuadro sigue dominado por la estatua de Isabel la Católica (foto vertical, se muestra entera sobre fondo desenfocado). El pie es verdadero; no bloquea.",
+    "Menor, c0e2 y c0e3: dos listas de íconos seguidas; no bloquea."
+  ],
+  "cambios": [
+    "Ninguno obligatorio.",
+    "RECOMENDADO: g0, foto horizontal de la sede de la OEA sin la estatua en primer plano."
+  ],
+  "revision_inicial": {
+    "mantiene_aprobacion": false,
+    "puntaje_ritmo_visual": 3.5,
+    "problemas": [
+      "OBLIGATORIO, verdad (gancho y c0e2): 'suspende el trato' es menos exacto que lo aprobado. En 2006 no había trato cerrado: lo suspendido fue la negociación, como dicen la descripción y la fuente de MercoPress del propio guion. En el gancho, además, sigue a 'el contrato de una petrolera' y se puede entender que Washington suspendió ese contrato. Es un cambio de voz no declarado en un texto ya aprobado.",
+      "OBLIGATORIO, c0e2: el rótulo del ícono repite la misma imprecisión.",
+      "OBLIGATORIO, c1e2: la foto del oleoducto no está resuelta. Si vuelve a fallar, la escena pierde su foto y queda sin el visual aprobado; si resuelve otra, nadie habrá contrastado el pie 'Oleoducto en Ecuador'.",
+      "Menor, g0: el primer cuadro lo domina una estatua de Isabel la Católica, ajena a la historia.",
+      "Menor, g2: resolución insuficiente para ir a sangre.",
+      "Menor, c0e2 y c0e3: dos listas de íconos seguidas; se pierde variedad donde antes había foto."
+    ],
+    "cambios": [
+      "OBLIGATORIO: volver a 'Washington suspende la negociación' en props.gancho.texto y en props.capitulos[0].escenas[2].texto.",
+      "OBLIGATORIO: c0e2, ítem 2: 'Negociación suspendida' (22 caracteres; dice 'suspende' sigue siendo literal).",
+      "OBLIGATORIO: c1e2: fijar `archivo` con una foto comprobada de un oleoducto en Ecuador y mirarla, o cambiar el visual por uno que no dependa de Commons.",
+      "RECOMENDADO: c0e2, título 'Ecuador, mayo de 2006' en vez de 'Mayo de 2006, en dos días'.",
+      "RECOMENDADO: c2e0, ítem 4: 'Dólares por exportar' en vez de 'Entran al exportar'.",
+      "RECOMENDADO: g0, foto horizontal de la sede de la OEA sin la estatua; g2, foto de Quito de proporción cercana a 16:9 y al menos 1920x1080.",
+      "Tras los cambios: volver a correr --revisar y verificar-cifras. Con los tres obligatorios aplicados y la foto de c1e2 comprobada, la aprobación se puede restituir."
+    ]
+  }
+}
