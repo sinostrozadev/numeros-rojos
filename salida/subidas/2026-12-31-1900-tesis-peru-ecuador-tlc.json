@@ -1,0 +1,24 @@
+{
+  "clave": "2026-12-31-1900-tesis-peru-ecuador-tlc",
+  "videoId": "2jA3FGpsGuM",
+  "titulo": "Perú tiene TLC con EE. UU. y Ecuador no. ¿Quién ganó?",
+  "publishAt": "2026-12-31T22:00:00.000Z",
+  "canal": "UC8uOwislkGbnnfoqsJ_FgAw",
+  "subidoEn": "2026-12-28T02:23:02.356Z",
+  "run": "https://github.com/sinostrozadev/numeros-rojos/actions/runs/52207423270",
+  "subidoAqui": true,
+  "comentario": "Perú tiene TLC con EE. UU. y Ecuador no. ¿Quién ganó? 👇",
+  "hoja": "salida/revisiones/hojas/2026-12-27-tesis-peru-ecuador-tlc.jpg",
+  "verificado": {
+    "videoId": "2jA3FGpsGuM",
+    "titulo": "Perú tiene TLC con EE. UU. y Ecuador no. ¿Quién ganó?",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-31T22:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT10M14S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-28T02:23:02.355Z"
+  }
+}
