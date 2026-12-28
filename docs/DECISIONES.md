@@ -284,3 +284,14 @@ Se conservan: México–Perú (jue 24 19:00) y, mientras siga en su ranura, `mO2
 - Los dos cambios obligatorios ya están aplicados en `contenido/reserva/tesis-venezuela-peru-precios-v3.json`, **sin aprobar**. Veredictos en
   `salida/revisiones/guiones/tesis-venezuela-peru-precios-v3*.json`. El primer largo con el pedido será el del jue 31-12.
 - Aprendizaje: Venezuela y Perú no comparten frontera. "Vecinos" se dice solo si lo son; el `siguiente` de `mO2HLdppeXU` lo da a entender.
+
+## 2026-12-27 (noche) — Semana 28-12→03-01: TLC reparado, excepción puntual de 3.ª ronda y fotos fijadas
+
+- **Excepción puntual (la decidió la sesión principal, no cambia la regla):** el largo del dom 03-01 "Argentina cerró el dólar y Perú lo soltó" no aprobó
+  las rondas 1 (4,25) ni 2 (4,25, fallaban B5 y Verdad). `CRITERIOS-GUION.md` §3 manda descartarlo. Se autorizó una 3.ª ronda por la regla de Santiago
+  "nunca un canal sin largos" y porque el fallo estaba acotado a un párrafo con arreglo exacto (más una metáfora). Condiciones: el dato del cepo de 2019
+  verificado en fuente primaria, revisor nuevo que no conoce los puntajes, y se produce solo si aprueba sin bloqueantes. Si no aprueba: reserva y otro tema.
+- **El largo del jue 31 (TLC) falló en la nube por fotos, no por texto:** Commons respondió vacío o 429 a 4 búsquedas y tres escenas quedaron más de 12 s sin
+  imagen. El ritual lo había probado con fotos supuestas. Ahora cada foto lleva `archivo` ("File:…") y `scripts/lib/imagenes.mts` reintenta. **Regla práctica:
+  correr `preparar-tesis` con fotos reales antes de aprobar, y mirar las fotos** (una búsqueda de "US dollar banknotes" trajo un billete confederado).
+- **Tema del dom 03:** nace de los dos virales (el otro país toma la decisión fuerte y Perú es el "no") y del pedido del público sobre el dólar.

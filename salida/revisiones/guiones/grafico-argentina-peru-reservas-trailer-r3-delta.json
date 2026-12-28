@@ -1,0 +1,36 @@
+{
+  "id": "pendiente-grafico-argentina-peru-reservas-trailer",
+  "canal": "numeros-rojos",
+  "titulo": "Perú agrandó su colchón de dólares. ¿Y Argentina?",
+  "ronda": 3,
+  "revisor": "opus (mismo revisor de la ronda 2; comprobación delta)",
+  "fecha": "2026-12-27",
+  "promedio": 4.14,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 5,
+    "ritmo_visual": 4,
+    "giro": 4,
+    "cierre": 4,
+    "parecido_ecomonos": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "Delta de la ronda 2. El guion es idéntico a la copia que probé con los dos cambios obligatorios: la descripción ya dice que los límites volvieron en 2019 y que 2023 fue el punto más bajo, sin afirmar una caída continua; el rótulo es 'PERÚ +85 % DESDE 2011' (84,8 % real). Nada más cambió: la voz es la misma (53,2 s). verificar-cifras: todas cuadran; --revisar: sin problemas. Verdad pasa de 4 a 5; los demás puntajes se mantienen. B1-B7 pasan."
+  },
+  "aprobado": true,
+  "cambios": [
+    "OPCIONAL, solo si se regraba la voz: 'Quitó los límites' en vez de 'Los quitó', ajustando el dice de la anotación de 2015."
+  ],
+  "fuentes_abiertas": [
+    "contenido/guiones/2026-12-27-grafico-argentina-peru-reservas-trailer.json (comparado con la copia probada en la ronda 2)",
+    "salida/revisiones/guiones/grafico-argentina-peru-reservas-trailer-r2.json"
+  ]
+}

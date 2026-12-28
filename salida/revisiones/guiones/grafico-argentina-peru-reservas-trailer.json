@@ -1,0 +1,47 @@
+{
+  "id": "pendiente-grafico-argentina-y-peru-guardaban-casi",
+  "canal": "numeros-rojos",
+  "titulo": "Argentina y Perú guardaban casi los mismos dólares",
+  "ronda": 1,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-27",
+  "promedio": 3.57,
+  "puntajes": {
+    "gancho": 3,
+    "claridad": 3,
+    "verdad": 4,
+    "ritmo_visual": 4,
+    "giro": 4,
+    "cierre": 3,
+    "parecido_ecomonos": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": false,
+    "nota": "B1-B3 y B6 por máquina: TODAS LAS CIFRAS CUADRAN, --revisar sin problemas, 118 palabras habladas. B4: solo WDI. B5: sin consejo ni bando; no afirma causa. B7 FALLA: tres frases del Short repiten casi literalmente al largo. (1) Título y gancho 'Argentina y Perú guardaban casi los mismos dólares' = gancho del largo 'los dos países guardaban casi los mismos dólares'. (2) Escena 1 'Argentina tenía unos cuarenta y seis mil millones de dólares. Perú, unos cuarenta y nueve mil millones' = cap. 1 del largo 'Argentina tenía unos cuarenta y seis mil millones de dólares en reservas. Perú tenía unos cuarenta y nueve mil millones'. (3) Escena 3 'En 2025, Perú guarda unos noventa mil millones. Argentina, unos cuarenta y un mil millones' = cap. 2 del largo. También se calcan el título de gráfico 'Los dólares que guarda cada país' (gráfico y miniatura del largo), 'dos colchones casi iguales' ('dos cajas casi iguales') y la anotación 'la caja, llena'. Frente al Short del lunes 28 no hay frases repetidas y el indicador es otro. VERDAD = 4 (obligatorio 5): la voz es correcta, pero la descripción dice que la línea argentina 'baja, sube y vuelve a bajar' y el gráfico (título y rótulo) 'baja, sube y baja', cuando la serie termina subiendo de 23,1 (2023) a 29,6 (2024) y 41,0 mil millones (2025), +78 %; se ve en pantalla y nadie lo dice. Año por año (miles de millones, ARG): 2011 46,3; 2012 43,2; 2013 30,5; 2014 31,4; 2015 25,5; 2016 38,4; 2017 55,3; 2018 66,2; 2019 44,9; 2020 39,4; 2021 39,7; 2022 44,8; 2023 23,1; 2024 29,6; 2025 41,0. PER: 48,9 (2011) a 90,4 (2025). 'Volvió a caer, volvieron los límites' en ese orden es correcto: con el dato anual no se ve, pero las reservas iban de 66,3 (09-08-2019) a 54,1 (cierre de agosto), antes del 01-09-2019. 'Abrir no la mantuvo llena' se sostiene por lo mismo. 'Cerrar no llenó la caja' se sostiene frente al nivel de partida de cada cierre, aunque en 2022 y 2024 la caja subió con límites. Claridad: la voz no dice quién puso los límites ni cuándo, y usa tres nombres para lo mismo (reservas, colchón, caja)."
+  },
+  "aprobado": false,
+  "cambios": [
+    "OBLIGATORIO (B7). titulo: 'Perú agrandó su colchón de dólares. ¿Y Argentina?' (49 c)",
+    "OBLIGATORIO (B7). gancho.texto: 'Desde 2011, Perú casi duplicó sus dólares guardados. Argentina tiene menos que entonces.' · gancho.rotulo: 'PERÚ, CASI EL DOBLE' · gancho.cifras: 'casi duplicó' = 85, variacion PER 2011→2025; 'menos que entonces' = -11.4, variacion ARG 2011→2025. props.grafico.titulo: 'El colchón de dólares, 2011–2025'.",
+    "OBLIGATORIO (B7 y claridad). escenas[0].texto: 'Son las reservas: el colchón de un país para pagar afuera en un apuro. Partieron parejos, según el Banco Mundial: cuarenta y seis mil millones Argentina, cuarenta y nueve mil millones Perú.' · grafico.titulo: '2011: parten parejos' · grafico.dice: 'reservas:' · cifras[].texto: 'cuarenta y seis mil millones' y 'cuarenta y nueve mil millones'.",
+    "OBLIGATORIO (claridad: quién y cuándo; verdad: rótulo). escenas[1].texto: 'A fines de 2011, Argentina puso límites para comprar dólares. Perdió casi la mitad del colchón. Los quitó, y en 2018 tenía sesenta y seis mil millones. Se desinfló, volvieron los límites, y en 2023 tocó fondo: veintitrés mil millones.' · grafico.titulo: 'Argentina: el colchón sube y baja' · anotaciones: 2015 '2015: se quitan los límites' dice 'quitó,'; 2018 '2018: el punto más alto' dice '2018'; 2023 '2023: el más bajo' dice '2023' · rotulo: 'SE INFLA Y SE DESINFLA' dice 'desinfló,' · cifras[1].texto 'sesenta y seis mil millones', cifras[2].texto 'veintitrés mil millones' · grafico.dice sigue 'límites'.",
+    "OBLIGATORIO (B7 y verdad: decir el repunte). escenas[2].texto: 'Después recuperó una parte, pero el colchón peruano ya mide más del doble.' · grafico.titulo: '2025: uno mide más del doble' · grafico.dice: 'recuperó' · cifras: solo 'más del doble' = 2.2, razon PER/ARG 2025.",
+    "OBLIGATORIO (cierre: §4c pide pregunta y remisión; hoy no dice cerrar o abrir qué). remate: 'Poner límites no bastó. Quitarlos, tampoco. ¿Qué faltó? El domingo, el video largo.'",
+    "OBLIGATORIO (verdad y B7). descripcion, reemplazar todo lo que va antes de 'Fuentes:' por: '¿Qué le pasó al colchón de dólares de Argentina mientras el de Perú crecía?\\n\\nLas reservas son lo que un país tiene guardado para pagar afuera; aquí van medidas en dólares e incluyen el oro. Las argentinas bajaron hasta 2015, con límites para comprar dólares; subieron hasta 2018, ya sin ellos; cayeron hasta 2023 y desde entonces recuperaron una parte. Las peruanas terminaron 2025 en su nivel más alto desde 2011.\\nEstos datos no dicen cuánto pesó cada decisión ni de dónde salió cada dólar.\\nVideo completo: domingo 3 de enero a las 19:00 (hora de Chile) en el canal.'",
+    "RECOMENDADO. Regenerar el id con el título nuevo (el actual, 'guardaban-casi', sale del título calcado) y no tocar enlaceLargo.",
+    "NOTA. Con todos estos textos juntos se probó una copia fuera del repo: verificar-cifras cuadra todo, --revisar sin problemas, 119 palabras habladas (tope 120: no agregar palabras)."
+  ],
+  "fuentes_abiertas": [
+    "contenido/datos/wdi/FI.RES.TOTL.CD.json (ARG y PER, 2011-2025, año por año)",
+    "contenido/verificaciones/argentina-peru-dolar.md",
+    "contenido/guiones/2026-12-27-tesis-argentina-peru-dolar.json (comparación B7)",
+    "contenido/semana/2026-12-24-1300-grafico-argentina-peru-cepo.json (comparación B7)",
+    "Solo por resultados de búsqueda, páginas no abiertas (reservas de agosto de 2019): https://www.bloomberglinea.com/latinoamerica/argentina/reservas-brecha-e-inversion-la-economia-argentina-a-cinco-anos-del-regreso-del-cepo/ · https://eleconomista.com.ar/economia/balance-cambiario-bcra-agosto-reservas-cayeron-us-13799-n28108/amp"
+  ]
+}

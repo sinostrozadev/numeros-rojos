@@ -1,0 +1,160 @@
+{
+ "id": "tesis-argentina-peru-dolar",
+ "canal": "numeros-rojos",
+ "titulo": "Argentina cerró el dólar y Perú lo soltó. ¿Qué pasó?",
+ "ranura": "2027-01-03T19:00",
+ "ronda": 1,
+ "revisor": "opus (contexto limpio)",
+ "fecha": "2026-12-27",
+ "promedio": 4.25,
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "verdad": 4,
+  "ritmo_visual": 5,
+  "giro_por_capitulo": 5,
+  "pedido_suscripcion": 4,
+  "cierre": 4,
+  "parecido_ecomonos": 4
+ },
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": false,
+  "B6": true,
+  "B7": true,
+  "nota": "B5 falla: el déficit de 2020 se usa como causa de un cepo de 2019, y se omite el crédito del FMI en las reservas de 2018. Verdad queda en 4 (exige 5). B2: 41 cifras, 0 fuera de tolerancia. B3: --revisar sin problemas; ritmo con voz real (10:46) informado por quien encargó la revisión, no recalculado. B7 no aplica al largo."
+ },
+ "aprobado": false,
+ "cambios": [
+  {
+   "nivel": "OBLIGATORIO",
+   "campo": "capitulos[2].escenas[4]: texto + cifras + anotaciones",
+   "antes": "En 2020, casi un 9 %.",
+   "despues": "En 2019, el año en que el cepo volvió, casi un 5 %.",
+   "motivo": "Explica por qué volvió el cepo en 2019 con un dato POSTERIOR (2020) y de pandemia; Perú, sin cepo, tuvo en 2020 un déficit mayor (-9,67 %) que Argentina (-8,70 %). Cambiar la cifra a {texto:'casi un 5 %', valor:-4.9, operacion valor, ARG, anio 2019} (WDI: -4,93) y la anotación a {anio:2019, texto:'2019: casi un 5 %', dice:'2019,'}."
+  },
+  {
+   "nivel": "OBLIGATORIO",
+   "campo": "capitulos[2].escenas[1].texto + fuentes",
+   "antes": "Esta serie no dice de dónde salió cada dólar ni cuánto se debía por él. Dice que la caja estaba más llena que antes del cepo.",
+   "despues": "La caja estaba más llena que antes del cepo. Pero una parte era prestada: en 2018, el Fondo Monetario Internacional empezó a girarle un crédito a Argentina.",
+   "motivo": "El origen se conoce: desembolsos del FMI en junio, octubre y diciembre de 2018 (el BCRA atribuye el alza de diciembre al FMI y al swap con China). Callarlo hace pasar deuda por efecto de abrir el cepo. Sin cifra del FMI. Agregar a fuentes: BCRA, Informe de la evolución del mercado de cambios, diciembre de 2018, https://www.bcra.gob.ar/publicaciones/informe-de-la-evolucion-del-mercado-de-cambios-y-balance-cambiario-55/"
+  },
+  {
+   "nivel": "OBLIGATORIO",
+   "campo": "capitulos[2].escenas[2].texto",
+   "antes": "El candado se fue, y Argentina siguió cayendo.",
+   "despues": "El candado se fue, y en 2019 cada argentino producía menos que en 2015.",
+   "motivo": "WDI año por año: 13.680 (2015), 13.266, 13.520 (2017, sube), 13.058, 12.706 (2019). No fue caída continua."
+  },
+  {
+   "nivel": "OBLIGATORIO",
+   "campo": "capitulos[3].escenas[5].texto",
+   "antes": "Argentina la abrió en 2015 y siguió cayendo.",
+   "despues": "Argentina la abrió en 2015 y cuatro años después producía menos por persona.",
+   "motivo": "Mismo motivo: 2017 subió."
+  },
+  {
+   "nivel": "OBLIGATORIO",
+   "campo": "capitulos[3].escenas[4].texto",
+   "antes": "Que un control del dólar se parece a la fiebre. Avisa de que algo anda mal, y taparla no cura lo que la provoca.",
+   "despues": "Que la falta de dólares se parece a la fiebre. Avisa de que algo anda mal, y un control la baja sin curar lo que la provoca.",
+   "motivo": "La metáfora central se contradice: si el control ES la fiebre, no puede ser también lo que la tapa."
+  },
+  {
+   "nivel": "OBLIGATORIO",
+   "campo": "capitulos[3].escenas[2].texto",
+   "antes": "La línea es de ocho dólares con treinta al día.",
+   "despues": "La línea es de ocho dólares con treinta al día, ajustados a lo que cuesta vivir en cada país.",
+   "motivo": "SI.POV.UMIC está en PPA 2021; §2 prohíbe cambiar de medida sin decirlo."
+  },
+  {
+   "nivel": "OBLIGATORIO",
+   "campo": "promesa",
+   "antes": "que incomoda a las dos respuestas",
+   "despues": "que complica la respuesta fácil",
+   "motivo": "2015-2019 contradice la primera respuesta, pero apoya la segunda: la promesa no se cumple."
+  },
+  {
+   "nivel": "OBLIGATORIO",
+   "campo": "fuentes + descripcion",
+   "antes": "Argentina, Decreto 609/2019 (única fuente del tope de 10.000 dólares)",
+   "despues": "Agregar: Banco Central de la República Argentina, Comunicación «A» 6770 (1 de septiembre de 2019), https://formularios.bancopatagonia.com.ar/empresas/docs/A6770.pdf · en la descripción: «A» 6770, «A» 6815 y «A» 8226",
+   "motivo": "El decreto no fija ningún monto: delega en el BCRA. El tope está en la «A» 6770. Corregir también la fila 5 de la verificación."
+  },
+  {
+   "nivel": "RECOMENDADO",
+   "campo": "capitulos[0].escenas[4].texto",
+   "antes": "La llaman la Wall Street limeña.",
+   "despues": "La llaman la Wall Street peruana.",
+   "motivo": "Es el apodo de la fuente citada (La República)."
+  },
+  {
+   "nivel": "RECOMENDADO",
+   "campo": "capitulos[1].escenas[2].texto",
+   "antes": "Justo cuando más dólares hacían falta, el país dependía menos de lo que le entraba por sus puertos.",
+   "despues": "Justo cuando más dólares hacían falta, vender afuera pesaba menos en la economía.",
+   "motivo": "\"Dependía menos\" suena a buena noticia; el dato incluye servicios, no solo puertos."
+  },
+  {
+   "nivel": "RECOMENDADO",
+   "campo": "capitulos[3].escenas[2].texto",
+   "antes": "En Perú bajó, y aun así quedó en un 36 %. El peruano mejoró. El argentino empeoró, y sigue lejos de esa cifra.",
+   "despues": "En Perú bajó, aunque todavía no vuelve a su nivel de 2019, y quedó en un 36 %. Argentina empeoró, y sigue lejos de esa cifra.",
+   "motivo": "Perú: 42,4 (2011), 33,6 (2019), 48,1 (2020), 36,2 (2024): todavía sobre 2019."
+  },
+  {
+   "nivel": "RECOMENDADO",
+   "campo": "capitulos[3].escenas[3].texto",
+   "antes": "El otro lleva años subiendo.",
+   "despues": "El otro viene subiendo desde más abajo.",
+   "motivo": "Perú cayó en 2020 y en 2023."
+  },
+  {
+   "nivel": "RECOMENDADO",
+   "campo": "capitulos[1].escenas[5].texto",
+   "antes": "si quieres ver qué decisión comparamos después, suscríbete.",
+   "despues": "si quieres ver a qué par de países le toca, suscríbete.",
+   "motivo": "El cierre sirve para cualquier video. Mejor aún: nombrar el próximo par real cuando esté en el plan."
+  },
+  {
+   "nivel": "RECOMENDADO",
+   "campo": "pies de foto",
+   "antes": "sin año",
+   "despues": "Avenida 9 de Julio, Buenos Aires (2007) · Mercado Central de Lima, Perú (2024) · Campo de soja en Argentina (2005) · Esquina de Ocoña y Carabaya, Lima (2017)",
+   "motivo": "§7b pide lugar + año; la 9 de Julio de 2007 acompaña una frase sobre 2025."
+  },
+  {
+   "nivel": "RECOMENDADO",
+   "campo": "public/imagenes/.../g1.jpg",
+   "antes": "billete confederado de EE. UU. de 1862",
+   "despues": "borrar el archivo",
+   "motivo": "Huérfano: no está en imagenes.json ni lo usa el gancho (g1 es iconos). Comprobar que no aparezca en el render."
+  }
+ ],
+ "fotos": "10 archivos mirados; los 9 pies declarados son verdaderos. Sobra g1.jpg.",
+ "fuentes_abiertas": [
+  "https://www.diariodecuyo.com.ar/noticias/el-dia-que-el-dolar-quedo-bajo-la-lupa-de-la-afip-823958.html",
+  "https://www.diariodecuyo.com.ar/noticias/se-puede-comprar-dolares-sin-pedir-permiso-a-la-afip-610137.html",
+  "https://www.argentina.gob.ar/normativa/nacional/decreto-609-2019-327566/texto",
+  "https://www.bcra.gob.ar/noticias/adecuaciones-para-proteger-la-estabilidad-cambiaria/",
+  "https://www.boletinoficial.gob.ar/detalleAviso/primera/324125/20250416",
+  "https://www.sunat.gob.pe/legislacion/oficiosAd/2008/informes/i064_2008.htm",
+  "https://larepublica.pe/sociedad/2024/12/09/la-wall-street-peruana-conoce-la-historia-de-jr-ocona-la-calle-de-lima-que-jugo-un-rol-fundamental-en-la-economia-del-peru-evat-890100",
+  "https://www.iprofesional.com/finanzas/359560-la-verdad-sobre-dolar-blue-cuando-nacio-y-por-que-se-llama-asi",
+  "https://www.exitosanoticias.pe/politica/factor-ag-su-politica-economica-popular-le-duro-poco-n11435"
+ ],
+ "fuentes_solo_en_resultados_de_busqueda": [
+  "BCRA «A» 6770 (tope de 10.000 dólares)",
+  "BCRA, informe cambiario de diciembre de 2018 (FMI y swap)",
+  "Trabas a empresas vigentes en 2026 (Ámbito, Infobae)"
+ ],
+ "no_abiertas": [
+  "Constitución del Perú art. 64 (lpderecho)",
+  "BCRP recuadro 4 de 2019",
+  "RG 3210 en el Boletín Oficial"
+ ]
+}

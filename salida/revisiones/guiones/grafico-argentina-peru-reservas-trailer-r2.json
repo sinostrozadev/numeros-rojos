@@ -1,0 +1,42 @@
+{
+  "id": "pendiente-grafico-argentina-peru-reservas-trailer",
+  "canal": "numeros-rojos",
+  "titulo": "Perú agrandó su colchón de dólares. ¿Y Argentina?",
+  "ronda": 2,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-27",
+  "promedio": 4.0,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 4,
+    "ritmo_visual": 4,
+    "giro": 4,
+    "cierre": 4,
+    "parecido_ecomonos": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "B1-B3 por máquina: 8 cifras cuadran, --revisar sin problemas. B4: solo WDI. B5: sin consejo ni bando; la voz ordena hechos sin afirmar causa, el remate descarta las dos explicaciones simples y la descripción declara lo que los datos no dicen. B6: 53,2 s reales, bajo el máximo de 55 (sobre el objetivo de 35-45 s de §4c; no agregar palabras). B7: PASA; frente al largo quedan en común solo hechos, cifras y la expresión suelta 'más del doble'; frente al Short del 28-12 cambia el indicador y solo se parece la mención obligada a los límites de 2011. VERDAD = 4 (exige 5), por la DESCRIPCIÓN; toda la VOZ es correcta. La descripción dice 'subieron hasta 2018, ya sin ellos; cayeron hasta 2023': (a) no cayeron de corrido: 39,4 (2020), 39,7 (2021) y 44,8 (2022) mil millones, un repunte de 13 % en 2022 que se ve en el gráfico; (b) no dice que los límites volvieron el 01-09-2019, así que se lee que toda la baja ocurrió sin límites, cuando la mayor parte de ese lapso los tuvo; eso inclina la lectura causal. La voz sí lo cuenta. CLARIDAD: el rótulo 'PERÚ, CASI EL DOBLE' aparece desde el cuadro 0 sobre el gráfico terminado, donde Perú (90,4) es 2,2 veces Argentina (41,0); sin audio se lee como Perú contra Argentina y choca con el 'más del doble' del final. Es Perú contra sí mismo. Serie ARG (miles de millones): 2011 46,3; 2012 43,2; 2013 30,5; 2014 31,4; 2015 25,5; 2016 38,4; 2017 55,3; 2018 66,2; 2019 44,9; 2020 39,4; 2021 39,7; 2022 44,8; 2023 23,1; 2024 29,6; 2025 41,0. PER: 48,9 (2011) a 90,4 (2025), su máximo; con bajas en 2014, 2015, 2018, 2022 y 2023, así que 'crecía' vale como saldo del período."
+  },
+  "aprobado": false,
+  "cambios": [
+    "OBLIGATORIO (verdad). descripcion: reemplazar 'cayeron hasta 2023 y desde entonces recuperaron una parte.' por 'en 2023, con los límites de vuelta desde 2019, marcaron su punto más bajo, y desde entonces recuperaron una parte.'",
+    "OBLIGATORIO (claridad). gancho.rotulo: 'PERÚ +85 % DESDE 2011' en vez de 'PERÚ, CASI EL DOBLE' (84,8 % real; 21 caracteres).",
+    "NOTA. Ninguno toca la voz: el audio de 53,2 s sirve tal cual. Con los dos aplicados literalmente no queda ningún reparo bloqueante de esta ronda (Verdad pasaría a 5); basta comprobar que el texto coincide y volver a correr los dos validadores.",
+    "OPCIONAL, solo si se regraba la voz: 'Los quitó' queda lejos de 'límites' y su antecedente más cercano es 'el colchón'; 'Quitó los límites' se entiende mejor, pero suma una palabra y exige ajustar el dice 'quitó,' de la anotación de 2015."
+  ],
+  "fuentes_abiertas": [
+    "contenido/datos/wdi/FI.RES.TOTL.CD.json (ARG y PER, 2011-2025, año por año)",
+    "contenido/verificaciones/argentina-peru-dolar.md",
+    "contenido/guiones/2026-12-27-tesis-argentina-peru-dolar.json (B7)",
+    "contenido/semana/2026-12-24-1300-grafico-argentina-peru-cepo.json (B7)",
+    "src/plantillas/grafico/Grafico.tsx (rótulo desde el cuadro 0)"
+  ]
+}

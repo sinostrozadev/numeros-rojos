@@ -1,0 +1,101 @@
+{
+ "id": "tesis-argentina-peru-dolar",
+ "canal": "numeros-rojos",
+ "titulo": "Argentina cerró el dólar y Perú lo soltó. ¿Qué pasó?",
+ "ranura": "2027-01-03T19:00",
+ "ronda": 2,
+ "revisor": "opus (contexto limpio)",
+ "fecha": "2026-12-27",
+ "promedio": 4.25,
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "verdad": 4,
+  "ritmo_visual": 5,
+  "giro_por_capitulo": 5,
+  "pedido_suscripcion": 4,
+  "cierre": 4,
+  "parecido_ecomonos": 4
+ },
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": false,
+  "B6": true,
+  "B7": true,
+  "nota": "B5 y Verdad fallan por UNA explicación causal (cap. 3, escena 5): atribuye la vuelta del cepo en 2019 a pesos emitidos para cubrir el déficit, pero en ese momento el Banco Central no financiaba al Tesoro. Cifras: todas cuadran. --revisar: sin problemas. Ritmo con voz real (10:58) informado por quien encargó la revisión, no recalculado. B7 no aplica al largo. Con los dos OBLIGATORIOS aplicados al pie de la letra, Verdad y Claridad pasarían a 5 y el promedio a 4,5."
+ },
+ "aprobado": false,
+ "cambios": [
+  {
+   "nivel": "OBLIGATORIO",
+   "campo": "capitulos[2].escenas[4].texto + fuentes",
+   "antes": "Cuando un Estado cubre ese hueco con pesos nuevos, parte de esos pesos puede terminar buscando dólares.",
+   "despues": "Venía de tres años con un hueco aún mayor. Un Estado así necesita que le presten. Pero el propio decreto del cepo hablaba de incertidumbre electoral. Y con dudas, muchos pesos buscan dólares.",
+   "motivo": "Falso para 2019. El programa del FMI de junio de 2018 incluía «poner fin al financiamiento directo e indirecto del gobierno por parte del banco central»; el Informe de Política Monetaria de julio de 2019 dice que «se dejó de recurrir al financiamiento monetario del Tesoro» y que se cumplía cada mes el crecimiento cero de la base monetaria. Los adelantos volvieron el 21-11-2019, después del cepo (Los Andes). Además, pasar de 3 % a casi 5 % sugiere que el hueco empeoraba al llegar el cepo, y se achicaba: -5,33 (2016), -5,52, -5,34, -4,93 (2019). El Decreto 609/2019, ya citado en fuentes, invoca «la incertidumbre generada en el marco del proceso eleccionario en curso». El cierre («El cepo pudo tapar esa presión…») y el rótulo no cambian. Agregar a fuentes: BCRA, Informe de Política Monetaria, julio de 2019, https://www.bcra.gob.ar/publicaciones/informe-de-politica-monetaria-julio-de-2019/"
+  },
+  {
+   "nivel": "OBLIGATORIO",
+   "campo": "capitulos[3].escenas[4].texto",
+   "antes": "Avisa de que algo anda mal, y un control la baja sin curar lo que la provoca.",
+   "despues": "Avisa de que algo anda mal, y un control actúa sobre la fiebre, no sobre lo que la provoca.",
+   "motivo": "Error nuevo, introducido por el cambio de la ronda 1: «un control la baja» afirma que el cepo alivia la falta de dólares, y el capítulo 2 muestra lo contrario (reservas -45 % con el cepo puesto)."
+  },
+  {
+   "nivel": "RECOMENDADO",
+   "campo": "capitulos[2].escenas[4].grafico.datos.desde",
+   "antes": "2011",
+   "despues": "2014",
+   "motivo": "La serie WDI de Argentina no tiene datos entre 2005 y 2013: el eje arranca con tres años vacíos."
+  },
+  {
+   "nivel": "RECOMENDADO",
+   "campo": "capitulos[2].escenas[2].texto",
+   "antes": "Pero mira lo que produce la gente.",
+   "despues": "¿Y lo que produce la gente?",
+   "motivo": "El giro anterior empieza con «Pero mira la línea»; GUION §3 pide que dos giros seguidos no abran igual."
+  },
+  {
+   "nivel": "RECOMENDADO",
+   "campo": "siguiente",
+   "antes": "Hay un tercer camino: renunciar a la moneda propia. Ecuador adoptó el dólar y Perú no. ¿Quién ganó? Esa comparación ya está en el canal.",
+   "despues": "Antes de soltar el dólar, Perú tuvo peor inflación que Argentina. ¿Qué pasó? Esa comparación ya está en el canal.",
+   "motivo": "El largo del jue 31-12 (Perú–Ecuador TLC) cierra con el mismo «Ecuador adoptó el dólar y Perú no». Este lleva al largo GPI5h-uw66M, del mismo par de países."
+  },
+  {
+   "nivel": "RECOMENDADO",
+   "campo": "fuentes + descripcion",
+   "antes": "sin fuente para la baja del precio de los metales (cap. 2) ni para el dólar MUC (cap. 1)",
+   "despues": "Agregar: BCRP, Memoria 2015, https://www.bcrp.gob.pe/docs/Publicaciones/Memoria/2015/memoria-bcrp-2015.pdf · Exitosa, https://www.exitosanoticias.pe/politica/factor-ag-su-politica-economica-popular-le-duro-poco-n11435",
+   "motivo": "Son hechos hablados sin respaldo en la lista. La Memoria 2015 solo la vi en resultados de búsqueda: abrirla antes de citarla."
+  }
+ ],
+ "ronda1": "Los 8 obligatorios y los recomendados de texto quedaron aplicados; g1.jpg ya no está. El único que abrió un error es el de la fiebre. El del déficit cambió bien el año, pero dejó en pie una explicación que en 2019 no corresponde.",
+ "tendencias_sin_numero": "Comprobadas año por año en WDI: consumo argentino vuelve al nivel de 2011; ventaja por persona se achica (2,57 a 1,93); pobreza de Perú 2024 (36,2) sobre 2019 (33,6); reservas de 2018 sobre las de 2010 y 2011; producción por persona de 2019 bajo la de 2015. La única engañosa es la del déficit.",
+ "caratula": {
+  "archivo": "salida/tmp/arg-caratula.png",
+  "veredicto": "SIRVE",
+  "texto": "ARGENTINA / PERÚ / ¿QUÉ PASÓ? Tildes y signos correctos; coincide con el título.",
+  "formas": "Ambas siluetas reconocibles (Misiones y Tierra del Fuego presentes). Revisión a ojo, no superpuesta a un mapa.",
+  "respeto": "Sin burla ni insulto. Riesgo: Argentina gris y encadenada frente a Perú dorado sugiere un ganador que el video niega, y desde abril de 2025 las personas ya no tienen el tope. Es el molde del canal (§10b); no lo considero bloqueante. No aparecen las Malvinas: puede generar comentarios.",
+  "desvios_del_molde": "Falta la marca EN NÚMEROS ROJOS y las franjas de bandera; el texto va en rojo sin caja. Opcional."
+ },
+ "fuentes_abiertas": [
+  "https://formularios.bancopatagonia.com.ar/empresas/docs/A6770.pdf (punto 6: US$ 10.000 mensuales; texto extraído del PDF)",
+  "https://www.bcra.gob.ar/publicaciones/informe-de-la-evolucion-del-mercado-de-cambios-y-balance-cambiario-55/",
+  "https://www.bcra.gob.ar/publicaciones/informe-de-la-evolucion-del-mercado-de-cambios-y-balance-cambiario-junio-2018/ (22-06-2018: primer tramo de US$ 15.000 millones)",
+  "https://www.imf.org/es/news/articles/2018/06/20/pr18245-argentina-imf-executive-board-approves-us50-billion-stand-by-arrangement/index.md",
+  "https://www.bcra.gob.ar/publicaciones/informe-de-politica-monetaria-julio-de-2019/ (primera parte)",
+  "https://www.losandes.com.ar/activaron-la-maquinita-el-tesoro-recibio-los-primeros-20000-millones-del-bcra",
+  "https://www.argentina.gob.ar/normativa/nacional/decreto-609-2019-327566/texto",
+  "https://peru.justia.com/federales/constitucion-politica-del-peru-de-1993/titulo-iii/capitulo-i (art. 64 literal)",
+  "https://www.rionegro.com.ar/economia/cepo-cambiario-en-2026-el-bcra-libero-us-2-600-millones-para-empresas-y-fijo-un-nuevo-limite-4630300/ (30-06-2026: siguen trabas a empresas)"
+ ],
+ "no_abiertas": [
+  "https://lpderecho.pe/articulo-64-de-la-constitucion-tenencia-y-disposicion-de-moneda-extranjera/ (403; el texto se confirmó en Justia)",
+  "BCRP Memoria 2015 (solo resultados de búsqueda)",
+  "Trabas a empresas: no hallé una norma de diciembre de 2026 que las quite, pero la confirmación abierta más reciente es del 30-06-2026; volver a mirar antes de publicar"
+ ]
+}
