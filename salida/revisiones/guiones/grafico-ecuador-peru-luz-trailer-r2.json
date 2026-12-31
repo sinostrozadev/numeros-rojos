@@ -1,0 +1,50 @@
+{
+  "id": "grafico-ecuador-peru-luz-trailer",
+  "canal": "numeros-rojos",
+  "titulo": "Ecuador dependía de sus represas y se quedó sin luz",
+  "ronda": 2,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-31",
+  "promedio": 4.0,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 4,
+    "ritmo_visual": 4,
+    "giro_por_capitulo": 4,
+    "cierre": 4,
+    "parecido_referente": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "B1 a B3, corridos por mí: verificar-cifras 'TODAS LAS CIFRAS CUADRAN' (4/4: hidro ECU 2021 79,608; generación ECU 35,82 a 32,66 TWh = -8,82 %; petróleo ECU 2024 24,648; gas PER 2024 39,18), solo avisos de catálogo; --revisar 'sin problemas'. Recalculado a mano con contenido/datos/owid/*.json: coincide. B4: solo OWID/Ember (CC BY 4.0). B5: sin consejo ni bando; la descripción declara que las cifras no dicen qué apuesta conviene. B6: voz simulada de 38,8 s a 45,4 s, bajo 55. B7: PASA. Comparado frase a frase con el largo (voz, rótulos, sellos, títulos de gráfico, anotaciones, descripción): ninguna frase repetida; solo coinciden hechos, cifras, las etiquetas de eje de los datasets y 'quedó sin luz' en el título (el título del Short responde la pregunta del título del largo, aceptable porque el gancho del largo ya revela que Quito racionó y Lima no). Remite a 'el domingo' en voz y a 'domingo 10 de enero' en la descripción; nunca 'hoy' ni 'mañana'. enlaceLargo = tesis-ecuador-peru-luz. Web: cortes de hasta 14 horas desde el 24-10-2024 por la peor sequía en 60 años con Mazar bajo su cota (El Universo, Vistazo, El Espectador), Perú sin racionamiento en 2024 (Primicias, análisis Colombia-Perú), rotura del 01-03-2026 en Megantoni que paró casi todas las centrales a gas de Lima, ducto descrito como 'principal y única vía de transporte del gas natural hacia la costa' y Camisea 96 % del mercado (Infobae, PCM, Perú21): 'casi todo ese gas depende de un único gasoducto' se sostiene. 'La línea dorada' es correcta (Grafico.tsx, acento PALETA.dorado). TÍTULO: justo y exacto. 'Dependía de sus represas' lo prueban el 70 al 80 % de 2019 a 2024, y 'se quedó sin luz' es la forma corriente de decir cortes programados de hasta 14 horas diarias durante meses; la causalidad que sugiere la 'y' es la que dan Copernicus, el Cenace y la prensa (sequía sobre una red dependiente del agua; también pesaron el corte de Colombia y la falta de térmicas, que el largo cuenta). VERDAD = 4 (exige 5) por tres exageraciones, ninguna en las cifras: (1) GANCHO EN VOZ: 'Ecuador dependía casi por completo del agua' es falso tal como suena: el agua dio el 79,6 % en el mejor año (2021) y el 70,4 % en 2024, y el mismo Short dice dos escenas después que el petróleo daba uno de cada cuatro kilovatios-hora; 'casi por completo' se lee como más del 90 % y contradice el propio guion. (2) ANOTACIÓN '2024: no llovió' y DESCRIPCIÓN 'En 2024 no llovió': literalmente falso; fue una sequía severa, la peor en más de 60 años, no la ausencia de lluvia. (3) Menor, en voz: 'Entonces dejó de llover' tiene el mismo problema y su 'Entonces' pega la sequía a 2021, cuando la escasez empezó en 2023 (cortes desde el 27-10-2023). CLARIDAD/GANCHO: el rótulo '80 % DEL AGUA' sale en el cuadro 0 sobre dos líneas sin decir de quién ni de qué; sin audio no se sabe que es Ecuador ni que es electricidad."
+  },
+  "aprobado": false,
+  "cambios": [
+    "OBLIGATORIO (verdad, voz; obliga a regrabar). gancho.texto: reemplazar 'Ecuador dependía casi por completo del agua, y se quedó a oscuras. Perú, que también tenía gas, no.' por 'Ecuador dependía sobre todo del agua, y se quedó a oscuras. Perú, que también tenía gas, no.' (una palabra menos; primera frase de 10 palabras).",
+    "OBLIGATORIO (verdad, pantalla). escenas[1].grafico.anotaciones[0].texto: '2024: sequía' en vez de '2024: no llovió' (el dice '2024,' sigue valiendo si la voz conserva 'En 2024,').",
+    "OBLIGATORIO (verdad, descripción). Reemplazar 'En 2024 no llovió: su producción cayó un 8,8 %' por 'En 2024 llegó la peor sequía en sesenta años: su producción cayó un 8,8 %'.",
+    "RECOMENDADO (verdad, voz; ya que se regraba). escenas[1].texto: empezar con 'Luego vino la sequía.' en vez de 'Entonces dejó de llover.' y cambiar escenas[1].grafico.dice de 'llover.' a 'sequía.'.",
+    "RECOMENDADO (claridad, rótulo del cuadro 0). gancho.rotulo: 'ECUADOR: 80 % AGUA' en vez de '80 % DEL AGUA'.",
+    "RECOMENDADO (§4c-A3 y audiencia 77 % peruana). descripcion: poner primero la línea 'Video completo: domingo 10 de enero a las 17:00 de Lima (19:00 en Chile) en el canal.' y después la pregunta; quitar la línea equivalente de más abajo.",
+    "NOTA. Con los tres OBLIGATORIOS aplicados al pie de la letra no queda reparo de verdad en esta ronda (Verdad pasaría a 5); hay que volver a correr verificar-cifras, --revisar y preparar-grafico con la voz nueva y confirmar que los dice siguen siendo literales."
+  ],
+  "fuentes_abiertas": [
+    "contenido/datos/owid/share-electricity-hydro.json, electricity-generation.json, share-electricity-oil.json, share-electricity-gas.json (ECU y PER, 2000-2025)",
+    "contenido/verificaciones/tesis-ecuador-peru-luz.md (filas 3, 9, 11, 14 y nota r2 del anticipo)",
+    "contenido/guiones/2026-12-31-tesis-ecuador-peru-luz.json (B7)",
+    "src/plantillas/grafico/Grafico.tsx (acento dorado, rótulo del gancho desde el cuadro 0)",
+    "https://www.eluniverso.com/noticias/economia/gobierno-anuncia-cortes-de-luz-de-hasta-14-horas-diarias-nota/",
+    "https://www.elespectador.com/mundo/america/ecuador-entra-en-racionamiento-de-energia-a-causa-de-la-peor-sequia-en-60-anos/",
+    "https://www.primicias.ec/revistagestion/analisis/colombia-peru-evitar-apagones-lecciones-ecuador-97876/",
+    "https://peru21.pe/economia/peru-y-camisea-como-un-ducto-sostiene-la-energia-del-pais/",
+    "https://www.gob.pe/institucion/pcm/noticias/1363672-tgp-informa-que-trabajos-de-reparacion-del-gasoducto-de-camisea-presentan-un-avance-del-52",
+    "https://lacamara.pe/rotura-en-camisea-eleva-precio-de-la-electricidad-a-usd200-por-mwh/"
+  ]
+}

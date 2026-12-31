@@ -1,0 +1,47 @@
+{
+  "id": "grafico-chile-peru-codelco-trailer",
+  "canal": "numeros-rojos",
+  "titulo": "Chile no vendió Codelco, pero su cobre nuevo es privado",
+  "ronda": 1,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-31",
+  "promedio": 4.0,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 3,
+    "verdad": 5,
+    "ritmo_visual": 4,
+    "giro_por_capitulo": 4,
+    "cierre": 4,
+    "parecido_referente": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": false,
+    "nota": "Máquinas (salida val-grafico-chile-peru-codelco-trailer.txt): zod ✓, verificar-cifras 'TODAS LAS CIFRAS CUADRAN' (4 cifras: 25 vs 26 %, 75 vs 75,3 %, +760 %, 2,16×), --revisar 'sin problemas', preparar-grafico 0 con voz simulada (~43 s, dentro de 35-45 s de §4c-A.4). VERDAD, comprobado en la web y en la caché: (1) Perú 1990 = 318.000 t de cobre de mina: leído yo mismo en la tabla 1 del USGS Minerals Yearbook 1994, Peru (PDF de d9-wret.s3, pasado por pdftotext: 'Mine output, Cu content 318,000 382,000 369,000 375,000 384,000'); el mismo capítulo confirma la privatización (COPRI, Tintaya a Magma, Cyprus dueña de Cerro Verde, 29 firmas en 1994). (2) Perú 2024 = 2.736.150 TMF (MINEM): gob.pe no abre en esta sesión; lo respaldan el acumulado ene-nov de 2,47 Mt (CooperAcción citando a MINEM) + diciembre 262.452 TMF (BEM dic. 2024 en wimperu.org) ≈ 2,73 Mt, y USGS MCS 2,74 Mt; el ×8 aguanta aunque el dato se moviera un 5 % (2,6 Mt / 318 kt = 8,2). (3) Codelco 26 % en 2024: perfil de Chile del USGS ('CODELCO accounted for 26%'), Plusmining 25,8 %. (4) Codelco 1990 = 1.195 kt: USGS MY 1990 Chile y USGS Copper 1990 ('declined ... to 1.195 million tons'); Chile ~1,6 Mt (récord de 1,6 Mt en 1989 y leve baja en 1990), así que 'tres de cada cuatro' (75 %) es exacto incluso con 1,6 Mt (74,7 %). (5) Escondida privada, arrancó a fines de 1990, 23 % en 2024 (informe, fila 7 y 19). (6) WDI NY.GDP.PCAP.KD, caché del repo (consultada 05-11-2026): razón CHL/PER 2,163 en 2025 y por encima de 2 en todos los años desde 1991 (mínimo 2,057 en 2019), así que 'todavía más del doble' es exacto. Fechas: 06-01-2027 es miércoles y 07-01-2027 jueves; 19:00 Chile (UTC-3 en verano) = 17:00 Lima; voz y descripción dicen 'mañana', ningún 'hoy'. B4: USGS, MINEM y WDI, nada prohibido. B5: sin consejo ni bando; la descripción declara lo que los datos no dicen. B7 FALLA (texto 100 % nuevo frente al largo, mismo criterio que la ronda 2 del Short Perú-Ecuador TLC): (a) los DOS títulos de gráfico del Short son, letra por letra, títulos de gráfico del largo: 'Cuánto del cobre chileno sale de Codelco' (largo, c2e5, línea 1673) y '2025: lo que produce cada persona' (largo, c3e4, línea 2166); (b) el título del Short es la paráfrasis directa de la frase del largo en c3e6 (línea 2355) 'Chile guardó Codelco, pero su cobre nuevo lo sacaron privados' (misma estructura 'Chile [no vendió/guardó] Codelco, pero su cobre nuevo [es privado/lo sacaron privados]'); (c) la descripción del Short copia frases de la del largo (línea 5): 'multiplicó por más de ocho su cobre desde 1990' frente a 'multiplicó por más de ocho el cobre que sacaba en 1990'; 'Estos datos no dicen cuánto pesó cada decisión' frente a 'Lo que estos datos no dicen: ... ni cuánto pesó cada decisión'; 'en 2024, una de cada cuatro' frente a 'en 2024 la empresa estatal producía una de cada cuatro toneladas'. Además la voz de la escena 1 repite el tramo 'la estatal sacaba tres de cada cuatro' de c2e5 del largo ('la empresa estatal sacaba tres de cada cuatro toneladas'), y 'su cobre se multiplicó' está en c3e6. CLARIDAD (no bloquea por sí sola, pero la hago obligatoria): la escena 3 dice 'más del doble' sin unidad y bajo el MISMO título de gráfico que en el largo, donde para 2025 se dice 'casi el doble' (PPA, 30.900 frente a 16.100); quien vea los dos oye dos cifras distintas para la misma pregunta y el mismo año. El Short usa US$ constantes de 2015 (correcto y verificado), pero la voz tiene que distinguirlo. Promedio exactamente 4,0 y Verdad 5, pero no se aprueba por B7."
+  },
+  "aprobado": false,
+  "cambios": [
+    "OBLIGATORIO (B7, título). Cambiar el título, que parafrasea la frase del largo en c3e6. Propuesta (58 c, la cifra es la del gancho, 26 %): 'Chile nunca vendió Codelco. Hoy saca 1 de cada 4 toneladas'. Si el título lleva cifra, re-correr verificar-cifras.",
+    "OBLIGATORIO (B7, pantalla). Cambiar los dos títulos de gráfico, hoy idénticos a los del largo. props.grafico.titulo: 'Cuánto del cobre chileno sale de Codelco' → 'La parte de Codelco en el cobre de Chile'. escenas[2].grafico.titulo: '2025: lo que produce cada persona' → 'Cada persona, en dólares de 2015 (2025)'. (Alternativa: cambiar los del largo, pero el largo ya pasó su revisión; es más barato tocar el Short.)",
+    "OBLIGATORIO (B7, descripción). Reescribir las líneas 3-4 de la descripción sin frases de la descripción del largo. Texto propuesto: 'Codelco sigue siendo del Estado chileno, pero la mayor parte del cobre que Chile sumó desde 1990 salió de minas privadas: la estatal pasó de sacar tres toneladas de cada cuatro a una de cada cuatro. Perú, que entregó sus minas estatales a privados en los noventa, saca hoy más de ocho veces el cobre de 1990. Y en 2025, en dólares de 2015, un chileno produce más del doble que un peruano.\\nQué parte de esto se debe a guardar o a vender, y qué parte al precio del cobre, no lo responden estos números.' (sin 'multiplicó por más de ocho', sin 'cuánto pesó cada decisión', sin 'producía una de cada cuatro toneladas').",
+    "OBLIGATORIO (claridad y coherencia con el largo). Escena 3: decir la unidad para que 'más del doble' no choque con el 'casi el doble' (PPA) del largo. Texto: 'Y aun así, medido en dólares, cada chileno todavía produce más del doble que un peruano, según el Banco Mundial.' (+3 palabras; el dice 'chileno' del gráfico no cambia).",
+    "RECOMENDADO (B7, voz). Escena 1 sin el tramo 'la estatal sacaba tres de cada cuatro' del largo: 'En 1990 era al revés: tres de cada cuatro toneladas eran de Codelco, según el Servicio Geológico de Estados Unidos. El salto lo dieron privadas como Escondida.' (mantener el texto de la cifra 'tres de cada cuatro' y el dice 'revés:'). Escena 2: 'Desde 1990, lo que sacan sus minas creció más de ocho veces.' en vez de 'su cobre se multiplicó por más de ocho' (cambiar cifras[0].texto a 'más de ocho veces' y el dice del rótulo a 'creció').",
+    "RECOMENDADO (cierre). '¿Le sirvió más guardar o vender?' no tiene sujeto claro; y con 77 % de audiencia peruana, 'hora de Chile' en la voz obliga a hacer la cuenta. Remate propuesto (≤ 130 c): '¿A quién le fue mejor, al que guardó o al que vendió? Mañana, el video completo.' En la descripción, '19:00 (hora de Chile; 17:00 en Lima)'.",
+    "RECOMENDADO (gancho, §4c-A.1). La frase 1 deja a Perú fuera y 'toneladas' sin decir de qué: se puede decir 'una de cada cuatro toneladas de cobre chileno' si el conteo de palabras lo permite (hoy ~43 s, hay margen hasta 45 s).",
+    "Tras los cambios: re-correr verificar-cifras, --revisar y preparar-grafico (palabras habladas ≤ 120, ≤ 45 s objetivo) y pedir ronda 2."
+  ],
+  "fuentes_abiertas": [
+    "USGS Minerals Yearbook 1994, The Mineral Industry of Peru, tabla 1 y texto (PDF leído con pdftotext): https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1994/9519094.pdf",
+    "USGS, perfil de Chile (Codelco 26 % en 2024): https://www.usgs.gov/centers/national-minerals-information-center/chile ; Plusmining 25,8 %: https://plusmining.com/?p=8258",
+    "USGS MY 1990 Chile y Copper 1990 (Codelco 1,195 Mt), vía search.library.wisc.edu",
+    "MINEM BEM dic. 2024 (diciembre 262.452 TMF), copia en https://wimperu.org/wp-content/uploads/2025/03/6471629-boletin-dic-2024.pdf ; CooperAcción ene-nov 2,47 Mt; gob.pe y api.worldbank.org bloqueados en esta sesión",
+    "contenido/datos/wdi/NY.GDP.PCAP.KD.json (razón CHL/PER 1988-2025 recalculada a mano)",
+    "contenido/guiones/2026-12-31-tesis-chile-peru-codelco.json líneas 5, 1673, 2166 y 2355; contenido/verificaciones/tesis-chile-peru-codelco.md"
+  ]
+}

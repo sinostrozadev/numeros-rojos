@@ -1,0 +1,65 @@
+{
+  "id": "pendiente-grafico-peru-dominicana-turismo",
+  "canal": "numeros-rojos",
+  "titulo": "Perú tiene Machu Picchu y Dominicana, los turistas",
+  "ranura": "2027-01-04 13:00",
+  "ronda": 1,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-31",
+  "promedio": 4.14,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 5,
+    "ritmo_visual": 4,
+    "giro_por_capitulo": 4,
+    "cierre": 4,
+    "parecido_referente": 4,
+    "pedido_suscripcion": "no aplica (Short)"
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "verdad_5": true,
+    "nota": "B1/B3: --revisar sin problemas, exit 0. B2: verificar-cifras 9/9, máx. desvío 0,3 %, exit 0. B4: BCRD, MINCETUR (vía El Peruano, diario oficial), INEI y WDI; nada de FMI/OCDE/Numbeo/BCCh. B5: la voz no atribuye causa; el remate pregunta y la descripción nombra factores sin elegir uno. B6: ~105-110 palabras habladas, 39-41 s simulados (rango Short de dato 30-45 s). B7: no es derivado de un largo, no necesita enlaceLargo (no aplica, cumple)."
+  },
+  "maquina": {
+    "verificar-cifras": "9/9 dentro de tolerancia, exit 0 (salida del escritor, revisada)",
+    "revisar": "sin problemas, exit 0",
+    "tsc": "0",
+    "preparar-grafico": "0 con voz simulada a 0,335 y 0,35 s/palabra: ~39-41 s",
+    "titulo_caracteres": 50
+  },
+  "verificacion_propia": {
+    "limite_entorno": "WebFetch no resuelve cdn.bancentral.gov.do, elperuano.pe, andina.pe ni www.inei.gob.pe en esta sesión; las cifras se confirmaron con fragmentos de buscador de varias fuentes independientes y controles aritméticos.",
+    "RD_2019": "6.446.036 no residentes por vía aérea: confirmado por la tabla BCRD 'Llegada mensual de pasajeros según residencia, vía aérea, 2019' (copia en hoy.com.do), Acento, y el informe BCRD dic. 2019 (5.357.619 extranjeros + 1.088.417 dominicanos no residentes = 6.446.036 exacto).",
+    "RD_2025": "≈8,86 millones de no residentes por vía aérea, +3,8 % vs 2024: Superintendencia de Bancos (informe banca y turismo 2025), elDinero (8.860.722), Acento (8.861.169). La cifra exacta del guion (8.860.709) no apareció tal cual en ninguna fuente abierta; difiere en 13 a 460 personas (≤ 0,005 %), compatible con revisiones entre informes mensuales. La voz dice 'casi nueve millones': ninguna afirmación hablada depende de esa diferencia.",
+    "RD_composicion": "1.518.964 dominicanos no residentes (17,1 %) en 2025, según el informe citado; extranjeros ≈ 7.341.745.",
+    "PE_2025": "3.416.464 turistas + 741.005 excursionistas = 4.157.469 visitantes (El Peruano, Andina, Forbes, El Dínamo). Revista Economía desglosa 3.350.685 extranjeros + 65.779 peruanos residentes en el exterior = 3.416.464 exacto: la cifra incluye a los nacionales que viven afuera, como dice la descripción.",
+    "PE_2019": "4.371.787 turistas internacionales (INEI Compendio cap. 22, nota: turistas extranjeros + peruanos residentes en el exterior; PROMPERÚ PTE 2019: 4,37 M). MINCETUR dice que 2025 es el 78,1 % de 2019: 3.416.464 / 4.371.787 = 78,15 %, así que 2019 y 2025 son la misma serie.",
+    "comparabilidad": "Ambas series excluyen a quien no pernocta (RD: cruceristas fuera; Perú: excursionistas fuera) e incluyen a nacionales no residentes. RD cuenta solo vía aérea y Perú todas las fronteras: la asimetría favorece a Perú, así que la paradoja es conservadora. Con extranjeros solamente la razón 2025 es 7,34 / 3,35 = 2,19: 'más del doble' se sostiene igual.",
+    "poblacion": "WDI SP.POP.TOTL 2025 en caché: RD 11.520.487, Perú 34.576.665; razón 0,333 ✓.",
+    "idea_distinta": "Ningún título publicado trata turismo; los pares con Dominicana publicados (Haití, Brasil) son de PIB. Par Perú-RD nuevo, tema afín a una audiencia 77 % peruana."
+  },
+  "motivos": [
+    "Gancho 4: la paradoja completa con los dos países en 13 palabras, sin fuente ni jerga, y el rótulo trae las dos cifras. No llega a 5 porque la voz da solo la razón ('más del doble'), no las dos cifras.",
+    "Claridad 4: 'turistas', 'por avión', 'sin contar cruceros' y 'un tercio de la gente' como escala humana. Punto flojo: la voz dice 'por avión' para Dominicana y nada para Perú; quien escucha puede creer que ambas son llegadas aéreas (ver RECOMENDADO 1).",
+    "Verdad 5: cada cifra hablada cuadra con fuentes oficiales confirmadas de forma independiente, y las definiciones son comparables (ver verificacion_propia). La única diferencia encontrada (8.860.709 frente a 8.860.722 / 8.861.169 en prensa) es ≤ 0,005 % y no cambia nada de lo que se dice.",
+    "Ritmo visual 4: tres gráficos (barras 2025, barras de población, ranking 2019→2025), dos tipos, cold open con el desenlace; sin esperas según --revisar.",
+    "Giro 4: 2019 cambia la lectura (la brecha era 1,47× y se abrió porque Perú no recuperó: −22 %, mientras RD +37,5 %), con cifra y rótulo.",
+    "Cierre 4: remate espejo del título más pregunta contestable en comentarios (§4c-B.3). Sin número que nadie mira.",
+    "Parecido al referente 4: paradoja de 'tienen X pero' al estilo del referente, con fuente oficial dicha en voz y en pantalla."
+  ],
+  "aprobado": true,
+  "cambios": [
+    "RECOMENDADO: en la esc. 1, decir que la cifra de Perú cuenta todas las fronteras, para que no parezca que ambas son aéreas. Texto propuesto: 'En 2025 llegaron a Dominicana casi nueve millones por avión, según su Banco Central, y sin contar cruceros. A Perú, por todas sus fronteras, unos tres millones cuatrocientos mil, dice el Mincetur.' (+4 palabras; sigue dentro de 45 s).",
+    "RECOMENDADO: en la descripción, tras 'Las dos cifras incluyen a los nacionales que viven en el extranjero.', añadir: 'En Dominicana son el 17 % (1.518.964); en Perú, unos 66.000. Contando solo extranjeros, la razón sigue en más del doble: 7,3 contra 3,4 millones.' Anticipa la objeción de la diáspora, que es la más probable en comentarios.",
+    "RECOMENDADO: el total exacto de RD 2025 que circula en prensa es 8.860.722 (elDinero) u 8.861.169 (Acento), no 8.860.709. Antes de subir, abrir el PDF del BCRD de diciembre 2025 desde una red que resuelva cdn.bancentral.gov.do y dejar en la descripción la cifra exacta del informe citado (no cambia la voz ni ninguna cifra declarada).",
+    "RECOMENDADO: añadir en Fuentes el comunicado primario del MINCETUR en gob.pe, si existe, junto al de El Peruano."
+  ]
+}

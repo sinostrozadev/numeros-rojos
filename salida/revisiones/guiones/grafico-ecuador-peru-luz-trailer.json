@@ -1,0 +1,50 @@
+{
+  "id": "grafico-ecuador-peru-luz-trailer",
+  "canal": "numeros-rojos",
+  "titulo": "Ecuador llenó su país de represas y se quedó sin luz",
+  "ronda": 1,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-31",
+  "promedio": 3.71,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 2,
+    "ritmo_visual": 4,
+    "giro_por_capitulo": 4,
+    "cierre": 4,
+    "parecido_referente": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": false,
+    "nota": "Salida de la sesión: verificar-cifras 0 ('TODAS LAS CIFRAS CUADRAN', 3 cifras), --revisar 0, preparar-grafico 0 con voz simulada (~37 a 43 s). Voz: 94 palabras (85 a 120). Recalculado desde contenido/datos/owid (Ember, CC BY 4.0, consultado 2026-12-31): hidro ECU 2021 = 79,6 (máximo de la serie 2000 a 2024; 2025 = 77,9); generación ECU 2023 35,8 a 2024 32,7 TWh = -8,8 %; gas PER 2024 = 39,2. Fechas: 08-01-2027 viernes, 10-01-2027 domingo; 19:00 Chile (UTC-3, horario de verano) = 17:00 Lima; voz y descripción dicen 'el domingo', ningún 'hoy' ni 'mañana'. PROBLEMAS DE VERDAD (bloquean): (1) Escena 2, 'En 2024 generó casi un 9 % menos, y para tapar el hueco quemó petróleo': en la misma caché OWID, la generación con petróleo de Ecuador BAJÓ en 2024 (2023: 35,8 TWh x 23,7 % = 8,5 TWh; 2024: 32,7 x 24,6 % = 8,0 TWh). El alza del petróleo fue de 2021 (15,3 %, ~4,9 TWh) a 2023; en 2024 el petróleo no tapó nada, y el propio largo dice lo contrario ('Aun así, no alcanzó para tapar el hueco del agua'). La frase sugiere una relación que los datos no muestran. (2) Descripción, '¿Por qué se quedó sin luz el país que más represas construyó?': falso en la comparación con Perú. Perú tiene más potencia hidroeléctrica (unos 5,5 GW en 2024; MINEM, set. 2025: 191 centrales y 5.749,9 MW, vía energiminas.com) que Ecuador (5.191 MW en 71 centrales, cifras de 2022, Andritz Hydronews). (3) Gancho y título, 'llenó su país de represas' frente a 'Perú, que sumó gas': por las mismas cifras, Perú tiene tantas represas o más; lo que distingue a Ecuador es la DEPENDENCIA (casi 80 % de la electricidad en 2021 contra 56 % en Perú), no la cantidad. El título solo no es falso (Ecuador sí sumó varias centrales grandes en la década de 2010: Coca Codo Sinclair, Sopladora, etc.), pero junto al gancho invita a creer que Perú no apostó por las represas, y Perú saca más de la mitad de su luz del agua (54 % en 2024). 'Se quedó sin luz' por cortes de hasta 14 horas es coloquial y aceptable (el largo usa lo mismo). (4) Escena 3, 'Pero ese gas llega por un mismo ducto': Camisea da el 96 % del gas del mercado peruano (Pluspetrol, citado por Perú21 y El Peruano) y viaja por el gasoducto de TGP de unos 730 km; hay gas fuera de Camisea (Aguaytía, con ducto propio de 174 km según el Banco Mundial; Talara). Falta 'casi todo'; además 'un mismo ducto' sin término de comparación suena raro. Lo demás cuadra con el informe contenido/verificaciones/tesis-ecuador-peru-luz.md (filas 3 y 14: sin cortes nacionales programados en Perú en 2024; rotura del 01-03-2026). B7 (texto nuevo): 4-gramas de voz compartidos con el largo: 'para tapar el hueco' (frase distintiva del cap. 2 del largo, reciclada y con sentido invertido), 'un 39 % de', 'casi un 9 % menos' (formulación de cifra, tolerable). 'Se quedó sin luz' coincide con el largo y su título. En la descripción, frases calcadas de la descripción del largo: 'en 2021 casi ocho de cada diez', 'casi un 9 % menos electricidad', 'el gas de Camisea', 'un mismo sistema de ductos'. enlaceLargo presente ('tesis-ecuador-peru-luz'). B5: causalidad matizada en la descripción ('no dicen por sí solos qué apuesta es mejor') y remate en pregunta; queda sujeto al arreglo del gancho. B4: OWID/Ember permitido; los cuatro indicadores están fuera de contenido/datos/catalogo.json (solo aviso). Ritmo: líneas, área y barras (3 tipos), anotaciones y dos rótulos; la barra de Colombia en la escena 3 no se nombra en la voz (menor)."
+  },
+  "aprobado": false,
+  "cambios": [
+    "OBLIGATORIO (Verdad + B7, escena 2): reemplazar 'Entonces dejó de llover. En 2024 generó casi un 9 % menos, y para tapar el hueco quemó petróleo.' por 'Entonces dejó de llover. En 2024 generó casi un 9 % menos, aunque ya quemaba petróleo para uno de cada cuatro kilovatios-hora.' y declarar la cifra {\"texto\":\"uno de cada cuatro\",\"valor\":25,\"calculo\":{\"datos\":{\"fuente\":\"owid\",\"indicador\":\"share-electricity-oil\",\"paises\":[\"ECU\"],\"desde\":2000,\"hasta\":2025,\"etiqueta\":\"Electricidad generada con petróleo (% del total)\",\"unidad\":\"%\"},\"operacion\":\"valor\",\"pais\":\"ECU\",\"anio\":2024}} (24,6 en la caché; desvío 1,6 %). Añadir la fuente share-electricity-oil a props.fuentes y a la descripción. Si se prefiere no nombrar el petróleo, quitar la cláusula entera; nunca decir que el petróleo tapó el hueco de 2024.",
+    "OBLIGATORIO (Verdad, gancho): reemplazar 'Ecuador llenó su país de represas, y fue el que se quedó sin luz. Perú, que sumó gas, no.' por 'Ecuador colgó casi toda su luz de las represas, y fue el que se quedó a oscuras. Perú, que sumó gas, no.' (la diferencia demostrable es la dependencia, no la cantidad de represas: Perú tiene más potencia hidroeléctrica).",
+    "OBLIGATORIO (Verdad, título): cambiar 'Ecuador llenó su país de represas y se quedó sin luz' por 'Ecuador dependía de sus represas y se quedó sin luz' (51 caracteres), por la misma razón; no usar 'Ecuador apostó al agua', que es el título del largo.",
+    "OBLIGATORIO (Verdad, descripción): reemplazar '¿Por qué se quedó sin luz el país que más represas construyó?' por '¿Por qué se quedó a oscuras el vecino que más dependía del agua?' (Ecuador 70 a 80 % contra Perú ~54 % en OWID).",
+    "OBLIGATORIO (Verdad, escena 3): reemplazar 'Pero ese gas llega por un mismo ducto.' por 'Pero casi todo ese gas depende de un único gasoducto.' (Camisea = 96 % del gas peruano; existe gas de Aguaytía y Talara). Ajustar el 'dice' si lo requiere el validador.",
+    "OBLIGATORIO (B7, descripción): reescribir sin calcar la descripción del largo. Texto propuesto para el segundo párrafo: 'En 2021, el agua movía cuatro de cada cinco focos de Ecuador. En 2024 no llovió: generó casi un 9 % menos y ya quemaba petróleo para uno de cada cuatro kilovatios-hora. Perú tenía además el gas, aunque casi todo depende de un único gasoducto.' (quita 'casi ocho de cada diez', 'casi un 9 % menos electricidad', 'el gas de Camisea', 'un mismo sistema de ductos' y el ambiguo 'volvió a quemar petróleo', que nunca dejó de quemar: 15 % en 2021).",
+    "RECOMENDADO (claridad): en la escena 2 decir 'casi un 9 % menos de electricidad' para que la unidad se oiga y no solo se vea en el título del gráfico.",
+    "RECOMENDADO (ritmo): quitar Colombia de las barras de la escena 3 o nombrarla en la voz; hoy aparece sin explicación en un Short Ecuador contra Perú."
+  ],
+  "fuentes_abiertas": [
+    "contenido/datos/owid/share-electricity-hydro.json, electricity-generation.json, share-electricity-gas.json, share-electricity-oil.json (consultado 2026-12-31; ECU, PER, COL 2010 a 2025)",
+    "contenido/guiones/2026-12-31-tesis-ecuador-peru-luz.json (voz y descripción, comparadas por 3 y 4-gramas)",
+    "contenido/verificaciones/tesis-ecuador-peru-luz.md",
+    "/tmp/claude-0/-home-user/c6df09b1-5c90-536f-8e97-145f7f290074/scratchpad/val-grafico-ecuador-peru-luz-trailer.txt",
+    "https://energiminas.com/2025/09/09/minem-191-centrales-hidroelectricas-operan-en-el-pais/ (MINEM: 191 centrales, 5.749,9 MW)",
+    "https://www.andritz.com/resource/blob/75290/7c5e0501b0a9fa2d54b3cf8340eef05f/12-ecuador-data.pdf (Ecuador: 5.191 MW en 71 centrales, 2022)",
+    "https://www.theglobaleconomy.com/Peru/hydroelectricity_capacity_percent/ (Perú ~5,52 GW hidro en 2024)",
+    "https://peru21.pe/economia/peru-y-camisea-como-un-ducto-sostiene-la-energia-del-pais/ (Camisea 96 % del gas; un solo gasoducto de 730 km)",
+    "https://documents1.worldbank.org/curated/en/099220112062213421/pdf/P177137072a7670630bed4094baf6e945f3.pdf (ducto de Aguaytía, 174 km)"
+  ]
+}

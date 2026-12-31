@@ -11,6 +11,23 @@
 > con guion, o termina, se hace el ritual de cierre y se arma la que viene. **Manda el bloque JSON del final** (lo leen
 > `estado.mts` y el panel de Santiago); la tabla es su vista legible.
 
+## 🔒 Semana 2027-01-04 (lun) → 2027-01-10 (dom) · ritual en la nube jue 2026-12-31
+
+> Escrita y verificada en la nube (WebSearch; WDI en caché; electricidad desde el CSV oficial de OWID energy-data en GitHub, origen Ember CC BY 4.0, años desde 2000; sin red a api.worldbank.org, Commons ni al servicio de voz). Revisor independiente Opus, un subagente nuevo por ronda; veredictos en `salida/revisiones/guiones/`.
+> **Ritmo de los largos probado con voz ESTIMADA** (0,32 / 0,335 / 0,35 s por palabra) y **con todas las fotos fallando** (lo más estricto: si Commons falla en la nube, el ritmo aguanta). La voz real la sintetiza la nube.
+> "¿Quién ganó?": ninguna pieza programada lo lleva (el único era el largo del jue 07, que no salió).
+> **Ranura vacía antes que guion malo:** el largo Chile–Perú (Codelco) no pasó en 3 rondas (3,75 / 4,13 / 3,88, la última con Verdad 3: propiedad de las minas en los 60, rótulo de "cobre nuevo", brecha absoluta vs. relativa, "sin cobre caro" en 2021–2025). Va a `contenido/reserva/` con los cambios de la ronda 3 por aplicar. Su anticipo (aprobado r2 4,14) no sale porque dice "mañana". El jue 07 19:00 y el mié 06 13:00 quedan vacíos. Su carátula GPT ya existe (`entender-chile: contenido/caratulas/externos/numeros-rojos/2027-01-07-chile-peru-codelco.png`) por si se rehace.
+> **Plan B:** no hay pieza de reserva aprobada y autónoma. Si el largo del dom 10 falla en la nube, desprogramar su anticipo del vie 08 (`"desprogramar"` en su registro de `salida/subidas/`): su voz dice "el domingo".
+> **Carátula del dom 10:** GPT, llegó en el ritual y está en `contenido/caratulas/2027-01-10-1900-tesis-ecuador-peru-luz.png` (1280×720, 1,27 MB, IEND verificado).
+
+| Día | Hora | Formato | Pieza | Revisor | Estado |
+|---|---|---|---|---|---|
+| lun 04-01 | 13:00 | Short DATO | Perú tiene Machu Picchu y Dominicana, los turistas | r1 4,14 | en contenido/semana, sube la nube · `contenido/semana/2027-01-04-1300-grafico-peru-dominicana-turismo.json` |
+| mié 06-01 | 13:00 | Short ANTICIPO | (vacía: su largo no aprobó; anticipo en `contenido/reserva/grafico-chile-peru-codelco-trailer.json`) | r2 4,14 | vacía |
+| jue 07-01 | 19:00 | largo | (vacía) Chile guardó Codelco y Perú vendió sus minas. ¿Quién ganó? | r1 3,75 · r2 4,13 · r3 3,88 | vacía · `contenido/reserva/tesis-chile-peru-codelco.json` |
+| vie 08-01 | 13:00 | Short ANTICIPO | Ecuador dependía de sus represas y se quedó a oscuras | r3 4,14 | en contenido/semana, sube la nube · `contenido/semana/2027-01-08-1300-grafico-ecuador-peru-luz-trailer.json` |
+| dom 10-01 | 19:00 | largo | **Ecuador apostó al agua. Perú sumó gas. ¿Quién quedó sin luz?** (carátula GPT) | r2 4,38 | en contenido/semana, sube la nube · `contenido/semana/2027-01-10-1900-tesis-ecuador-peru-luz.json` |
+
 ## 🔒 Semana 2026-12-28 (lun) → 2027-01-03 (dom) · ritual en la nube jue 2026-12-24
 
 > Escrita y verificada en la nube (WebSearch; WDI en caché, sin red a api.worldbank.org, Commons ni al servicio de voz). Revisor independiente Opus, un subagente nuevo por ronda; veredictos en `salida/revisiones/guiones/`.
@@ -195,16 +212,16 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
   "version": 1,
   "canal": "numeros-rojos",
   "zona": "America/Santiago",
-  "actualizado": "2026-12-28T03:00:00Z",
+  "actualizado": "2026-12-31T22:15:00Z",
   "semanas": [
-    {
-      "inicio": "2026-12-21",
-      "fin": "2026-12-27",
-      "rol": "en-curso"
-    },
     {
       "inicio": "2026-12-28",
       "fin": "2027-01-03",
+      "rol": "en-curso"
+    },
+    {
+      "inicio": "2027-01-04",
+      "fin": "2027-01-10",
       "rol": "siguiente"
     }
   ],
@@ -1388,6 +1405,86 @@ Descartado por el reparto: "¿Por qué Santiago se hizo rico y Valparaíso no?" 
       "estado": "programado",
       "guion": "contenido/semana/2027-01-03-1900-tesis-argentina-peru-dolar.json",
       "porQue": "el otro país toma la decisión y Perú es el \"no\" (r3 4,38)"
+    },
+    {
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": null,
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "videoId": null,
+      "fecha": "2027-01-04",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "Perú tiene Machu Picchu y Dominicana, los turistas",
+      "estado": "en contenido/semana, sube la nube",
+      "guion": "contenido/semana/2027-01-04-1300-grafico-peru-dominicana-turismo.json",
+      "porQue": "dato entre dos países, tema nuevo (turismo); r1 4,14",
+      "bloqueo": null
+    },
+    {
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": null,
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "videoId": null,
+      "fecha": "2027-01-06",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "(vacía) anticipo de Chile–Perú Codelco",
+      "estado": "vacía",
+      "guion": null,
+      "porQue": "su largo del jue 07 no aprobó; el anticipo (r2 4,14) dice 'mañana' y queda en contenido/reserva/",
+      "bloqueo": "largo del jue 07 no aprobado"
+    },
+    {
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": null,
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "videoId": null,
+      "fecha": "2027-01-07",
+      "hora": "19:00",
+      "formato": "largo",
+      "plantilla": "tesis",
+      "tema": "(vacía) Chile guardó Codelco y Perú vendió sus minas. ¿Quién ganó?",
+      "estado": "vacía",
+      "guion": null,
+      "porQue": "3 rondas: 3,75 / 4,13 / 3,88 (Verdad 3); a contenido/reserva/tesis-chile-peru-codelco.json",
+      "bloqueo": "no aprobado por el revisor"
+    },
+    {
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": null,
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "videoId": null,
+      "fecha": "2027-01-08",
+      "hora": "13:00",
+      "formato": "short",
+      "plantilla": "grafico",
+      "tema": "Ecuador dependía de sus represas y se quedó a oscuras",
+      "estado": "en contenido/semana, sube la nube",
+      "guion": "contenido/semana/2027-01-08-1300-grafico-ecuador-peru-luz-trailer.json",
+      "porQue": "anticipo del largo del dom 10 (r3 4,14)",
+      "bloqueo": null
+    },
+    {
+      "tipo": "evergreen",
+      "serie": "Vecinos: ¿quién ganó?",
+      "contingencia": null,
+      "referente": "hRv0THGMPk4 (viral propio)",
+      "videoId": null,
+      "fecha": "2027-01-10",
+      "hora": "19:00",
+      "formato": "largo",
+      "plantilla": "tesis",
+      "tema": "Ecuador apostó al agua. Perú sumó gas. ¿Quién quedó sin luz?",
+      "estado": "en contenido/semana, sube la nube",
+      "guion": "contenido/semana/2027-01-10-1900-tesis-ecuador-peru-luz.json",
+      "porQue": "eje andino, decisión opuesta con resultado medible (apagones 2024); r2 4,38; carátula GPT puesta",
+      "bloqueo": null
     }
   ]
 }

@@ -1,0 +1,323 @@
+{
+  "plantilla": "grafico",
+  "id": "grafico-chile-peru-codelco-trailer",
+  "titulo": "Chile nunca vendió Codelco. Hoy saca 1 de cada 4 toneladas",
+  "descripcion": "¿Cómo es que Chile, que nunca vendió su minera estatal, saca hoy la mayor parte de su cobre de minas privadas?\n\nCodelco sigue siendo del Estado chileno, pero la mayor parte del cobre que Chile sumó desde 1990 salió de minas privadas: la estatal pasó de sacar tres toneladas de cada cuatro a una de cada cuatro. Perú, que entregó sus minas estatales a privados en los noventa, saca hoy más de ocho veces el cobre de 1990. Y en 2025, en dólares de 2015, un chileno produce más del doble que un peruano.\nQué parte de esto se debe a guardar o a vender, y qué parte al precio del cobre, no lo responden estos números.\nVideo completo: mañana, jueves 7 de enero, a las 19:00 (hora de Chile; 17:00 en Lima) en el canal.\n\nFuentes:\n- USGS (Servicio Geológico de Estados Unidos): anuarios mineros de Chile (1990) y Perú (1994); ficha minera de Chile 2024, con la parte de Codelco.\n- Ministerio de Energía y Minas del Perú (MINEM): producción de cobre de 2024, boletín de diciembre.\n- Banco Mundial, World Development Indicators, código NY.GDP.PCAP.KD (producción por persona en dólares de 2015), CC BY 4.0 https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=CL-PE\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#chile",
+    "#peru",
+    "#codelco",
+    "#cobre",
+    "#economia"
+  ],
+  "props": {
+    "id": "grafico-chile-peru-codelco-trailer",
+    "gancho": {
+      "texto": "Chile nunca vendió Codelco: hoy saca una de cada cuatro toneladas de cobre chileno.",
+      "rotulo": "CODELCO: 1 DE 4",
+      "cifras": [
+        {
+          "texto": "una de cada cuatro",
+          "valor": 25,
+          "calculo": {
+            "datos": {
+              "fuente": "manual",
+              "indicador": "participacion-codelco",
+              "paises": [
+                "CHL"
+              ],
+              "desde": 1990,
+              "hasta": 2024,
+              "etiqueta": "Codelco en el cobre de mina de Chile (%)",
+              "unidad": "%",
+              "valores": {
+                "CHL": [
+                  [
+                    1990,
+                    75.3
+                  ],
+                  [
+                    2024,
+                    26
+                  ]
+                ]
+              },
+              "fuenteTexto": "USGS: Minerals Yearbook 1990, Chile (Codelco 1.195.000 t de unas 1.588.000) y perfil de Chile 2024 (26 %)",
+              "fuenteUrl": "https://www.usgs.gov/centers/national-minerals-information-center/chile"
+            },
+            "operacion": "valor",
+            "pais": "CHL",
+            "anio": 2024
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "La parte de Codelco en el cobre de Chile",
+      "datos": {
+        "fuente": "manual",
+        "indicador": "participacion-codelco",
+        "paises": [
+          "CHL"
+        ],
+        "desde": 1990,
+        "hasta": 2024,
+        "etiqueta": "Codelco en el cobre de mina de Chile (%)",
+        "unidad": "%",
+        "valores": {
+          "CHL": [
+            [
+              1990,
+              75.3
+            ],
+            [
+              2024,
+              26
+            ]
+          ]
+        },
+        "fuenteTexto": "USGS: Minerals Yearbook 1990, Chile (Codelco 1.195.000 t de unas 1.588.000) y perfil de Chile 2024 (26 %)",
+        "fuenteUrl": "https://www.usgs.gov/centers/national-minerals-information-center/chile"
+      },
+      "destacar": {
+        "pais": "CHL",
+        "anio": 2024,
+        "texto": "2024: 1 de cada 4"
+      },
+      "formato": {
+        "sufijo": " %",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "texto": "En 1990 era al revés: tres de cada cuatro toneladas eran de Codelco, con datos del Servicio Geológico estadounidense. El salto lo dieron privadas como Escondida.",
+        "fuenteEnVoz": true,
+        "usaGraficoPrincipal": true,
+        "cifras": [
+          {
+            "texto": "tres de cada cuatro",
+            "valor": 75,
+            "calculo": {
+              "datos": {
+                "fuente": "manual",
+                "indicador": "participacion-codelco",
+                "paises": [
+                  "CHL"
+                ],
+                "desde": 1990,
+                "hasta": 2024,
+                "etiqueta": "Codelco en el cobre de mina de Chile (%)",
+                "unidad": "%",
+                "valores": {
+                  "CHL": [
+                    [
+                      1990,
+                      75.3
+                    ],
+                    [
+                      2024,
+                      26
+                    ]
+                  ]
+                },
+                "fuenteTexto": "USGS: Minerals Yearbook 1990, Chile (Codelco 1.195.000 t de unas 1.588.000) y perfil de Chile 2024 (26 %)",
+                "fuenteUrl": "https://www.usgs.gov/centers/national-minerals-information-center/chile"
+              },
+              "operacion": "valor",
+              "pais": "CHL",
+              "anio": 1990
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "1990: 3 DE 4",
+          "dice": "revés:"
+        }
+      },
+      {
+        "tipo": "giro",
+        "texto": "Perú sí entregó sus minas estatales a privados en los noventa. Desde 1990, el cobre que saca Perú creció más de ocho veces.",
+        "grafico": {
+          "tipo": "lineas",
+          "titulo": "Perú: toneladas de cobre, 1990 y 2024",
+          "datos": {
+            "fuente": "manual",
+            "indicador": "produccion-cobre-mina",
+            "paises": [
+              "PER"
+            ],
+            "desde": 1990,
+            "hasta": 2024,
+            "etiqueta": "Cobre de mina (toneladas de cobre fino)",
+            "unidad": "t",
+            "valores": {
+              "CHL": [
+                [
+                  1990,
+                  1588000
+                ],
+                [
+                  2024,
+                  5500000
+                ]
+              ],
+              "PER": [
+                [
+                  1990,
+                  318000
+                ],
+                [
+                  2024,
+                  2736150
+                ]
+              ]
+            },
+            "fuenteTexto": "USGS, Minerals Yearbook (1990, 1994) y perfil de Chile 2024; MINEM Perú, Boletín Estadístico Minero dic. 2024",
+            "fuenteUrl": "https://www.usgs.gov/centers/nmic/copper-statistics-and-information"
+          },
+          "destacar": {
+            "pais": "PER",
+            "anio": 2024,
+            "texto": "2024: ×8"
+          },
+          "formato": {
+            "decimales": 0
+          },
+          "dice": "entregó"
+        },
+        "cifras": [
+          {
+            "texto": "más de ocho veces",
+            "valor": 760,
+            "calculo": {
+              "datos": {
+                "fuente": "manual",
+                "indicador": "produccion-cobre-mina",
+                "paises": [
+                  "PER",
+                  "CHL"
+                ],
+                "desde": 1990,
+                "hasta": 2024,
+                "etiqueta": "Cobre de mina (toneladas de cobre fino)",
+                "unidad": "t",
+                "valores": {
+                  "CHL": [
+                    [
+                      1990,
+                      1588000
+                    ],
+                    [
+                      2024,
+                      5500000
+                    ]
+                  ],
+                  "PER": [
+                    [
+                      1990,
+                      318000
+                    ],
+                    [
+                      2024,
+                      2736150
+                    ]
+                  ]
+                },
+                "fuenteTexto": "USGS, Minerals Yearbook (1990, 1994) y perfil de Chile 2024; MINEM Perú, Boletín Estadístico Minero dic. 2024",
+                "fuenteUrl": "https://www.usgs.gov/centers/nmic/copper-statistics-and-information"
+              },
+              "operacion": "variacion",
+              "pais": "PER",
+              "anio": 1990,
+              "anioB": 2024
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "PERÚ: COBRE ×8",
+          "dice": "creció"
+        },
+        "enfasis": {
+          "pais": "PER"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "Y aun así, medido en dólares de 2015, cada chileno todavía produce más del doble que un peruano, según el Banco Mundial.",
+        "fuenteEnVoz": true,
+        "grafico": {
+          "tipo": "comparacion",
+          "titulo": "2025: chileno y peruano, en dólares de 2015",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "NY.GDP.PCAP.KD",
+            "paises": [
+              "CHL",
+              "PER"
+            ],
+            "desde": 2025,
+            "hasta": 2025,
+            "etiqueta": "Producción por persona (US$ constantes de 2015)",
+            "unidad": "US$"
+          },
+          "destacar": {
+            "pais": "CHL"
+          },
+          "formato": {
+            "prefijo": "US$ ",
+            "decimales": 0
+          },
+          "dice": "chileno"
+        },
+        "cifras": [
+          {
+            "texto": "más del doble",
+            "valor": 2.16,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.PCAP.KD",
+                "paises": [
+                  "CHL",
+                  "PER"
+                ],
+                "desde": 1990,
+                "hasta": 2025,
+                "etiqueta": "Producción por persona (US$ constantes de 2015)",
+                "unidad": "US$"
+              },
+              "operacion": "razon",
+              "pais": "CHL",
+              "paisB": "PER",
+              "anio": 2025
+            }
+          }
+        ]
+      }
+    ],
+    "remate": "¿Rindió más guardar la mina o venderla? Mañana, el video completo.",
+    "fuentes": [
+      {
+        "texto": "Servicio Geológico de EE. UU., ficha de la minería de Chile (Codelco: 26 % del cobre de mina en 2024)",
+        "url": "https://www.usgs.gov/centers/national-minerals-information-center/chile"
+      },
+      {
+        "texto": "Servicio Geológico de EE. UU., anuario minero de Perú de 1994 (tabla de producción con el año 1990)",
+        "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1994/9519094.pdf"
+      },
+      {
+        "texto": "Ministerio de Energía y Minas del Perú, estadísticas mineras (cobre 2024)",
+        "url": "https://www.gob.pe/institucion/minem/colecciones/12125-estadisticas-mineras"
+      },
+      {
+        "texto": "Banco Mundial, World Development Indicators, NY.GDP.PCAP.KD (dólares de 2015), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=CL-PE"
+      }
+    ],
+    "enlaceLargo": "tesis-chile-peru-codelco"
+  }
+}

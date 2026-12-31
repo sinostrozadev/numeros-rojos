@@ -1,0 +1,524 @@
+{
+  "plantilla": "grafico",
+  "id": "pendiente-grafico-peru-dominicana-turismo",
+  "titulo": "Perú tiene Machu Picchu y Dominicana, los turistas",
+  "descripcion": "¿Cómo recibe República Dominicana más del doble de turistas que Perú, el país de Machu Picchu, con un tercio de la población?\n\nEn 2025 llegaron a República Dominicana unos 8,86 millones de turistas no residentes por vía aérea, según su Banco Central (sin contar a los pasajeros de cruceros). A Perú llegaron 3.416.464 turistas internacionales, según el MINCETUR (sin contar a los 741.005 excursionistas que no pasan la noche). Las dos cifras incluyen a los nacionales que viven en el extranjero y vuelven de visita: en Dominicana son el 17 %; en Perú, unos 66.000. Contando solo extranjeros, la razón sigue en más del doble: 7,3 contra 3,4 millones.\nEn 2019, último año antes de la pandemia, la distancia era menor: 6.446.036 contra 4.371.787. Desde entonces República Dominicana creció 37 % y Perú todavía está 22 % por debajo de 2019.\nSegún el Banco Mundial, en 2025 República Dominicana tenía 11,5 millones de habitantes y Perú, 34,6 millones.\nLos datos muestran cuántos llegan, no por qué: pesan la distancia a Estados Unidos y Europa, los vuelos, el tipo de viaje y lo que pasó en cada país desde 2020.\n\nFuentes:\n- Banco Central de la República Dominicana, informe del flujo turístico, diciembre 2025 (llegada de no residentes por vía aérea) https://cdn.bancentral.gov.do/documents/publicaciones-economicas/informe-del-flujo-turistico/documents/informe_turistico2025-12.pdf\n- Banco Central de la República Dominicana, informe del flujo turístico, diciembre 2019 (6.446.036 no residentes por vía aérea) https://cdn.bancentral.gov.do/documents/publicaciones-economicas/informe-del-flujo-turistico/documents/informe_turistico2019-12.pdf\n- MINCETUR, vía El Peruano: 4.157.469 visitantes internacionales en 2025 (3.416.464 turistas y 741.005 excursionistas) https://elperuano.pe/noticia/287183-ministra-mera-peru-recibio-4-157-469-visitantes-internacionales-al-cierre-de-2025\n- INEI, Compendio Estadístico, cap. 22 Turismo: 4.371.787 turistas internacionales en 2019 (datos MINCETUR) https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1758/cap22/cap22.pdf\n- Banco Mundial, WDI: población total (SP.POP.TOTL), CC BY 4.0 https://data.worldbank.org/indicator/SP.POP.TOTL?locations=PE-DO\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos y estadísticas oficiales.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#economia",
+    "#peru",
+    "#republicadominicana",
+    "#turismo"
+  ],
+  "props": {
+    "id": "pendiente-grafico-peru-dominicana-turismo",
+    "gancho": {
+      "texto": "Perú tiene Machu Picchu, pero República Dominicana recibe más del doble de turistas.",
+      "rotulo": "8,9 VS 3,4 MILLONES",
+      "cifras": [
+        {
+          "texto": "más del doble",
+          "valor": 2.59,
+          "calculo": {
+            "datos": {
+              "fuente": "manual",
+              "indicador": "turistas-internacionales-2019-2025",
+              "paises": [
+                "DOM",
+                "PER"
+              ],
+              "etiqueta": "Turistas internacionales que llegan (millones)",
+              "unidad": "millones",
+              "valores": {
+                "DOM": [
+                  [
+                    2019,
+                    6.446036
+                  ],
+                  [
+                    2025,
+                    8.860709
+                  ]
+                ],
+                "PER": [
+                  [
+                    2019,
+                    4.371787
+                  ],
+                  [
+                    2025,
+                    3.416464
+                  ]
+                ]
+              },
+              "fuenteTexto": "Banco Central de la Rep. Dominicana (no residentes por vía aérea) y MINCETUR Perú",
+              "fuenteUrl": "https://cdn.bancentral.gov.do/documents/publicaciones-economicas/informe-del-flujo-turistico/documents/informe_turistico2025-12.pdf"
+            },
+            "operacion": "razon",
+            "pais": "DOM",
+            "paisB": "PER",
+            "anio": 2025
+          }
+        }
+      ]
+    },
+    "grafico": {
+      "tipo": "barras",
+      "titulo": "Turistas que llegaron en 2025",
+      "datos": {
+        "fuente": "manual",
+        "indicador": "turistas-internacionales-2019-2025",
+        "paises": [
+          "DOM",
+          "PER"
+        ],
+        "etiqueta": "Turistas internacionales que llegan (millones)",
+        "unidad": "millones",
+        "valores": {
+          "DOM": [
+            [
+              2019,
+              6.446036
+            ],
+            [
+              2025,
+              8.860709
+            ]
+          ],
+          "PER": [
+            [
+              2019,
+              4.371787
+            ],
+            [
+              2025,
+              3.416464
+            ]
+          ]
+        },
+        "fuenteTexto": "Banco Central de la Rep. Dominicana (no residentes por vía aérea) y MINCETUR Perú",
+        "fuenteUrl": "https://cdn.bancentral.gov.do/documents/publicaciones-economicas/informe-del-flujo-turistico/documents/informe_turistico2025-12.pdf"
+      },
+      "destacar": {
+        "pais": "DOM",
+        "anio": 2025
+      },
+      "formato": {
+        "sufijo": " M",
+        "decimales": 1
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "usaGraficoPrincipal": true,
+        "fuenteEnVoz": true,
+        "texto": "En 2025 llegaron a Dominicana casi nueve millones por avión, según su Banco Central, y sin contar cruceros. A Perú, por todas sus fronteras, unos tres millones cuatrocientos mil, dice el Mincetur.",
+        "cifras": [
+          {
+            "texto": "casi nueve millones",
+            "valor": 8.86,
+            "calculo": {
+              "datos": {
+                "fuente": "manual",
+                "indicador": "turistas-internacionales-2019-2025",
+                "paises": [
+                  "DOM",
+                  "PER"
+                ],
+                "etiqueta": "Turistas internacionales que llegan (millones)",
+                "unidad": "millones",
+                "valores": {
+                  "DOM": [
+                    [
+                      2019,
+                      6.446036
+                    ],
+                    [
+                      2025,
+                      8.860709
+                    ]
+                  ],
+                  "PER": [
+                    [
+                      2019,
+                      4.371787
+                    ],
+                    [
+                      2025,
+                      3.416464
+                    ]
+                  ]
+                },
+                "fuenteTexto": "Banco Central de la Rep. Dominicana (no residentes por vía aérea) y MINCETUR Perú",
+                "fuenteUrl": "https://cdn.bancentral.gov.do/documents/publicaciones-economicas/informe-del-flujo-turistico/documents/informe_turistico2025-12.pdf"
+              },
+              "operacion": "valor",
+              "pais": "DOM",
+              "anio": 2025
+            }
+          },
+          {
+            "texto": "unos tres millones cuatrocientos mil",
+            "valor": 3.42,
+            "calculo": {
+              "datos": {
+                "fuente": "manual",
+                "indicador": "turistas-internacionales-2019-2025",
+                "paises": [
+                  "DOM",
+                  "PER"
+                ],
+                "etiqueta": "Turistas internacionales que llegan (millones)",
+                "unidad": "millones",
+                "valores": {
+                  "DOM": [
+                    [
+                      2019,
+                      6.446036
+                    ],
+                    [
+                      2025,
+                      8.860709
+                    ]
+                  ],
+                  "PER": [
+                    [
+                      2019,
+                      4.371787
+                    ],
+                    [
+                      2025,
+                      3.416464
+                    ]
+                  ]
+                },
+                "fuenteTexto": "Banco Central de la Rep. Dominicana (no residentes por vía aérea) y MINCETUR Perú",
+                "fuenteUrl": "https://cdn.bancentral.gov.do/documents/publicaciones-economicas/informe-del-flujo-turistico/documents/informe_turistico2025-12.pdf"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "SIN CONTAR CRUCEROS",
+          "dice": "cruceros."
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "Y Dominicana tiene un tercio de la gente: unos once millones, contra casi treinta y cinco millones de peruanos.",
+        "grafico": {
+          "tipo": "barras",
+          "titulo": "Cuánta gente vive en cada país, 2025",
+          "datos": {
+            "fuente": "wdi",
+            "indicador": "SP.POP.TOTL",
+            "paises": [
+              "PER",
+              "DOM"
+            ],
+            "desde": 2025,
+            "hasta": 2025,
+            "etiqueta": "Población total",
+            "unidad": "personas"
+          },
+          "destacar": {
+            "pais": "DOM",
+            "anio": 2025
+          },
+          "formato": {
+            "decimales": 0
+          },
+          "dice": "gente:"
+        },
+        "cifras": [
+          {
+            "texto": "un tercio de la gente",
+            "valor": 0.333,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SP.POP.TOTL",
+                "paises": [
+                  "PER",
+                  "DOM"
+                ],
+                "desde": 2025,
+                "hasta": 2025,
+                "etiqueta": "Población total",
+                "unidad": "personas"
+              },
+              "operacion": "razon",
+              "pais": "DOM",
+              "paisB": "PER",
+              "anio": 2025
+            }
+          },
+          {
+            "texto": "unos once millones",
+            "valor": 11520487,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SP.POP.TOTL",
+                "paises": [
+                  "PER",
+                  "DOM"
+                ],
+                "desde": 2025,
+                "hasta": 2025,
+                "etiqueta": "Población total",
+                "unidad": "personas"
+              },
+              "operacion": "valor",
+              "pais": "DOM",
+              "anio": 2025
+            }
+          },
+          {
+            "texto": "casi treinta y cinco millones",
+            "valor": 34576665,
+            "calculo": {
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "SP.POP.TOTL",
+                "paises": [
+                  "PER",
+                  "DOM"
+                ],
+                "desde": 2025,
+                "hasta": 2025,
+                "etiqueta": "Población total",
+                "unidad": "personas"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "UN TERCIO DE LA GENTE",
+          "dice": "peruanos."
+        }
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero en 2019, antes de la pandemia, la distancia era menor: casi una vez y media. Desde entonces, Dominicana creció más de un tercio. Perú aún recibe 22 % menos.",
+        "grafico": {
+          "tipo": "ranking",
+          "titulo": "Turistas que llegaron, 2019 → 2025",
+          "datos": {
+            "fuente": "manual",
+            "indicador": "turistas-internacionales-2019-2025",
+            "paises": [
+              "DOM",
+              "PER"
+            ],
+            "etiqueta": "Turistas internacionales que llegan (millones)",
+            "unidad": "millones",
+            "valores": {
+              "DOM": [
+                [
+                  2019,
+                  6.446036
+                ],
+                [
+                  2025,
+                  8.860709
+                ]
+              ],
+              "PER": [
+                [
+                  2019,
+                  4.371787
+                ],
+                [
+                  2025,
+                  3.416464
+                ]
+              ]
+            },
+            "fuenteTexto": "Banco Central de la Rep. Dominicana (no residentes por vía aérea) y MINCETUR Perú",
+            "fuenteUrl": "https://cdn.bancentral.gov.do/documents/publicaciones-economicas/informe-del-flujo-turistico/documents/informe_turistico2025-12.pdf"
+          },
+          "destacar": {
+            "pais": "PER"
+          },
+          "formato": {
+            "sufijo": " M",
+            "decimales": 1
+          },
+          "dice": "Desde"
+        },
+        "cifras": [
+          {
+            "texto": "casi una vez y media",
+            "valor": 1.47,
+            "calculo": {
+              "datos": {
+                "fuente": "manual",
+                "indicador": "turistas-internacionales-2019-2025",
+                "paises": [
+                  "DOM",
+                  "PER"
+                ],
+                "etiqueta": "Turistas internacionales que llegan (millones)",
+                "unidad": "millones",
+                "valores": {
+                  "DOM": [
+                    [
+                      2019,
+                      6.446036
+                    ],
+                    [
+                      2025,
+                      8.860709
+                    ]
+                  ],
+                  "PER": [
+                    [
+                      2019,
+                      4.371787
+                    ],
+                    [
+                      2025,
+                      3.416464
+                    ]
+                  ]
+                },
+                "fuenteTexto": "Banco Central de la Rep. Dominicana (no residentes por vía aérea) y MINCETUR Perú",
+                "fuenteUrl": "https://cdn.bancentral.gov.do/documents/publicaciones-economicas/informe-del-flujo-turistico/documents/informe_turistico2025-12.pdf"
+              },
+              "operacion": "razon",
+              "pais": "DOM",
+              "paisB": "PER",
+              "anio": 2019
+            }
+          },
+          {
+            "texto": "más de un tercio",
+            "valor": 37.5,
+            "calculo": {
+              "datos": {
+                "fuente": "manual",
+                "indicador": "turistas-internacionales-2019-2025",
+                "paises": [
+                  "DOM",
+                  "PER"
+                ],
+                "etiqueta": "Turistas internacionales que llegan (millones)",
+                "unidad": "millones",
+                "valores": {
+                  "DOM": [
+                    [
+                      2019,
+                      6.446036
+                    ],
+                    [
+                      2025,
+                      8.860709
+                    ]
+                  ],
+                  "PER": [
+                    [
+                      2019,
+                      4.371787
+                    ],
+                    [
+                      2025,
+                      3.416464
+                    ]
+                  ]
+                },
+                "fuenteTexto": "Banco Central de la Rep. Dominicana (no residentes por vía aérea) y MINCETUR Perú",
+                "fuenteUrl": "https://cdn.bancentral.gov.do/documents/publicaciones-economicas/informe-del-flujo-turistico/documents/informe_turistico2025-12.pdf"
+              },
+              "operacion": "variacion",
+              "pais": "DOM",
+              "anio": 2019,
+              "anioB": 2025
+            }
+          },
+          {
+            "texto": "22 % menos",
+            "valor": -21.9,
+            "calculo": {
+              "datos": {
+                "fuente": "manual",
+                "indicador": "turistas-internacionales-2019-2025",
+                "paises": [
+                  "DOM",
+                  "PER"
+                ],
+                "etiqueta": "Turistas internacionales que llegan (millones)",
+                "unidad": "millones",
+                "valores": {
+                  "DOM": [
+                    [
+                      2019,
+                      6.446036
+                    ],
+                    [
+                      2025,
+                      8.860709
+                    ]
+                  ],
+                  "PER": [
+                    [
+                      2019,
+                      4.371787
+                    ],
+                    [
+                      2025,
+                      3.416464
+                    ]
+                  ]
+                },
+                "fuenteTexto": "Banco Central de la Rep. Dominicana (no residentes por vía aérea) y MINCETUR Perú",
+                "fuenteUrl": "https://cdn.bancentral.gov.do/documents/publicaciones-economicas/informe-del-flujo-turistico/documents/informe_turistico2025-12.pdf"
+              },
+              "operacion": "variacion",
+              "pais": "PER",
+              "anio": 2019,
+              "anioB": 2025
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "PERÚ −22 % VS 2019",
+          "dice": "menos."
+        },
+        "enfasis": {
+          "pais": "PER"
+        }
+      }
+    ],
+    "remate": "Perú pone la maravilla; Dominicana, los turistas. ¿Por qué crees que pasa?",
+    "fuentes": [
+      {
+        "texto": "Banco Central de la República Dominicana, informe del flujo turístico, diciembre 2025 (llegada de no residentes por vía aérea)",
+        "url": "https://cdn.bancentral.gov.do/documents/publicaciones-economicas/informe-del-flujo-turistico/documents/informe_turistico2025-12.pdf"
+      },
+      {
+        "texto": "Banco Central de la República Dominicana, informe del flujo turístico, diciembre 2019 (6.446.036 no residentes por vía aérea)",
+        "url": "https://cdn.bancentral.gov.do/documents/publicaciones-economicas/informe-del-flujo-turistico/documents/informe_turistico2019-12.pdf"
+      },
+      {
+        "texto": "MINCETUR, vía El Peruano: 4.157.469 visitantes internacionales en 2025 (3.416.464 turistas y 741.005 excursionistas)",
+        "url": "https://elperuano.pe/noticia/287183-ministra-mera-peru-recibio-4-157-469-visitantes-internacionales-al-cierre-de-2025"
+      },
+      {
+        "texto": "INEI, Compendio Estadístico, cap. 22 Turismo: 4.371.787 turistas internacionales en 2019 (datos MINCETUR)",
+        "url": "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1758/cap22/cap22.pdf"
+      },
+      {
+        "texto": "Banco Mundial, WDI: población total (SP.POP.TOTL), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=PE-DO"
+      }
+    ]
+  }
+}

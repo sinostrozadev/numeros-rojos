@@ -1,0 +1,42 @@
+{
+  "id": "tesis-ecuador-peru-luz",
+  "canal": "numeros-rojos",
+  "titulo": "Ecuador apostó al agua. Perú sumó gas. ¿Quién quedó sin luz?",
+  "ronda": 2,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-31",
+  "promedio": 4.38,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 5,
+    "verdad": 5,
+    "ritmo_visual": 4,
+    "giro_por_capitulo": 5,
+    "pedido_suscripcion": 3,
+    "cierre": 5,
+    "parecido_referente": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "Re-corridos por este revisor: verificar-cifras 'TODAS LAS CIFRAS CUADRAN' (exit 0, solo avisos de catálogo) y --revisar 'sin problemas' con 5 avisos de enumeración (c0e0, c0e6, c1e5, c3e1, c3e3; solo c1e5 es una enumeración real). B6: 1.576 palabras habladas; preparar-tesis simulado 9:24 a 10:11 (no lo repetí; la nube lo repite con voz real). B4: OWID/Ember CC BY 4.0, WDI, BCRP; hechos con prensa que cita a organismos; nada del FMI, OCDE, Numbeo ni BCCh. B5: sin consejo ni catastrofismo, nombres de gobiernos sin adjetivos; las dos lecturas propias van marcadas ('Este número me costó creerlo', 'Mi lectura'). B7 no aplica al largo. Frases sin número comprobadas contra la caché OWID: Perú generó más cada año 2000 a 2014 (19,9 a 45,7 TWh) y su hidro creció en TWh (16,2 a 22,2: 'las represas no se fueron'); ECU 2024 1.800,9 contra PER 1.732,7 kWh por persona; razón de emisiones 2023 291,8/195,4 = 1,49; 8,8 % de 365 días = 32 ('un mes entero'); 10 x 1,478 = 14,8 focos; acceso 2024: además en absoluto hay más peruanos sin luz (unos 1,2 millones contra unos 0,3). Hechos web (búsqueda; bcrp.gob.pe no resuelve desde la sesión): video nocturno de Inés Manzano, ministra encargada, el jueves 24-10-2024, cortes de 8 a 14 h desde el 25-10, caudales bajos en Mazar y Coca Codo (Primicias, Expreso, Extra); Camisea: Toledo abre las válvulas en Las Malvinas el 05-08-2004 (Institutional Investor, El Comercio; La República da el 4-08 como inicio operativo); Mazar a fines de 2010 con Correa y 'cero apagones' (El Universo 31-12-2010; el día exacto no lo dice la voz); Coca Codo 18-11-2016; cortes desde el 27-10-2023 y reducción tras importar de Colombia y Perú (Primicias); abril de 2024 hasta 8 h; tanda desde el 23-09-2024; Resolución 40410 de MinEnergía de Colombia el 30-09-2024 por embalses bajos; fin el 20-12-2024 tras 88 días (El Comercio, Primicias); 'peor sequía en 61 años' es el dato del Gobierno y de Copernicus; BCRP RI set. 2025 recuadro 3: margen 47,8 % con máxima demanda de 7.794 MW, definido como oferta disponible menos máxima demanda (la voz dice 'potencia disponible': correcto); ducto: deflagración en el KP 43 de Megantoni el domingo 01-03-2026, plantas a gas de Lima detenidas, COES descarta racionamiento, taxis excluidos del GNV y venta al 100 % desde las 10:00 del viernes 13-03-2026 (La República, Infobae, El Popular); Mazar en 2.115,9 m el 29-11-2026 por primera vez desde noviembre de 2024 y más de ocho metros recuperados al 08-12 por lluvias (Primicias, Lexis, Vistazo); Celec adjudica la línea de 500 kV el 17-11-2026, operación prevista en 2029 (Primicias; El Comercio advierte retrasos, la voz dice 'debería'); BCE: caída de 2 % en 2024 con apagones, inseguridad e inversión (Primicias, Bloomberg Línea). Causalidad del cap. 3 ('¿Por qué? Porque Perú nunca dejó el agua. Le sumó una segunda fuente'): queda sostenida, porque Perú también tuvo estiaje en el segundo semestre de 2024 y en octubre el gas dio el 49,5 % contra el 36,5 % del agua (COES, vía Gestión); conviene decirlo (RECOMENDADO 3). Título: justo con los dos países; la respuesta favorece a Perú, pero el video le cobra a Perú las emisiones, el ducto único y el acceso a la luz. Tiene 60 caracteres: dentro del tope del validador, sobre los 50 del molde §10b (no bloquea)."
+  },
+  "aprobado": true,
+  "cambios": [
+    "OBLIGATORIO (pedido de suscripción, capitulos[1].escenas[6], giro del cap. 2; aplicar antes de mover el guion a contenido/semana/, no cambia hechos ni cifras y no requiere otra ronda): la frase actual «Cada semana, esta serie pone a dos vecinos frente a frente con una decisión así y sus datos. Si quieres ver la próxima, suscríbete.» se puede pegar en cualquier video y parafrasea la del largo del TLC publicado hoy («En esta serie pongo frente a los datos a dos vecinos que tomaron decisiones opuestas [...] Si quieres ver el próximo par, suscríbete»), contra GUION §3c. Además la escena repite la idea: «el mismo que había querido dejar» y «Ecuador volvió al combustible que quería dejar». Texto nuevo de la escena: «Mira la línea del petróleo: era el plan B de Ecuador. En 2021, sus térmicas daban un 15 %. En 2024, casi un 25 %. Aun así, no alcanzó para tapar el hueco del agua. Ecuador volvió al combustible que quería dejar. Medir qué paga cada vecino por su apuesta es lo que hace esta serie: si quieres ver la próxima cuenta, suscríbete.» (mismas dos cifras declaradas; pedido de 21 palabras, sigue cerca del 45 % del texto; ajustar los `dice` de anotaciones y sellos que apunten a palabras quitadas).",
+    "RECOMENDADO (remate): «Ecuador puso casi toda su luz en el agua.» redondea hacia arriba: el máximo fue 79,6 % (2021) y en 2024 fue 70,4 %, con un 24,6 % de petróleo (GUION §2: nunca 'hacia arriba'). Propuesta, con el mismo espejo: «Ecuador puso la mayor parte de su luz en el agua. Perú la repartió entre el agua y el gas.»",
+    "RECOMENDADO (significado, capitulos[3].escenas[4]): «Mi lectura: se apagó el que dependía de una sola cosa.» → «Mi lectura: se apagó el que dependía sobre todo de una sola fuente.» Mismo motivo: en 2024 Ecuador ya quemaba petróleo para uno de cada cuatro kilovatios-hora.",
+    "RECOMENDADO (capitulos[2].escenas[0], planteamiento del cap. 3): tras «Le sumó una segunda fuente.» añadir «Y Perú también tuvo estiaje ese año: en octubre, el gas le dio más luz que sus represas.» Es el dato que convierte el '¿por qué?' en prueba (COES, octubre de 2024: gas 49,54 % contra hidro 36,47 %, vía Gestión, https://gestion.pe/noticias/sequia-en-peru/); sin cifra hablada, pero anotar la fuente en el informe de verificación.",
+    "RECOMENDADO (capitulos[2].escenas[5], giro del cap. 3): «Más de un tercio de la luz peruana sale de ese gas: un 36 % en 2025.» → «Más de un tercio de la luz peruana sale del gas: un 36 % en 2025.» El 36,1 % es todo el gas; Camisea es cerca del 96 % (Aguaytía y Talara van por fuera), así que 'ese gas' deja el margen sobre un tercio demasiado justo.",
+    "RECOMENDADO (capitulos[3].escenas[7], reenganche final): «Falta una cifra, y va en contra de todo lo que acabas de ver.» roza la muletilla vetada 'falta la pieza de…' (§6) y exagera ('todo'). Propuesta: «Hay una cifra que desordena esta historia. Tiene que ver con cuánta luz produce cada uno.»",
+    "RECOMENDADO (capitulos[3].escenas[5] y [6]): dos escenas seguidas empiezan con «Y» (§6), y «mira» suena siete veces en el video. Cambiar c3e6 «Y ahora mira al sur. En noviembre de 2026, Ecuador adjudicó…» por «Al sur está la otra salida. En noviembre de 2026, Ecuador adjudicó…».",
+    "RECOMENDADO (frases de más de 18 palabras, §6): c0e0 «En agosto de 2004, el gas de Camisea…» (23), c0e3 «A fines de 2010…» (20), c0e4 «Seis años después…» (21), c1e3 «Según los datos de Ember…» (24), c2e2 «El Banco Central de Reserva del Perú calcula…» (26), c2e3 «En 2023, con el gas dando un 45 %…» (25), c3e2 «Sobre 2024, el Banco Central del Ecuador…» (24), c3e6 «En noviembre de 2026…» (23). Partir en dos donde haya coma natural, p. ej. c2e2: «El Banco Central de Reserva del Perú hizo la cuenta para 2024. La potencia disponible superaba en casi la mitad a la demanda más alta del año.»",
+    "RECOMENDADO (visual, capitulos[1].escenas[5]): la cronología de 2024 (abril, septiembre, 30-09 Colombia, fines de octubre, 20-12) es la única enumeración real sin `iconos`; usar iconos de línea de tiempo con `marca` en «Colombia suspende». Pies de foto sin año (Lima, Quito, Coca Codo): agregar el año de la toma (§11).",
+    "RECOMENDADO (informe de verificación): sumar la definición del BCRP (oferta disponible menos máxima demanda, 7.794 MW), la restitución del GNV al 100 % el 13-03-2026 a las 10:00 (La República, https://larepublica.pe/economia/2026/03/13/gnv-abastece-vehiculos-en-lima-y-callao-filas-crecen-en-estaciones-796016), la fecha de adjudicación de Celec (17-11-2026) y el dato del COES de octubre de 2024."
+  ]
+}

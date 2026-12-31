@@ -1,0 +1,2067 @@
+{
+  "plantilla": "tesis",
+  "id": "tesis-ecuador-peru-luz",
+  "titulo": "Ecuador apostó al agua. Perú sumó gas. ¿Quién quedó sin luz?",
+  "descripcion": "¿Se equivocó Ecuador al apostar casi todo al agua, mientras Perú le sumaba gas a sus represas?\n\nDe la noche del 24 de octubre de 2024 en Quito, cuando los cortes llegaron a 14 horas al día, al ducto que lleva el gas de Camisea a Lima. Ecuador pasó de menos de la mitad de su electricidad con agua en 2014 a casi ocho de cada diez en 2021; Perú pasó de un 4 % de gas en 2000 a un 46 % en 2014.\nLa sequía de 2024 dejó a Mazar bajo su nivel crítico y Ecuador generó casi un 9 % menos electricidad. Pero el gas también tiene su punto débil: el 1 de marzo de 2026, la rotura del ducto de Camisea paró casi todas las centrales a gas de Lima.\nY un dato que incomoda a los dos: Ecuador genera más electricidad por persona que Perú, y más peruanos siguen sin luz en casa.\nAntes, la otra cara del gas: \"Bolivia nacionalizó el gas y Perú no. ¿Quién ganó?\" https://youtu.be/3zvq8JBgSpM\n\nFuentes:\n- Our World in Data, energy data, con datos de Ember y Energy Institute (CC BY 4.0): share-electricity-hydro, share-electricity-gas, share-electricity-oil, electricity-generation, per-capita-electricity-generation, carbon-intensity-electricity https://ourworldindata.org/energy\n- Banco Mundial, WDI (CC BY 4.0): NY.GDP.MKTP.KD.ZG, EG.ELC.ACCS.ZS https://data.worldbank.org\n- Banco Central de Reserva del Perú, Reporte de Inflación de setiembre de 2025, recuadro 3 (margen de reserva).\n- Municipio de Quito (cortes de hasta 14 horas) y Ministerio de Energía y Minas de Ecuador.\n- Copernicus, Unión Europea: imagen Sentinel-2 del embalse de Mazar, 22-10-2024.\n- MINEM y PCM del Perú: emergencia del gas natural, marzo de 2026.\n- Prensa: El Comercio (Ecuador y Perú), El Universo, Vistazo, Primicias, Infobae.\nLas emisiones se miden en gramos de CO2 equivalente por kilovatio-hora generado.\n\nVoz sintetizada. Guion, gráficos y montaje propios a partir de datos abiertos; fotos de Wikimedia Commons con su crédito abajo.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#ecuador",
+    "#peru",
+    "#electricidad",
+    "#economia",
+    "#datos"
+  ],
+  "props": {
+    "id": "tesis-ecuador-peru-luz",
+    "cabecera": "ECUADOR Y PERÚ · AGUA, GAS Y LUZ, 2000–2025",
+    "gancho": {
+      "texto": "Quito, jueves 24 de octubre de 2024, de noche. La ministra encargada de Energía, Inés Manzano, publica un video: los cortes de luz llegarán a catorce horas al día. El embalse de Mazar está en su nivel más bajo. En Lima, esa misma noche, la luz no se raciona. ¿Mala suerte, o mala apuesta?",
+      "rotulo": "QUITO, OCTUBRE DE 2024",
+      "visuales": [
+        {
+          "tipo": "mapa",
+          "destacar": [
+            "ECU",
+            "PER"
+          ],
+          "zoom": 3.4,
+          "centro": [
+            -77.5,
+            -6.5
+          ],
+          "etiquetas": [
+            {
+              "texto": "Quito",
+              "en": [
+                -78.47,
+                -0.18
+              ]
+            },
+            {
+              "texto": "Mazar",
+              "en": [
+                -78.65,
+                -2.58
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "iconos",
+          "titulo": "Ecuador, octubre de 2024",
+          "items": [
+            {
+              "icono": "🎥",
+              "texto": "Un video de noche",
+              "dice": "video:"
+            },
+            {
+              "icono": "⏱️",
+              "texto": "Hasta 14 horas sin luz",
+              "marca": "no",
+              "dice": "catorce"
+            },
+            {
+              "icono": "💧",
+              "texto": "Mazar, en su mínimo",
+              "marca": "no",
+              "dice": "Mazar"
+            }
+          ],
+          "dice": "video:"
+        },
+        {
+          "tipo": "mapa",
+          "destacar": [
+            "PER",
+            "ECU"
+          ],
+          "zoom": 3.4,
+          "centro": [
+            -76.5,
+            -8
+          ],
+          "etiquetas": [
+            {
+              "texto": "Lima",
+              "en": [
+                -77.03,
+                -12.05
+              ]
+            }
+          ],
+          "dice": "Lima,"
+        }
+      ],
+      "cifras": [
+        {
+          "texto": "catorce horas",
+          "valor": 14,
+          "calculo": {
+            "datos": {
+              "fuente": "manual",
+              "indicador": "cortes-horas-max-ecuador-2024",
+              "paises": [
+                "ECU"
+              ],
+              "desde": 2024,
+              "hasta": 2024,
+              "etiqueta": "Horas máximas de corte de luz al día, 2024",
+              "unidad": "horas",
+              "valores": {
+                "ECU": [
+                  [
+                    2024,
+                    14
+                  ]
+                ]
+              },
+              "fuenteTexto": "Municipio de Quito, Quito Informa, 12-11-2024 (cortes de hasta 14 horas)",
+              "fuenteUrl": "https://www.quitoinforma.gob.ec/2024/11/12/el-municipio-de-quito-actualiza-medidas-para-asegurar-servicios-clave-ante-cortes-de-luz/"
+            },
+            "operacion": "valor",
+            "pais": "ECU",
+            "anio": 2024
+          }
+        }
+      ]
+    },
+    "promesa": "Ecuador pasó una década construyendo represas. Perú le sumó gas a su red. Una apuesta falló primero; la otra tiene su propio punto débil. Y un número final desordena la respuesta fácil.",
+    "indice": [
+      "Dos apuestas",
+      "El año sin lluvia",
+      "El punto débil del gas",
+      "Quién pagó más"
+    ],
+    "estructura": "comparacion",
+    "capitulos": [
+      {
+        "titulo": "Camisea y Coca Codo: dos apuestas",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "texto": "En agosto de 2004, el gas de Camisea, en el Cusco, empieza a llegar a Lima por un ducto que cruza los Andes. El 5 de agosto, en el campamento de Las Malvinas, el presidente Alejandro Toledo inaugura el proyecto.",
+            "visual": {
+              "tipo": "mapa",
+              "destacar": [
+                "PER"
+              ],
+              "zoom": 4.6,
+              "centro": [
+                -75,
+                -12
+              ],
+              "etiquetas": [
+                {
+                  "texto": "Camisea (Las Malvinas)",
+                  "en": [
+                    -72.94,
+                    -11.85
+                  ]
+                },
+                {
+                  "texto": "Lima",
+                  "en": [
+                    -77.03,
+                    -12.05
+                  ]
+                }
+              ],
+              "dice": "gas"
+            },
+            "disposicion": "completo",
+            "rotulo": {
+              "texto": "CAMISEA, 2004",
+              "dice": "Camisea,"
+            }
+          },
+          {
+            "tipo": "dato",
+            "fuenteEnVoz": true,
+            "texto": "Mira lo que pasó después, con datos de Our World in Data. En 2000, el gas daba apenas un 4 % de la electricidad de Perú. En 2014 ya daba un 46 %, casi la mitad. Las represas no se fueron: el gas se sumó encima, para una demanda que crecía cada año.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Perú suma el gas",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "share-electricity-gas",
+                "paises": [
+                  "PER"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "Electricidad generada con gas (% del total)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "PER"
+              },
+              "anotaciones": [
+                {
+                  "anio": 2004,
+                  "texto": "2004: llega Camisea"
+                },
+                {
+                  "anio": 2014,
+                  "texto": "2014: 46 %",
+                  "dice": "2014"
+                }
+              ],
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "Mira"
+            },
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Miraflores Lima skyline",
+              "alternativas": [
+                "Lima Peru skyline",
+                "Lima Peru panorama"
+              ],
+              "pie": "Lima, Perú",
+              "archivo": "File:Miraflores foggy Skyline (Lima Peru).jpg"
+            },
+            "disposicion": "dividido",
+            "cifras": [
+              {
+                "texto": "un 4 %",
+                "valor": 4,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-gas",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con gas (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2000
+                }
+              },
+              {
+                "texto": "un 46 %",
+                "valor": 45.7,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-gas",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con gas (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2014
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "dato",
+            "texto": "¿Por qué tanto gas? Porque Perú pedía cada vez más luz. Entre 2000 y 2014, la electricidad que generaba más que se duplicó. Hacía falta otra fuente grande, y el gas ya estaba ahí, bajo la selva del Cusco.",
+            "grafico": {
+              "tipo": "area",
+              "titulo": "La electricidad que generó Perú",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "electricity-generation",
+                "paises": [
+                  "PER"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "Electricidad generada (TWh por año)",
+                "unidad": "TWh"
+              },
+              "destacar": {
+                "pais": "PER"
+              },
+              "anotaciones": [
+                {
+                  "anio": 2014,
+                  "texto": "2014: más del doble que en 2000",
+                  "dice": "2014,"
+                }
+              ],
+              "formato": {
+                "sufijo": " TWh",
+                "decimales": 0
+              },
+              "dice": "gas?"
+            },
+            "cifras": [
+              {
+                "texto": "más que se duplicó",
+                "valor": 129.6,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "electricity-generation",
+                    "paises": [
+                      "PER"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada (TWh por año)",
+                    "unidad": "TWh"
+                  },
+                  "operacion": "variacion",
+                  "pais": "PER",
+                  "anio": 2000,
+                  "anioB": 2014
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "relato",
+            "texto": "Ecuador eligió el agua que baja de los Andes. A fines de 2010, después de los apagones de 2009, Rafael Correa inaugura la represa de Mazar, en el sur. Su embalse es la reserva de agua de las centrales del río Paute. El gobierno promete cero apagones.",
+            "visual": {
+              "tipo": "mapa",
+              "destacar": [
+                "ECU",
+                "PER"
+              ],
+              "viaje": {
+                "desde": "PER",
+                "hasta": "ECU",
+                "dice": "Ecuador"
+              },
+              "etiquetas": [
+                {
+                  "texto": "Mazar",
+                  "en": [
+                    -78.65,
+                    -2.58
+                  ]
+                }
+              ]
+            },
+            "disposicion": "completo",
+            "rotulo": {
+              "texto": "MAZAR, 2010",
+              "dice": "Mazar,"
+            }
+          },
+          {
+            "tipo": "relato",
+            "texto": "Seis años después, el 18 de noviembre de 2016, Correa y Xi Jinping inauguran Coca Codo Sinclair, sobre el río Coca. Es la central más grande del país.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "18 de noviembre de 2016",
+              "items": [
+                {
+                  "icono": "🏗️",
+                  "texto": "Coca Codo Sinclair",
+                  "dice": "Coca"
+                },
+                {
+                  "icono": "🤝",
+                  "texto": "Correa y Xi Jinping",
+                  "dice": "Xi"
+                },
+                {
+                  "icono": "⚡",
+                  "texto": "La central más grande",
+                  "marca": "si",
+                  "dice": "grande"
+                }
+              ]
+            },
+            "disposicion": "completo"
+          },
+          {
+            "tipo": "dato",
+            "texto": "Con Coca Codo y otras centrales, la mezcla ecuatoriana cambió en pocos años. En 2014, el agua daba menos de la mitad de su electricidad. En 2021, casi ocho de cada diez kilovatios-hora. La línea de Perú hizo el camino contrario: de un 81 % en 2003 a un 47 % en 2016.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Ecuador se vuelve hidroeléctrico",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "share-electricity-hydro",
+                "paises": [
+                  "ECU",
+                  "PER"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "Electricidad generada con agua (% del total)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "ECU"
+              },
+              "anotaciones": [
+                {
+                  "anio": 2016,
+                  "texto": "2016: Coca Codo Sinclair"
+                },
+                {
+                  "anio": 2021,
+                  "texto": "2021: casi 80 %",
+                  "dice": "2021,"
+                }
+              ],
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "mezcla"
+            },
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Coca Codo Sinclair",
+              "alternativas": [
+                "Coca Codo Sinclair hydroelectric",
+                "Coca River Ecuador"
+              ],
+              "pie": "Coca Codo Sinclair, Napo (Ecuador)"
+            },
+            "disposicion": "dividido",
+            "cifras": [
+              {
+                "texto": "menos de la mitad",
+                "valor": 46.9,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-hydro",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con agua (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2014
+                }
+              },
+              {
+                "texto": "casi ocho de cada diez",
+                "valor": 79.6,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-hydro",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con agua (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2021
+                }
+              },
+              {
+                "texto": "de un 81 %",
+                "valor": 80.8,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-hydro",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con agua (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2003
+                }
+              },
+              {
+                "texto": "a un 47 %",
+                "valor": 46.8,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-hydro",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con agua (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2016
+                }
+              }
+            ],
+            "sellos": [
+              {
+                "texto": "8 DE 10",
+                "pais": "ECU",
+                "animo": "feliz",
+                "dice": "ocho"
+              }
+            ]
+          },
+          {
+            "tipo": "giro",
+            "texto": "Pero mira las emisiones, y la apuesta del agua se ve mejor. Entre 2014 y 2021, el petróleo de sus térmicas bajó de un 40 % a un 15 %. En 2021, cada kilovatio-hora ecuatoriano soltaba unos ciento cincuenta gramos de gases que calientan el planeta. El peruano, con su gas, unos doscientos cincuenta. Agua casi limpia. Con una condición: que llueva.",
+            "grafico": {
+              "tipo": "comparacion",
+              "titulo": "2021: cuánto contamina cada kilovatio-hora",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "carbon-intensity-electricity",
+                "paises": [
+                  "ECU",
+                  "PER"
+                ],
+                "desde": 2021,
+                "hasta": 2021,
+                "etiqueta": "Emisiones por kWh generado (gramos de CO2 equivalente)",
+                "unidad": "g"
+              },
+              "destacar": {
+                "pais": "ECU"
+              },
+              "formato": {
+                "sufijo": " g",
+                "decimales": 0
+              },
+              "dice": "emisiones,"
+            },
+            "cifras": [
+              {
+                "texto": "de un 40 %",
+                "valor": 40.4,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-oil",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con petróleo (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2014
+                }
+              },
+              {
+                "texto": "a un 15 %",
+                "valor": 15.3,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-oil",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con petróleo (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2021
+                }
+              },
+              {
+                "texto": "unos ciento cincuenta gramos",
+                "valor": 150,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "carbon-intensity-electricity",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Emisiones por kWh generado (gramos de CO2 equivalente)",
+                    "unidad": "g"
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2021
+                }
+              },
+              {
+                "texto": "unos doscientos cincuenta",
+                "valor": 250,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "carbon-intensity-electricity",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Emisiones por kWh generado (gramos de CO2 equivalente)",
+                    "unidad": "g"
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2021
+                }
+              }
+            ],
+            "mascota": {
+              "pose": "piensa",
+              "bocadillo": "¿Y si no llueve?",
+              "dice": "llueva."
+            }
+          }
+        ]
+      },
+      {
+        "titulo": "2024: el año en que a Ecuador le faltó el agua",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "texto": "Piensa en una panadería de Guayaquil en noviembre de 2024. El horno es eléctrico y el corte dura medio día. O se hornea de madrugada, o no hay pan. Ahora multiplica eso por todo un país, durante semanas. Hasta los colegios movieron sus horarios.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "Una panadería sin luz",
+              "items": [
+                {
+                  "icono": "🍞",
+                  "texto": "Horno eléctrico",
+                  "dice": "horno"
+                },
+                {
+                  "icono": "⏱️",
+                  "texto": "Medio día sin luz",
+                  "marca": "no",
+                  "dice": "medio"
+                },
+                {
+                  "icono": "🌙",
+                  "texto": "Hornear de madrugada",
+                  "dice": "madrugada,"
+                },
+                {
+                  "icono": "🇪🇨",
+                  "texto": "Todo un país",
+                  "marca": "no",
+                  "dice": "país,"
+                }
+              ]
+            },
+            "disposicion": "completo"
+          },
+          {
+            "tipo": "relato",
+            "texto": "No era la primera alerta. El 27 de octubre de 2023 ya habían empezado cortes diarios por otra sequía. Esa vez, Ecuador compró más electricidad a Colombia y a Perú, y los cortes se acortaron.",
+            "visual": {
+              "tipo": "mapa",
+              "destacar": [
+                "ECU",
+                "COL",
+                "PER"
+              ],
+              "flechas": [
+                {
+                  "desde": "COL",
+                  "hasta": "ECU",
+                  "texto": "2023: compra"
+                },
+                {
+                  "desde": "PER",
+                  "hasta": "ECU",
+                  "texto": "2023: compra"
+                }
+              ]
+            },
+            "disposicion": "completo",
+            "rotulo": {
+              "texto": "OCTUBRE DE 2023",
+              "dice": "octubre"
+            }
+          },
+          {
+            "tipo": "dato",
+            "texto": "Y la demanda apretaba. Entre 2019 y 2023, la electricidad que generaba Ecuador subió un 10 %. El Cenace, el operador de la red, había advertido del riesgo meses antes. Las soluciones no se concretaron a tiempo.",
+            "grafico": {
+              "tipo": "area",
+              "titulo": "La electricidad que generó Ecuador",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "electricity-generation",
+                "paises": [
+                  "ECU"
+                ],
+                "desde": 2010,
+                "hasta": 2025,
+                "etiqueta": "Electricidad generada (TWh por año)",
+                "unidad": "TWh"
+              },
+              "destacar": {
+                "pais": "ECU"
+              },
+              "anotaciones": [
+                {
+                  "anio": 2019,
+                  "texto": "2019",
+                  "dice": "2019"
+                },
+                {
+                  "anio": 2023,
+                  "texto": "2023: un 10 % más",
+                  "dice": "10"
+                }
+              ],
+              "formato": {
+                "sufijo": " TWh",
+                "decimales": 0
+              },
+              "dice": "demanda"
+            },
+            "cifras": [
+              {
+                "texto": "un 10 %",
+                "valor": 10.4,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "electricity-generation",
+                    "paises": [
+                      "ECU"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada (TWh por año)",
+                    "unidad": "TWh"
+                  },
+                  "operacion": "variacion",
+                  "pais": "ECU",
+                  "anio": 2019,
+                  "anioB": 2023
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "dato",
+            "fuenteEnVoz": true,
+            "texto": "¿Cuánta luz faltó? Según los datos de Ember que publica Our World in Data, en 2024 Ecuador generó casi un 9 % menos electricidad que en 2023. Es como apagar todas sus centrales durante un mes entero. El embalse de Mazar cayó bajo su nivel crítico: la sequía fue la peor en más de sesenta años.",
+            "grafico": {
+              "tipo": "area",
+              "titulo": "La electricidad que generó Ecuador",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "electricity-generation",
+                "paises": [
+                  "ECU"
+                ],
+                "desde": 2010,
+                "hasta": 2025,
+                "etiqueta": "Electricidad generada (TWh por año)",
+                "unidad": "TWh"
+              },
+              "destacar": {
+                "pais": "ECU"
+              },
+              "anotaciones": [
+                {
+                  "anio": 2024,
+                  "texto": "2024: casi 9 % menos",
+                  "dice": "2024"
+                }
+              ],
+              "formato": {
+                "sufijo": " TWh",
+                "decimales": 0
+              },
+              "dice": "luz"
+            },
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Mazar reservoir drought Ecuador 2024",
+              "alternativas": [
+                "Mazar Dam Ecuador",
+                "Paute River Ecuador"
+              ],
+              "pie": "Embalse de Mazar visto por Copernicus Sentinel-2, octubre de 2024",
+              "archivo": "File:Severe drought in Ecuador (Copernicus 2024-10-25).png"
+            },
+            "disposicion": "dividido",
+            "cifras": [
+              {
+                "texto": "casi un 9 % menos",
+                "valor": -8.8,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "electricity-generation",
+                    "paises": [
+                      "ECU"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada (TWh por año)",
+                    "unidad": "TWh"
+                  },
+                  "operacion": "variacion",
+                  "pais": "ECU",
+                  "anio": 2023,
+                  "anioB": 2024
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "relato",
+            "texto": "La ministra encargada habló de caudales bajos en Mazar y también en Coca Codo Sinclair. La sequía no eligió represa: alcanzó a la vieja y a la nueva.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "Octubre de 2024: poca agua",
+              "items": [
+                {
+                  "icono": "💧",
+                  "texto": "Mazar, con poca agua",
+                  "marca": "no",
+                  "dice": "Mazar"
+                },
+                {
+                  "icono": "💧",
+                  "texto": "Coca Codo, con poca agua",
+                  "marca": "no",
+                  "dice": "Coca"
+                },
+                {
+                  "icono": "☀️",
+                  "texto": "La misma sequía",
+                  "marca": "no",
+                  "dice": "sequía"
+                }
+              ]
+            },
+            "disposicion": "completo"
+          },
+          {
+            "tipo": "relato",
+            "texto": "En abril ya hubo cortes de hasta ocho horas. La tanda larga empezó en septiembre. El 30 de ese mes, Colombia, que le vendía electricidad, suspendió las ventas: sus embalses también estaban bajos. A fines de octubre los cortes llegaron a su máximo. Terminaron el 20 de diciembre.",
+            "visual": {
+              "tipo": "mapa",
+              "destacar": [
+                "ECU",
+                "COL"
+              ],
+              "flechas": [
+                {
+                  "desde": "COL",
+                  "hasta": "ECU",
+                  "texto": "ventas suspendidas"
+                }
+              ]
+            },
+            "disposicion": "completo",
+            "rotulo": {
+              "texto": "SIN AYUDA DEL NORTE",
+              "dice": "suspendió"
+            }
+          },
+          {
+            "tipo": "giro",
+            "texto": "Mira la línea del petróleo: era el plan B de Ecuador. En 2021, sus térmicas daban un 15 % de la electricidad. En 2024, casi un 25 %. Aun así, no alcanzó para tapar el hueco del agua. Ecuador volvió al combustible que quería dejar. Medir qué paga cada vecino por su apuesta es lo que hace esta serie: si quieres ver la próxima cuenta, suscríbete.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "El plan B: volver al petróleo",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "share-electricity-oil",
+                "paises": [
+                  "ECU",
+                  "PER"
+                ],
+                "desde": 2010,
+                "hasta": 2025,
+                "etiqueta": "Electricidad generada con petróleo (% del total)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "ECU"
+              },
+              "anotaciones": [
+                {
+                  "anio": 2021,
+                  "texto": "2021: 15 %",
+                  "dice": "2021,"
+                },
+                {
+                  "anio": 2024,
+                  "texto": "2024: casi 25 %",
+                  "dice": "2024,"
+                }
+              ],
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "línea"
+            },
+            "cifras": [
+              {
+                "texto": "un 15 %",
+                "valor": 15.3,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-oil",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con petróleo (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2021
+                }
+              },
+              {
+                "texto": "casi un 25 %",
+                "valor": 24.6,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-oil",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con petróleo (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2024
+                }
+              }
+            ],
+            "sellos": [
+              {
+                "texto": "≈25 %",
+                "pais": "ECU",
+                "animo": "triste",
+                "dice": "25"
+              }
+            ],
+            "mascota": {
+              "pose": "tapa-ojos",
+              "bocadillo": "¿Otra vez petróleo?",
+              "dice": "dejar."
+            },
+            "rotulo": {
+              "texto": "NO ALCANZÓ",
+              "dice": "alcanzó"
+            }
+          },
+          {
+            "tipo": "reenganche",
+            "texto": "Perú no pasó por eso en 2024. Pero su seguro contra la sequía viaja por un solo camino. Y en 2026, ese camino se rompió."
+          }
+        ]
+      },
+      {
+        "titulo": "Perú: el gas que viaja por un solo ducto",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "texto": "Volvamos a Lima en 2024. Mientras Quito tenía horarios de cortes, la red peruana seguía andando. ¿Por qué? Porque Perú nunca dejó el agua. Le sumó una segunda fuente.",
+            "visual": {
+              "tipo": "mapa",
+              "destacar": [
+                "PER",
+                "ECU"
+              ],
+              "viaje": {
+                "desde": "ECU",
+                "hasta": "PER",
+                "dice": "Lima"
+              },
+              "etiquetas": [
+                {
+                  "texto": "Lima",
+                  "en": [
+                    -77.03,
+                    -12.05
+                  ]
+                }
+              ]
+            },
+            "disposicion": "completo"
+          },
+          {
+            "tipo": "dato",
+            "fuenteEnVoz": true,
+            "texto": "Mira el gas en 2024, según Our World in Data: daba un 39 % de la electricidad peruana. En Ecuador, ni un 3 %. Y el agua seguía dando más de la mitad en Perú: un 54 %. Perú se apoyaba en dos fuentes grandes. Ecuador, sobre todo en una.",
+            "grafico": {
+              "tipo": "barras",
+              "titulo": "2024: cuánta luz sale del gas",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "share-electricity-gas",
+                "paises": [
+                  "PER",
+                  "COL",
+                  "ECU"
+                ],
+                "desde": 2024,
+                "hasta": 2024,
+                "etiqueta": "Electricidad generada con gas (% del total)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "PER"
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "gas"
+            },
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Lima Peru night skyline",
+              "alternativas": [
+                "Lima night",
+                "Miraflores Lima night"
+              ],
+              "pie": "Lima de noche"
+            },
+            "disposicion": "dividido",
+            "cifras": [
+              {
+                "texto": "un 39 %",
+                "valor": 39.2,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-gas",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con gas (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2024
+                }
+              },
+              {
+                "texto": "ni un 3 %",
+                "valor": 2.9,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-gas",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con gas (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2024
+                }
+              },
+              {
+                "texto": "un 54 %",
+                "valor": 54.0,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-hydro",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con agua (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2024
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "DOS FUENTES GRANDES",
+              "dice": "dos"
+            }
+          },
+          {
+            "tipo": "dato",
+            "texto": "Y le sobraba margen. El Banco Central de Reserva del Perú calcula que en 2024 la potencia disponible superaba en casi la mitad a la demanda más alta del año. Piensa en una casa que, en su noche más exigente, usa diez focos y tiene casi quince. Con ese colchón, una sequía encarece la luz, pero difícilmente la corta.",
+            "grafico": {
+              "tipo": "contador",
+              "titulo": "Perú, 2024: margen de reserva eléctrico",
+              "datos": {
+                "fuente": "manual",
+                "indicador": "margen-reserva-electrico-peru",
+                "paises": [
+                  "PER"
+                ],
+                "desde": 2024,
+                "hasta": 2024,
+                "etiqueta": "Margen de reserva del sistema eléctrico (%)",
+                "unidad": "%",
+                "valores": {
+                  "PER": [
+                    [
+                      2024,
+                      47.8
+                    ]
+                  ]
+                },
+                "fuenteTexto": "BCRP, Reporte de Inflación, setiembre de 2025, recuadro 3",
+                "fuenteUrl": "https://www.bcrp.gob.pe/docs/Publicaciones/Reporte-Inflacion/2025/setiembre/reporte-de-inflacion-setiembre-2025-recuadro-3.pdf"
+              },
+              "destacar": {
+                "pais": "PER"
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 1
+              },
+              "dice": "margen."
+            },
+            "cifras": [
+              {
+                "texto": "casi la mitad",
+                "valor": 47.8,
+                "calculo": {
+                  "datos": {
+                    "fuente": "manual",
+                    "indicador": "margen-reserva-electrico-peru",
+                    "paises": [
+                      "PER"
+                    ],
+                    "desde": 2024,
+                    "hasta": 2024,
+                    "etiqueta": "Margen de reserva del sistema eléctrico (%)",
+                    "unidad": "%",
+                    "valores": {
+                      "PER": [
+                        [
+                          2024,
+                          47.8
+                        ]
+                      ]
+                    },
+                    "fuenteTexto": "BCRP, Reporte de Inflación, setiembre de 2025, recuadro 3",
+                    "fuenteUrl": "https://www.bcrp.gob.pe/docs/Publicaciones/Reporte-Inflacion/2025/setiembre/reporte-de-inflacion-setiembre-2025-recuadro-3.pdf"
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2024
+                }
+              }
+            ],
+            "rotulo": {
+              "texto": "10 FOCOS, CASI 15",
+              "dice": "focos"
+            },
+            "sellos": [
+              {
+                "texto": "+48 %",
+                "pais": "PER",
+                "animo": "feliz",
+                "dice": "colchón,"
+              }
+            ]
+          },
+          {
+            "tipo": "dato",
+            "texto": "Ese seguro se paga en humo. En 2023, con el gas dando un 45 % de su electricidad, cada kilovatio-hora peruano soltaba casi la mitad más de gases que uno ecuatoriano. Es la cuenta que la apuesta del gas no suele mostrar.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Gramos de CO2 por kilovatio-hora",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "carbon-intensity-electricity",
+                "paises": [
+                  "ECU",
+                  "PER"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "Emisiones por kWh generado (gramos de CO2 equivalente)",
+                "unidad": "g"
+              },
+              "destacar": {
+                "pais": "PER"
+              },
+              "anotaciones": [
+                {
+                  "anio": 2023,
+                  "texto": "2023: Perú, casi 300 g",
+                  "dice": "2023,"
+                }
+              ],
+              "formato": {
+                "sufijo": " g",
+                "decimales": 0
+              },
+              "dice": "humo."
+            },
+            "cifras": [
+              {
+                "texto": "un 45 %",
+                "valor": 45.1,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-gas",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con gas (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2023
+                }
+              },
+              {
+                "texto": "casi la mitad más",
+                "valor": 1.49,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "carbon-intensity-electricity",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Emisiones por kWh generado (gramos de CO2 equivalente)",
+                    "unidad": "g"
+                  },
+                  "operacion": "razon",
+                  "pais": "PER",
+                  "paisB": "ECU",
+                  "anio": 2023
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "relato",
+            "texto": "Pero ese seguro tiene un punto débil: el gas peruano sale casi entero de Camisea y viaja por un mismo sistema de ductos. El 1 de marzo de 2026, una deflagración en Megantoni, en el Cusco, obligó a cortar el transporte.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "1 de marzo de 2026",
+              "items": [
+                {
+                  "icono": "🛢️",
+                  "texto": "Casi todo, de Camisea",
+                  "marca": "no",
+                  "dice": "Camisea"
+                },
+                {
+                  "icono": "🔗",
+                  "texto": "Un mismo sistema de ductos",
+                  "marca": "no",
+                  "dice": "ductos."
+                },
+                {
+                  "icono": "🔥",
+                  "texto": "Deflagración en Megantoni",
+                  "marca": "no",
+                  "dice": "deflagración"
+                },
+                {
+                  "icono": "⛔",
+                  "texto": "Transporte cortado",
+                  "marca": "no",
+                  "dice": "transporte."
+                }
+              ]
+            },
+            "disposicion": "completo",
+            "rotulo": {
+              "texto": "EL PUNTO DÉBIL",
+              "dice": "débil:"
+            }
+          },
+          {
+            "tipo": "giro",
+            "fuenteEnVoz": true,
+            "texto": "Más de un tercio de la luz peruana sale del gas: un 36 % en 2025. Ese domingo, casi todas las centrales a gas de Lima se detuvieron. Entraron unidades de reserva que queman diésel, y el precio de la electricidad se disparó. El COES, que opera la red, descartó apagones. Pero piensa en un taxista de Lima con su auto a gas: durante casi dos semanas no pudo cargar. El gas vehicular volvió por completo el 13 de marzo.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Lo que pesa el gas en Perú",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "share-electricity-gas",
+                "paises": [
+                  "PER"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "Electricidad generada con gas (% del total)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "PER"
+              },
+              "anotaciones": [
+                {
+                  "anio": 2025,
+                  "texto": "2025: 36 %",
+                  "dice": "2025."
+                }
+              ],
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "tercio"
+            },
+            "cifras": [
+              {
+                "texto": "un 36 %",
+                "valor": 36.1,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-gas",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con gas (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2025
+                }
+              }
+            ],
+            "sellos": [
+              {
+                "texto": "1 DE 3",
+                "pais": "PER",
+                "animo": "triste",
+                "dice": "tercio"
+              }
+            ],
+            "mascota": {
+              "pose": "sorpresa",
+              "bocadillo": "¡Lima sin gas!",
+              "dice": "detuvieron."
+            },
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "Lima, marzo de 2026",
+              "items": [
+                {
+                  "icono": "🏭",
+                  "texto": "Centrales a gas, paradas",
+                  "marca": "no",
+                  "dice": "detuvieron."
+                },
+                {
+                  "icono": "🛢️",
+                  "texto": "Reserva a diésel",
+                  "dice": "diésel,"
+                },
+                {
+                  "icono": "💲",
+                  "texto": "Precio por las nubes",
+                  "marca": "no",
+                  "dice": "disparó."
+                },
+                {
+                  "icono": "💡",
+                  "texto": "COES: sin apagones",
+                  "marca": "si",
+                  "dice": "apagones."
+                },
+                {
+                  "icono": "🚕",
+                  "texto": "Taxis a gas sin cargar",
+                  "marca": "no",
+                  "dice": "cargar."
+                }
+              ]
+            },
+            "disposicion": "dividido",
+            "rotulo": {
+              "texto": "SIN APAGONES, SIN GNV",
+              "dice": "cargar."
+            }
+          },
+          {
+            "tipo": "reenganche",
+            "texto": "Dos países, dos sustos. Uno tuvo cortes de luz durante meses. El otro, el gas restringido casi dos semanas. ¿Cuánto le costó a cada uno?"
+          }
+        ]
+      },
+      {
+        "titulo": "Quién pagó más: Ecuador o Perú",
+        "escenas": [
+          {
+            "tipo": "planteamiento",
+            "texto": "Un apagón no se queda en la sala de la casa. Se mete en la fábrica, en la tienda y en la caja del Estado. Toca mirar cuánto creció cada economía el año de los cortes.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "A quién le llega un apagón",
+              "items": [
+                {
+                  "icono": "🏭",
+                  "texto": "La fábrica",
+                  "dice": "fábrica,"
+                },
+                {
+                  "icono": "🏪",
+                  "texto": "La tienda",
+                  "dice": "tienda"
+                },
+                {
+                  "icono": "🏛️",
+                  "texto": "La caja del Estado",
+                  "dice": "Estado."
+                }
+              ]
+            },
+            "disposicion": "completo"
+          },
+          {
+            "tipo": "dato",
+            "fuenteEnVoz": true,
+            "texto": "La economía de Ecuador, según el Banco Mundial, se encogió casi un 2 % en 2024. La de Perú creció un 3,5 %. Mira los cuadros rojos: fuera de la pandemia, Perú también tuvo uno, en 2023, sin apagones de por medio.",
+            "grafico": {
+              "tipo": "anios",
+              "titulo": "Años en que la economía se encogió",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "NY.GDP.MKTP.KD.ZG",
+                "paises": [
+                  "ECU",
+                  "PER"
+                ],
+                "desde": 2015,
+                "hasta": 2025,
+                "etiqueta": "Crecimiento de la economía (% anual, PIB real)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "ECU",
+                "anio": 2024
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 1
+              },
+              "dice": "economía"
+            },
+            "cifras": [
+              {
+                "texto": "casi un 2 %",
+                "valor": -1.94,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.MKTP.KD.ZG",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2015,
+                    "hasta": 2025,
+                    "etiqueta": "Crecimiento de la economía (% anual, PIB real)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2024
+                }
+              },
+              {
+                "texto": "un 3,5 %",
+                "valor": 3.52,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.MKTP.KD.ZG",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2015,
+                    "hasta": 2025,
+                    "etiqueta": "Crecimiento de la economía (% anual, PIB real)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2024
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "dato",
+            "texto": "En 2025 volvió la lluvia, y con ella el agua: casi un 78 % de la electricidad ecuatoriana. La economía creció un 3,7 %. Sobre 2024, el Banco Central del Ecuador atribuye a los apagones buena parte de la caída, junto con la inseguridad y la menor inversión. La lluvia no lo explica todo, pero se nota en los dos años.",
+            "grafico": {
+              "tipo": "lineas",
+              "titulo": "Ecuador: vuelve el agua",
+              "datos": {
+                "fuente": "owid",
+                "indicador": "share-electricity-hydro",
+                "paises": [
+                  "ECU"
+                ],
+                "desde": 2018,
+                "hasta": 2025,
+                "etiqueta": "Electricidad generada con agua (% del total)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "ECU"
+              },
+              "anotaciones": [
+                {
+                  "anio": 2024,
+                  "texto": "2024: 70 %"
+                },
+                {
+                  "anio": 2025,
+                  "texto": "2025: casi 78 %",
+                  "dice": "78"
+                }
+              ],
+              "formato": {
+                "sufijo": " %",
+                "decimales": 0
+              },
+              "dice": "lluvia,"
+            },
+            "visual": {
+              "tipo": "foto",
+              "busqueda": "Quito panorama",
+              "alternativas": [
+                "Quito skyline",
+                "Quito Ecuador city"
+              ],
+              "pie": "Quito, Ecuador"
+            },
+            "disposicion": "dividido",
+            "cifras": [
+              {
+                "texto": "casi un 78 %",
+                "valor": 77.9,
+                "calculo": {
+                  "datos": {
+                    "fuente": "owid",
+                    "indicador": "share-electricity-hydro",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2000,
+                    "hasta": 2025,
+                    "etiqueta": "Electricidad generada con agua (% del total)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2025
+                }
+              },
+              {
+                "texto": "un 3,7 %",
+                "valor": 3.73,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "NY.GDP.MKTP.KD.ZG",
+                    "paises": [
+                      "ECU",
+                      "PER"
+                    ],
+                    "desde": 2015,
+                    "hasta": 2025,
+                    "etiqueta": "Crecimiento de la economía (% anual, PIB real)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2025
+                }
+              }
+            ]
+          },
+          {
+            "tipo": "giro",
+            "fuenteEnVoz": true,
+            "texto": "Y aquí Perú no sale bien parado. Una red firme no es lo mismo que una red que llega a todos. En 2024, según el Banco Mundial, el 96,5 % de los peruanos tenía electricidad en casa. En Ecuador, con apagones y todo, el 98,5 %. A más peruanos la luz todavía no les llega.",
+            "grafico": {
+              "tipo": "comparacion",
+              "titulo": "2024: quién tiene luz en casa",
+              "datos": {
+                "fuente": "wdi",
+                "indicador": "EG.ELC.ACCS.ZS",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "desde": 2024,
+                "hasta": 2024,
+                "etiqueta": "Población con electricidad en casa (%)",
+                "unidad": "%"
+              },
+              "destacar": {
+                "pais": "PER"
+              },
+              "formato": {
+                "sufijo": " %",
+                "decimales": 1
+              },
+              "dice": "Perú"
+            },
+            "cifras": [
+              {
+                "texto": "el 96,5 %",
+                "valor": 96.5,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "EG.ELC.ACCS.ZS",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "desde": 2024,
+                    "hasta": 2024,
+                    "etiqueta": "Población con electricidad en casa (%)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "PER",
+                  "anio": 2024
+                }
+              },
+              {
+                "texto": "el 98,5 %",
+                "valor": 98.5,
+                "calculo": {
+                  "datos": {
+                    "fuente": "wdi",
+                    "indicador": "EG.ELC.ACCS.ZS",
+                    "paises": [
+                      "PER",
+                      "ECU"
+                    ],
+                    "desde": 2024,
+                    "hasta": 2024,
+                    "etiqueta": "Población con electricidad en casa (%)",
+                    "unidad": "%"
+                  },
+                  "operacion": "valor",
+                  "pais": "ECU",
+                  "anio": 2024
+                }
+              }
+            ],
+            "mascota": {
+              "pose": "senala",
+              "bocadillo": "Aquí gana Ecuador",
+              "dice": "llega."
+            }
+          },
+          {
+            "tipo": "significado",
+            "texto": "¿Qué le dice esto a alguien en Lima, en Quito o en Guayaquil? Que no hay fuente perfecta. El agua es barata y limpia mientras llueve, y depende del cielo. El gas aguanta la sequía, pero contamina más y cuelga de un ducto. Mi lectura: se apagó el que dependía sobre todo de una sola fuente. Perú tampoco gana en todo: más peruanos siguen sin luz en casa. No es una receta; es lo que muestran estos años.",
+            "visual": {
+              "tipo": "versus",
+              "titulo": "Ninguna fuente es perfecta",
+              "lados": [
+                {
+                  "pais": "ECU",
+                  "titulo": "Agua",
+                  "items": [
+                    {
+                      "icono": "💧",
+                      "texto": "Barata y limpia",
+                      "marca": "si",
+                      "dice": "limpia"
+                    },
+                    {
+                      "icono": "☁️",
+                      "texto": "Depende del cielo",
+                      "marca": "no",
+                      "dice": "cielo."
+                    }
+                  ]
+                },
+                {
+                  "pais": "PER",
+                  "titulo": "Agua y gas",
+                  "items": [
+                    {
+                      "icono": "🔥",
+                      "texto": "Aguanta la sequía",
+                      "marca": "si",
+                      "dice": "sequía,"
+                    },
+                    {
+                      "icono": "🛢️",
+                      "texto": "Más emisiones, un ducto",
+                      "marca": "no",
+                      "dice": "ducto."
+                    }
+                  ]
+                }
+              ]
+            },
+            "disposicion": "completo"
+          },
+          {
+            "tipo": "relato",
+            "texto": "Y Ecuador sigue mirando al cielo. A fines de noviembre de 2026, Mazar volvió a su nivel crítico por primera vez desde 2024. Las lluvias de diciembre lo levantaron. Por ahora.",
+            "visual": {
+              "tipo": "iconos",
+              "titulo": "Mazar, fines de 2026",
+              "items": [
+                {
+                  "icono": "📉",
+                  "texto": "Noviembre: nivel crítico",
+                  "marca": "no",
+                  "dice": "crítico"
+                },
+                {
+                  "icono": "🌧️",
+                  "texto": "Diciembre: llueve",
+                  "marca": "si",
+                  "dice": "lluvias"
+                }
+              ]
+            },
+            "disposicion": "completo",
+            "rotulo": {
+              "texto": "NOVIEMBRE DE 2026",
+              "dice": "noviembre"
+            }
+          },
+          {
+            "tipo": "relato",
+            "texto": "Y ahora mira al sur. En noviembre de 2026, Ecuador adjudicó la construcción de una línea de alta tensión hacia Perú, que debería empezar a operar en 2029. El vecino del gas podría terminar siendo su respaldo.",
+            "visual": {
+              "tipo": "mapa",
+              "destacar": [
+                "ECU",
+                "PER"
+              ],
+              "flechas": [
+                {
+                  "desde": "PER",
+                  "hasta": "ECU",
+                  "texto": "nueva línea, 2029"
+                }
+              ]
+            },
+            "disposicion": "completo",
+            "rotulo": {
+              "texto": "UNA LÍNEA HACIA EL SUR",
+              "dice": "línea"
+            }
+          },
+          {
+            "tipo": "reenganche",
+            "texto": "Falta una cifra, y va en contra de todo lo que acabas de ver. Tiene que ver con cuánta luz produce cada uno."
+          }
+        ]
+      }
+    ],
+    "numeroQueNadieMira": {
+      "texto": "El número que nadie mira es cuánta electricidad genera cada país por persona. Según Our World in Data, en 2025 Ecuador generó unos dos mil kilovatios-hora por habitante. Perú, unos mil setecientos cincuenta. Y aun en 2024, el año de los cortes, Ecuador generó por persona algo más que Perú. Este número me costó creerlo. Ecuador no produce poca luz para su tamaño. Lo que le faltó en 2024 fue otra fuente grande cuando no llovía. Lo que no sabemos es si la próxima sequía llegará antes que las centrales nuevas.",
+      "grafico": {
+        "tipo": "lineas",
+        "titulo": "Electricidad generada por persona",
+        "datos": {
+          "fuente": "owid",
+          "indicador": "per-capita-electricity-generation",
+          "paises": [
+            "ECU",
+            "PER"
+          ],
+          "desde": 2000,
+          "hasta": 2025,
+          "etiqueta": "Electricidad generada por persona (kWh al año)",
+          "unidad": "kWh"
+        },
+        "destacar": {
+          "pais": "ECU"
+        },
+        "anotaciones": [
+          {
+            "anio": 2024,
+            "texto": "2024: aun así, más",
+            "dice": "2024,"
+          },
+          {
+            "anio": 2025,
+            "texto": "2025: unos 2.000 kWh",
+            "dice": "dos"
+          },
+          {
+            "anio": 2025,
+            "texto": "Perú 2025: unos 1.750 kWh",
+            "dice": "setecientos"
+          },
+          {
+            "anio": 2024,
+            "texto": "2024: cortes de hasta 14 horas",
+            "dice": "faltó"
+          },
+          {
+            "anio": 2025,
+            "texto": "¿Y la próxima sequía?",
+            "dice": "sequía"
+          }
+        ],
+        "formato": {
+          "sufijo": " kWh",
+          "decimales": 0
+        },
+        "dice": "número"
+      },
+      "cifras": [
+        {
+          "texto": "unos dos mil kilovatios-hora",
+          "valor": 2000,
+          "calculo": {
+            "datos": {
+              "fuente": "owid",
+              "indicador": "per-capita-electricity-generation",
+              "paises": [
+                "ECU",
+                "PER"
+              ],
+              "desde": 2000,
+              "hasta": 2025,
+              "etiqueta": "Electricidad generada por persona (kWh al año)",
+              "unidad": "kWh"
+            },
+            "operacion": "valor",
+            "pais": "ECU",
+            "anio": 2025
+          }
+        },
+        {
+          "texto": "unos mil setecientos cincuenta",
+          "valor": 1750,
+          "calculo": {
+            "datos": {
+              "fuente": "owid",
+              "indicador": "per-capita-electricity-generation",
+              "paises": [
+                "ECU",
+                "PER"
+              ],
+              "desde": 2000,
+              "hasta": 2025,
+              "etiqueta": "Electricidad generada por persona (kWh al año)",
+              "unidad": "kWh"
+            },
+            "operacion": "valor",
+            "pais": "PER",
+            "anio": 2025
+          }
+        },
+        {
+          "texto": "algo más que Perú",
+          "valor": 1.04,
+          "calculo": {
+            "datos": {
+              "fuente": "owid",
+              "indicador": "per-capita-electricity-generation",
+              "paises": [
+                "ECU",
+                "PER"
+              ],
+              "desde": 2000,
+              "hasta": 2025,
+              "etiqueta": "Electricidad generada por persona (kWh al año)",
+              "unidad": "kWh"
+            },
+            "operacion": "razon",
+            "pais": "ECU",
+            "paisB": "PER",
+            "anio": 2024
+          }
+        }
+      ]
+    },
+    "remate": "Ecuador puso la mayor parte de su luz en el agua. Perú la repartió entre el agua y el gas.",
+    "siguiente": "El gas de Camisea tiene otra historia: Bolivia nacionalizó el gas y Perú no. ¿Quién ganó? Ese largo ya está en el canal.",
+    "miniatura": {
+      "texto": "AGUA CONTRA GAS",
+      "grafico": {
+        "tipo": "lineas",
+        "titulo": "Cuánta luz sale del agua",
+        "datos": {
+          "fuente": "owid",
+          "indicador": "share-electricity-hydro",
+          "paises": [
+            "ECU",
+            "PER"
+          ],
+          "desde": 2000,
+          "hasta": 2025,
+          "etiqueta": "Electricidad generada con agua (% del total)",
+          "unidad": "%"
+        },
+        "destacar": {
+          "pais": "ECU"
+        }
+      }
+    },
+    "fuentes": [
+      {
+        "texto": "Our World in Data, energy data (Ember y Energy Institute): electricidad con agua, % (share-electricity-hydro), CC BY 4.0",
+        "url": "https://ourworldindata.org/grapher/share-electricity-hydro"
+      },
+      {
+        "texto": "Our World in Data: electricidad con gas, % (share-electricity-gas), CC BY 4.0",
+        "url": "https://ourworldindata.org/grapher/share-electricity-gas"
+      },
+      {
+        "texto": "Our World in Data: electricidad con petróleo, % (share-electricity-oil), CC BY 4.0",
+        "url": "https://ourworldindata.org/grapher/share-electricity-oil"
+      },
+      {
+        "texto": "Our World in Data: electricidad generada, TWh (electricity-generation), CC BY 4.0",
+        "url": "https://ourworldindata.org/grapher/electricity-generation"
+      },
+      {
+        "texto": "Our World in Data: electricidad generada por persona, kWh (per-capita-electricity-generation), CC BY 4.0",
+        "url": "https://ourworldindata.org/grapher/per-capita-electricity-generation"
+      },
+      {
+        "texto": "Our World in Data: emisiones por kWh, g CO2e (carbon-intensity-electricity), CC BY 4.0",
+        "url": "https://ourworldindata.org/grapher/carbon-intensity-electricity"
+      },
+      {
+        "texto": "Banco Mundial, WDI: crecimiento del PIB real, % anual (NY.GDP.MKTP.KD.ZG), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=EC-PE"
+      },
+      {
+        "texto": "Banco Mundial, WDI: acceso a la electricidad, % de la población (EG.ELC.ACCS.ZS), CC BY 4.0",
+        "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=EC-PE"
+      },
+      {
+        "texto": "Banco Central de Reserva del Perú, Reporte de Inflación, setiembre de 2025, recuadro 3 (margen de reserva 2024)",
+        "url": "https://www.bcrp.gob.pe/docs/Publicaciones/Reporte-Inflacion/2025/setiembre/reporte-de-inflacion-setiembre-2025-recuadro-3.pdf"
+      },
+      {
+        "texto": "Municipio de Quito, Quito Informa, 12-11-2024: cortes de luz de hasta 14 horas",
+        "url": "https://www.quitoinforma.gob.ec/2024/11/12/el-municipio-de-quito-actualiza-medidas-para-asegurar-servicios-clave-ante-cortes-de-luz/"
+      },
+      {
+        "texto": "Copernicus (Unión Europea): sequía severa en Ecuador, embalse de Mazar, imagen Sentinel-2 del 22-10-2024",
+        "url": "https://eu-space.europa.eu/components/earth-observation-copernicus/image-of-day/severe-drought-ecuador"
+      },
+      {
+        "texto": "Ministerio de Energía y Minas de Ecuador: importación de energía desde Colombia y racionamientos, 2024",
+        "url": "https://www.ambienteyenergia.gob.ec/ecuador-recibira-en-promedio-440-mw-gracias-a-la-importacion-de-energia-desde-colombia-y-se-anuncia-reduccion-de-racionamiento-electrico/"
+      },
+      {
+        "texto": "MINEM (Perú), emergencia del suministro de gas natural del 1 al 14 de marzo de 2026, en El Peruano",
+        "url": "https://elperuano.pe/noticia/290853-minem-preve-para-el-14-de-marzo-restablecimiento-del-servicio-de-gas-natural-en-lima-y-callao"
+      },
+      {
+        "texto": "PCM (Perú): reparación del gasoducto de Camisea, marzo de 2026",
+        "url": "https://www.gob.pe/institucion/pcm/noticias/1363672-tgp-informa-que-trabajos-de-reparacion-del-gasoducto-de-camisea-presentan-un-avance-del-52"
+      },
+      {
+        "texto": "El Comercio (Ecuador): inauguración de Coca Codo Sinclair, 18-11-2016",
+        "url": "https://www.elcomercio.com/actualidad/negocios/coca-codo-sinclair-hidroelectrica-china/"
+      },
+      {
+        "texto": "El Comercio (Perú): inicio de Camisea, 5 de agosto de 2004",
+        "url": "https://elcomercio.pe/economia/peru/5-agosto-paso-dia-hoy-195041-noticia/"
+      },
+      {
+        "texto": "El Universo (Ecuador): el Gobierno anuncia cortes de hasta 14 horas diarias, 24-10-2024",
+        "url": "https://www.eluniverso.com/noticias/economia/gobierno-anuncia-cortes-de-luz-de-hasta-14-horas-diarias-nota/"
+      },
+      {
+        "texto": "Vistazo: Colombia suspende la exportación de electricidad a Ecuador (Resolución 40410), 30-09-2024",
+        "url": "https://www.vistazo.com/mundo/2024-09-30-colombia-suspende-exportacion-electricidad-ecuador-bajo-nivel-embalses-MI8082079"
+      },
+      {
+        "texto": "Primicias: el BCE confirma la recesión de 2024 y el peso de la crisis eléctrica",
+        "url": "https://primicias.ec/economia/economia-ecuador-recesion-bce-crisis-electrica-iva-94029"
+      },
+      {
+        "texto": "Infobae (Perú): el COES descarta racionamiento tras la rotura del ducto de Camisea, 02-03-2026",
+        "url": "https://www.infobae.com/peru/2026/03/02/se-rompio-el-ducto-de-camisea-la-electricidad-se-dispara-a-usd200-mwh-y-casi-todas-las-plantas-a-gas-en-lima-estan-detenidas/"
+      },
+      {
+        "texto": "Primicias: el embalse de Mazar cae a su cota crítica por primera vez desde 2024 (29-11-2026)",
+        "url": "https://www.primicias.ec/economia/nivel-cota-caida-embalse-mazar-cortes-luz-apagones-nivel-critico-138284/"
+      }
+    ]
+  }
+}

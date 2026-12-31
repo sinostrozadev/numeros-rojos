@@ -1,0 +1,49 @@
+{
+  "id": "tesis-chile-peru-codelco",
+  "canal": "numeros-rojos",
+  "titulo": "Chile guardó Codelco y Perú vendió sus minas. ¿Quién ganó?",
+  "ronda": 3,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-31",
+  "promedio": 3.88,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 3,
+    "ritmo_visual": 4,
+    "giro_por_capitulo": 4,
+    "pedido_suscripcion": 4,
+    "cierre": 4,
+    "parecido_referente": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "Lo corrió este revisor: verificar-cifras 'TODAS LAS CIFRAS CUADRAN' (exit 0), --revisar 'sin problemas', tsc exit 0. preparar-tesis no lo repetí: el script no trae modo de voz simulada y esta sesión no tiene red al servicio de voz ni a Commons. Tomo como dato los 9:44 / 10:08 / 10:32 del encargo; la nube lo repite con voz real. B6: 1.643 palabras habladas. Pedido de suscripción entre el 46,0 % y el 47,6 % de las palabras (c1e5, giro del cap. 2), 26 palabras, 'suscríbete' una vez. B4: WDI, USGS, MINEM, BCN, MEF y PCA; Codelco solo para hechos de la empresa. B7 no aplica (largo). Todos los B1 a B7 pasan, pero VERDAD = 3 bloquea por sí sola (CRITERIOS §2: cualquier duda = bloqueante). Hay cuatro errores de fondo. (1) c0e0 dice que a fines de los sesenta Chuquicamata era de Anaconda y El Teniente de Kennecott. Es falso para esos años: con la chilenización de 1967 el Estado tenía el 51 % de El Teniente, y con la nacionalización pactada de 1969, el 51 % de Chuquicamata (Codelco, memoria 2008, historia; Memoria Chilena 1964-1971, visto por buscador). (2) c3e5, rótulo 'MÁS COBRE NUEVO: PERÚ': en toneladas nuevas gana Chile. Chile suma 5.500.000 − 1.588.000 = 3,91 millones de t; Perú, 2.736.150 − 318.000 = 2,42 millones. Perú solo multiplicó más (×8,6 contra ×3,5). (3) c2e2, 'La distancia entre los dos, que venía abriéndose desde 1975, por fin se achica', con el gráfico 'La década en que Perú acorta distancia' en US$ de 2015. En pantalla la distancia CRECE: de US$ 5.412 a US$ 7.161 por persona entre 2002 y 2013 (caché WDI: CHL 8.811 → 13.183; PER 3.399 → 6.021). Solo baja la proporción: Chile pasa de 2,59 veces a 2,19 veces lo de Perú. La voz y el gráfico se contradicen. (4) 'Sin cobre caro' sobre 2014-2025 (c3e0; título del gráfico de c3e1, 'Sin cobre caro: casi un empate'; idea que repiten c2e6 y c3e6). Es falso para la mitad del tramo. Según USGS, Mineral Commodity Summaries 2025 y 2026, el cobre COMEX promedió 4,24 US$/lb en 2021, 4,01 en 2022, 3,86 en 2023 y 4,20 en 2024, y en 2025 una proyección de 4,80, récord histórico (máximo mensual de 5,45 en julio de 2025). En nominal, eso es igual o más que el pico de 2011. Además, c3e6 dice que 'lo que produce cada peruano subió sobre todo cuando el metal estaba caro', y 2021-2025 la contradice: cobre caro, Perú casi plano. Lo correcto es atarlo al auge de 2002-2013. Menor: la descripción dice 'el cobre nuevo de Chile no lo sacó Codelco', y la voz y los datos dicen 'casi todo' (Codelco explica entre el 3 % y el 6 % del aumento). Comprobado y correcto: 11-07-1971 (Congreso Pleno, unanimidad); Ley 17.450 y el dominio del Estado sobre todas las minas; DL 1.350 de 1976; Endesa, CAP y LAN privatizadas en 1985-1989; Ley 18.097 de 1982; Escondida (obra desde 1988, primer concentrado en diciembre de 1990); Centromin el 01-01-1974; Marcona en 1975; DL 674 en 1991; Shougang en 1992; Tintaya a Magma; Cerro Verde a Cyprus; Antamina en 1996 a Rio Algom e Inmet; La Oroya a Doe Run en 1997 y parada en 2009; Petroperú estatal; Codelco 2023 en su mínimo desde 1998; USGS 2024 con Codelco 26 % y Escondida 23 %; 29 privatizaciones en 1994; TX.VAL.MMTL sin oro (SITC 27, 28 y 68). Las demás frases sin número, recalculadas en la caché: 'la distancia creció' de 1990 a 2002 (crece en absoluto y en proporción), 'empate' de 2014 a 2025 en %, 'todavía por encima de antes' (pobreza Perú 36,2 contra 33,6). Están bien."
+  },
+  "aprobado": false,
+  "cambios": [
+    "OBLIGATORIO (c0e0, capitulos[0].escenas[0]): 'A fines de los sesenta, las dos minas más grandes de Chile tienen dueño extranjero.' → 'A comienzos de los sesenta, las dos minas más grandes de Chile son de dueños extranjeros.' En visual.titulo: 'Chile, fines de los sesenta' → 'Chile, comienzos de los sesenta'. Motivo: desde 1967 el Estado tenía el 51 % de El Teniente y desde 1969 el 51 % de Chuquicamata. RECOMENDADO en la misma escena o en c0e1: 'A fines de esa década, el Estado ya compró la mitad más una de las acciones; en 1971 se queda con todo.' Con 'la mitad más una' no hace falta declarar el %.",
+    "OBLIGATORIO (c3e5, capitulos[3].escenas[5].rotulo): 'MÁS COBRE NUEVO: PERÚ' → 'PERÚ MULTIPLICÓ MÁS SU COBRE' (28 caracteres; dice 'cobre.' sigue literal). Motivo: Chile sumó 3,91 millones de t nuevas y Perú 2,42 millones. Perú solo gana en multiplicador.",
+    "OBLIGATORIO (c2e2, capitulos[2].escenas[2]): cambiar 'La distancia entre los dos, que venía abriéndose desde 1975, por fin se achica.' por 'En 2002, un chileno producía más de dos veces y media lo de un peruano. En 2013, algo más del doble.' y declarar dos cifras con calculo razon CHL/PER sobre NY.GDP.PCAP.KD: anio 2002, valor 2.59 ('más de dos veces y media'); anio 2013, valor 2.19 ('algo más del doble'). El grafico.titulo pasa de 'La década en que Perú acorta distancia' a 'Perú crece más rápido que Chile'. Motivo: en el gráfico en US$ de 2015 la brecha crece de 5.412 a 7.161 dólares; solo baja la proporción. Si se prefiere no tocar cifras, la frase mínima es 'En proporción, la distancia entre los dos, que venía abriéndose desde 1975, por fin se achica.', pero el gráfico de líneas seguirá mostrando dos líneas que se separan.",
+    "OBLIGATORIO (cobre caro después de 2014). c2e6 (capitulos[2].escenas[6]): 'Desde 2012, el cobre empieza a abaratarse. Sin el viento a favor, toca ver quién sigue creciendo.' → 'Desde 2012, el cobre empieza a abaratarse. Se acaba el gran salto. Toca ver quién sigue creciendo.' c3e0 (capitulos[3].escenas[0]): 'Sin cobre caro, ¿a cuál de los dos le fue mejor?' → 'Pasado el gran salto del cobre, ¿a cuál de los dos le fue mejor?' c3e1 (capitulos[3].escenas[1].grafico.titulo): 'Sin cobre caro: casi un empate' → 'Después del auge: casi un empate'. c3e6 (capitulos[3].escenas[6]): 'Lo que produce cada peruano subió sobre todo cuando el metal estaba caro.' → 'Lo que produce cada peruano subió sobre todo en el auge del cobre, entre 2002 y 2013.' Revisar que los 'dice' de esos visuales sigan literales ('creciendo.' sí; iconos de c2e6 'Sin viento a favor' → 'Fin del gran salto'). Motivo: según USGS MCS 2025 y 2026, el cobre de 2021-2025 está en niveles récord en nominal (proyección de 4,80 US$/lb en 2025). La audiencia peruana lo sabe por las exportaciones récord.",
+    "OBLIGATORIO (descripcion, línea 2): 'Pero el cobre nuevo de Chile no lo sacó Codelco' → 'Pero casi todo el cobre nuevo de Chile lo sacaron otros, no Codelco'. Motivo: Codelco sí aportó entre el 3 % y el 6 % del aumento; la voz ya dice 'casi todo'.",
+    "OBLIGATORIO (antes del render): la nube repite preparar-tesis con voz real y fotos y no sube si falla. Tras estos cambios, volver a correr verificar-cifras (con las dos razones nuevas de c2e2) y --revisar.",
+    "RECOMENDADO (c3e1 o c3e6, opcional y solo con fuente oficial en voz): el dato de 2021-2025 refuerza la tesis: 'Desde 2021 el cobre vuelve a estar caro, y aun así ninguno de los dos despega.' Antes de usarlo, comprobar en la caché WDI el crecimiento por persona 2021-2025 de los dos países. Fuente del precio: USGS, Mineral Commodity Summaries 2026, cobre (https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf).",
+    "RECOMENDADO (§6, frases ≤ 18 palabras): diez oraciones de 19 o 20 palabras (c0e3, c0e5, c0e6, c1e3, c1e4, c1e5, c2e4, c2e5, c3e0 y el número final). Ejemplo, c2e5: 'Y Escondida, la mina privada del desierto, arrancó a fines de 1990. Hoy ya saca casi tanto como toda Codelco.'",
+    "RECOMENDADO (fotos): dos fotos se repiten. Miraflores sale en la promesa y en c2e2; Chuquicamata 2016, en el gancho y en c2e5. Para c2e2 conviene otra foto de Perú (Arequipa, o Cerro Verde con año en el pie).",
+    "RECOMENDADO (título, §10b): tiene 58 caracteres y el tope es 50. No bloquea. Si se acorta: 'Chile guardó Codelco. Perú vendió. ¿Quién ganó?' (46)."
+  ],
+  "fuentes_abiertas": [
+    "https://www.codelco.com/flipbook/memorias/memoria2008/web_memoria/historia/historia2.htm (por buscador: sociedades mixtas con el 51 % en 1967)",
+    "https://www.memoriachilena.gob.cl/602/w3-article-3622.html (por buscador; WebFetch sin resolución DNS)",
+    "https://Www.wikipedia.org/wiki/Chilean_nationalization_of_copper (por buscador, solo para cruzar fechas)",
+    "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf (por buscador: 2025 con proyección de 4,80 US$/lb, récord; julio de 2025, 5,45)",
+    "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-copper.pdf (por buscador: COMEX 2020-2024 de 279,9; 424,3; 400,7; 385,7 y 420 centavos/lb)"
+  ]
+}

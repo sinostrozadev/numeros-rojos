@@ -1,0 +1,34 @@
+{
+  "id": "grafico-ecuador-peru-luz-trailer",
+  "canal": "numeros-rojos",
+  "titulo": "Ecuador dependía de sus represas y se quedó sin luz",
+  "ronda": 3,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-31",
+  "promedio": 4.14,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 5,
+    "ritmo_visual": 4,
+    "giro_por_capitulo": 4,
+    "cierre": 4,
+    "parecido_referente": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "B1/B3/B6: según el encargo, --revisar sin problemas, tsc 0 y preparar-grafico 0 con voz simulada (38,5 s a 0,335; 45,0 s a 0,40); no los re-ejecuté. B2: recalculado con la caché y, además, contra el CSV vivo de OWID energy-data en GitHub (descargado hoy, coincide al tercer decimal): hidro ECU 2021 79,608 % ('casi el 80 %'; rótulo '80 % AGUA' redondea, dentro de tolerancia); generación ECU 35,82 a 32,66 TWh = -8,82 % ('un 8,8 %'); petróleo ECU 2024 24,648 % ('uno de cada cuatro'); gas PER 2024 39,18 % ('el 39 %', 'ese año' = 2024 ✓). B4: solo OWID/Ember CC BY 4.0. B5: sin consejo ni bando; la yuxtaposición 'Perú, que también tenía gas, no' la respalda Primicias (Colombia y Perú evitaron apagones por diversificación y respaldo térmico) y el margen de reserva 47,8 % del BCRP del informe; la 3.ª escena (único gasoducto) matiza. Hechos con la web: cortes de hasta 14 h desde el 25-10-2024 y 'peor sequía en 60 años' (Primicias, Vistazo, El Universo, AFP vía Emol/RCN); Camisea 96 % del gas nacional y 'el único gasoducto de 730 km' de TGP (Peru21/Pluspetrol, El Peruano, Banco Mundial). Fechas: 10-01-2027 es domingo; enero = horario de verano en Chile (UTC-3) y Lima UTC-5, 19:00 Chile = 17:00 Lima ✓; el remate dice 'el domingo', nunca 'hoy' ni 'mañana' ✓. B7: comparé 3 y 4-gramas de voz, título, títulos de gráfico, rótulos, anotaciones y descripción contra el largo: fuera de fórmulas fijas (fuentes, etiquetas de dataset, pie legal) solo coinciden 'quedó sin luz' (título; idiomático), 'según Our World in Data', 'de su luz en' (incidental) y 'dependía sobre todo' (gancho), este último calcado de la conclusión del largo ('Mi lectura: se apagó el que dependía sobre todo de una sola fuente'): no rompe el 100 % nuevo, pero conviene cambiarlo (ver RECOMENDADO). enlaceLargo = tesis-ecuador-peru-luz ✓. No pude abrir eu-space.europa.eu (red de la sesión); la cifra de la sequía quedó confirmada por varias agencias."
+  },
+  "aprobado": true,
+  "cambios": [
+    "RECOMENDADO: gancho.texto, cambiar 'Ecuador dependía sobre todo del agua, y se quedó a oscuras. Perú, que también tenía gas, no.' por 'Ecuador le confió su luz al agua, y se quedó a oscuras. Perú, que también tenía gas, no.' (quita el trigrama 'dependía sobre todo', que es la frase de conclusión del largo, y no adelanta su lectura; mismas 11 palabras en la 1.ª frase, sin cifras nuevas).",
+    "RECOMENDADO: escena giro, cambiar 'En 2024, su producción eléctrica cayó un 8,8 %, y eso que ya quemaba petróleo para uno de cada cuatro kilovatios-hora.' por 'En 2024, su producción eléctrica cayó un 8,8 %, aun quemando petróleo para uno de cada cuatro kilovatios-hora.' (misma cifra y mismo 'cayó' para el dice del rótulo; la lógica se entiende al primer oído). Si se cambia, re-correr verificar-cifras y --revisar.",
+    "RECOMENDADO: título, si el coordinador lo acepta, evitar repetir el remate del título del largo ('quedó sin luz'): 'Ecuador dependía de sus represas y se quedó a oscuras' (52 c)."
+  ]
+}

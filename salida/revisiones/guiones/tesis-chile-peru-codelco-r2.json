@@ -1,0 +1,46 @@
+{
+  "id": "tesis-chile-peru-codelco",
+  "canal": "numeros-rojos",
+  "titulo": "Chile guardó Codelco y Perú vendió sus minas. ¿Quién ganó?",
+  "ronda": 2,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-31",
+  "promedio": 4.13,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 5,
+    "ritmo_visual": 4,
+    "giro_por_capitulo": 5,
+    "pedido_suscripcion": 3,
+    "cierre": 4,
+    "parecido_referente": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "B1/B3/B6: --revisar sin problemas, tsc 0, preparar-tesis con voz SIMULADA 9:40 a 10:29 y ritmo sin errores con las 7 fotos fallando; 1.632 palabras habladas; gancho de 53. La nube debe repetir preparar-tesis con voz real y fotos antes de renderizar (no verificado aquí). B2: verificar-cifras exit 0; recalculé desde contenido/datos/wdi todas las cifras WDI de la voz (1971 razón 1,253; 1975 1,150; 1975-1990 Perú -31,2 %; 1990 razón 1,954; IED Chile 1985 0,80 / 1989 4,26; Perú 1990 0,16 / 1994 7,33; Chile 1994 4,50; metales Chile 1970 88,05 / 1990 53,10; 1990-2002 Perú +25,6 / Chile +66,5; rentas mineras Perú 2002 0,79 / 2007 12,61, Chile 2007 16,56; 2002-2013 Perú +77,2 / Chile +49,6; pobreza UMIC Perú 2004 64,3 / 2013 39,3 / 2019 33,6 / 2020 48,1 / 2024 36,2, Chile 2003 43,2 / 2013 14,4 / 2024 4,5; 2014-2025 Chile +12,2 / Perú +12,9; 2020 -7,0 / -12,0; PPA 2025 30.863 / 16.079, razón 1,92; 1990-2025 Chile +181,7 / Perú +154,6; metales 2024 Chile 55,74 / Perú 47,77): todas cuadran. Manuales: abrí el USGS MY 1994 de Perú (pdftotext): 318.000 t en 1990, 'During 1994, the Government privatized 29 firms', Tintaya a Magma, Cerro Verde a Cyprus, Hierroperú de Shougang, SPCC privada; Codelco 1990 = 1.195 kt (USGS MY 1990 Chile, por buscador); USGS perfil Chile 2024: Codelco 26 %, Escondida 23 % (por buscador). Conclusiones comprobadas: (a) 'Chile ganó en ingreso por persona' usa PIB por persona (NY.GDP.PCAP.KD), no ingreso; lo contrasté porque en minería con dueños extranjeros PIB e ingreso nacional se separan: ajustando por la razón INB/PIB (NY.GNP.PCAP.PP.CD / NY.GDP.PCAP.PP.CD) el crecimiento 1990-2025 queda Chile +181 % y Perú +153 %, y el consumo por persona (NE.CON.PRVT.PC.KD) 1990-2024 Chile +260 % y Perú +133 %: la conclusión se sostiene con cualquier medida. Con base 1971 en vez de 1990 (1990 es el fondo de Perú) Chile gana por más (x3,42 contra x1,98). (b) TX.VAL.MMTL.ZS.UN = SITC 27+28+68, sin oro no monetario (SITC 971): la voz lo dice y la conclusión 'los dos siguen viviendo de lo que sale de la tierra' es correcta. (c) 'Casi todo el cobre nuevo de Chile lo sacaron otros': Codelco pasa de 1,195 a 1,33-1,44 Mt de un aumento de 3,91 Mt (3-6 %). (d) 'la distancia venía abriéndose desde 1975 y por fin se achica': razón CHL/PER año por año sube de 0,87 (1975) a 2,65 (2004) y baja a 2,19 (2013); 'empate' 2014-2025 correcto. B4: WDI, USGS, MINEM, BCN, MEF, Codelco y CPA; nada del FMI, OCDE, Numbeo ni BCCh. B5: sin consejo ni bando; causalidad con matiz ('no alcanzó', 'también pesó', 'los datos tampoco lo dicen'). B7: no aplica (largo). No hay error de hecho, por eso Verdad = 5; la imprecisión del remate ('Perú ganó en toneladas', cuando Chile saca el doble) la castigo en claridad y cierre y es OBLIGATORIO arreglarla."
+  },
+  "aprobado": false,
+  "cambios": [
+    "OBLIGATORIO (c1e5, pedido de suscripción, §3c): la frase «Esa clase de sorpresa es la que busco en cada comparación de este canal, con el dato a la vista. Si quieres la siguiente, suscríbete.» se puede pegar tal cual en cualquier video y no nombra la serie ni el próximo par, que es lo que §3c exige (y lo que tenían los estándares Perú-Ecuador y Argentina-Perú). Reemplazarla por: «El domingo, otra pareja de decisiones opuestas: Ecuador apostó al agua para su luz y Perú sumó gas. Si quieres ver a quién le alcanzó, suscríbete.» (26 palabras; queda al 47 % del texto; lo de Ecuador y Perú ya está verificado en la fila 22 del informe con OWID). Solo vale si el largo Ecuador-Perú está de verdad en la ranura del domingo 10-01-2027; si no, nombrar el largo que salga. Nota: la fila R7 del informe de verificación describe un pedido con Ecuador que no es el que está en el guion; corregir el informe.",
+    "OBLIGATORIO (remate y rótulo de c3e5): «Perú ganó en toneladas. Chile ganó en ingreso por persona.» y el rótulo «COBRE: PERÚ · INGRESO: CHILE» se leen como que Perú saca más cobre, pero el propio video dice en c2e4 que en 2024 Chile saca el doble (5,5 contra 2,74 Mt). Perú solo ganó en cuánto multiplicó su cobre. Remate propuesto, espejo y exacto: «Perú multiplicó más su cobre. Chile multiplicó más su ingreso por persona.» (cobre x8,6 contra x3,5; PIB por persona x2,82 contra x2,55 desde 1990). Rótulo de c3e5: «MÁS COBRE NUEVO: PERÚ · MÁS INGRESO: CHILE» (dice: «carrera»).",
+    "RECOMENDADO (c1e4, c2e4 y c2e5, gráficos manuales): son `lineas` con solo dos puntos (1990 y 2024), que dibujan una recta y sugieren una trayectoria que no se conoce (la producción de Perú no subió en línea recta; la participación de Codelco tampoco bajó así). Pasar c2e4 a `ranking` con cortes 1990 y 2024 (CHL y PER) y c2e5 a `comparacion`/`tarjeta` de 1990 contra 2024; o agregar años intermedios de USGS si se quiere mantener la línea.",
+    "RECOMENDADO (claridad, §6): 22 oraciones pasan de 18 palabras (las peores, 26-27: c0e4 «Entre 1975 y 1990, lo que produce cada peruano cae casi un tercio, entre la crisis…», c1e3 «Según el Banco Mundial, la inversión extranjera directa en Perú pasa de casi nada…», c2e3 y c3e2). Partir al menos esas cuatro en dos oraciones.",
+    "RECOMENDADO (claridad, §2 'nunca mezclar medidas sin decirlo'): el guion mide con 'lo que produce cada persona' y concluye con 'ingreso por persona' (c1e5, c3e5, c3e6, remate) sin avisar el paso. La conclusión resiste (ver nota), pero conviene una frase puente en c3e5: tras «Cada peruano, un 155 %.» añadir «Y descontando lo que se llevan los dueños de afuera, el resultado es el mismo.» solo si se declara la cifra; si no se puede declarar con el contrato actual, cambiar «ingreso» por «lo que produce cada persona» en c3e5 y dejar 'ingreso' solo en el remate.",
+    "RECOMENDADO (c0e1): «el gobierno militar junta esas minas en una sola empresa. La llama Codelco.» La sigla CODELCO ya existía desde la Corporación del Cobre de 1966; lo que nace en 1976 (DL 1.350) es la Corporación Nacional del Cobre de Chile. Decir: «…en una sola empresa: la Corporación Nacional del Cobre, Codelco.»",
+    "RECOMENDADO (c3e5, anotación): «Fin del cobre caro» en 2013 choca con c2e6 («Desde 2012, el cobre empieza a abaratarse»). Mover la anotación a 2012 o cambiar el texto a «El cobre ya se abarata».",
+    "RECOMENDADO (título, §10b): 58 caracteres contra el tope de 50 del molde de §10b. Si se puede tocar: «Chile guardó Codelco, Perú vendió. ¿Quién ganó?» (47); ojo con la rotación de §10b: «¿Quién ganó?» ya es el remate de casi todos los largos de diciembre.",
+    "RECOMENDADO (antes del render): repetir preparar-tesis con voz real y con acceso a Commons; esta ronda solo vio voz simulada y las 7 fotos fallando."
+  ],
+  "fuentes_abiertas": [
+    "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1994/9519094.pdf (leído con pdftotext)",
+    "contenido/datos/wdi: NY.GDP.PCAP.KD, NY.GDP.PCAP.PP.KD, NY.GNP.PCAP.PP.CD, NY.GDP.PCAP.PP.CD, NE.CON.PRVT.PC.KD, NY.GDP.MINR.RT.ZS, TX.VAL.MMTL.ZS.UN, BX.KLT.DINV.WD.GD.ZS, SI.POV.UMIC"
+  ],
+  "fuentes_no_abiertas": "api.worldbank.org bloqueado por el proxy (403): no pude bajar NY.GNP.PCAP.KD; lo sustituí por la razón INB/PIB en PPA y el consumo por persona de la caché. USGS perfil de Chile 2024 (Codelco 26 %, Escondida 23 %) y Codelco 1990 (1.195 kt) confirmados por resultados de buscador, no abiertos. Fechas de 1971, 1974, 1975, 1976, 1982, 1991, 1996, 1997, 2009 y 2023 confirmadas contra el informe y su bibliografía oficial; ninguna contradicha por lo que encontré."
+}

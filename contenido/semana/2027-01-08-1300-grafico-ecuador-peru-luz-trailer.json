@@ -1,0 +1,236 @@
+{
+  "plantilla": "grafico",
+  "id": "grafico-ecuador-peru-luz-trailer",
+  "titulo": "Ecuador dependía de sus represas y se quedó a oscuras",
+  "descripcion": "¿Por qué se quedó a oscuras el vecino que más dependía del agua?\nVideo completo: domingo 10 de enero a las 17:00 de Lima (19:00 en Chile) en el canal.\n\nEn 2021, el agua movía cuatro de cada cinco focos de Ecuador. En 2024 llegó la peor sequía en sesenta años: su producción cayó un 8,8 % y ya quemaba petróleo para uno de cada cuatro kilovatios-hora. Perú tenía además el gas, aunque casi todo depende de un único gasoducto.\nLas cifras muestran de qué depende cada red; por sí solas no dicen qué apuesta conviene más.\n\nFuentes:\n- Our World in Data, datos de Ember (CC BY 4.0): share-electricity-hydro, electricity-generation, share-electricity-oil, share-electricity-gas https://ourworldindata.org/energy\n\nVoz sintetizada. Gráficos generados a partir de datos abiertos.\nNo es asesoría financiera: el video describe lo que muestran los datos.",
+  "hashtags": [
+    "#shorts",
+    "#ecuador",
+    "#peru",
+    "#electricidad",
+    "#economia",
+    "#datos"
+  ],
+  "props": {
+    "id": "grafico-ecuador-peru-luz-trailer",
+    "gancho": {
+      "texto": "Ecuador le confió su luz al agua, y se quedó a oscuras. Perú, que también tenía gas, no.",
+      "rotulo": "ECUADOR: 80 % AGUA"
+    },
+    "grafico": {
+      "tipo": "lineas",
+      "titulo": "Electricidad que viene del agua, 2000 a 2025",
+      "datos": {
+        "fuente": "owid",
+        "indicador": "share-electricity-hydro",
+        "paises": [
+          "ECU",
+          "PER"
+        ],
+        "desde": 2000,
+        "hasta": 2025,
+        "etiqueta": "Electricidad generada con agua (% del total)",
+        "unidad": "%"
+      },
+      "destacar": {
+        "pais": "ECU"
+      },
+      "anotaciones": [
+        {
+          "anio": 2021,
+          "texto": "2021: cuatro de cada cinco"
+        }
+      ],
+      "formato": {
+        "sufijo": " %",
+        "decimales": 0
+      }
+    },
+    "escenas": [
+      {
+        "tipo": "dato",
+        "fuenteEnVoz": true,
+        "usaGraficoPrincipal": true,
+        "texto": "La línea dorada es Ecuador. Según Our World in Data, del agua salía casi el 80 % de su luz en 2021.",
+        "cifras": [
+          {
+            "texto": "casi el 80 %",
+            "valor": 79.6,
+            "calculo": {
+              "datos": {
+                "fuente": "owid",
+                "indicador": "share-electricity-hydro",
+                "paises": [
+                  "ECU",
+                  "PER"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "Electricidad generada con agua (% del total)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "ECU",
+              "anio": 2021
+            }
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Luego vino la sequía. En 2024, su producción eléctrica cayó un 8,8 %, aun quemando petróleo para uno de cada cuatro kilovatios-hora.",
+        "grafico": {
+          "tipo": "area",
+          "titulo": "Ecuador: producción eléctrica anual",
+          "datos": {
+            "fuente": "owid",
+            "indicador": "electricity-generation",
+            "paises": [
+              "ECU"
+            ],
+            "desde": 2015,
+            "hasta": 2025,
+            "etiqueta": "Electricidad generada (TWh por año)",
+            "unidad": "TWh"
+          },
+          "destacar": {
+            "pais": "ECU"
+          },
+          "anotaciones": [
+            {
+              "anio": 2024,
+              "texto": "2024: sequía",
+              "dice": "2024,"
+            }
+          ],
+          "formato": {
+            "sufijo": " TWh",
+            "decimales": 0
+          },
+          "dice": "sequía."
+        },
+        "cifras": [
+          {
+            "texto": "un 8,8 %",
+            "valor": -8.8,
+            "calculo": {
+              "datos": {
+                "fuente": "owid",
+                "indicador": "electricity-generation",
+                "paises": [
+                  "ECU"
+                ],
+                "desde": 2015,
+                "hasta": 2025,
+                "etiqueta": "Electricidad generada (TWh por año)",
+                "unidad": "TWh"
+              },
+              "operacion": "variacion",
+              "pais": "ECU",
+              "anio": 2023,
+              "anioB": 2024
+            }
+          },
+          {
+            "texto": "uno de cada cuatro",
+            "valor": 25,
+            "calculo": {
+              "datos": {
+                "fuente": "owid",
+                "indicador": "share-electricity-oil",
+                "paises": [
+                  "ECU"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "Electricidad generada con petróleo (% del total)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "ECU",
+              "anio": 2024
+            }
+          }
+        ],
+        "rotulo": {
+          "texto": "CAE UN 8,8 %",
+          "dice": "cayó"
+        },
+        "enfasis": {
+          "pais": "ECU"
+        }
+      },
+      {
+        "tipo": "dato",
+        "texto": "Perú tenía una segunda pata: el gas, que dio el 39 % ese año. Pero casi todo ese gas depende de un único gasoducto.",
+        "grafico": {
+          "tipo": "barras",
+          "titulo": "Gas en la mezcla eléctrica, 2024",
+          "datos": {
+            "fuente": "owid",
+            "indicador": "share-electricity-gas",
+            "paises": [
+              "PER",
+              "ECU"
+            ],
+            "desde": 2024,
+            "hasta": 2024,
+            "etiqueta": "Electricidad generada con gas (% del total)",
+            "unidad": "%"
+          },
+          "destacar": {
+            "pais": "PER"
+          },
+          "formato": {
+            "sufijo": " %",
+            "decimales": 0
+          },
+          "dice": "pata:"
+        },
+        "cifras": [
+          {
+            "texto": "el 39 %",
+            "valor": 39.2,
+            "calculo": {
+              "datos": {
+                "fuente": "owid",
+                "indicador": "share-electricity-gas",
+                "paises": [
+                  "PER",
+                  "ECU"
+                ],
+                "desde": 2000,
+                "hasta": 2025,
+                "etiqueta": "Electricidad generada con gas (% del total)",
+                "unidad": "%"
+              },
+              "operacion": "valor",
+              "pais": "PER",
+              "anio": 2024
+            }
+          }
+        ]
+      }
+    ],
+    "remate": "¿Qué apuesta aguanta mejor? El domingo, en el video largo.",
+    "fuentes": [
+      {
+        "texto": "Our World in Data, energy data (Ember): electricidad con agua, % (share-electricity-hydro), CC BY 4.0",
+        "url": "https://ourworldindata.org/grapher/share-electricity-hydro"
+      },
+      {
+        "texto": "Our World in Data (Ember): electricidad generada, TWh (electricity-generation), CC BY 4.0",
+        "url": "https://ourworldindata.org/grapher/electricity-generation"
+      },
+      {
+        "texto": "Our World in Data (Ember): electricidad con petróleo, % (share-electricity-oil), CC BY 4.0",
+        "url": "https://ourworldindata.org/grapher/share-electricity-oil"
+      },
+      {
+        "texto": "Our World in Data (Ember): electricidad con gas, % (share-electricity-gas), CC BY 4.0",
+        "url": "https://ourworldindata.org/grapher/share-electricity-gas"
+      }
+    ],
+    "enlaceLargo": "tesis-ecuador-peru-luz"
+  }
+}

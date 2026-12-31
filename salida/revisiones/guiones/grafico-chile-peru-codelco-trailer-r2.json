@@ -1,0 +1,36 @@
+{
+  "id": "grafico-chile-peru-codelco-trailer",
+  "canal": "numeros-rojos",
+  "titulo": "Chile nunca vendió Codelco. Hoy saca 1 de cada 4 toneladas",
+  "ronda": 2,
+  "revisor": "opus (contexto limpio)",
+  "fecha": "2026-12-31",
+  "promedio": 4.14,
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "verdad": 5,
+    "ritmo_visual": 4,
+    "giro_por_capitulo": 4,
+    "cierre": 4,
+    "parecido_referente": 4
+  },
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "nota": "Corridos por este revisor el 31-12-2026: verificar-cifras exit 0 (4 cifras: 25 contra 26 %, -3,8 %; 75 contra 75,3 %, -0,4 %; +760 % Perú 318.000 a 2.736.150 t, -0,1 %; 2,16 contra 2,163 Chile 14.905 / Perú 6.891, -0,1 %). --revisar: sin problemas. tsc --noEmit: 0. preparar-grafico: exit 0 con voz simulada (sidecars de caché con 0,37 s por palabra hablada, sin red al servicio): 100 palabras habladas, 39,6 s de voz, 41,0 s de video; con la voz real (unos 0,40 s por palabra) quedaría en unos 42 a 44 s, dentro de 35 a 45 s de §4c-A. La voz simulada, el props.json y el wav generados se borraron después para que ningún render use audio falso. B4: USGS, MINEM y WDI; nada prohibido. B5: sin consejo ni bando; la yuxtaposición 'Perú entregó sus minas... creció más de ocho veces' sugiere causa, pero la descripción declara lo que los números no responden (guardar o vender frente al precio del cobre), y la escena 1 deja dicho que el salto chileno también fue privado. B7: PASA. Comparado frase a frase con el largo (gancho, 4 capítulos, número que nadie mira, remate, títulos de gráfico, título y descripción): ninguna oración repetida; comparten hechos, fuentes y las expresiones de cifra sueltas ('tres de cada cuatro toneladas', 'más de ocho veces'), lo que §4 permite. Lo más cercano son etiquetas: destacar '2024: 1 de cada 4' frente al destacar del largo '2024: una de cada cuatro', y el rótulo 'CODELCO: 1 DE 4' frente al sello '1 DE 4' (ver RECOMENDADO). enlaceLargo = 'tesis-chile-peru-codelco', remate y descripción remiten a 'mañana' (jueves 07-01-2027 es jueves; 19:00 Chile en horario de verano = 17:00 Lima), nunca 'hoy' como estreno. VERDAD = 5, comprobado en la web: (1) Codelco 26 % del cobre de mina de Chile en 2024, ficha USGS de Chile (por buscador; usgs.gov no resolvió desde la sesión); la misma página cita también un 23,2 % de Cochilco, sin año claro: 'una de cada cuatro' vale para los dos. (2) Codelco 1990, 1.195.000 t, USGS Minerals Yearbook 1990 Chile (confirmado por buscador); total de Chile 1990, unas 1.588.000 t (Cochilco, coincide con el informe; no abrí la tabla primaria). (3) Perú 1990, 318.000 t: lo leí yo en la tabla 1 del USGS MY 1994 Perú (PDF descargado y pasado por pdftotext: '318,000 382,000 369,000 375,000 384,000'); el mismo PDF confirma la COPRI y las privatizaciones desde el 19-07-1991. (4) Perú 2024, 2.736.150 TMF, Boletín Estadístico Minero dic. 2024 del MINEM (citado por prensa del sector; gob.pe no abrió). (5) WDI NY.GDP.PCAP.KD: caché oficial del 05-11-2026; Chile 2024 = 14.579 cuadra con la copia de FRED, y 2025 (14.905) es plausible. 'Todavía más del doble' se sostiene: la razón Chile/Perú supera 2 en todos los años de 1991 a 2025 (mínimo 2,06 en 2019; 1,95 en 1990). (6) 'El salto lo dieron privadas como Escondida': Codelco explica solo del 3 al 6 % de lo que sumó Chile desde 1990; Escondida empezó a producir en diciembre de 1990. GANCHO 4: la contradicción y una cifra en la primera frase (14 palabras), con rótulo legible, pero solo con Chile; §4c-A.1 pide los dos países en la frase 1, y Perú entra recién a unos 15 s, con un público 77 % peruano. No lo hago obligatorio porque meter a Perú obliga a reescribir el giro. CLARIDAD 4: unidades dichas ('toneladas de cobre', 'dólares de 2015'); 'lo que sacan' tiene sujeto ambiguo (¿Perú o los privados?)."
+  },
+  "aprobado": true,
+  "cambios": [
+    "RECOMENDADO (claridad). escenas[1].texto: cambiar 'Desde 1990, lo que sacan creció más de ocho veces.' por 'Desde 1990, el cobre que saca Perú creció más de ocho veces.' ('lo que sacan' se puede leer como lo de los privados, y el dato es el total del país; el dice 'creció' del rótulo no cambia; suma dos palabras).",
+    "RECOMENDADO (coherencia con el largo, se arregla en el largo y no en el Short). El Short dice 'más del doble' (US$ de 2015, 2,16) y el largo cierra con 'Casi el doble' en PPA (rótulo 'CASI EL DOBLE'); en dólares corrientes de 2025 da 1,86. Las dos cifras son ciertas y la voz del Short nombra la medida, pero quien llegue desde el Short oye otra cifra. El Short queda como está; en el largo, capitulos[3].escenas[4].texto puede abrir con 'Medido de otra forma, corregido por lo que cuestan las cosas en cada país, …' para que se note que es otra medida.",
+    "RECOMENDADO (B7, etiquetas). grafico.destacar.texto: '2024: 26 %' en vez de '2024: 1 de cada 4' (queda casi igual al destacar del largo '2024: una de cada cuatro', y el formato del gráfico ya muestra %).",
+    "RECOMENDADO (§9, año base). 1990 fue un año bajo para el cobre peruano (318.000 t contra 382.000 en 1991; desde 1991 el múltiplo sería de unas 7,2 veces), y el largo lo dice ('en plena crisis'). Si sobra un segundo: escenas[1].texto 'Desde 1990, un año de crisis, el cobre que saca Perú creció más de ocho veces.' (100 a unas 106 palabras habladas, sigue bajo 45 s).",
+    "NOTA. No hay cambios obligatorios. Si se aplica alguno de la voz, hay que volver a correr verificar-cifras, --revisar y preparar-grafico con la voz real cuando haya red al servicio de voz."
+  ]
+}
